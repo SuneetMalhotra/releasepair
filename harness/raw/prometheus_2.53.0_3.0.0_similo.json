@@ -1,0 +1,1421 @@
+[
+ {
+  "id": "pro2530_001",
+  "page": "/graph",
+  "locator": {
+   "by": "id",
+   "value": "use-local-time-checkbox"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "use local time",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "use local time",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "use local time"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "enable query history",
+    "enable autocomplete"
+   ],
+   "box": {
+    "x": -0.00390625,
+    "y": 0.08310763888888889,
+    "w": 0.0125,
+    "h": 0.022222222222222223
+   },
+   "dom": {
+    "id": "use-local-time-checkbox",
+    "classes": [
+     "custom-control-input",
+     "form-check-input"
+    ],
+    "attrs": {
+     "type": "checkbox"
+    },
+    "depth": 7,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"use-local-time-checkbox\" type=\"checkbox\" class=\"custom-control-input form-check-input\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "svg",
+   "role": "",
+   "name": "",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "",
+   "dupIndex": 115,
+   "dupCount": 180,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "enter expression (press shift+enter for newlines)",
+    "placeholder enter expression (press shift+enter for newlines)"
+   ],
+   "box": {
+    "x": 0.0171875,
+    "y": 0.09777777777777778,
+    "w": 0.01875,
+    "h": 0.02666666666666667
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "tabler-icon",
+     "tabler-icon-terminal"
+    ],
+    "attrs": {
+     "xmlns": "http://www.w3.org/2000/svg",
+     "width": "24",
+     "height": "24",
+     "viewBox": "0 0 24 24",
+     "fill": "none",
+     "stroke": "currentColor",
+     "stroke-width": "2",
+     "stroke-linecap": "round",
+     "stroke-linejoin": "round"
+    },
+    "depth": 12,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"tabler-icon tabler-icon-terminal \"><path d=\"M5 7l5 5l-5 5\"></path><path d=\"M12 19l7 0\"></path></svg>",
+  "similo_score": 2.6917625609350595,
+  "similo_second": 2.6800148083536786,
+  "candidates": 125
+ },
+ {
+  "id": "pro2530_002",
+  "page": "/graph",
+  "locator": {
+   "by": "id",
+   "value": "query-history-checkbox"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "enable query history",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "enable query history",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "enable query history"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "use local time",
+    "enable autocomplete"
+   ],
+   "box": {
+    "x": 0.11387939453125,
+    "y": 0.08310763888888889,
+    "w": 0.0125,
+    "h": 0.022222222222222223
+   },
+   "dom": {
+    "id": "query-history-checkbox",
+    "classes": [
+     "custom-control-input",
+     "form-check-input"
+    ],
+    "attrs": {
+     "type": "checkbox"
+    },
+    "depth": 7,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"query-history-checkbox\" type=\"checkbox\" class=\"custom-control-input form-check-input\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "svg",
+   "role": "",
+   "name": "",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "",
+   "dupIndex": 122,
+   "dupCount": 180,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.8873046875,
+    "y": 0.10222222222222223,
+    "w": 0.0125,
+    "h": 0.017777777777777778
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "tabler-icon",
+     "tabler-icon-dots-vertical"
+    ],
+    "attrs": {
+     "xmlns": "http://www.w3.org/2000/svg",
+     "width": "24",
+     "height": "24",
+     "viewBox": "0 0 24 24",
+     "fill": "none",
+     "stroke": "currentColor",
+     "stroke-width": "2",
+     "stroke-linecap": "round",
+     "stroke-linejoin": "round",
+     "style": "width: 1em; height: 1em;"
+    },
+    "depth": 14,
+    "siblingIndex": 0,
+    "parentTag": "span"
+   }
+  },
+  "after_html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"tabler-icon tabler-icon-dots-vertical \" style=\"width: 1em; height: 1em;\"><path d=\"M12 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0\"></path><path d=\"M12 19m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0\"></path><path d=\"M12 5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0\"></path></svg>",
+  "similo_score": 2.7128853383458646,
+  "similo_second": 2.6553024460525774,
+  "candidates": 125
+ },
+ {
+  "id": "pro2530_003",
+  "page": "/graph",
+  "locator": {
+   "by": "id",
+   "value": "autocomplete-checkbox"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "enable autocomplete",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "enable autocomplete",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "enable autocomplete"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "use local time",
+    "enable query history"
+   ],
+   "box": {
+    "x": 0.26983642578125,
+    "y": 0.08310763888888889,
+    "w": 0.0125,
+    "h": 0.022222222222222223
+   },
+   "dom": {
+    "id": "autocomplete-checkbox",
+    "classes": [
+     "custom-control-input",
+     "form-check-input"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "checked": ""
+    },
+    "depth": 7,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"autocomplete-checkbox\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "span",
+   "role": "",
+   "name": "",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "",
+   "dupIndex": 9,
+   "dupCount": 180,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "alerts"
+   ],
+   "box": {
+    "x": 0.28515625,
+    "y": 0.021666666666666667,
+    "w": 0.0125,
+    "h": 0.017777777777777778
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "m_a74036a",
+     "mantine-Button-section"
+    ],
+    "attrs": {
+     "data-position": "left"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "span"
+   }
+  },
+  "after_html": "<span class=\"m_a74036a mantine-Button-section\" data-position=\"left\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\" stroke=\"none\" class=\"tabler-icon tabler-icon-bell-filled \" style=\"width: calc(1rem * var(--mantine-scale)); height: calc(1rem * var(--mantine-scale));\"><path d=\"M14.235 19c.865 0 1.322 1.024 .745 1.668a3.992 3.992 0 0 1 -2.98 1.332a3.992 3.992 0 0 1 -2.98 -1.332c-.552 -.616 -.158 -1.579 .634 -1.661l.11 -.006h4.471z\"></path><path d=\"M12 2c1.358 0 2.506 .903 2.875 2.141l.046 .171l.008 .043a8.013 8.013 0 0 1 4.024 6.069l.028 .287l.019 .289v2.931l.021 .136a3 3 0 0 0 1.143 1.847l.167 .117l.162 .099c.86 .487 .56 1.766 -.377 1.864l-.116 .006h-16c-1.028 0 -1.387 -1.364 -.493 -1.87a3 3 0 0 0 1.472 -2.063l.021 -.143l.001 -2.97a8 8 0 0 1 3.821 -6.454l.248 -.146l.01 -.043a3.003 3.003 0 0 1 2.562 -2.29l.182 -.017l.176 -.004z\"></path></svg></span>",
+  "similo_score": 2.7517118352576997,
+  "similo_second": 2.7219788389399655,
+  "candidates": 125
+ },
+ {
+  "id": "pro2530_004",
+  "page": "/graph",
+  "locator": {
+   "by": "id",
+   "value": "highlighting-checkbox"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "enable highlighting",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "enable highlighting",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "enable highlighting"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "use local time",
+    "enable query history",
+    "enable autocomplete",
+    "enable linter"
+   ],
+   "box": {
+    "x": 0.4282958984375,
+    "y": 0.08310763888888889,
+    "w": 0.0125,
+    "h": 0.022222222222222223
+   },
+   "dom": {
+    "id": "highlighting-checkbox",
+    "classes": [
+     "custom-control-input",
+     "form-check-input"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "checked": ""
+    },
+    "depth": 6,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"highlighting-checkbox\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "span",
+   "role": "",
+   "name": "",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "",
+   "dupIndex": 19,
+   "dupCount": 180,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "status"
+   ],
+   "box": {
+    "x": 0.43365478515625,
+    "y": 0.021666666666666667,
+    "w": 0.0125,
+    "h": 0.017777777777777778
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "m_a74036a",
+     "mantine-Button-section"
+    ],
+    "attrs": {
+     "data-position": "right"
+    },
+    "depth": 11,
+    "siblingIndex": 2,
+    "parentTag": "span"
+   }
+  },
+  "after_html": "<span class=\"m_a74036a mantine-Button-section\" data-position=\"right\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"tabler-icon tabler-icon-chevron-down \" style=\"width: calc(1rem * var(--mantine-scale)); height: calc(1rem * var(--mantine-scale));\"><path d=\"M6 9l6 6l6 -6\"></path></svg></span>",
+  "similo_score": 2.739053256013131,
+  "similo_second": 2.7297579801837086,
+  "candidates": 125
+ },
+ {
+  "id": "pro2530_005",
+  "page": "/graph",
+  "locator": {
+   "by": "id",
+   "value": "linter-checkbox"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "enable linter",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "enable linter",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "enable linter"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "use local time",
+    "enable query history",
+    "enable autocomplete",
+    "enable highlighting"
+   ],
+   "box": {
+    "x": 0.5748291015625,
+    "y": 0.08310763888888889,
+    "w": 0.0125,
+    "h": 0.022222222222222223
+   },
+   "dom": {
+    "id": "linter-checkbox",
+    "classes": [
+     "custom-control-input",
+     "form-check-input"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "checked": ""
+    },
+    "depth": 6,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"linter-checkbox\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "svg",
+   "role": "",
+   "name": "",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "",
+   "dupIndex": 49,
+   "dupCount": 180,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.933984375,
+    "y": 0.01888888888888889,
+    "w": 0.01640625,
+    "h": 0.023333333333333334
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "tabler-icon",
+     "tabler-icon-settings"
+    ],
+    "attrs": {
+     "xmlns": "http://www.w3.org/2000/svg",
+     "width": "24",
+     "height": "24",
+     "viewBox": "0 0 24 24",
+     "fill": "none",
+     "stroke": "currentColor",
+     "stroke-width": "2",
+     "stroke-linecap": "round",
+     "stroke-linejoin": "round",
+     "style": "width: 70%; height: 70%;"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "span"
+   }
+  },
+  "after_html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"tabler-icon tabler-icon-settings \" style=\"width: 70%; height: 70%;\"><path d=\"M10.325 4.317c.426 -1.756 2.924 -1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543 -.94 3.31 .826 2.37 2.37a1.724 1.724 0 0 0 1.065 2.572c1.756 .426 1.756 2.924 0 3.35a1.724 1.724 0 0 0 -1.066 2.573c.94 1.543 -.826 3.31 -2.37 2.37a1.724 1.724 0 0 0 -2.572 1.065c-.426 1.756 -2.924 1.756 -3.35 0a1.724 1.724 0 0 0 -2.573 -1.066c-1.543 .94 -3.31 -.826 -2.37 -2.37a1.724 1.724 0 0 0 -1.065 -2.572c-1.756 -.426 -1.756 -2.924 0 -3.35a1.724 1.724 0 0 0 1.066 -2.573c-.94 -1.543 .826 -3.31 2.37 -2.37c1 .608 2.296 .07 2.572 -1.065z\"></path><path d=\"M9 12a3 3 0 1 0 6 0a3 3 0 0 0 -6 0\"></path></svg>",
+  "similo_score": 2.692273944566303,
+  "similo_second": 2.679695151671358,
+  "candidates": 125
+ },
+ {
+  "id": "pro2530_006",
+  "page": "/alerts",
+  "locator": {
+   "by": "id",
+   "value": "inactive-toggler"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "inactive (0)",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "inactive (0)",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "inactive"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "pending (0)",
+    "firing (0)"
+   ],
+   "box": {
+    "x": -0.00390625,
+    "y": 0.08496527777777778,
+    "w": 0.0125,
+    "h": 0.022222222222222223
+   },
+   "dom": {
+    "id": "inactive-toggler",
+    "classes": [
+     "custom-control-input",
+     "form-check-input"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "checked": ""
+    },
+    "depth": 7,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"inactive-toggler\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "",
+   "text": "",
+   "type": "text",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "filter by rule state"
+   ],
+   "box": {
+    "x": 0.0125,
+    "y": 0.09111111111111111,
+    "w": 0.078125,
+    "h": 0.0011111111111111111
+   },
+   "dom": {
+    "id": "mantine-a19j768az",
+    "classes": [
+     "m_45c4369d",
+     "mantine-PillsInputField-field"
+    ],
+    "attrs": {
+     "data-type": "hidden",
+     "aria-haspopup": "listbox",
+     "autocomplete": "off",
+     "aria-invalid": "false",
+     "type": "text"
+    },
+    "depth": 11,
+    "siblingIndex": 1,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<input class=\"m_45c4369d mantine-PillsInputField-field\" data-type=\"hidden\" aria-haspopup=\"listbox\" autocomplete=\"off\" id=\"mantine-a19j768az\" aria-invalid=\"false\" type=\"text\">",
+  "similo_score": 3.338486657672401,
+  "similo_second": 3.0788176087223116,
+  "candidates": 90
+ },
+ {
+  "id": "pro2530_007",
+  "page": "/alerts",
+  "locator": {
+   "by": "id",
+   "value": "pending-toggler"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "pending (0)",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "pending (0)",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "pending"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "inactive (0)",
+    "firing (0)"
+   ],
+   "box": {
+    "x": 0.07440185546875,
+    "y": 0.08496527777777778,
+    "w": 0.0125,
+    "h": 0.022222222222222223
+   },
+   "dom": {
+    "id": "pending-toggler",
+    "classes": [
+     "custom-control-input",
+     "form-check-input"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "checked": ""
+    },
+    "depth": 7,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"pending-toggler\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "filter by rule state",
+   "text": "",
+   "type": "text",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "filter by rule state"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.03984375,
+    "y": 0.09944444444444445,
+    "w": 0.1703125,
+    "h": 0.024878472222222222
+   },
+   "dom": {
+    "id": "mantine-a19j768az",
+    "classes": [
+     "m_45c4369d",
+     "mantine-PillsInputField-field"
+    ],
+    "attrs": {
+     "data-type": "visible",
+     "placeholder": "Filter by rule state",
+     "aria-invalid": "false",
+     "type": "text",
+     "style": "margin-top: calc(0.0625rem * var(--mantine-scale));"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<input class=\"m_45c4369d mantine-PillsInputField-field\" data-type=\"visible\" placeholder=\"Filter by rule state\" id=\"mantine-a19j768az\" aria-invalid=\"false\" type=\"text\" style=\"margin-top: calc(0.0625rem * var(--mantine-scale));\">",
+  "similo_score": 3.135729040177094,
+  "similo_second": 3.0499317915709234,
+  "candidates": 90
+ },
+ {
+  "id": "pro2530_008",
+  "page": "/alerts",
+  "locator": {
+   "by": "id",
+   "value": "firing-toggler"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "firing (0)",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "firing (0)",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "firing"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "inactive (0)",
+    "pending (0)"
+   ],
+   "box": {
+    "x": 0.15390625,
+    "y": 0.08496527777777778,
+    "w": 0.0125,
+    "h": 0.022222222222222223
+   },
+   "dom": {
+    "id": "firing-toggler",
+    "classes": [
+     "custom-control-input",
+     "form-check-input"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "checked": ""
+    },
+    "depth": 7,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"firing-toggler\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "filter by rule name or labels",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "filter by rule name or labels"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.25,
+    "y": 0.09131944444444444,
+    "w": 0.7375,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "mantine-bt75fczcu",
+    "classes": [
+     "m_8fb7ebe7",
+     "mantine-Input-input",
+     "mantine-TextInput-input"
+    ],
+    "attrs": {
+     "data-variant": "default",
+     "placeholder": "Filter by rule name or labels",
+     "aria-invalid": "false",
+     "value": ""
+    },
+    "depth": 9,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<input class=\"m_8fb7ebe7 mantine-Input-input mantine-TextInput-input\" data-variant=\"default\" placeholder=\"Filter by rule name or labels\" aria-invalid=\"false\" id=\"mantine-bt75fczcu\" value=\"\">",
+  "similo_score": 3.209120335581469,
+  "similo_second": 3.1735926966292136,
+  "candidates": 90
+ },
+ {
+  "id": "pro2530_009",
+  "page": "/alerts",
+  "locator": {
+   "by": "id",
+   "value": "show-annotations-toggler"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "show annotations",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "show annotations",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "show annotations"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.85902099609375,
+    "y": 0.08310763888888889,
+    "w": 0.0125,
+    "h": 0.022222222222222223
+   },
+   "dom": {
+    "id": "show-annotations-toggler",
+    "classes": [
+     "custom-control-input",
+     "form-check-input"
+    ],
+    "attrs": {
+     "type": "checkbox"
+    },
+    "depth": 7,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"show-annotations-toggler\" type=\"checkbox\" class=\"custom-control-input form-check-input\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "filter by rule name or labels",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "filter by rule name or labels"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.25,
+    "y": 0.09131944444444444,
+    "w": 0.7375,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "mantine-bt75fczcu",
+    "classes": [
+     "m_8fb7ebe7",
+     "mantine-Input-input",
+     "mantine-TextInput-input"
+    ],
+    "attrs": {
+     "data-variant": "default",
+     "placeholder": "Filter by rule name or labels",
+     "aria-invalid": "false",
+     "value": ""
+    },
+    "depth": 9,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<input class=\"m_8fb7ebe7 mantine-Input-input mantine-TextInput-input\" data-variant=\"default\" placeholder=\"Filter by rule name or labels\" aria-invalid=\"false\" id=\"mantine-bt75fczcu\" value=\"\">",
+  "similo_score": 3.062691764152898,
+  "similo_second": 3.012878410914928,
+  "candidates": 90
+ },
+ {
+  "id": "pro2530_010",
+  "page": "/targets",
+  "locator": {
+   "by": "id",
+   "value": "healthy-toggler"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "healthy",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "healthy",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "healthy"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "unhealthy",
+    "unknown"
+   ],
+   "box": {
+    "x": 0.91082763671875,
+    "y": 0.146875,
+    "w": 0.0125,
+    "h": 0.022222222222222223
+   },
+   "dom": {
+    "id": "healthy-toggler",
+    "classes": [
+     "custom-control-input",
+     "form-check-input"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "checked": ""
+    },
+    "depth": 8,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"healthy-toggler\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "select scrape pool",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "select scrape pool"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.0125,
+    "y": 0.09131944444444444,
+    "w": 0.2078125,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "mantine-mc213pnvx",
+    "classes": [
+     "m_8fb7ebe7",
+     "mantine-Input-input",
+     "mantine-Select-input"
+    ],
+    "attrs": {
+     "data-variant": "default",
+     "placeholder": "Select scrape pool",
+     "aria-haspopup": "listbox",
+     "autocomplete": "off",
+     "aria-invalid": "false",
+     "value": ""
+    },
+    "depth": 8,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<input class=\"m_8fb7ebe7 mantine-Input-input mantine-Select-input\" data-variant=\"default\" placeholder=\"Select scrape pool\" aria-haspopup=\"listbox\" autocomplete=\"off\" aria-invalid=\"false\" id=\"mantine-mc213pnvx\" value=\"\">",
+  "similo_score": 3.158378790112536,
+  "similo_second": 3.088704545570505,
+  "candidates": 139
+ },
+ {
+  "id": "pro2530_011",
+  "page": "/targets",
+  "locator": {
+   "by": "id",
+   "value": "unhealthy-toggler"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "unhealthy",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "unhealthy",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "unhealthy"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "healthy",
+    "unknown"
+   ],
+   "box": {
+    "x": 0.83746337890625,
+    "y": 0.146875,
+    "w": 0.0125,
+    "h": 0.022222222222222223
+   },
+   "dom": {
+    "id": "unhealthy-toggler",
+    "classes": [
+     "custom-control-input",
+     "form-check-input"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "checked": ""
+    },
+    "depth": 8,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"unhealthy-toggler\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "select scrape pool",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "select scrape pool"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.0125,
+    "y": 0.09131944444444444,
+    "w": 0.2078125,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "mantine-mc213pnvx",
+    "classes": [
+     "m_8fb7ebe7",
+     "mantine-Input-input",
+     "mantine-Select-input"
+    ],
+    "attrs": {
+     "data-variant": "default",
+     "placeholder": "Select scrape pool",
+     "aria-haspopup": "listbox",
+     "autocomplete": "off",
+     "aria-invalid": "false",
+     "value": ""
+    },
+    "depth": 8,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<input class=\"m_8fb7ebe7 mantine-Input-input mantine-Select-input\" data-variant=\"default\" placeholder=\"Select scrape pool\" aria-haspopup=\"listbox\" autocomplete=\"off\" aria-invalid=\"false\" id=\"mantine-mc213pnvx\" value=\"\">",
+  "similo_score": 3.1153115632217805,
+  "similo_second": 3.045637318679749,
+  "candidates": 139
+ },
+ {
+  "id": "pro2530_012",
+  "page": "/targets",
+  "locator": {
+   "by": "id",
+   "value": "unknown-toggler"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "unknown",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "unknown",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "unknown"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "healthy",
+    "unhealthy"
+   ],
+   "box": {
+    "x": 0.76781005859375,
+    "y": 0.146875,
+    "w": 0.0125,
+    "h": 0.022222222222222223
+   },
+   "dom": {
+    "id": "unknown-toggler",
+    "classes": [
+     "custom-control-input",
+     "form-check-input"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "checked": ""
+    },
+    "depth": 8,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"unknown-toggler\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "filter by endpoint or labels",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "filter by endpoint or labels"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.4703125,
+    "y": 0.09131944444444444,
+    "w": 0.4765625,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "mantine-v512mr344",
+    "classes": [
+     "m_8fb7ebe7",
+     "mantine-Input-input",
+     "mantine-TextInput-input"
+    ],
+    "attrs": {
+     "data-variant": "default",
+     "placeholder": "Filter by endpoint or labels",
+     "aria-invalid": "false",
+     "value": ""
+    },
+    "depth": 8,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<input class=\"m_8fb7ebe7 mantine-Input-input mantine-TextInput-input\" data-variant=\"default\" placeholder=\"Filter by endpoint or labels\" aria-invalid=\"false\" id=\"mantine-v512mr344\" value=\"\">",
+  "similo_score": 3.61706589010832,
+  "similo_second": 3.184422473867596,
+  "candidates": 139
+ },
+ {
+  "id": "pro2530_013",
+  "page": "/targets",
+  "locator": {
+   "by": "id",
+   "value": "pool-prometheus"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "a",
+   "role": "link",
+   "name": "prometheus (1/1 up)",
+   "text": "prometheus (1/1 up)",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "#/pool-prometheus",
+   "label": "",
+   "heading": "prometheus (1/1 up)show less",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "prometheus (1/1 up)"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "http://localhost:9090/metrics"
+   ],
+   "box": {
+    "x": 0.01171875,
+    "y": 0.18821180555555556,
+    "w": 0.15035400390625,
+    "h": 0.02666666666666667
+   },
+   "dom": {
+    "id": "pool-prometheus",
+    "classes": [
+     "ScrapePoolPanel_normal__yajQX",
+     "ScrapePoolPanel_title__SgTOh"
+    ],
+    "attrs": {
+     "href": "#pool-prometheus"
+    },
+    "depth": 6,
+    "siblingIndex": 0,
+    "parentTag": "h3"
+   }
+  },
+  "before_html": "<a class=\"ScrapePoolPanel_normal__yajQX ScrapePoolPanel_title__SgTOh\" href=\"#pool-prometheus\" id=\"pool-prometheus\">prometheus (1/1 up)</a>",
+  "healed": true,
+  "after_fp": {
+   "tag": "a",
+   "role": "link",
+   "name": "prometheus",
+   "text": "prometheus",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "/",
+   "label": "",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "prometheus"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "query",
+    "alerts",
+    "status target health",
+    "documentation"
+   ],
+   "box": {
+    "x": 0.0125,
+    "y": 0.013333333333333334,
+    "w": 0.1202392578125,
+    "h": 0.034444444444444444
+   },
+   "dom": {
+    "id": "",
+    "classes": [],
+    "attrs": {
+     "href": "/",
+     "style": "text-decoration: none; color: white;"
+    },
+    "depth": 8,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<a href=\"/\" style=\"text-decoration: none; color: white;\"><div class=\"m_4081bf90 mantine-Group-root\" style=\"--group-gap: calc(0.625rem * var(--mantine-scale)); --group-align: center; --group-justify: flex-start; --group-wrap: nowrap;\"><img src=\"data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='utf-8'?%3e%3c!--%20Generator:%20Adobe%20Illustrator%2016.0.0,%20SVG%20Export%20Plug-In%20.%20SVG%20Version:%206.00%20Build%200)%20--%3e%3c!DOCTYPE%20svg%20PUBLIC%20'-//W3C//DTD%20SVG%201.1//EN'%20'http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd'%3e%3csvg%20version='1.1'%20id='Layer_1'%20xmlns='http://www.w3.org/2000/svg'%20xmlns:xlink='http://www.w3.org/1999/xlink'%20x='0px'%20y='0px'%20width='115.333px'%20height='114px'%20viewBox='0%200%20115.333%20114'%20enable-background='new%200%200%20115.333%20114'%20xml:space='preserve'%3e%3cg%20id='Layer_2'%3e%3c/g%3e%3cg%3e%3cpath%20fill='%23EEEEEE'%20d='M56.667,0.667C25.372,0.667,0,26.036,0,57.332c0,31.295,25.372,56.666,56.667,56.666%20s56.666-25.371,56.666-56.666C113.333,26.036,87.961,0.667,56.667,0.667z%20M56.667,106.722c-8.904,0-16.123-5.948-16.123-13.283%20H72.79C72.79,100.773,65.571,106.722,56.667,106.722z%20M83.297,89.04H30.034v-9.658h53.264V89.04z%20M83.106,74.411h-52.92%20c-0.176-0.203-0.356-0.403-0.526-0.609c-5.452-6.62-6.736-10.076-7.983-13.598c-0.021-0.116,6.611,1.355,11.314,2.413%20c0,0,2.42,0.56,5.958,1.205c-3.397-3.982-5.414-9.044-5.414-14.218c0-11.359,8.712-21.285,5.569-29.308%20c3.059,0.249,6.331,6.456,6.552,16.161c3.252-4.",
+  "similo_score": 4.215737154965628,
+  "similo_second": 3.7358152839582504,
+  "candidates": 139
+ }
+]

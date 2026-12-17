@@ -1,0 +1,999 @@
+[
+ {
+  "id": "gta1206_001",
+  "page": "/user/settings",
+  "locator": {
+   "by": "id",
+   "value": "gravatar"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "avatar email address",
+   "text": "",
+   "type": "",
+   "nameAttr": "gravatar",
+   "hrefPath": "",
+   "label": "avatar email address",
+   "heading": "avatar",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "avatar email address",
+   "altNames": [
+    "avatar email address"
+   ],
+   "slot": {
+    "index": 1,
+    "count": 3
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.2953125,
+    "y": 1.0996875,
+    "w": 0.6578125,
+    "h": 0.042222222222222223
+   },
+   "dom": {
+    "id": "gravatar",
+    "classes": [],
+    "attrs": {
+     "name": "gravatar",
+     "value": "tester@example.test"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"gravatar\" name=\"gravatar\" value=\"tester@example.test\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "username note: changing your username also changes your account url. the old username will redirect until someone claims it.",
+   "text": "",
+   "type": "",
+   "nameAttr": "name",
+   "hrefPath": "",
+   "label": "username note: changing your username also changes your account url. the old username will redirect until someone claims it.",
+   "heading": "public profile",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "username note: changing your username also changes your account url. the old username will redirect until someone claims it.",
+   "altNames": [
+    "username note: changing your username also changes your account url. the old username will redirect until someone claims it."
+   ],
+   "slot": {
+    "index": 1,
+    "count": 7
+   },
+   "peerNames": [
+    "full name",
+    "biography",
+    "website",
+    "location"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.22361111111111112,
+    "w": 0.728125,
+    "h": 0.042222222222222223
+   },
+   "dom": {
+    "id": "username",
+    "classes": [],
+    "attrs": {
+     "name": "name",
+     "value": "tester",
+     "data-name": "tester",
+     "autofocus": "",
+     "required": "",
+     "maxlength": "40",
+     "dir": "auto"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<input id=\"username\" name=\"name\" value=\"tester\" data-name=\"tester\" autofocus=\"\" required=\"\" maxlength=\"40\" dir=\"auto\">",
+  "similo_score": 4.154396249180472,
+  "similo_second": 4.043489761573086,
+  "candidates": 106
+ },
+ {
+  "id": "gta1206_002",
+  "page": "/user/settings",
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"gravatar\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "avatar email address",
+   "text": "",
+   "type": "",
+   "nameAttr": "gravatar",
+   "hrefPath": "",
+   "label": "avatar email address",
+   "heading": "avatar",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "avatar email address",
+   "altNames": [
+    "avatar email address"
+   ],
+   "slot": {
+    "index": 1,
+    "count": 3
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.2953125,
+    "y": 1.0996875,
+    "w": 0.6578125,
+    "h": 0.042222222222222223
+   },
+   "dom": {
+    "id": "gravatar",
+    "classes": [],
+    "attrs": {
+     "name": "gravatar",
+     "value": "tester@example.test"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"gravatar\" name=\"gravatar\" value=\"tester@example.test\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "username note: changing your username also changes your account url. the old username will redirect until someone claims it.",
+   "text": "",
+   "type": "",
+   "nameAttr": "name",
+   "hrefPath": "",
+   "label": "username note: changing your username also changes your account url. the old username will redirect until someone claims it.",
+   "heading": "public profile",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "username note: changing your username also changes your account url. the old username will redirect until someone claims it.",
+   "altNames": [
+    "username note: changing your username also changes your account url. the old username will redirect until someone claims it."
+   ],
+   "slot": {
+    "index": 1,
+    "count": 7
+   },
+   "peerNames": [
+    "full name",
+    "biography",
+    "website",
+    "location"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.22361111111111112,
+    "w": 0.728125,
+    "h": 0.042222222222222223
+   },
+   "dom": {
+    "id": "username",
+    "classes": [],
+    "attrs": {
+     "name": "name",
+     "value": "tester",
+     "data-name": "tester",
+     "autofocus": "",
+     "required": "",
+     "maxlength": "40",
+     "dir": "auto"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<input id=\"username\" name=\"name\" value=\"tester\" data-name=\"tester\" autofocus=\"\" required=\"\" maxlength=\"40\" dir=\"auto\">",
+  "similo_score": 4.154396249180472,
+  "similo_second": 4.043489761573086,
+  "candidates": 106
+ },
+ {
+  "id": "gta1206_003",
+  "page": "/user/settings",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_47"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "use custom avatar",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "source",
+   "hrefPath": "",
+   "label": "use custom avatar",
+   "heading": "avatar",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "use custom avatar"
+   ],
+   "slot": {
+    "index": 1,
+    "count": 2
+   },
+   "peerNames": [
+    "look up avatar by email address"
+   ],
+   "box": {
+    "x": 0.284375,
+    "y": 1.158576388888889,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_47",
+    "classes": [
+     "hidden"
+    ],
+    "attrs": {
+     "name": "source",
+     "value": "local",
+     "type": "radio",
+     "tabindex": "0"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input name=\"source\" value=\"local\" type=\"radio\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_47\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "use custom avatar",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "source",
+   "hrefPath": "",
+   "label": "use custom avatar",
+   "heading": "avatar",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "use custom avatar"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.2359375,
+    "y": 1.047204861111111,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "_aria_auto_id_2",
+    "classes": [],
+    "attrs": {
+     "name": "source",
+     "value": "local",
+     "type": "radio"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<input name=\"source\" value=\"local\" type=\"radio\" id=\"_aria_auto_id_2\">",
+  "similo_score": 7.846618341836257,
+  "similo_second": 4.408296925424953,
+  "candidates": 106
+ },
+ {
+  "id": "gta1206_004",
+  "page": "/user/settings/appearance",
+  "locator": {
+   "by": "id",
+   "value": "ui"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "div",
+   "role": "combobox",
+   "name": "auto",
+   "text": "auto",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "theme",
+   "heading": "select default theme",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "theme",
+   "nearLabel": "theme",
+   "altNames": [
+    "theme",
+    "auto"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.284375,
+    "y": 0.19163194444444445,
+    "w": 0.66875,
+    "h": 0.042222222222222223
+   },
+   "dom": {
+    "id": "ui",
+    "classes": [
+     "ui",
+     "selection",
+     "dropdown"
+    ],
+    "attrs": {
+     "tabindex": "0",
+     "role": "combobox",
+     "aria-haspopup": "listbox",
+     "aria-controls": "_aria_auto_id_12",
+     "aria-expanded": "false"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<div class=\"ui selection dropdown\" id=\"ui\" tabindex=\"0\" role=\"combobox\" aria-haspopup=\"listbox\" aria-controls=\"_aria_auto_id_12\" aria-expanded=\"false\">\n\t\t\t\t\t\t\t<input name=\"theme\" type=\"hidden\" value=\"auto\">\n\t\t\t\t\t\t\t<svg viewBox=\"0 0 16 16\" class=\"dropdown icon svg octicon-triangle-down\" width=\"14\" height=\"14\" aria-hidden=\"true\"><path d=\"m4.427 7.427 3.396 3.396a.25.25 0 0 0 .354 0l3.396-3.396A.25.25 0 0 0 11.396 7H4.604a.25.25 0 0 0-.177.427Z\"></path></svg>\n\t\t\t\t\t\t\t<div class=\"text\">auto</div>\n\n\t\t\t\t\t\t\t<div class=\"menu\" tabindex=\"-1\" id=\"_aria_auto_id_12\" role=\"listbox\">\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<div class=\"item active selected\" data-value=\"auto\" id=\"_aria_auto_id_13\" role=\"option\" tabindex=\"-1\">\n\t\t\t\t\t\t\t\t\tauto\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<div class=\"item\" data-value=\"gitea\" id=\"_aria_auto_id_14\" role=\"option\" tabindex=\"-1\">\n\t\t\t\t\t\t\t\t\tgitea\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<div class=\"item\" data-value=\"arc-green\" id=\"_aria_auto_id_15\" role=\"option\" tabindex=\"-1\">\n\t\t\t\t\t\t\t\t\tarc-green\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>",
+  "healed": true,
+  "after_fp": {
+   "tag": "div",
+   "role": "",
+   "name": "gitea-auto",
+   "text": "gitea-auto",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "select default theme",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 3,
+   "icon": "theme",
+   "nearLabel": "theme",
+   "altNames": [
+    "gitea-auto"
+   ],
+   "slot": {
+    "index": 5,
+    "count": 16
+   },
+   "peerNames": [
+    "this will be your default theme across the site. colorblindness theme support",
+    "theme gitea-auto",
+    "theme",
+    "gitea-auto",
+    "gitea-dark",
+    "gitea-dark-protanopia-deuteranopia",
+    "gitea-light",
+    "gitea-light-protanopia-deuteranopia",
+    "gitea-autogitea-darkgitea-dark-protanopia-deuteranopiagitea-lightgitea-light-protanopia-deuteranopia",
+    "update theme"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.20142361111111112,
+    "w": 0.728125,
+    "h": 0.04555555555555556
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "ui",
+     "dropdown",
+     "selection"
+    ],
+    "attrs": {
+     "tabindex": "0"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<div class=\"ui dropdown selection\" tabindex=\"0\"><select name=\"theme\" role=\"menu\" aria-haspopup=\"\" aria-controls=\"_aria_auto_id_26\" aria-expanded=\"false\">\n\t\t\t\t\t\t\n\t\t\t\t\t\t<option value=\"gitea-auto\" selected=\"\">gitea-auto</option>\n\t\t\t\t\t\t\n\t\t\t\t\t\t<option value=\"gitea-dark\" zgotmplz=\"\">gitea-dark</option>\n\t\t\t\t\t\t\n\t\t\t\t\t\t<option value=\"gitea-dark-protanopia-deuteranopia\" zgotmplz=\"\">gitea-dark-protanopia-deuteranopia</option>\n\t\t\t\t\t\t\n\t\t\t\t\t\t<option value=\"gitea-light\" zgotmplz=\"\">gitea-light</option>\n\t\t\t\t\t\t\n\t\t\t\t\t\t<option value=\"gitea-light-protanopia-deuteranopia\" zgotmplz=\"\">gitea-light-protanopia-deuteranopia</option>\n\t\t\t\t\t\t\n\t\t\t\t\t<div class=\"menu\" id=\"_aria_auto_id_26\" role=\"\"></div></select><i class=\"dropdown icon\"></i><div class=\"text\">gitea-auto</div><div class=\"menu\" tabindex=\"-1\"><div class=\"item active selected\" data-value=\"gitea-auto\" data-text=\"gitea-auto\" id=\"_aria_auto_id_83\" role=\"menuitem\" tabindex=\"-1\">gitea-auto</div><div class=\"item\" data-value=\"gitea-dark\" data-text=\"gitea-dark\" id=\"_aria_auto_id_84\" role=\"menuitem\" tabindex=\"-1\">gitea-dark</div><div class=\"item\" data-value=\"gitea-dark-protanopia-deuteranopia\" data-text=\"gitea-dark-protanopia-deuteranopia\" id=\"_aria_auto_id_85\" role=\"menuitem\" tabindex=\"-1\">gitea-dark-protanopia-deuteranopia</div><div class=\"item\" data-value=\"gitea-light\" data-text=\"gitea-light\" id=\"_aria_auto_id_86\" role=\"menuitem\" tabindex=\"-1\">gitea-light</div><div class=\"item\" data-value=\"gitea-light-protanopia-deuteranopia\" data-text=\"gitea-light-pro",
+  "similo_score": 4.924812533910667,
+  "similo_second": 4.399542767530498,
+  "candidates": 133
+ },
+ {
+  "id": "gta1206_005",
+  "page": "/tester/demo",
+  "locator": {
+   "by": "id",
+   "value": "more-btn"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "menu",
+   "name": "more operations",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "tester / demo",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "more operations"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.94609375,
+    "y": 0.2937673611111111,
+    "w": 0.02890625,
+    "h": 0.03333333333333333
+   },
+   "dom": {
+    "id": "more-btn",
+    "classes": [
+     "ui",
+     "basic",
+     "small",
+     "compact",
+     "jump",
+     "dropdown",
+     "icon",
+     "button"
+    ],
+    "attrs": {
+     "data-tooltip-content": "More Operations",
+     "role": "menu",
+     "aria-haspopup": "",
+     "aria-controls": "_aria_auto_id_17",
+     "aria-expanded": "false",
+     "aria-label": "More Operations",
+     "tabindex": "0"
+    },
+    "depth": 8,
+    "siblingIndex": 3,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button id=\"more-btn\" class=\"ui basic small compact jump dropdown icon button\" data-tooltip-content=\"More Operations\" role=\"menu\" aria-haspopup=\"\" aria-controls=\"_aria_auto_id_17\" aria-expanded=\"false\" aria-label=\"More Operations\" tabindex=\"0\">\n\t\t\t\t\t\t\t<svg viewBox=\"0 0 16 16\" class=\"svg octicon-kebab-horizontal\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"></path></svg>\n\t\t\t\t\t\t\t<div class=\"menu hidden transition\" id=\"_aria_auto_id_17\" role=\"\" tabindex=\"-1\">\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t<a class=\"item archive-link\" href=\"/tester/demo/archive/main.zip\" rel=\"nofollow\" id=\"_aria_auto_id_18\" role=\"menuitem\" tabindex=\"-1\"><svg viewBox=\"0 0 16 16\" class=\"gt-mr-3 svg octicon-file-zip\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M3.5 1.75v11.5c0 .09.048.173.126.217a.75.75 0 0 1-.752 1.298A1.748 1.748 0 0 1 2 13.25V1.75C2 .784 2.784 0 3.75 0h5.586c.464 0 .909.185 1.237.513l2.914 2.914c.329.328.513.773.513 1.237v8.586A1.75 1.75 0 0 1 12.25 15h-.5a.75.75 0 0 1 0-1.5h.5a.25.25 0 0 0 .25-.25V4.664a.25.25 0 0 0-.073-.177L9.513 1.573a.25.25 0 0 0-.177-.073H7.25a.75.75 0 0 1 0 1.5h-.5a.75.75 0 0 1 0-1.5h-3a.25.25 0 0 0-.25.25Zm3.75 8.75h.5c.966 0 1.75.784 1.75 1.75v3a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1-.75-.75v-3c0-.966.784-1.75 1.75-1.75ZM6 5.25a.75.75 0 0 1 .75-.75h.5a.75.75 0 0 1 0 1.5h-.5A.75.75 0 0 1 6 5.25Zm.75 2.25h.5a.75.75 0 0 1 0 1.5h-.5a.75.75 0 0 1 0-1",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "copy url",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "copy url"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "http",
+    "ssh",
+    "apa",
+    "bibtex",
+    "copy",
+    "cancel"
+   ],
+   "box": {
+    "x": 0.91796875,
+    "y": 0.27133680555555556,
+    "w": 0.028125,
+    "h": 0.03333333333333333
+   },
+   "dom": {
+    "id": "clipboard-btn",
+    "classes": [
+     "ui",
+     "small",
+     "icon",
+     "button"
+    ],
+    "attrs": {
+     "data-tooltip-content": "Copy URL",
+     "data-clipboard-target": "#repo-clone-url",
+     "aria-label": "Copy URL"
+    },
+    "depth": 8,
+    "siblingIndex": 2,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"ui small icon button\" id=\"clipboard-btn\" data-tooltip-content=\"Copy URL\" data-clipboard-target=\"#repo-clone-url\" aria-label=\"Copy URL\">\n\t<svg viewBox=\"0 0 16 16\" class=\"svg octicon-copy\" aria-hidden=\"true\" width=\"14\" height=\"14\"><path d=\"M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z\"></path><path d=\"M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z\"></path></svg>\n</button>",
+  "similo_score": 5.2967505115028075,
+  "similo_second": 5.267966084647165,
+  "candidates": 167
+ },
+ {
+  "id": "gta1206_006",
+  "page": "/tester/demo/issues",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Search\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "search",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "labels milestones",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "search"
+   ],
+   "slot": {
+    "index": 1,
+    "count": 2
+   },
+   "peerNames": [
+    "go to"
+   ],
+   "box": {
+    "x": 0.8545654296875,
+    "y": 0.19166666666666668,
+    "w": 0.0300048828125,
+    "h": 0.03934027777777778
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "ui",
+     "small",
+     "icon",
+     "button"
+    ],
+    "attrs": {
+     "aria-label": "Search"
+    },
+    "depth": 8,
+    "siblingIndex": 1,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"ui small icon button\" aria-label=\"Search\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-search\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M10.68 11.74a6 6 0 0 1-7.922-8.982 6 6 0 0 1 8.982 7.922l3.04 3.04a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215ZM11.5 7a4.499 4.499 0 1 0-8.997 0A4.499 4.499 0 0 0 11.5 7Z\"></path></svg></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "search...",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "labels milestones",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "search..."
+   ],
+   "slot": {
+    "index": 1,
+    "count": 2
+   },
+   "peerNames": [
+    "go to"
+   ],
+   "box": {
+    "x": 0.85501708984375,
+    "y": 0.17378472222222222,
+    "w": 0.0300048828125,
+    "h": 0.03934027777777778
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "ui",
+     "small",
+     "icon",
+     "button"
+    ],
+    "attrs": {
+     "aria-label": "Search..."
+    },
+    "depth": 8,
+    "siblingIndex": 1,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"ui small icon button\" aria-label=\"Search...\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-search\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M10.68 11.74a6 6 0 0 1-7.922-8.982 6 6 0 0 1 8.982 7.922l3.04 3.04a.749.749 0 0 1-.326 1.275.75.75 0 0 1-.734-.215ZM11.5 7a4.499 4.499 0 1 0-8.997 0A4.499 4.499 0 0 0 11.5 7\"></path></svg></button>",
+  "similo_score": 6.41947934774573,
+  "similo_second": 3.5799429523680244,
+  "candidates": 148
+ },
+ {
+  "id": "gta1206_007",
+  "page": "/tester/demo/issues/1",
+  "locator": {
+   "by": "id",
+   "value": "edit-title"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "edit",
+   "text": "edit",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "seed issue #1",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "edit"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "new issue",
+    "cancel",
+    "save"
+   ],
+   "box": {
+    "x": 0.839892578125,
+    "y": 0.19477430555555555,
+    "w": 0.050146484375,
+    "h": 0.03934027777777778
+   },
+   "dom": {
+    "id": "edit-title",
+    "classes": [
+     "ui",
+     "small",
+     "basic",
+     "button",
+     "edit-button",
+     "not-in-edit"
+    ],
+    "attrs": {},
+    "depth": 8,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button id=\"edit-title\" class=\"ui small basic button edit-button not-in-edit\">Edit</button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "edit",
+   "text": "edit",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "seed issue #1",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "edit"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "new issue"
+   ],
+   "box": {
+    "x": 0.83741455078125,
+    "y": 0.1765625,
+    "w": 0.050146484375,
+    "h": 0.03888888888888889
+   },
+   "dom": {
+    "id": "issue-title-edit-show",
+    "classes": [
+     "ui",
+     "small",
+     "basic",
+     "button"
+    ],
+    "attrs": {},
+    "depth": 8,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button id=\"issue-title-edit-show\" class=\"ui small basic button\">Edit</button>",
+  "similo_score": 7.404010814874042,
+  "similo_second": 3.689582465240107,
+  "candidates": 256
+ },
+ {
+  "id": "gta1206_008",
+  "page": "/admin/config",
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"picture.disable_gravatar\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "disable gravatar",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "picture.disable_gravatar",
+   "hrefPath": "",
+   "label": "",
+   "heading": "picture and avatar configuration",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "disable gravatar"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.48125,
+    "y": 3.0211111111111113,
+    "w": 0.03828125,
+    "h": 0.023333333333333334
+   },
+   "dom": {
+    "id": "_aria_auto_id_40",
+    "classes": [
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "picture.disable_gravatar",
+     "version": "0",
+     "title": "Disable Gravatar",
+     "tabindex": "0"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input type=\"checkbox\" name=\"picture.disable_gravatar\" version=\"0\" title=\"Disable Gravatar\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_40\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "a",
+   "role": "link",
+   "name": "milestones",
+   "text": "milestones",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "/milestones",
+   "label": "",
+   "heading": "",
+   "container": "nav:navigation bar",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "milestones"
+   ],
+   "slot": {
+    "index": 4,
+    "count": 7
+   },
+   "peerNames": [
+    "dashboard",
+    "notifications",
+    "issues",
+    "pull requests",
+    "explore"
+   ],
+   "box": {
+    "x": 0.20665283203125,
+    "y": 0.007222222222222222,
+    "w": 0.07628173828125,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "item"
+    ],
+    "attrs": {
+     "href": "/milestones"
+    },
+    "depth": 5,
+    "siblingIndex": 3,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<a class=\"item\" href=\"/milestones\">Milestones</a>",
+  "similo_score": 2.1184729326807235,
+  "similo_second": 2.0953692630514733,
+  "candidates": 118
+ },
+ {
+  "id": "gta1206_009",
+  "page": "/admin/config",
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"picture.enable_federated_avatar\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "enable federated avatars",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "picture.enable_federated_avatar",
+   "hrefPath": "",
+   "label": "",
+   "heading": "picture and avatar configuration",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "enable federated avatars"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.48125,
+    "y": 3.091111111111111,
+    "w": 0.03828125,
+    "h": 0.023333333333333334
+   },
+   "dom": {
+    "id": "_aria_auto_id_41",
+    "classes": [
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "picture.enable_federated_avatar",
+     "version": "0",
+     "title": "Enable Federated Avatars",
+     "tabindex": "0"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input type=\"checkbox\" name=\"picture.enable_federated_avatar\" version=\"0\" title=\"Enable Federated Avatars\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_41\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "a",
+   "role": "link",
+   "name": "milestones",
+   "text": "milestones",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "/milestones",
+   "label": "",
+   "heading": "",
+   "container": "nav:navigation bar",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "milestones"
+   ],
+   "slot": {
+    "index": 4,
+    "count": 7
+   },
+   "peerNames": [
+    "dashboard",
+    "notifications",
+    "issues",
+    "pull requests",
+    "explore"
+   ],
+   "box": {
+    "x": 0.20665283203125,
+    "y": 0.007222222222222222,
+    "w": 0.07628173828125,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "item"
+    ],
+    "attrs": {
+     "href": "/milestones"
+    },
+    "depth": 5,
+    "siblingIndex": 3,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<a class=\"item\" href=\"/milestones\">Milestones</a>",
+  "similo_score": 2.13513959934739,
+  "similo_second": 2.1328692630514734,
+  "candidates": 118
+ }
+]

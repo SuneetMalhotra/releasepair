@@ -1,0 +1,7552 @@
+[
+ {
+  "id": "gta1194_001",
+  "page": "/user/settings",
+  "locator": {
+   "by": "id",
+   "value": "gravatar"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "avatar email address",
+   "text": "",
+   "type": "",
+   "nameAttr": "gravatar",
+   "hrefPath": "",
+   "label": "avatar email address",
+   "heading": "avatar",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "avatar email address",
+   "altNames": [
+    "avatar email address"
+   ],
+   "slot": {
+    "index": 1,
+    "count": 3
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.070703125,
+    "y": 1.1619097222222223,
+    "w": 0.85859375,
+    "h": 0.042222222222222223
+   },
+   "dom": {
+    "id": "gravatar",
+    "classes": [],
+    "attrs": {
+     "name": "gravatar",
+     "value": "tester@example.test"
+    },
+    "depth": 8,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"gravatar\" name=\"gravatar\" value=\"tester@example.test\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "username note: changing your username also changes your account url. the old username will redirect until someone claims it.",
+   "text": "",
+   "type": "",
+   "nameAttr": "name",
+   "hrefPath": "",
+   "label": "username note: changing your username also changes your account url. the old username will redirect until someone claims it.",
+   "heading": "public profile",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "username note: changing your username also changes your account url. the old username will redirect until someone claims it.",
+   "altNames": [
+    "username note: changing your username also changes your account url. the old username will redirect until someone claims it."
+   ],
+   "slot": {
+    "index": 1,
+    "count": 7
+   },
+   "peerNames": [
+    "full name",
+    "biography",
+    "website",
+    "location"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.22361111111111112,
+    "w": 0.728125,
+    "h": 0.042222222222222223
+   },
+   "dom": {
+    "id": "username",
+    "classes": [],
+    "attrs": {
+     "name": "name",
+     "value": "tester",
+     "data-name": "tester",
+     "autofocus": "",
+     "required": "",
+     "maxlength": "40",
+     "dir": "auto"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<input id=\"username\" name=\"name\" value=\"tester\" data-name=\"tester\" autofocus=\"\" required=\"\" maxlength=\"40\" dir=\"auto\">",
+  "similo_score": 4.00754303422063,
+  "similo_second": 3.896636546613244,
+  "candidates": 106
+ },
+ {
+  "id": "gta1194_002",
+  "page": "/user/settings",
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"gravatar\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "avatar email address",
+   "text": "",
+   "type": "",
+   "nameAttr": "gravatar",
+   "hrefPath": "",
+   "label": "avatar email address",
+   "heading": "avatar",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "avatar email address",
+   "altNames": [
+    "avatar email address"
+   ],
+   "slot": {
+    "index": 1,
+    "count": 3
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.070703125,
+    "y": 1.1619097222222223,
+    "w": 0.85859375,
+    "h": 0.042222222222222223
+   },
+   "dom": {
+    "id": "gravatar",
+    "classes": [],
+    "attrs": {
+     "name": "gravatar",
+     "value": "tester@example.test"
+    },
+    "depth": 8,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"gravatar\" name=\"gravatar\" value=\"tester@example.test\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "username note: changing your username also changes your account url. the old username will redirect until someone claims it.",
+   "text": "",
+   "type": "",
+   "nameAttr": "name",
+   "hrefPath": "",
+   "label": "username note: changing your username also changes your account url. the old username will redirect until someone claims it.",
+   "heading": "public profile",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "username note: changing your username also changes your account url. the old username will redirect until someone claims it.",
+   "altNames": [
+    "username note: changing your username also changes your account url. the old username will redirect until someone claims it."
+   ],
+   "slot": {
+    "index": 1,
+    "count": 7
+   },
+   "peerNames": [
+    "full name",
+    "biography",
+    "website",
+    "location"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.22361111111111112,
+    "w": 0.728125,
+    "h": 0.042222222222222223
+   },
+   "dom": {
+    "id": "username",
+    "classes": [],
+    "attrs": {
+     "name": "name",
+     "value": "tester",
+     "data-name": "tester",
+     "autofocus": "",
+     "required": "",
+     "maxlength": "40",
+     "dir": "auto"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<input id=\"username\" name=\"name\" value=\"tester\" data-name=\"tester\" autofocus=\"\" required=\"\" maxlength=\"40\" dir=\"auto\">",
+  "similo_score": 4.00754303422063,
+  "similo_second": 3.896636546613244,
+  "candidates": 106
+ },
+ {
+  "id": "gta1194_003",
+  "page": "/user/settings",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_47"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "use custom avatar",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "source",
+   "hrefPath": "",
+   "label": "use custom avatar",
+   "heading": "avatar",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "use custom avatar"
+   ],
+   "slot": {
+    "index": 1,
+    "count": 2
+   },
+   "peerNames": [
+    "look up avatar by email address"
+   ],
+   "box": {
+    "x": 0.070703125,
+    "y": 1.220798611111111,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_47",
+    "classes": [
+     "hidden"
+    ],
+    "attrs": {
+     "name": "source",
+     "value": "local",
+     "type": "radio",
+     "tabindex": "0"
+    },
+    "depth": 9,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input name=\"source\" value=\"local\" type=\"radio\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_47\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "use custom avatar",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "source",
+   "hrefPath": "",
+   "label": "use custom avatar",
+   "heading": "avatar",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "use custom avatar"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.2359375,
+    "y": 1.047204861111111,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "_aria_auto_id_2",
+    "classes": [],
+    "attrs": {
+     "name": "source",
+     "value": "local",
+     "type": "radio"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<input name=\"source\" value=\"local\" type=\"radio\" id=\"_aria_auto_id_2\">",
+  "similo_score": 7.7623486789149085,
+  "similo_second": 4.324963592091619,
+  "candidates": 106
+ },
+ {
+  "id": "gta1194_004",
+  "page": "/user/settings/appearance",
+  "locator": {
+   "by": "id",
+   "value": "ui"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "div",
+   "role": "combobox",
+   "name": "auto",
+   "text": "auto",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "theme",
+   "heading": "select default theme",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "theme",
+   "nearLabel": "theme",
+   "altNames": [
+    "theme",
+    "auto"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.070703125,
+    "y": 0.25385416666666666,
+    "w": 0.85859375,
+    "h": 0.042222222222222223
+   },
+   "dom": {
+    "id": "ui",
+    "classes": [
+     "ui",
+     "selection",
+     "dropdown"
+    ],
+    "attrs": {
+     "tabindex": "0",
+     "data-aria-attached": "1",
+     "role": "combobox",
+     "aria-haspopup": "listbox",
+     "aria-controls": "_aria_auto_id_12",
+     "aria-expanded": "false"
+    },
+    "depth": 9,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<div class=\"ui selection dropdown\" id=\"ui\" tabindex=\"0\" data-aria-attached=\"1\" role=\"combobox\" aria-haspopup=\"listbox\" aria-controls=\"_aria_auto_id_12\" aria-expanded=\"false\">\n\t\t\t\t\t\t\t<input name=\"theme\" type=\"hidden\" value=\"auto\">\n\t\t\t\t\t\t\t<svg viewBox=\"0 0 16 16\" class=\"dropdown icon svg octicon-triangle-down\" width=\"14\" height=\"14\" aria-hidden=\"true\"><path d=\"m4.427 7.427 3.396 3.396a.25.25 0 0 0 .354 0l3.396-3.396A.25.25 0 0 0 11.396 7H4.604a.25.25 0 0 0-.177.427Z\"></path></svg>\n\t\t\t\t\t\t\t<div class=\"text\">auto</div>\n\n\t\t\t\t\t\t\t<div class=\"menu\" tabindex=\"-1\" id=\"_aria_auto_id_12\" role=\"listbox\">\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<div class=\"item active selected\" data-value=\"auto\" id=\"_aria_auto_id_13\" role=\"option\" tabindex=\"-1\">\n\t\t\t\t\t\t\t\t\tauto\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<div class=\"item\" data-value=\"gitea\" id=\"_aria_auto_id_14\" role=\"option\" tabindex=\"-1\">\n\t\t\t\t\t\t\t\t\tgitea\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<div class=\"item\" data-value=\"arc-green\" id=\"_aria_auto_id_15\" role=\"option\" tabindex=\"-1\">\n\t\t\t\t\t\t\t\t\tarc-green\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>",
+  "healed": true,
+  "after_fp": {
+   "tag": "div",
+   "role": "",
+   "name": "gitea-auto",
+   "text": "gitea-auto",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "select default theme",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 3,
+   "icon": "theme",
+   "nearLabel": "theme",
+   "altNames": [
+    "gitea-auto"
+   ],
+   "slot": {
+    "index": 5,
+    "count": 16
+   },
+   "peerNames": [
+    "this will be your default theme across the site. colorblindness theme support",
+    "theme gitea-auto",
+    "theme",
+    "gitea-auto",
+    "gitea-dark",
+    "gitea-dark-protanopia-deuteranopia",
+    "gitea-light",
+    "gitea-light-protanopia-deuteranopia",
+    "gitea-autogitea-darkgitea-dark-protanopia-deuteranopiagitea-lightgitea-light-protanopia-deuteranopia",
+    "update theme"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.20142361111111112,
+    "w": 0.728125,
+    "h": 0.04555555555555556
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "ui",
+     "dropdown",
+     "selection"
+    ],
+    "attrs": {
+     "tabindex": "0"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<div class=\"ui dropdown selection\" tabindex=\"0\"><select name=\"theme\" role=\"menu\" aria-haspopup=\"\" aria-controls=\"_aria_auto_id_26\" aria-expanded=\"false\">\n\t\t\t\t\t\t\n\t\t\t\t\t\t<option value=\"gitea-auto\" selected=\"\">gitea-auto</option>\n\t\t\t\t\t\t\n\t\t\t\t\t\t<option value=\"gitea-dark\" zgotmplz=\"\">gitea-dark</option>\n\t\t\t\t\t\t\n\t\t\t\t\t\t<option value=\"gitea-dark-protanopia-deuteranopia\" zgotmplz=\"\">gitea-dark-protanopia-deuteranopia</option>\n\t\t\t\t\t\t\n\t\t\t\t\t\t<option value=\"gitea-light\" zgotmplz=\"\">gitea-light</option>\n\t\t\t\t\t\t\n\t\t\t\t\t\t<option value=\"gitea-light-protanopia-deuteranopia\" zgotmplz=\"\">gitea-light-protanopia-deuteranopia</option>\n\t\t\t\t\t\t\n\t\t\t\t\t<div class=\"menu\" id=\"_aria_auto_id_26\" role=\"\"></div></select><i class=\"dropdown icon\"></i><div class=\"text\">gitea-auto</div><div class=\"menu\" tabindex=\"-1\"><div class=\"item active selected\" data-value=\"gitea-auto\" data-text=\"gitea-auto\" id=\"_aria_auto_id_83\" role=\"menuitem\" tabindex=\"-1\">gitea-auto</div><div class=\"item\" data-value=\"gitea-dark\" data-text=\"gitea-dark\" id=\"_aria_auto_id_84\" role=\"menuitem\" tabindex=\"-1\">gitea-dark</div><div class=\"item\" data-value=\"gitea-dark-protanopia-deuteranopia\" data-text=\"gitea-dark-protanopia-deuteranopia\" id=\"_aria_auto_id_85\" role=\"menuitem\" tabindex=\"-1\">gitea-dark-protanopia-deuteranopia</div><div class=\"item\" data-value=\"gitea-light\" data-text=\"gitea-light\" id=\"_aria_auto_id_86\" role=\"menuitem\" tabindex=\"-1\">gitea-light</div><div class=\"item\" data-value=\"gitea-light-protanopia-deuteranopia\" data-text=\"gitea-light-pro",
+  "similo_score": 4.329767987961063,
+  "similo_second": 4.096396206234017,
+  "candidates": 133
+ },
+ {
+  "id": "gta1194_005",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_41"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "repo:status",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "repo:status",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "repo:status"
+   ],
+   "slot": {
+    "index": 1,
+    "count": 30
+   },
+   "peerNames": [
+    "repo",
+    "public_repo",
+    "admin:org",
+    "write:org",
+    "read:org",
+    "admin:public_key",
+    "write:public_key",
+    "read:public_key",
+    "admin:repo_hook",
+    "write:repo_hook",
+    "read:repo_hook",
+    "admin:org_hook",
+    "notification",
+    "user",
+    "read:user",
+    "user:email",
+    "user:follow",
+    "delete_repo",
+    "package",
+    "write:package"
+   ],
+   "box": {
+    "x": 0.081640625,
+    "y": 0.48052083333333334,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_41",
+    "classes": [
+     "enable-system",
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "scope",
+     "value": "repo:status",
+     "tabindex": "0"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"enable-system hidden\" type=\"checkbox\" name=\"scope\" value=\"repo:status\" tabindex=\"0\" id=\"_aria_auto_id_41\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "public only",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "public only",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "repository and organization access",
+   "altNames": [
+    "public only"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "all (public, private, and limited)"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.33975694444444443,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "enable-system",
+     "tw-mt-1",
+     "tw-mr-1"
+    ],
+    "attrs": {
+     "type": "radio",
+     "name": "scope",
+     "value": "public-only"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input class=\"enable-system tw-mt-1 tw-mr-1\" type=\"radio\" name=\"scope\" value=\"public-only\">",
+  "similo_score": 5.316979885805878,
+  "similo_second": 5.219456665991637,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_006",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_42"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "public_repo",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "public_repo",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "public_repo"
+   ],
+   "slot": {
+    "index": 2,
+    "count": 30
+   },
+   "peerNames": [
+    "repo",
+    "repo:status",
+    "admin:org",
+    "write:org",
+    "read:org",
+    "admin:public_key",
+    "write:public_key",
+    "read:public_key",
+    "admin:repo_hook",
+    "write:repo_hook",
+    "read:repo_hook",
+    "admin:org_hook",
+    "notification",
+    "user",
+    "read:user",
+    "user:email",
+    "user:follow",
+    "delete_repo",
+    "package",
+    "write:package"
+   ],
+   "box": {
+    "x": 0.081640625,
+    "y": 0.5182986111111111,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_42",
+    "classes": [
+     "enable-system",
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "scope",
+     "value": "public_repo",
+     "tabindex": "0"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"enable-system hidden\" type=\"checkbox\" name=\"scope\" value=\"public_repo\" tabindex=\"0\" id=\"_aria_auto_id_42\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "public only",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "public only",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "repository and organization access",
+   "altNames": [
+    "public only"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "all (public, private, and limited)"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.33975694444444443,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "enable-system",
+     "tw-mt-1",
+     "tw-mr-1"
+    ],
+    "attrs": {
+     "type": "radio",
+     "name": "scope",
+     "value": "public-only"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input class=\"enable-system tw-mt-1 tw-mr-1\" type=\"radio\" name=\"scope\" value=\"public-only\">",
+  "similo_score": 6.140538048073719,
+  "similo_second": 5.224833010077658,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_007",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_43"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "admin:org",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "admin:org",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "admin:org"
+   ],
+   "slot": {
+    "index": 3,
+    "count": 30
+   },
+   "peerNames": [
+    "repo",
+    "repo:status",
+    "public_repo",
+    "write:org",
+    "read:org",
+    "admin:public_key",
+    "write:public_key",
+    "read:public_key",
+    "admin:repo_hook",
+    "write:repo_hook",
+    "read:repo_hook",
+    "admin:org_hook",
+    "notification",
+    "user",
+    "read:user",
+    "user:email",
+    "user:follow",
+    "delete_repo",
+    "package",
+    "write:package"
+   ],
+   "box": {
+    "x": 0.070703125,
+    "y": 0.5560763888888889,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_43",
+    "classes": [
+     "enable-system",
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "scope",
+     "value": "admin:org",
+     "tabindex": "0"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"enable-system hidden\" type=\"checkbox\" name=\"scope\" value=\"admin:org\" tabindex=\"0\" id=\"_aria_auto_id_43\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "public only",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "public only",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "repository and organization access",
+   "altNames": [
+    "public only"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "all (public, private, and limited)"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.33975694444444443,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "enable-system",
+     "tw-mt-1",
+     "tw-mr-1"
+    ],
+    "attrs": {
+     "type": "radio",
+     "name": "scope",
+     "value": "public-only"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input class=\"enable-system tw-mt-1 tw-mr-1\" type=\"radio\" name=\"scope\" value=\"public-only\">",
+  "similo_score": 5.504130496106394,
+  "similo_second": 5.222115297682526,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_008",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_48"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "read:public_key",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "read:public_key",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "read:public_key"
+   ],
+   "slot": {
+    "index": 8,
+    "count": 30
+   },
+   "peerNames": [
+    "repo",
+    "repo:status",
+    "public_repo",
+    "admin:org",
+    "write:org",
+    "read:org",
+    "admin:public_key",
+    "write:public_key",
+    "admin:repo_hook",
+    "write:repo_hook",
+    "read:repo_hook",
+    "admin:org_hook",
+    "notification",
+    "user",
+    "read:user",
+    "user:email",
+    "user:follow",
+    "delete_repo",
+    "package",
+    "write:package"
+   ],
+   "box": {
+    "x": 0.081640625,
+    "y": 0.7449652777777778,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_48",
+    "classes": [
+     "enable-system",
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "scope",
+     "value": "read:public_key",
+     "tabindex": "0"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"enable-system hidden\" type=\"checkbox\" name=\"scope\" value=\"read:public_key\" tabindex=\"0\" id=\"_aria_auto_id_48\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "public only",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "public only",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "repository and organization access",
+   "altNames": [
+    "public only"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "all (public, private, and limited)"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.33975694444444443,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "enable-system",
+     "tw-mt-1",
+     "tw-mr-1"
+    ],
+    "attrs": {
+     "type": "radio",
+     "name": "scope",
+     "value": "public-only"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input class=\"enable-system tw-mt-1 tw-mr-1\" type=\"radio\" name=\"scope\" value=\"public-only\">",
+  "similo_score": 5.9223562298919,
+  "similo_second": 5.224833010077658,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_009",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_49"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "admin:repo_hook",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "admin:repo_hook",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "admin:repo_hook"
+   ],
+   "slot": {
+    "index": 9,
+    "count": 30
+   },
+   "peerNames": [
+    "repo",
+    "repo:status",
+    "public_repo",
+    "admin:org",
+    "write:org",
+    "read:org",
+    "admin:public_key",
+    "write:public_key",
+    "read:public_key",
+    "write:repo_hook",
+    "read:repo_hook",
+    "admin:org_hook",
+    "notification",
+    "user",
+    "read:user",
+    "user:email",
+    "user:follow",
+    "delete_repo",
+    "package",
+    "write:package"
+   ],
+   "box": {
+    "x": 0.070703125,
+    "y": 0.7827430555555556,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_49",
+    "classes": [
+     "enable-system",
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "scope",
+     "value": "admin:repo_hook",
+     "tabindex": "0"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"enable-system hidden\" type=\"checkbox\" name=\"scope\" value=\"admin:repo_hook\" tabindex=\"0\" id=\"_aria_auto_id_49\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "public only",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "public only",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "repository and organization access",
+   "altNames": [
+    "public only"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "all (public, private, and limited)"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.33975694444444443,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "enable-system",
+     "tw-mt-1",
+     "tw-mr-1"
+    ],
+    "attrs": {
+     "type": "radio",
+     "name": "scope",
+     "value": "public-only"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input class=\"enable-system tw-mt-1 tw-mr-1\" type=\"radio\" name=\"scope\" value=\"public-only\">",
+  "similo_score": 5.331403223379121,
+  "similo_second": 5.143167929261474,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_010",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_50"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "write:repo_hook",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "write:repo_hook",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "write:repo_hook"
+   ],
+   "slot": {
+    "index": 10,
+    "count": 30
+   },
+   "peerNames": [
+    "repo",
+    "repo:status",
+    "public_repo",
+    "admin:org",
+    "write:org",
+    "read:org",
+    "admin:public_key",
+    "write:public_key",
+    "read:public_key",
+    "admin:repo_hook",
+    "read:repo_hook",
+    "admin:org_hook",
+    "notification",
+    "user",
+    "read:user",
+    "user:email",
+    "user:follow",
+    "delete_repo",
+    "package",
+    "write:package"
+   ],
+   "box": {
+    "x": 0.081640625,
+    "y": 0.8205208333333334,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_50",
+    "classes": [
+     "enable-system",
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "scope",
+     "value": "write:repo_hook",
+     "tabindex": "0"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"enable-system hidden\" type=\"checkbox\" name=\"scope\" value=\"write:repo_hook\" tabindex=\"0\" id=\"_aria_auto_id_50\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "public only",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "public only",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "repository and organization access",
+   "altNames": [
+    "public only"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "all (public, private, and limited)"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.33975694444444443,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "enable-system",
+     "tw-mt-1",
+     "tw-mr-1"
+    ],
+    "attrs": {
+     "type": "radio",
+     "name": "scope",
+     "value": "public-only"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input class=\"enable-system tw-mt-1 tw-mr-1\" type=\"radio\" name=\"scope\" value=\"public-only\">",
+  "similo_score": 5.328744591688231,
+  "similo_second": 5.140509297570585,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_011",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_51"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "read:repo_hook",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "read:repo_hook",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "read:repo_hook"
+   ],
+   "slot": {
+    "index": 11,
+    "count": 30
+   },
+   "peerNames": [
+    "repo",
+    "repo:status",
+    "public_repo",
+    "admin:org",
+    "write:org",
+    "read:org",
+    "admin:public_key",
+    "write:public_key",
+    "read:public_key",
+    "admin:repo_hook",
+    "write:repo_hook",
+    "admin:org_hook",
+    "notification",
+    "user",
+    "read:user",
+    "user:email",
+    "user:follow",
+    "delete_repo",
+    "package",
+    "write:package"
+   ],
+   "box": {
+    "x": 0.081640625,
+    "y": 0.8582986111111112,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_51",
+    "classes": [
+     "enable-system",
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "scope",
+     "value": "read:repo_hook",
+     "tabindex": "0"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"enable-system hidden\" type=\"checkbox\" name=\"scope\" value=\"read:repo_hook\" tabindex=\"0\" id=\"_aria_auto_id_51\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "public only",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "public only",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "repository and organization access",
+   "altNames": [
+    "public only"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "all (public, private, and limited)"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.33975694444444443,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "enable-system",
+     "tw-mt-1",
+     "tw-mr-1"
+    ],
+    "attrs": {
+     "type": "radio",
+     "name": "scope",
+     "value": "public-only"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input class=\"enable-system tw-mt-1 tw-mr-1\" type=\"radio\" name=\"scope\" value=\"public-only\">",
+  "similo_score": 5.34126379291711,
+  "similo_second": 5.145885641656606,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_012",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_52"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "admin:org_hook",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "admin:org_hook",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "admin:org_hook"
+   ],
+   "slot": {
+    "index": 12,
+    "count": 30
+   },
+   "peerNames": [
+    "repo",
+    "repo:status",
+    "public_repo",
+    "admin:org",
+    "write:org",
+    "read:org",
+    "admin:public_key",
+    "write:public_key",
+    "read:public_key",
+    "admin:repo_hook",
+    "write:repo_hook",
+    "read:repo_hook",
+    "notification",
+    "user",
+    "read:user",
+    "user:email",
+    "user:follow",
+    "delete_repo",
+    "package",
+    "write:package"
+   ],
+   "box": {
+    "x": 0.070703125,
+    "y": 0.8960763888888889,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_52",
+    "classes": [
+     "enable-system",
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "scope",
+     "value": "admin:org_hook",
+     "tabindex": "0"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"enable-system hidden\" type=\"checkbox\" name=\"scope\" value=\"admin:org_hook\" tabindex=\"0\" id=\"_aria_auto_id_52\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "public only",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "public only",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "repository and organization access",
+   "altNames": [
+    "public only"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "all (public, private, and limited)"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.33975694444444443,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "enable-system",
+     "tw-mt-1",
+     "tw-mr-1"
+    ],
+    "attrs": {
+     "type": "radio",
+     "name": "scope",
+     "value": "public-only"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input class=\"enable-system tw-mt-1 tw-mr-1\" type=\"radio\" name=\"scope\" value=\"public-only\">",
+  "similo_score": 5.338546080521978,
+  "similo_second": 5.143167929261474,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_013",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_53"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "notification",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "notification",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "notification"
+   ],
+   "slot": {
+    "index": 13,
+    "count": 30
+   },
+   "peerNames": [
+    "repo",
+    "repo:status",
+    "public_repo",
+    "admin:org",
+    "write:org",
+    "read:org",
+    "admin:public_key",
+    "write:public_key",
+    "read:public_key",
+    "admin:repo_hook",
+    "write:repo_hook",
+    "read:repo_hook",
+    "admin:org_hook",
+    "user",
+    "read:user",
+    "user:email",
+    "user:follow",
+    "delete_repo",
+    "package",
+    "write:package"
+   ],
+   "box": {
+    "x": 0.070703125,
+    "y": 0.9338541666666667,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_53",
+    "classes": [
+     "enable-system",
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "scope",
+     "value": "notification",
+     "tabindex": "0"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"enable-system hidden\" type=\"checkbox\" name=\"scope\" value=\"notification\" tabindex=\"0\" id=\"_aria_auto_id_53\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "public only",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "public only",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "repository and organization access",
+   "altNames": [
+    "public only"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "all (public, private, and limited)"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.33975694444444443,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "enable-system",
+     "tw-mt-1",
+     "tw-mr-1"
+    ],
+    "attrs": {
+     "type": "radio",
+     "name": "scope",
+     "value": "public-only"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input class=\"enable-system tw-mt-1 tw-mr-1\" type=\"radio\" name=\"scope\" value=\"public-only\">",
+  "similo_score": 5.387673423766969,
+  "similo_second": 5.137673423766969,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_014",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_54"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "user",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "user",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "user"
+   ],
+   "slot": {
+    "index": 14,
+    "count": 30
+   },
+   "peerNames": [
+    "repo",
+    "repo:status",
+    "public_repo",
+    "admin:org",
+    "write:org",
+    "read:org",
+    "admin:public_key",
+    "write:public_key",
+    "read:public_key",
+    "admin:repo_hook",
+    "write:repo_hook",
+    "read:repo_hook",
+    "admin:org_hook",
+    "notification",
+    "read:user",
+    "user:email",
+    "user:follow",
+    "delete_repo",
+    "package",
+    "write:package"
+   ],
+   "box": {
+    "x": 0.070703125,
+    "y": 0.9716319444444445,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_54",
+    "classes": [
+     "enable-system",
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "scope",
+     "value": "user",
+     "tabindex": "0"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"enable-system hidden\" type=\"checkbox\" name=\"scope\" value=\"user\" tabindex=\"0\" id=\"_aria_auto_id_54\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "public only",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "public only",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "repository and organization access",
+   "altNames": [
+    "public only"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "all (public, private, and limited)"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.33975694444444443,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "enable-system",
+     "tw-mt-1",
+     "tw-mr-1"
+    ],
+    "attrs": {
+     "type": "radio",
+     "name": "scope",
+     "value": "public-only"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input class=\"enable-system tw-mt-1 tw-mr-1\" type=\"radio\" name=\"scope\" value=\"public-only\">",
+  "similo_score": 5.274037060130604,
+  "similo_second": 5.137673423766969,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_015",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_55"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "read:user",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "read:user",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "read:user"
+   ],
+   "slot": {
+    "index": 15,
+    "count": 30
+   },
+   "peerNames": [
+    "repo",
+    "repo:status",
+    "public_repo",
+    "admin:org",
+    "write:org",
+    "read:org",
+    "admin:public_key",
+    "write:public_key",
+    "read:public_key",
+    "admin:repo_hook",
+    "write:repo_hook",
+    "read:repo_hook",
+    "admin:org_hook",
+    "notification",
+    "user",
+    "user:email",
+    "user:follow",
+    "delete_repo",
+    "package",
+    "write:package"
+   ],
+   "box": {
+    "x": 0.081640625,
+    "y": 1.0094097222222222,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_55",
+    "classes": [
+     "enable-system",
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "scope",
+     "value": "read:user",
+     "tabindex": "0"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"enable-system hidden\" type=\"checkbox\" name=\"scope\" value=\"read:user\" tabindex=\"0\" id=\"_aria_auto_id_55\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "public only",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "public only",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "repository and organization access",
+   "altNames": [
+    "public only"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "all (public, private, and limited)"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.33975694444444443,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "enable-system",
+     "tw-mt-1",
+     "tw-mr-1"
+    ],
+    "attrs": {
+     "type": "radio",
+     "name": "scope",
+     "value": "public-only"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input class=\"enable-system tw-mt-1 tw-mr-1\" type=\"radio\" name=\"scope\" value=\"public-only\">",
+  "similo_score": 5.141881981167016,
+  "similo_second": 5.141881981167016,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_016",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_56"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "user:email",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "user:email",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "user:email"
+   ],
+   "slot": {
+    "index": 16,
+    "count": 30
+   },
+   "peerNames": [
+    "repo",
+    "repo:status",
+    "public_repo",
+    "admin:org",
+    "write:org",
+    "read:org",
+    "admin:public_key",
+    "write:public_key",
+    "read:public_key",
+    "admin:repo_hook",
+    "write:repo_hook",
+    "read:repo_hook",
+    "admin:org_hook",
+    "notification",
+    "user",
+    "read:user",
+    "user:follow",
+    "delete_repo",
+    "package",
+    "write:package"
+   ],
+   "box": {
+    "x": 0.081640625,
+    "y": 1.0471875,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_56",
+    "classes": [
+     "enable-system",
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "scope",
+     "value": "user:email",
+     "tabindex": "0"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"enable-system hidden\" type=\"checkbox\" name=\"scope\" value=\"user:email\" tabindex=\"0\" id=\"_aria_auto_id_56\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "public only",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "public only",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "repository and organization access",
+   "altNames": [
+    "public only"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "all (public, private, and limited)"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.33975694444444443,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "enable-system",
+     "tw-mt-1",
+     "tw-mr-1"
+    ],
+    "attrs": {
+     "type": "radio",
+     "name": "scope",
+     "value": "public-only"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input class=\"enable-system tw-mt-1 tw-mr-1\" type=\"radio\" name=\"scope\" value=\"public-only\">",
+  "similo_score": 5.283564766466822,
+  "similo_second": 5.147201130103186,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_017",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_57"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "user:follow",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "user:follow",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "user:follow"
+   ],
+   "slot": {
+    "index": 17,
+    "count": 30
+   },
+   "peerNames": [
+    "repo",
+    "repo:status",
+    "public_repo",
+    "admin:org",
+    "write:org",
+    "read:org",
+    "admin:public_key",
+    "write:public_key",
+    "read:public_key",
+    "admin:repo_hook",
+    "write:repo_hook",
+    "read:repo_hook",
+    "admin:org_hook",
+    "notification",
+    "user",
+    "read:user",
+    "user:email",
+    "delete_repo",
+    "package",
+    "write:package"
+   ],
+   "box": {
+    "x": 0.081640625,
+    "y": 1.0849652777777778,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_57",
+    "classes": [
+     "enable-system",
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "scope",
+     "value": "user:follow",
+     "tabindex": "0"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"enable-system hidden\" type=\"checkbox\" name=\"scope\" value=\"user:follow\" tabindex=\"0\" id=\"_aria_auto_id_57\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "public only",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "public only",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "repository and organization access",
+   "altNames": [
+    "public only"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "all (public, private, and limited)"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.33975694444444443,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "enable-system",
+     "tw-mt-1",
+     "tw-mr-1"
+    ],
+    "attrs": {
+     "type": "radio",
+     "name": "scope",
+     "value": "public-only"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input class=\"enable-system tw-mt-1 tw-mr-1\" type=\"radio\" name=\"scope\" value=\"public-only\">",
+  "similo_score": 5.414609253894288,
+  "similo_second": 5.141881981167016,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_018",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_58"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "delete_repo",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "delete_repo",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "delete_repo"
+   ],
+   "slot": {
+    "index": 18,
+    "count": 30
+   },
+   "peerNames": [
+    "repo",
+    "repo:status",
+    "public_repo",
+    "admin:org",
+    "write:org",
+    "read:org",
+    "admin:public_key",
+    "write:public_key",
+    "read:public_key",
+    "admin:repo_hook",
+    "write:repo_hook",
+    "read:repo_hook",
+    "admin:org_hook",
+    "notification",
+    "user",
+    "read:user",
+    "user:email",
+    "user:follow",
+    "package",
+    "write:package"
+   ],
+   "box": {
+    "x": 0.070703125,
+    "y": 1.1227430555555555,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_58",
+    "classes": [
+     "enable-system",
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "scope",
+     "value": "delete_repo",
+     "tabindex": "0"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"enable-system hidden\" type=\"checkbox\" name=\"scope\" value=\"delete_repo\" tabindex=\"0\" id=\"_aria_auto_id_58\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "public only",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "public only",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "repository and organization access",
+   "altNames": [
+    "public only"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "all (public, private, and limited)"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.33975694444444443,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "enable-system",
+     "tw-mt-1",
+     "tw-mr-1"
+    ],
+    "attrs": {
+     "type": "radio",
+     "name": "scope",
+     "value": "public-only"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input class=\"enable-system tw-mt-1 tw-mr-1\" type=\"radio\" name=\"scope\" value=\"public-only\">",
+  "similo_score": 5.137673423766969,
+  "similo_second": 5.137673423766969,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_019",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_59"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "package",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "package",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "package"
+   ],
+   "slot": {
+    "index": 19,
+    "count": 30
+   },
+   "peerNames": [
+    "repo",
+    "repo:status",
+    "public_repo",
+    "admin:org",
+    "write:org",
+    "read:org",
+    "admin:public_key",
+    "write:public_key",
+    "read:public_key",
+    "admin:repo_hook",
+    "write:repo_hook",
+    "read:repo_hook",
+    "admin:org_hook",
+    "notification",
+    "user",
+    "read:user",
+    "user:email",
+    "user:follow",
+    "delete_repo",
+    "write:package"
+   ],
+   "box": {
+    "x": 0.070703125,
+    "y": 1.1605208333333332,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_59",
+    "classes": [
+     "enable-system",
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "scope",
+     "value": "package",
+     "tabindex": "0"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"enable-system hidden\" type=\"checkbox\" name=\"scope\" value=\"package\" tabindex=\"0\" id=\"_aria_auto_id_59\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "public only",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "public only",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "repository and organization access",
+   "altNames": [
+    "public only"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "all (public, private, and limited)"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.33975694444444443,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "enable-system",
+     "tw-mt-1",
+     "tw-mr-1"
+    ],
+    "attrs": {
+     "type": "radio",
+     "name": "scope",
+     "value": "public-only"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input class=\"enable-system tw-mt-1 tw-mr-1\" type=\"radio\" name=\"scope\" value=\"public-only\">",
+  "similo_score": 5.410400696494241,
+  "similo_second": 5.137673423766969,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_020",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_60"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "write:package",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "write:package",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "write:package"
+   ],
+   "slot": {
+    "index": 20,
+    "count": 30
+   },
+   "peerNames": [
+    "repo",
+    "repo:status",
+    "public_repo",
+    "admin:org",
+    "write:org",
+    "read:org",
+    "admin:public_key",
+    "write:public_key",
+    "read:public_key",
+    "admin:repo_hook",
+    "write:repo_hook",
+    "read:repo_hook",
+    "admin:org_hook",
+    "notification",
+    "user",
+    "read:user",
+    "user:email",
+    "user:follow",
+    "delete_repo",
+    "package"
+   ],
+   "box": {
+    "x": 0.081640625,
+    "y": 1.1982986111111111,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_60",
+    "classes": [
+     "enable-system",
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "scope",
+     "value": "write:package",
+     "tabindex": "0"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"enable-system hidden\" type=\"checkbox\" name=\"scope\" value=\"write:package\" tabindex=\"0\" id=\"_aria_auto_id_60\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "public only",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "public only",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "repository and organization access",
+   "altNames": [
+    "public only"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "all (public, private, and limited)"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.33975694444444443,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "enable-system",
+     "tw-mt-1",
+     "tw-mr-1"
+    ],
+    "attrs": {
+     "type": "radio",
+     "name": "scope",
+     "value": "public-only"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input class=\"enable-system tw-mt-1 tw-mr-1\" type=\"radio\" name=\"scope\" value=\"public-only\">",
+  "similo_score": 5.141881981167016,
+  "similo_second": 5.141881981167016,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_021",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_61"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "read:package",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "read:package",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "read:package"
+   ],
+   "slot": {
+    "index": 21,
+    "count": 30
+   },
+   "peerNames": [
+    "repo",
+    "repo:status",
+    "public_repo",
+    "admin:org",
+    "write:org",
+    "read:org",
+    "admin:public_key",
+    "write:public_key",
+    "read:public_key",
+    "admin:repo_hook",
+    "write:repo_hook",
+    "read:repo_hook",
+    "admin:org_hook",
+    "notification",
+    "user",
+    "read:user",
+    "user:email",
+    "user:follow",
+    "delete_repo",
+    "package"
+   ],
+   "box": {
+    "x": 0.081640625,
+    "y": 1.2360763888888888,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_61",
+    "classes": [
+     "enable-system",
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "scope",
+     "value": "read:package",
+     "tabindex": "0"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"enable-system hidden\" type=\"checkbox\" name=\"scope\" value=\"read:package\" tabindex=\"0\" id=\"_aria_auto_id_61\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "public only",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "public only",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "repository and organization access",
+   "altNames": [
+    "public only"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "all (public, private, and limited)"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.33975694444444443,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "enable-system",
+     "tw-mt-1",
+     "tw-mr-1"
+    ],
+    "attrs": {
+     "type": "radio",
+     "name": "scope",
+     "value": "public-only"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input class=\"enable-system tw-mt-1 tw-mr-1\" type=\"radio\" name=\"scope\" value=\"public-only\">",
+  "similo_score": 5.147201130103186,
+  "similo_second": 5.147201130103186,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_022",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_62"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "delete:package",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "delete:package",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "delete:package"
+   ],
+   "slot": {
+    "index": 22,
+    "count": 30
+   },
+   "peerNames": [
+    "repo",
+    "repo:status",
+    "public_repo",
+    "admin:org",
+    "write:org",
+    "read:org",
+    "admin:public_key",
+    "write:public_key",
+    "read:public_key",
+    "admin:repo_hook",
+    "write:repo_hook",
+    "read:repo_hook",
+    "admin:org_hook",
+    "notification",
+    "user",
+    "read:user",
+    "user:email",
+    "user:follow",
+    "delete_repo",
+    "package"
+   ],
+   "box": {
+    "x": 0.081640625,
+    "y": 1.2738541666666667,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_62",
+    "classes": [
+     "enable-system",
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "scope",
+     "value": "delete:package",
+     "tabindex": "0"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"enable-system hidden\" type=\"checkbox\" name=\"scope\" value=\"delete:package\" tabindex=\"0\" id=\"_aria_auto_id_62\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "public only",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "public only",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "repository and organization access",
+   "altNames": [
+    "public only"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "all (public, private, and limited)"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.33975694444444443,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "enable-system",
+     "tw-mt-1",
+     "tw-mr-1"
+    ],
+    "attrs": {
+     "type": "radio",
+     "name": "scope",
+     "value": "public-only"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input class=\"enable-system tw-mt-1 tw-mr-1\" type=\"radio\" name=\"scope\" value=\"public-only\">",
+  "similo_score": 5.141881981167016,
+  "similo_second": 5.141881981167016,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_023",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_63"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "admin:gpg_key",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "admin:gpg_key",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "admin:gpg_key"
+   ],
+   "slot": {
+    "index": 23,
+    "count": 30
+   },
+   "peerNames": [
+    "repo",
+    "repo:status",
+    "public_repo",
+    "admin:org",
+    "write:org",
+    "read:org",
+    "admin:public_key",
+    "write:public_key",
+    "read:public_key",
+    "admin:repo_hook",
+    "write:repo_hook",
+    "read:repo_hook",
+    "admin:org_hook",
+    "notification",
+    "user",
+    "read:user",
+    "user:email",
+    "user:follow",
+    "delete_repo",
+    "package"
+   ],
+   "box": {
+    "x": 0.070703125,
+    "y": 1.3116319444444444,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_63",
+    "classes": [
+     "enable-system",
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "scope",
+     "value": "admin:gpg_key",
+     "tabindex": "0"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"enable-system hidden\" type=\"checkbox\" name=\"scope\" value=\"admin:gpg_key\" tabindex=\"0\" id=\"_aria_auto_id_63\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "public only",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "public only",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "repository and organization access",
+   "altNames": [
+    "public only"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "all (public, private, and limited)"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.33975694444444443,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "enable-system",
+     "tw-mt-1",
+     "tw-mr-1"
+    ],
+    "attrs": {
+     "type": "radio",
+     "name": "scope",
+     "value": "public-only"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input class=\"enable-system tw-mt-1 tw-mr-1\" type=\"radio\" name=\"scope\" value=\"public-only\">",
+  "similo_score": 5.253058039151584,
+  "similo_second": 5.137673423766969,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_024",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_64"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "write:gpg_key",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "write:gpg_key",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "write:gpg_key"
+   ],
+   "slot": {
+    "index": 24,
+    "count": 30
+   },
+   "peerNames": [
+    "repo",
+    "repo:status",
+    "public_repo",
+    "admin:org",
+    "write:org",
+    "read:org",
+    "admin:public_key",
+    "write:public_key",
+    "read:public_key",
+    "admin:repo_hook",
+    "write:repo_hook",
+    "read:repo_hook",
+    "admin:org_hook",
+    "notification",
+    "user",
+    "read:user",
+    "user:email",
+    "user:follow",
+    "delete_repo",
+    "package"
+   ],
+   "box": {
+    "x": 0.081640625,
+    "y": 1.3494097222222223,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_64",
+    "classes": [
+     "enable-system",
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "scope",
+     "value": "write:gpg_key",
+     "tabindex": "0"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"enable-system hidden\" type=\"checkbox\" name=\"scope\" value=\"write:gpg_key\" tabindex=\"0\" id=\"_aria_auto_id_64\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "public only",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "public only",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "repository and organization access",
+   "altNames": [
+    "public only"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "all (public, private, and limited)"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.33975694444444443,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "enable-system",
+     "tw-mt-1",
+     "tw-mr-1"
+    ],
+    "attrs": {
+     "type": "radio",
+     "name": "scope",
+     "value": "public-only"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input class=\"enable-system tw-mt-1 tw-mr-1\" type=\"radio\" name=\"scope\" value=\"public-only\">",
+  "similo_score": 5.257266596551631,
+  "similo_second": 5.141881981167016,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_025",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_65"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "read:gpg_key",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "read:gpg_key",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "read:gpg_key"
+   ],
+   "slot": {
+    "index": 25,
+    "count": 30
+   },
+   "peerNames": [
+    "repo",
+    "repo:status",
+    "public_repo",
+    "admin:org",
+    "write:org",
+    "read:org",
+    "admin:public_key",
+    "write:public_key",
+    "read:public_key",
+    "admin:repo_hook",
+    "write:repo_hook",
+    "read:repo_hook",
+    "admin:org_hook",
+    "notification",
+    "user",
+    "read:user",
+    "user:email",
+    "user:follow",
+    "delete_repo",
+    "package"
+   ],
+   "box": {
+    "x": 0.081640625,
+    "y": 1.3871875,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_65",
+    "classes": [
+     "enable-system",
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "scope",
+     "value": "read:gpg_key",
+     "tabindex": "0"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"enable-system hidden\" type=\"checkbox\" name=\"scope\" value=\"read:gpg_key\" tabindex=\"0\" id=\"_aria_auto_id_65\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "public only",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "public only",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "repository and organization access",
+   "altNames": [
+    "public only"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "all (public, private, and limited)"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.33975694444444443,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "enable-system",
+     "tw-mt-1",
+     "tw-mr-1"
+    ],
+    "attrs": {
+     "type": "radio",
+     "name": "scope",
+     "value": "public-only"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input class=\"enable-system tw-mt-1 tw-mr-1\" type=\"radio\" name=\"scope\" value=\"public-only\">",
+  "similo_score": 5.272201130103186,
+  "similo_second": 5.147201130103186,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_026",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_66"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "admin:application",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "admin:application",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "admin:application"
+   ],
+   "slot": {
+    "index": 26,
+    "count": 30
+   },
+   "peerNames": [
+    "repo",
+    "repo:status",
+    "public_repo",
+    "admin:org",
+    "write:org",
+    "read:org",
+    "admin:public_key",
+    "write:public_key",
+    "read:public_key",
+    "admin:repo_hook",
+    "write:repo_hook",
+    "read:repo_hook",
+    "admin:org_hook",
+    "notification",
+    "user",
+    "read:user",
+    "user:email",
+    "user:follow",
+    "delete_repo",
+    "package"
+   ],
+   "box": {
+    "x": 0.070703125,
+    "y": 1.4249652777777777,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_66",
+    "classes": [
+     "enable-system",
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "scope",
+     "value": "admin:application",
+     "tabindex": "0"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"enable-system hidden\" type=\"checkbox\" name=\"scope\" value=\"admin:application\" tabindex=\"0\" id=\"_aria_auto_id_66\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "public only",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "public only",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "repository and organization access",
+   "altNames": [
+    "public only"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "all (public, private, and limited)"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.33975694444444443,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "enable-system",
+     "tw-mt-1",
+     "tw-mr-1"
+    ],
+    "attrs": {
+     "type": "radio",
+     "name": "scope",
+     "value": "public-only"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input class=\"enable-system tw-mt-1 tw-mr-1\" type=\"radio\" name=\"scope\" value=\"public-only\">",
+  "similo_score": 5.40237930611991,
+  "similo_second": 5.137673423766969,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_027",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_67"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "write:application",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "write:application",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "write:application"
+   ],
+   "slot": {
+    "index": 27,
+    "count": 30
+   },
+   "peerNames": [
+    "repo",
+    "repo:status",
+    "public_repo",
+    "admin:org",
+    "write:org",
+    "read:org",
+    "admin:public_key",
+    "write:public_key",
+    "read:public_key",
+    "admin:repo_hook",
+    "write:repo_hook",
+    "read:repo_hook",
+    "admin:org_hook",
+    "notification",
+    "user",
+    "read:user",
+    "user:email",
+    "user:follow",
+    "delete_repo",
+    "package"
+   ],
+   "box": {
+    "x": 0.081640625,
+    "y": 1.4627430555555556,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_67",
+    "classes": [
+     "enable-system",
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "scope",
+     "value": "write:application",
+     "tabindex": "0"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"enable-system hidden\" type=\"checkbox\" name=\"scope\" value=\"write:application\" tabindex=\"0\" id=\"_aria_auto_id_67\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "public only",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "public only",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "repository and organization access",
+   "altNames": [
+    "public only"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "all (public, private, and limited)"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.33975694444444443,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "enable-system",
+     "tw-mt-1",
+     "tw-mr-1"
+    ],
+    "attrs": {
+     "type": "radio",
+     "name": "scope",
+     "value": "public-only"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input class=\"enable-system tw-mt-1 tw-mr-1\" type=\"radio\" name=\"scope\" value=\"public-only\">",
+  "similo_score": 5.406587863519957,
+  "similo_second": 5.141881981167016,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_028",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_68"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "read:application",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "read:application",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "read:application"
+   ],
+   "slot": {
+    "index": 28,
+    "count": 30
+   },
+   "peerNames": [
+    "repo",
+    "repo:status",
+    "public_repo",
+    "admin:org",
+    "write:org",
+    "read:org",
+    "admin:public_key",
+    "write:public_key",
+    "read:public_key",
+    "admin:repo_hook",
+    "write:repo_hook",
+    "read:repo_hook",
+    "admin:org_hook",
+    "notification",
+    "user",
+    "read:user",
+    "user:email",
+    "user:follow",
+    "delete_repo",
+    "package"
+   ],
+   "box": {
+    "x": 0.081640625,
+    "y": 1.5005208333333333,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_68",
+    "classes": [
+     "enable-system",
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "scope",
+     "value": "read:application",
+     "tabindex": "0"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"enable-system hidden\" type=\"checkbox\" name=\"scope\" value=\"read:application\" tabindex=\"0\" id=\"_aria_auto_id_68\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "public only",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "public only",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "repository and organization access",
+   "altNames": [
+    "public only"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "all (public, private, and limited)"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.33975694444444443,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "enable-system",
+     "tw-mt-1",
+     "tw-mr-1"
+    ],
+    "attrs": {
+     "type": "radio",
+     "name": "scope",
+     "value": "public-only"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input class=\"enable-system tw-mt-1 tw-mr-1\" type=\"radio\" name=\"scope\" value=\"public-only\">",
+  "similo_score": 5.428451130103186,
+  "similo_second": 5.147201130103186,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_029",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_69"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "sudo",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "sudo",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "sudo"
+   ],
+   "slot": {
+    "index": 29,
+    "count": 30
+   },
+   "peerNames": [
+    "repo",
+    "repo:status",
+    "public_repo",
+    "admin:org",
+    "write:org",
+    "read:org",
+    "admin:public_key",
+    "write:public_key",
+    "read:public_key",
+    "admin:repo_hook",
+    "write:repo_hook",
+    "read:repo_hook",
+    "admin:org_hook",
+    "notification",
+    "user",
+    "read:user",
+    "user:email",
+    "user:follow",
+    "delete_repo",
+    "package"
+   ],
+   "box": {
+    "x": 0.070703125,
+    "y": 1.5382986111111112,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_69",
+    "classes": [
+     "enable-system",
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "scope",
+     "value": "sudo",
+     "tabindex": "0"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"enable-system hidden\" type=\"checkbox\" name=\"scope\" value=\"sudo\" tabindex=\"0\" id=\"_aria_auto_id_69\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "radio",
+   "name": "public only",
+   "text": "",
+   "type": "radio",
+   "nameAttr": "scope",
+   "hrefPath": "",
+   "label": "public only",
+   "heading": "generate new token",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "repository and organization access",
+   "altNames": [
+    "public only"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "all (public, private, and limited)"
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.33975694444444443,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "enable-system",
+     "tw-mt-1",
+     "tw-mr-1"
+    ],
+    "attrs": {
+     "type": "radio",
+     "name": "scope",
+     "value": "public-only"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input class=\"enable-system tw-mt-1 tw-mr-1\" type=\"radio\" name=\"scope\" value=\"public-only\">",
+  "similo_score": 5.4158952019887465,
+  "similo_second": 5.143167929261474,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_030",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "redirect-uri"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "redirect uri",
+   "text": "",
+   "type": "url",
+   "nameAttr": "redirect_uri",
+   "hrefPath": "",
+   "label": "redirect uri",
+   "heading": "create a new oauth2 application",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "redirect uri",
+   "altNames": [
+    "redirect uri"
+   ],
+   "slot": {
+    "index": 2,
+    "count": 3
+   },
+   "peerNames": [
+    "application name"
+   ],
+   "box": {
+    "x": 0.070703125,
+    "y": 0.9033680555555555,
+    "w": 0.85859375,
+    "h": 0.042222222222222223
+   },
+   "dom": {
+    "id": "redirect-uri",
+    "classes": [],
+    "attrs": {
+     "type": "url",
+     "name": "redirect_uri"
+    },
+    "depth": 8,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input type=\"url\" name=\"redirect_uri\" id=\"redirect-uri\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "application name",
+   "text": "",
+   "type": "",
+   "nameAttr": "application_name",
+   "hrefPath": "",
+   "label": "application name",
+   "heading": "create a new oauth2 application",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "application name",
+   "altNames": [
+    "application name"
+   ],
+   "slot": {
+    "index": 1,
+    "count": 3
+   },
+   "peerNames": [
+    "redirect uris. please use a new line for every uri."
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.8542708333333333,
+    "w": 0.728125,
+    "h": 0.042222222222222223
+   },
+   "dom": {
+    "id": "application-name",
+    "classes": [],
+    "attrs": {
+     "name": "application_name",
+     "value": "",
+     "required": "",
+     "maxlength": "255",
+     "dir": "auto"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<input id=\"application-name\" name=\"application_name\" value=\"\" required=\"\" maxlength=\"255\" dir=\"auto\">",
+  "similo_score": 3.8065544516531005,
+  "similo_second": 3.5990047047011795,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_031",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"redirect_uri\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "redirect uri",
+   "text": "",
+   "type": "url",
+   "nameAttr": "redirect_uri",
+   "hrefPath": "",
+   "label": "redirect uri",
+   "heading": "create a new oauth2 application",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "redirect uri",
+   "altNames": [
+    "redirect uri"
+   ],
+   "slot": {
+    "index": 2,
+    "count": 3
+   },
+   "peerNames": [
+    "application name"
+   ],
+   "box": {
+    "x": 0.070703125,
+    "y": 0.9033680555555555,
+    "w": 0.85859375,
+    "h": 0.042222222222222223
+   },
+   "dom": {
+    "id": "redirect-uri",
+    "classes": [],
+    "attrs": {
+     "type": "url",
+     "name": "redirect_uri"
+    },
+    "depth": 8,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input type=\"url\" name=\"redirect_uri\" id=\"redirect-uri\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "application name",
+   "text": "",
+   "type": "",
+   "nameAttr": "application_name",
+   "hrefPath": "",
+   "label": "application name",
+   "heading": "create a new oauth2 application",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "application name",
+   "altNames": [
+    "application name"
+   ],
+   "slot": {
+    "index": 1,
+    "count": 3
+   },
+   "peerNames": [
+    "redirect uris. please use a new line for every uri."
+   ],
+   "box": {
+    "x": 0.2359375,
+    "y": 0.8542708333333333,
+    "w": 0.728125,
+    "h": 0.042222222222222223
+   },
+   "dom": {
+    "id": "application-name",
+    "classes": [],
+    "attrs": {
+     "name": "application_name",
+     "value": "",
+     "required": "",
+     "maxlength": "255",
+     "dir": "auto"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<input id=\"application-name\" name=\"application_name\" value=\"\" required=\"\" maxlength=\"255\" dir=\"auto\">",
+  "similo_score": 3.8065544516531005,
+  "similo_second": 3.5990047047011795,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_032",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_70"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "confidential client. select for apps that keep the secret confidential, such as web apps. do not select for native apps including desktop and mobile apps.",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "confidential_client",
+   "hrefPath": "",
+   "label": "confidential client. select for apps that keep the secret confidential, such as web apps. do not select for native apps including desktop and mobile apps.",
+   "heading": "create a new oauth2 application",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "confidential client. select for apps that keep the secret confidential, such as web apps. do not select for native apps including desktop and mobile apps."
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.070703125,
+    "y": 0.9633680555555556,
+    "w": 0.01328125,
+    "h": 0.01888888888888889
+   },
+   "dom": {
+    "id": "_aria_auto_id_70",
+    "classes": [
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "confidential_client",
+     "checked": "",
+     "tabindex": "0"
+    },
+    "depth": 8,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input type=\"checkbox\" name=\"confidential_client\" checked=\"\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_70\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "confidential client. select for apps that keep the secret confidential, such as web apps. do not select for native apps including desktop and mobile apps.",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "confidential_client",
+   "hrefPath": "",
+   "label": "confidential client. select for apps that keep the secret confidential, such as web apps. do not select for native apps including desktop and mobile apps.",
+   "heading": "create a new oauth2 application",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "confidential client. select for apps that keep the secret confidential, such as web apps. do not select for native apps including desktop and mobile apps.",
+   "altNames": [
+    "confidential client. select for apps that keep the secret confidential, such as web apps. do not select for native apps including desktop and mobile apps."
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.2359375,
+    "y": 1.1020486111111112,
+    "w": 0.01171875,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "_aria_auto_id_0",
+    "classes": [],
+    "attrs": {
+     "type": "checkbox",
+     "name": "confidential_client",
+     "checked": ""
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<input type=\"checkbox\" name=\"confidential_client\" checked=\"\" id=\"_aria_auto_id_0\">",
+  "similo_score": 7.2030798162752605,
+  "similo_second": 3.6752737544707474,
+  "candidates": 130
+ },
+ {
+  "id": "gta1194_033",
+  "page": "/tester/demo",
+  "locator": {
+   "by": "id",
+   "value": "more-btn"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "menu",
+   "name": "more operations",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "tester / demo",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "more operations"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.911328125,
+    "y": 0.31288194444444445,
+    "w": 0.02890625,
+    "h": 0.03333333333333333
+   },
+   "dom": {
+    "id": "more-btn",
+    "classes": [
+     "ui",
+     "basic",
+     "small",
+     "compact",
+     "jump",
+     "dropdown",
+     "icon",
+     "button",
+     "tooltip"
+    ],
+    "attrs": {
+     "data-content": "More Operations",
+     "data-position": "top right",
+     "tabindex": "0",
+     "data-aria-attached": "1",
+     "aria-label": "More Operations",
+     "role": "menu",
+     "aria-haspopup": "",
+     "aria-controls": "_aria_auto_id_17",
+     "aria-expanded": "false"
+    },
+    "depth": 8,
+    "siblingIndex": 3,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button id=\"more-btn\" class=\"ui basic small compact jump dropdown icon button tooltip\" data-content=\"More Operations\" data-position=\"top right\" tabindex=\"0\" data-aria-attached=\"1\" aria-label=\"More Operations\" role=\"menu\" aria-haspopup=\"\" aria-controls=\"_aria_auto_id_17\" aria-expanded=\"false\">\n\t\t\t\t\t\t\t<svg viewBox=\"0 0 16 16\" class=\"svg octicon-kebab-horizontal\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"></path></svg>\n\t\t\t\t\t\t\t<div class=\"menu hidden transition\" tabindex=\"-1\" id=\"_aria_auto_id_17\" role=\"\">\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t<a class=\"item archive-link\" href=\"/tester/demo/archive/main.zip\" rel=\"nofollow\" id=\"_aria_auto_id_18\" role=\"menuitem\" tabindex=\"-1\"><svg viewBox=\"0 0 16 16\" class=\"gt-mr-3 svg octicon-file-zip\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M3.5 1.75v11.5c0 .09.048.173.126.217a.75.75 0 0 1-.752 1.298A1.748 1.748 0 0 1 2 13.25V1.75C2 .784 2.784 0 3.75 0h5.586c.464 0 .909.185 1.237.513l2.914 2.914c.329.328.513.773.513 1.237v8.586A1.75 1.75 0 0 1 12.25 15h-.5a.75.75 0 0 1 0-1.5h.5a.25.25 0 0 0 .25-.25V4.664a.25.25 0 0 0-.073-.177L9.513 1.573a.25.25 0 0 0-.177-.073H7.25a.75.75 0 0 1 0 1.5h-.5a.75.75 0 0 1 0-1.5h-3a.25.25 0 0 0-.25.25Zm3.75 8.75h.5c.966 0 1.75.784 1.75 1.75v3a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1-.75-.75v-3c0-.966.784-1.75 1.75-1.75ZM6 5.25a.75.75 0 0 1 .75-.75h.5a.75.75 0 0 1 0 1.5h-.5A.75.75 0 0 1 6 5.25Zm.7",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "copy url",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "copy url"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "http",
+    "ssh",
+    "apa",
+    "bibtex",
+    "copy",
+    "cancel"
+   ],
+   "box": {
+    "x": 0.91796875,
+    "y": 0.27133680555555556,
+    "w": 0.028125,
+    "h": 0.03333333333333333
+   },
+   "dom": {
+    "id": "clipboard-btn",
+    "classes": [
+     "ui",
+     "small",
+     "icon",
+     "button"
+    ],
+    "attrs": {
+     "data-tooltip-content": "Copy URL",
+     "data-clipboard-target": "#repo-clone-url",
+     "aria-label": "Copy URL"
+    },
+    "depth": 8,
+    "siblingIndex": 2,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"ui small icon button\" id=\"clipboard-btn\" data-tooltip-content=\"Copy URL\" data-clipboard-target=\"#repo-clone-url\" aria-label=\"Copy URL\">\n\t<svg viewBox=\"0 0 16 16\" class=\"svg octicon-copy\" aria-hidden=\"true\" width=\"14\" height=\"14\"><path d=\"M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z\"></path><path d=\"M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z\"></path></svg>\n</button>",
+  "similo_score": 5.424282153993759,
+  "similo_second": 5.174273099976666,
+  "candidates": 167
+ },
+ {
+  "id": "gta1194_034",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Bold\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "bold",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "labels milestones",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "bold",
+   "nearLabel": "",
+   "altNames": [
+    "bold",
+    "bold (ctrl-b)"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 22
+   },
+   "peerNames": [
+    "italic",
+    "strikethrough",
+    "big heading",
+    "medium heading",
+    "small heading",
+    "bigger heading",
+    "smaller heading",
+    "code",
+    "quote",
+    "add checkbox (empty)",
+    "add checkbox (checked)",
+    "generic list",
+    "numbered list",
+    "create link",
+    "insert image",
+    "insert table",
+    "insert horizontal line",
+    "clean block",
+    "revert to simple textarea",
+    "drop files or click here to upload."
+   ],
+   "box": {
+    "x": 0.123828125,
+    "y": 0.42913194444444447,
+    "w": 0.0234375,
+    "h": 0.03333333333333333
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "bold"
+    ],
+    "attrs": {
+     "type": "button",
+     "title": "Bold (Ctrl-B)",
+     "aria-label": "Bold",
+     "tabindex": "-1"
+    },
+    "depth": 14,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"bold\" type=\"button\" title=\"Bold (Ctrl-B)\" aria-label=\"Bold\" tabindex=\"-1\"><i class=\"fa fa-bold\"></i></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 11,
+    "count": 15
+   },
+   "peerNames": [
+    "add heading",
+    "add bold text",
+    "add italic text",
+    "quote text",
+    "add code",
+    "add a link",
+    "add a bullet list",
+    "add a numbered list",
+    "add a list of tasks",
+    "mention a user or team",
+    "reference an issue or pull request",
+    "use the legacy editor instead",
+    "drop files or click here to upload.",
+    "create issue"
+   ],
+   "box": {
+    "x": 0.67578125,
+    "y": 0.3120486111111111,
+    "w": 0.0203125,
+    "h": 0.030104166666666668
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "markdown-toolbar-button",
+     "markdown-switch-monospace"
+    ],
+    "attrs": {
+     "role": "button",
+     "data-enable-text": "Enable monospace font",
+     "data-disable-text": "Disable monospace font",
+     "type": "button",
+     "data-tooltip-content": "Enable monospace font",
+     "aria-checked": "false"
+    },
+    "depth": 15,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"markdown-toolbar-button markdown-switch-monospace\" role=\"button\" data-enable-text=\"Enable monospace font\" data-disable-text=\"Disable monospace font\" type=\"button\" data-tooltip-content=\"Enable monospace font\" aria-checked=\"false\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-typography\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M6.71 10H2.332l-.874 2.498a.75.75 0 0 1-1.415-.496l3.39-9.688a1.217 1.217 0 0 1 2.302.018l3.227 9.681a.75.75 0 0 1-1.423.474Zm3.13-4.358C10.53 4.374 11.87 4 13 4c1.5 0 3 .939 3 2.601v5.649a.75.75 0 0 1-1.448.275C13.995 12.82 13.3 13 12.5 13c-.77 0-1.514-.231-2.078-.709-.577-.488-.922-1.199-.922-2.041 0-.694.265-1.411.887-1.944C11 7.78 11.88 7.5 13 7.5h1.5v-.899c0-.54-.5-1.101-1.5-1.101-.869 0-1.528.282-1.84.858a.75.75 0 1 1-1.32-.716M6.21 8.5 4.574 3.594 2.857 8.5Zm8.29.5H13c-.881 0-1.375.22-1.637.444-.253.217-.363.5-.363.806 0 .408.155.697.39.896.249.21.63.354 1.11.354.732 0 1.26-.209 1.588-.449.35-.257.412-.495.412-.551Z\"></path></svg></button>",
+  "similo_score": 4.310222022710983,
+  "similo_second": 4.036324229738173,
+  "candidates": 168
+ },
+ {
+  "id": "gta1194_035",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Italic\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "italic",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "labels milestones",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "italic",
+   "nearLabel": "",
+   "altNames": [
+    "italic",
+    "italic (ctrl-i)"
+   ],
+   "slot": {
+    "index": 1,
+    "count": 22
+   },
+   "peerNames": [
+    "bold",
+    "strikethrough",
+    "big heading",
+    "medium heading",
+    "small heading",
+    "bigger heading",
+    "smaller heading",
+    "code",
+    "quote",
+    "add checkbox (empty)",
+    "add checkbox (checked)",
+    "generic list",
+    "numbered list",
+    "create link",
+    "insert image",
+    "insert table",
+    "insert horizontal line",
+    "clean block",
+    "revert to simple textarea",
+    "drop files or click here to upload."
+   ],
+   "box": {
+    "x": 0.147265625,
+    "y": 0.42913194444444447,
+    "w": 0.0234375,
+    "h": 0.03333333333333333
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "italic"
+    ],
+    "attrs": {
+     "type": "button",
+     "title": "Italic (Ctrl-I)",
+     "aria-label": "Italic",
+     "tabindex": "-1"
+    },
+    "depth": 14,
+    "siblingIndex": 1,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"italic\" type=\"button\" title=\"Italic (Ctrl-I)\" aria-label=\"Italic\" tabindex=\"-1\"><i class=\"fa fa-italic\"></i></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 11,
+    "count": 15
+   },
+   "peerNames": [
+    "add heading",
+    "add bold text",
+    "add italic text",
+    "quote text",
+    "add code",
+    "add a link",
+    "add a bullet list",
+    "add a numbered list",
+    "add a list of tasks",
+    "mention a user or team",
+    "reference an issue or pull request",
+    "use the legacy editor instead",
+    "drop files or click here to upload.",
+    "create issue"
+   ],
+   "box": {
+    "x": 0.67578125,
+    "y": 0.3120486111111111,
+    "w": 0.0203125,
+    "h": 0.030104166666666668
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "markdown-toolbar-button",
+     "markdown-switch-monospace"
+    ],
+    "attrs": {
+     "role": "button",
+     "data-enable-text": "Enable monospace font",
+     "data-disable-text": "Disable monospace font",
+     "type": "button",
+     "data-tooltip-content": "Enable monospace font",
+     "aria-checked": "false"
+    },
+    "depth": 15,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"markdown-toolbar-button markdown-switch-monospace\" role=\"button\" data-enable-text=\"Enable monospace font\" data-disable-text=\"Disable monospace font\" type=\"button\" data-tooltip-content=\"Enable monospace font\" aria-checked=\"false\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-typography\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M6.71 10H2.332l-.874 2.498a.75.75 0 0 1-1.415-.496l3.39-9.688a1.217 1.217 0 0 1 2.302.018l3.227 9.681a.75.75 0 0 1-1.423.474Zm3.13-4.358C10.53 4.374 11.87 4 13 4c1.5 0 3 .939 3 2.601v5.649a.75.75 0 0 1-1.448.275C13.995 12.82 13.3 13 12.5 13c-.77 0-1.514-.231-2.078-.709-.577-.488-.922-1.199-.922-2.041 0-.694.265-1.411.887-1.944C11 7.78 11.88 7.5 13 7.5h1.5v-.899c0-.54-.5-1.101-1.5-1.101-.869 0-1.528.282-1.84.858a.75.75 0 1 1-1.32-.716M6.21 8.5 4.574 3.594 2.857 8.5Zm8.29.5H13c-.881 0-1.375.22-1.637.444-.253.217-.363.5-.363.806 0 .408.155.697.39.896.249.21.63.354 1.11.354.732 0 1.26-.209 1.588-.449.35-.257.412-.495.412-.551Z\"></path></svg></button>",
+  "similo_score": 4.311892329318431,
+  "similo_second": 4.055496302635719,
+  "candidates": 168
+ },
+ {
+  "id": "gta1194_036",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Strikethrough\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "strikethrough",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "labels milestones",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "strikethrough",
+   "nearLabel": "",
+   "altNames": [
+    "strikethrough"
+   ],
+   "slot": {
+    "index": 2,
+    "count": 22
+   },
+   "peerNames": [
+    "bold",
+    "italic",
+    "big heading",
+    "medium heading",
+    "small heading",
+    "bigger heading",
+    "smaller heading",
+    "code",
+    "quote",
+    "add checkbox (empty)",
+    "add checkbox (checked)",
+    "generic list",
+    "numbered list",
+    "create link",
+    "insert image",
+    "insert table",
+    "insert horizontal line",
+    "clean block",
+    "revert to simple textarea",
+    "drop files or click here to upload."
+   ],
+   "box": {
+    "x": 0.170703125,
+    "y": 0.42913194444444447,
+    "w": 0.0234375,
+    "h": 0.03333333333333333
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "strikethrough"
+    ],
+    "attrs": {
+     "type": "button",
+     "title": "Strikethrough",
+     "aria-label": "Strikethrough",
+     "tabindex": "-1"
+    },
+    "depth": 14,
+    "siblingIndex": 2,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"strikethrough\" type=\"button\" title=\"Strikethrough\" aria-label=\"Strikethrough\" tabindex=\"-1\"><i class=\"fa fa-strikethrough\"></i></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 11,
+    "count": 15
+   },
+   "peerNames": [
+    "add heading",
+    "add bold text",
+    "add italic text",
+    "quote text",
+    "add code",
+    "add a link",
+    "add a bullet list",
+    "add a numbered list",
+    "add a list of tasks",
+    "mention a user or team",
+    "reference an issue or pull request",
+    "use the legacy editor instead",
+    "drop files or click here to upload.",
+    "create issue"
+   ],
+   "box": {
+    "x": 0.67578125,
+    "y": 0.3120486111111111,
+    "w": 0.0203125,
+    "h": 0.030104166666666668
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "markdown-toolbar-button",
+     "markdown-switch-monospace"
+    ],
+    "attrs": {
+     "role": "button",
+     "data-enable-text": "Enable monospace font",
+     "data-disable-text": "Disable monospace font",
+     "type": "button",
+     "data-tooltip-content": "Enable monospace font",
+     "aria-checked": "false"
+    },
+    "depth": 15,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"markdown-toolbar-button markdown-switch-monospace\" role=\"button\" data-enable-text=\"Enable monospace font\" data-disable-text=\"Disable monospace font\" type=\"button\" data-tooltip-content=\"Enable monospace font\" aria-checked=\"false\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-typography\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M6.71 10H2.332l-.874 2.498a.75.75 0 0 1-1.415-.496l3.39-9.688a1.217 1.217 0 0 1 2.302.018l3.227 9.681a.75.75 0 0 1-1.423.474Zm3.13-4.358C10.53 4.374 11.87 4 13 4c1.5 0 3 .939 3 2.601v5.649a.75.75 0 0 1-1.448.275C13.995 12.82 13.3 13 12.5 13c-.77 0-1.514-.231-2.078-.709-.577-.488-.922-1.199-.922-2.041 0-.694.265-1.411.887-1.944C11 7.78 11.88 7.5 13 7.5h1.5v-.899c0-.54-.5-1.101-1.5-1.101-.869 0-1.528.282-1.84.858a.75.75 0 1 1-1.32-.716M6.21 8.5 4.574 3.594 2.857 8.5Zm8.29.5H13c-.881 0-1.375.22-1.637.444-.253.217-.363.5-.363.806 0 .408.155.697.39.896.249.21.63.354 1.11.354.732 0 1.26-.209 1.588-.449.35-.257.412-.495.412-.551Z\"></path></svg></button>",
+  "similo_score": 4.3323004925837365,
+  "similo_second": 4.068239123355194,
+  "candidates": 168
+ },
+ {
+  "id": "gta1194_037",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Big Heading\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "big heading",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "labels milestones",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "header",
+   "nearLabel": "",
+   "altNames": [
+    "big heading",
+    "big heading (ctrl+alt+1)"
+   ],
+   "slot": {
+    "index": 3,
+    "count": 22
+   },
+   "peerNames": [
+    "bold",
+    "italic",
+    "strikethrough",
+    "medium heading",
+    "small heading",
+    "bigger heading",
+    "smaller heading",
+    "code",
+    "quote",
+    "add checkbox (empty)",
+    "add checkbox (checked)",
+    "generic list",
+    "numbered list",
+    "create link",
+    "insert image",
+    "insert table",
+    "insert horizontal line",
+    "clean block",
+    "revert to simple textarea",
+    "drop files or click here to upload."
+   ],
+   "box": {
+    "x": 0.204296875,
+    "y": 0.42913194444444447,
+    "w": 0.024267578125,
+    "h": 0.03333333333333333
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "heading-1",
+     "header-1"
+    ],
+    "attrs": {
+     "type": "button",
+     "title": "Big Heading (Ctrl+Alt+1)",
+     "aria-label": "Big Heading",
+     "tabindex": "-1"
+    },
+    "depth": 14,
+    "siblingIndex": 3,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"heading-1 header-1\" type=\"button\" title=\"Big Heading (Ctrl+Alt+1)\" aria-label=\"Big Heading\" tabindex=\"-1\"><i class=\"fa fa-header fa-heading\"></i></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 11,
+    "count": 15
+   },
+   "peerNames": [
+    "add heading",
+    "add bold text",
+    "add italic text",
+    "quote text",
+    "add code",
+    "add a link",
+    "add a bullet list",
+    "add a numbered list",
+    "add a list of tasks",
+    "mention a user or team",
+    "reference an issue or pull request",
+    "use the legacy editor instead",
+    "drop files or click here to upload.",
+    "create issue"
+   ],
+   "box": {
+    "x": 0.67578125,
+    "y": 0.3120486111111111,
+    "w": 0.0203125,
+    "h": 0.030104166666666668
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "markdown-toolbar-button",
+     "markdown-switch-monospace"
+    ],
+    "attrs": {
+     "role": "button",
+     "data-enable-text": "Enable monospace font",
+     "data-disable-text": "Disable monospace font",
+     "type": "button",
+     "data-tooltip-content": "Enable monospace font",
+     "aria-checked": "false"
+    },
+    "depth": 15,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"markdown-toolbar-button markdown-switch-monospace\" role=\"button\" data-enable-text=\"Enable monospace font\" data-disable-text=\"Disable monospace font\" type=\"button\" data-tooltip-content=\"Enable monospace font\" aria-checked=\"false\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-typography\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M6.71 10H2.332l-.874 2.498a.75.75 0 0 1-1.415-.496l3.39-9.688a1.217 1.217 0 0 1 2.302.018l3.227 9.681a.75.75 0 0 1-1.423.474Zm3.13-4.358C10.53 4.374 11.87 4 13 4c1.5 0 3 .939 3 2.601v5.649a.75.75 0 0 1-1.448.275C13.995 12.82 13.3 13 12.5 13c-.77 0-1.514-.231-2.078-.709-.577-.488-.922-1.199-.922-2.041 0-.694.265-1.411.887-1.944C11 7.78 11.88 7.5 13 7.5h1.5v-.899c0-.54-.5-1.101-1.5-1.101-.869 0-1.528.282-1.84.858a.75.75 0 1 1-1.32-.716M6.21 8.5 4.574 3.594 2.857 8.5Zm8.29.5H13c-.881 0-1.375.22-1.637.444-.253.217-.363.5-.363.806 0 .408.155.697.39.896.249.21.63.354 1.11.354.732 0 1.26-.209 1.588-.449.35-.257.412-.495.412-.551Z\"></path></svg></button>",
+  "similo_score": 4.302501934075827,
+  "similo_second": 4.049078862719624,
+  "candidates": 168
+ },
+ {
+  "id": "gta1194_038",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Medium Heading\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "medium heading",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "labels milestones",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "header",
+   "nearLabel": "",
+   "altNames": [
+    "medium heading",
+    "medium heading (ctrl+alt+2)"
+   ],
+   "slot": {
+    "index": 4,
+    "count": 22
+   },
+   "peerNames": [
+    "bold",
+    "italic",
+    "strikethrough",
+    "big heading",
+    "small heading",
+    "bigger heading",
+    "smaller heading",
+    "code",
+    "quote",
+    "add checkbox (empty)",
+    "add checkbox (checked)",
+    "generic list",
+    "numbered list",
+    "create link",
+    "insert image",
+    "insert table",
+    "insert horizontal line",
+    "clean block",
+    "revert to simple textarea",
+    "drop files or click here to upload."
+   ],
+   "box": {
+    "x": 0.228564453125,
+    "y": 0.42913194444444447,
+    "w": 0.024267578125,
+    "h": 0.03333333333333333
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "heading-2",
+     "header-2"
+    ],
+    "attrs": {
+     "type": "button",
+     "title": "Medium Heading (Ctrl+Alt+2)",
+     "aria-label": "Medium Heading",
+     "tabindex": "-1"
+    },
+    "depth": 14,
+    "siblingIndex": 4,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"heading-2 header-2\" type=\"button\" title=\"Medium Heading (Ctrl+Alt+2)\" aria-label=\"Medium Heading\" tabindex=\"-1\"><i class=\"fa fa-header fa-heading\"></i></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 11,
+    "count": 15
+   },
+   "peerNames": [
+    "add heading",
+    "add bold text",
+    "add italic text",
+    "quote text",
+    "add code",
+    "add a link",
+    "add a bullet list",
+    "add a numbered list",
+    "add a list of tasks",
+    "mention a user or team",
+    "reference an issue or pull request",
+    "use the legacy editor instead",
+    "drop files or click here to upload.",
+    "create issue"
+   ],
+   "box": {
+    "x": 0.67578125,
+    "y": 0.3120486111111111,
+    "w": 0.0203125,
+    "h": 0.030104166666666668
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "markdown-toolbar-button",
+     "markdown-switch-monospace"
+    ],
+    "attrs": {
+     "role": "button",
+     "data-enable-text": "Enable monospace font",
+     "data-disable-text": "Disable monospace font",
+     "type": "button",
+     "data-tooltip-content": "Enable monospace font",
+     "aria-checked": "false"
+    },
+    "depth": 15,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"markdown-toolbar-button markdown-switch-monospace\" role=\"button\" data-enable-text=\"Enable monospace font\" data-disable-text=\"Disable monospace font\" type=\"button\" data-tooltip-content=\"Enable monospace font\" aria-checked=\"false\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-typography\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M6.71 10H2.332l-.874 2.498a.75.75 0 0 1-1.415-.496l3.39-9.688a1.217 1.217 0 0 1 2.302.018l3.227 9.681a.75.75 0 0 1-1.423.474Zm3.13-4.358C10.53 4.374 11.87 4 13 4c1.5 0 3 .939 3 2.601v5.649a.75.75 0 0 1-1.448.275C13.995 12.82 13.3 13 12.5 13c-.77 0-1.514-.231-2.078-.709-.577-.488-.922-1.199-.922-2.041 0-.694.265-1.411.887-1.944C11 7.78 11.88 7.5 13 7.5h1.5v-.899c0-.54-.5-1.101-1.5-1.101-.869 0-1.528.282-1.84.858a.75.75 0 1 1-1.32-.716M6.21 8.5 4.574 3.594 2.857 8.5Zm8.29.5H13c-.881 0-1.375.22-1.637.444-.253.217-.363.5-.363.806 0 .408.155.697.39.896.249.21.63.354 1.11.354.732 0 1.26-.209 1.588-.449.35-.257.412-.495.412-.551Z\"></path></svg></button>",
+  "similo_score": 4.302501934075827,
+  "similo_second": 4.049078862719624,
+  "candidates": 168
+ },
+ {
+  "id": "gta1194_039",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Small Heading\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "small heading",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "labels milestones",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "header",
+   "nearLabel": "",
+   "altNames": [
+    "small heading",
+    "small heading (ctrl+alt+3)"
+   ],
+   "slot": {
+    "index": 5,
+    "count": 22
+   },
+   "peerNames": [
+    "bold",
+    "italic",
+    "strikethrough",
+    "big heading",
+    "medium heading",
+    "bigger heading",
+    "smaller heading",
+    "code",
+    "quote",
+    "add checkbox (empty)",
+    "add checkbox (checked)",
+    "generic list",
+    "numbered list",
+    "create link",
+    "insert image",
+    "insert table",
+    "insert horizontal line",
+    "clean block",
+    "revert to simple textarea",
+    "drop files or click here to upload."
+   ],
+   "box": {
+    "x": 0.25283203125,
+    "y": 0.42913194444444447,
+    "w": 0.024267578125,
+    "h": 0.03333333333333333
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "heading-3",
+     "header-3"
+    ],
+    "attrs": {
+     "type": "button",
+     "title": "Small Heading (Ctrl+Alt+3)",
+     "aria-label": "Small Heading",
+     "tabindex": "-1"
+    },
+    "depth": 14,
+    "siblingIndex": 5,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"heading-3 header-3\" type=\"button\" title=\"Small Heading (Ctrl+Alt+3)\" aria-label=\"Small Heading\" tabindex=\"-1\"><i class=\"fa fa-header fa-heading\"></i></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 11,
+    "count": 15
+   },
+   "peerNames": [
+    "add heading",
+    "add bold text",
+    "add italic text",
+    "quote text",
+    "add code",
+    "add a link",
+    "add a bullet list",
+    "add a numbered list",
+    "add a list of tasks",
+    "mention a user or team",
+    "reference an issue or pull request",
+    "use the legacy editor instead",
+    "drop files or click here to upload.",
+    "create issue"
+   ],
+   "box": {
+    "x": 0.67578125,
+    "y": 0.3120486111111111,
+    "w": 0.0203125,
+    "h": 0.030104166666666668
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "markdown-toolbar-button",
+     "markdown-switch-monospace"
+    ],
+    "attrs": {
+     "role": "button",
+     "data-enable-text": "Enable monospace font",
+     "data-disable-text": "Disable monospace font",
+     "type": "button",
+     "data-tooltip-content": "Enable monospace font",
+     "aria-checked": "false"
+    },
+    "depth": 15,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"markdown-toolbar-button markdown-switch-monospace\" role=\"button\" data-enable-text=\"Enable monospace font\" data-disable-text=\"Disable monospace font\" type=\"button\" data-tooltip-content=\"Enable monospace font\" aria-checked=\"false\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-typography\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M6.71 10H2.332l-.874 2.498a.75.75 0 0 1-1.415-.496l3.39-9.688a1.217 1.217 0 0 1 2.302.018l3.227 9.681a.75.75 0 0 1-1.423.474Zm3.13-4.358C10.53 4.374 11.87 4 13 4c1.5 0 3 .939 3 2.601v5.649a.75.75 0 0 1-1.448.275C13.995 12.82 13.3 13 12.5 13c-.77 0-1.514-.231-2.078-.709-.577-.488-.922-1.199-.922-2.041 0-.694.265-1.411.887-1.944C11 7.78 11.88 7.5 13 7.5h1.5v-.899c0-.54-.5-1.101-1.5-1.101-.869 0-1.528.282-1.84.858a.75.75 0 1 1-1.32-.716M6.21 8.5 4.574 3.594 2.857 8.5Zm8.29.5H13c-.881 0-1.375.22-1.637.444-.253.217-.363.5-.363.806 0 .408.155.697.39.896.249.21.63.354 1.11.354.732 0 1.26-.209 1.588-.449.35-.257.412-.495.412-.551Z\"></path></svg></button>",
+  "similo_score": 4.302501934075827,
+  "similo_second": 4.049078862719624,
+  "candidates": 168
+ },
+ {
+  "id": "gta1194_040",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Bigger Heading\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "bigger heading",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "labels milestones",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "header",
+   "nearLabel": "",
+   "altNames": [
+    "bigger heading",
+    "bigger heading (shift-ctrl-h)"
+   ],
+   "slot": {
+    "index": 6,
+    "count": 22
+   },
+   "peerNames": [
+    "bold",
+    "italic",
+    "strikethrough",
+    "big heading",
+    "medium heading",
+    "small heading",
+    "smaller heading",
+    "code",
+    "quote",
+    "add checkbox (empty)",
+    "add checkbox (checked)",
+    "generic list",
+    "numbered list",
+    "create link",
+    "insert image",
+    "insert table",
+    "insert horizontal line",
+    "clean block",
+    "revert to simple textarea",
+    "drop files or click here to upload."
+   ],
+   "box": {
+    "x": 0.277099609375,
+    "y": 0.42913194444444447,
+    "w": 0.02735595703125,
+    "h": 0.03333333333333333
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "heading-bigger",
+     "header-bigger"
+    ],
+    "attrs": {
+     "type": "button",
+     "title": "Bigger Heading (Shift-Ctrl-H)",
+     "aria-label": "Bigger Heading",
+     "tabindex": "-1"
+    },
+    "depth": 14,
+    "siblingIndex": 6,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"heading-bigger header-bigger\" type=\"button\" title=\"Bigger Heading (Shift-Ctrl-H)\" aria-label=\"Bigger Heading\" tabindex=\"-1\"><i class=\"fa fa-header fa-heading\"></i></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 11,
+    "count": 15
+   },
+   "peerNames": [
+    "add heading",
+    "add bold text",
+    "add italic text",
+    "quote text",
+    "add code",
+    "add a link",
+    "add a bullet list",
+    "add a numbered list",
+    "add a list of tasks",
+    "mention a user or team",
+    "reference an issue or pull request",
+    "use the legacy editor instead",
+    "drop files or click here to upload.",
+    "create issue"
+   ],
+   "box": {
+    "x": 0.67578125,
+    "y": 0.3120486111111111,
+    "w": 0.0203125,
+    "h": 0.030104166666666668
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "markdown-toolbar-button",
+     "markdown-switch-monospace"
+    ],
+    "attrs": {
+     "role": "button",
+     "data-enable-text": "Enable monospace font",
+     "data-disable-text": "Disable monospace font",
+     "type": "button",
+     "data-tooltip-content": "Enable monospace font",
+     "aria-checked": "false"
+    },
+    "depth": 15,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"markdown-toolbar-button markdown-switch-monospace\" role=\"button\" data-enable-text=\"Enable monospace font\" data-disable-text=\"Disable monospace font\" type=\"button\" data-tooltip-content=\"Enable monospace font\" aria-checked=\"false\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-typography\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M6.71 10H2.332l-.874 2.498a.75.75 0 0 1-1.415-.496l3.39-9.688a1.217 1.217 0 0 1 2.302.018l3.227 9.681a.75.75 0 0 1-1.423.474Zm3.13-4.358C10.53 4.374 11.87 4 13 4c1.5 0 3 .939 3 2.601v5.649a.75.75 0 0 1-1.448.275C13.995 12.82 13.3 13 12.5 13c-.77 0-1.514-.231-2.078-.709-.577-.488-.922-1.199-.922-2.041 0-.694.265-1.411.887-1.944C11 7.78 11.88 7.5 13 7.5h1.5v-.899c0-.54-.5-1.101-1.5-1.101-.869 0-1.528.282-1.84.858a.75.75 0 1 1-1.32-.716M6.21 8.5 4.574 3.594 2.857 8.5Zm8.29.5H13c-.881 0-1.375.22-1.637.444-.253.217-.363.5-.363.806 0 .408.155.697.39.896.249.21.63.354 1.11.354.732 0 1.26-.209 1.588-.449.35-.257.412-.495.412-.551Z\"></path></svg></button>",
+  "similo_score": 4.227922645699255,
+  "similo_second": 3.975368006822428,
+  "candidates": 168
+ },
+ {
+  "id": "gta1194_041",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Smaller Heading\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "smaller heading",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "labels milestones",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "header",
+   "nearLabel": "",
+   "altNames": [
+    "smaller heading",
+    "smaller heading (ctrl-h)"
+   ],
+   "slot": {
+    "index": 7,
+    "count": 22
+   },
+   "peerNames": [
+    "bold",
+    "italic",
+    "strikethrough",
+    "big heading",
+    "medium heading",
+    "small heading",
+    "bigger heading",
+    "code",
+    "quote",
+    "add checkbox (empty)",
+    "add checkbox (checked)",
+    "generic list",
+    "numbered list",
+    "create link",
+    "insert image",
+    "insert table",
+    "insert horizontal line",
+    "clean block",
+    "revert to simple textarea",
+    "drop files or click here to upload."
+   ],
+   "box": {
+    "x": 0.30445556640625,
+    "y": 0.42913194444444447,
+    "w": 0.02735595703125,
+    "h": 0.03333333333333333
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "heading-smaller",
+     "header-smaller"
+    ],
+    "attrs": {
+     "type": "button",
+     "title": "Smaller Heading (Ctrl-H)",
+     "aria-label": "Smaller Heading",
+     "tabindex": "-1"
+    },
+    "depth": 14,
+    "siblingIndex": 7,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"heading-smaller header-smaller\" type=\"button\" title=\"Smaller Heading (Ctrl-H)\" aria-label=\"Smaller Heading\" tabindex=\"-1\"><i class=\"fa fa-header fa-heading\"></i></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 11,
+    "count": 15
+   },
+   "peerNames": [
+    "add heading",
+    "add bold text",
+    "add italic text",
+    "quote text",
+    "add code",
+    "add a link",
+    "add a bullet list",
+    "add a numbered list",
+    "add a list of tasks",
+    "mention a user or team",
+    "reference an issue or pull request",
+    "use the legacy editor instead",
+    "drop files or click here to upload.",
+    "create issue"
+   ],
+   "box": {
+    "x": 0.67578125,
+    "y": 0.3120486111111111,
+    "w": 0.0203125,
+    "h": 0.030104166666666668
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "markdown-toolbar-button",
+     "markdown-switch-monospace"
+    ],
+    "attrs": {
+     "role": "button",
+     "data-enable-text": "Enable monospace font",
+     "data-disable-text": "Disable monospace font",
+     "type": "button",
+     "data-tooltip-content": "Enable monospace font",
+     "aria-checked": "false"
+    },
+    "depth": 15,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"markdown-toolbar-button markdown-switch-monospace\" role=\"button\" data-enable-text=\"Enable monospace font\" data-disable-text=\"Disable monospace font\" type=\"button\" data-tooltip-content=\"Enable monospace font\" aria-checked=\"false\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-typography\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M6.71 10H2.332l-.874 2.498a.75.75 0 0 1-1.415-.496l3.39-9.688a1.217 1.217 0 0 1 2.302.018l3.227 9.681a.75.75 0 0 1-1.423.474Zm3.13-4.358C10.53 4.374 11.87 4 13 4c1.5 0 3 .939 3 2.601v5.649a.75.75 0 0 1-1.448.275C13.995 12.82 13.3 13 12.5 13c-.77 0-1.514-.231-2.078-.709-.577-.488-.922-1.199-.922-2.041 0-.694.265-1.411.887-1.944C11 7.78 11.88 7.5 13 7.5h1.5v-.899c0-.54-.5-1.101-1.5-1.101-.869 0-1.528.282-1.84.858a.75.75 0 1 1-1.32-.716M6.21 8.5 4.574 3.594 2.857 8.5Zm8.29.5H13c-.881 0-1.375.22-1.637.444-.253.217-.363.5-.363.806 0 .408.155.697.39.896.249.21.63.354 1.11.354.732 0 1.26-.209 1.588-.449.35-.257.412-.495.412-.551Z\"></path></svg></button>",
+  "similo_score": 4.238126727331908,
+  "similo_second": 3.975368006822428,
+  "candidates": 168
+ },
+ {
+  "id": "gta1194_042",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Code\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "code",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "labels milestones",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "code",
+   "nearLabel": "",
+   "altNames": [
+    "code",
+    "code (ctrl-alt-c)"
+   ],
+   "slot": {
+    "index": 8,
+    "count": 22
+   },
+   "peerNames": [
+    "bold",
+    "italic",
+    "strikethrough",
+    "big heading",
+    "medium heading",
+    "small heading",
+    "bigger heading",
+    "smaller heading",
+    "quote",
+    "add checkbox (empty)",
+    "add checkbox (checked)",
+    "generic list",
+    "numbered list",
+    "create link",
+    "insert image",
+    "insert table",
+    "insert horizontal line",
+    "clean block",
+    "revert to simple textarea",
+    "drop files or click here to upload."
+   ],
+   "box": {
+    "x": 0.3419677734375,
+    "y": 0.42913194444444447,
+    "w": 0.0234375,
+    "h": 0.03333333333333333
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "code"
+    ],
+    "attrs": {
+     "type": "button",
+     "title": "Code (Ctrl-Alt-C)",
+     "aria-label": "Code",
+     "tabindex": "-1"
+    },
+    "depth": 14,
+    "siblingIndex": 8,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"code\" type=\"button\" title=\"Code (Ctrl-Alt-C)\" aria-label=\"Code\" tabindex=\"-1\"><i class=\"fa fa-code\"></i></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 11,
+    "count": 15
+   },
+   "peerNames": [
+    "add heading",
+    "add bold text",
+    "add italic text",
+    "quote text",
+    "add code",
+    "add a link",
+    "add a bullet list",
+    "add a numbered list",
+    "add a list of tasks",
+    "mention a user or team",
+    "reference an issue or pull request",
+    "use the legacy editor instead",
+    "drop files or click here to upload.",
+    "create issue"
+   ],
+   "box": {
+    "x": 0.67578125,
+    "y": 0.3120486111111111,
+    "w": 0.0203125,
+    "h": 0.030104166666666668
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "markdown-toolbar-button",
+     "markdown-switch-monospace"
+    ],
+    "attrs": {
+     "role": "button",
+     "data-enable-text": "Enable monospace font",
+     "data-disable-text": "Disable monospace font",
+     "type": "button",
+     "data-tooltip-content": "Enable monospace font",
+     "aria-checked": "false"
+    },
+    "depth": 15,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"markdown-toolbar-button markdown-switch-monospace\" role=\"button\" data-enable-text=\"Enable monospace font\" data-disable-text=\"Disable monospace font\" type=\"button\" data-tooltip-content=\"Enable monospace font\" aria-checked=\"false\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-typography\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M6.71 10H2.332l-.874 2.498a.75.75 0 0 1-1.415-.496l3.39-9.688a1.217 1.217 0 0 1 2.302.018l3.227 9.681a.75.75 0 0 1-1.423.474Zm3.13-4.358C10.53 4.374 11.87 4 13 4c1.5 0 3 .939 3 2.601v5.649a.75.75 0 0 1-1.448.275C13.995 12.82 13.3 13 12.5 13c-.77 0-1.514-.231-2.078-.709-.577-.488-.922-1.199-.922-2.041 0-.694.265-1.411.887-1.944C11 7.78 11.88 7.5 13 7.5h1.5v-.899c0-.54-.5-1.101-1.5-1.101-.869 0-1.528.282-1.84.858a.75.75 0 1 1-1.32-.716M6.21 8.5 4.574 3.594 2.857 8.5Zm8.29.5H13c-.881 0-1.375.22-1.637.444-.253.217-.363.5-.363.806 0 .408.155.697.39.896.249.21.63.354 1.11.354.732 0 1.26-.209 1.588-.449.35-.257.412-.495.412-.551Z\"></path></svg></button>",
+  "similo_score": 4.301688247685777,
+  "similo_second": 4.036324229738173,
+  "candidates": 168
+ },
+ {
+  "id": "gta1194_043",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Quote\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "quote",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "labels milestones",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "quote-left",
+   "nearLabel": "",
+   "altNames": [
+    "quote",
+    "quote (ctrl-')"
+   ],
+   "slot": {
+    "index": 9,
+    "count": 22
+   },
+   "peerNames": [
+    "bold",
+    "italic",
+    "strikethrough",
+    "big heading",
+    "medium heading",
+    "small heading",
+    "bigger heading",
+    "smaller heading",
+    "code",
+    "add checkbox (empty)",
+    "add checkbox (checked)",
+    "generic list",
+    "numbered list",
+    "create link",
+    "insert image",
+    "insert table",
+    "insert horizontal line",
+    "clean block",
+    "revert to simple textarea",
+    "drop files or click here to upload."
+   ],
+   "box": {
+    "x": 0.3654052734375,
+    "y": 0.42913194444444447,
+    "w": 0.0234375,
+    "h": 0.03333333333333333
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "quote"
+    ],
+    "attrs": {
+     "type": "button",
+     "title": "Quote (Ctrl-')",
+     "aria-label": "Quote",
+     "tabindex": "-1"
+    },
+    "depth": 14,
+    "siblingIndex": 9,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"quote\" type=\"button\" title=\"Quote (Ctrl-')\" aria-label=\"Quote\" tabindex=\"-1\"><i class=\"fa fa-quote-left\"></i></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 11,
+    "count": 15
+   },
+   "peerNames": [
+    "add heading",
+    "add bold text",
+    "add italic text",
+    "quote text",
+    "add code",
+    "add a link",
+    "add a bullet list",
+    "add a numbered list",
+    "add a list of tasks",
+    "mention a user or team",
+    "reference an issue or pull request",
+    "use the legacy editor instead",
+    "drop files or click here to upload.",
+    "create issue"
+   ],
+   "box": {
+    "x": 0.67578125,
+    "y": 0.3120486111111111,
+    "w": 0.0203125,
+    "h": 0.030104166666666668
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "markdown-toolbar-button",
+     "markdown-switch-monospace"
+    ],
+    "attrs": {
+     "role": "button",
+     "data-enable-text": "Enable monospace font",
+     "data-disable-text": "Disable monospace font",
+     "type": "button",
+     "data-tooltip-content": "Enable monospace font",
+     "aria-checked": "false"
+    },
+    "depth": 15,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"markdown-toolbar-button markdown-switch-monospace\" role=\"button\" data-enable-text=\"Enable monospace font\" data-disable-text=\"Disable monospace font\" type=\"button\" data-tooltip-content=\"Enable monospace font\" aria-checked=\"false\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-typography\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M6.71 10H2.332l-.874 2.498a.75.75 0 0 1-1.415-.496l3.39-9.688a1.217 1.217 0 0 1 2.302.018l3.227 9.681a.75.75 0 0 1-1.423.474Zm3.13-4.358C10.53 4.374 11.87 4 13 4c1.5 0 3 .939 3 2.601v5.649a.75.75 0 0 1-1.448.275C13.995 12.82 13.3 13 12.5 13c-.77 0-1.514-.231-2.078-.709-.577-.488-.922-1.199-.922-2.041 0-.694.265-1.411.887-1.944C11 7.78 11.88 7.5 13 7.5h1.5v-.899c0-.54-.5-1.101-1.5-1.101-.869 0-1.528.282-1.84.858a.75.75 0 1 1-1.32-.716M6.21 8.5 4.574 3.594 2.857 8.5Zm8.29.5H13c-.881 0-1.375.22-1.637.444-.253.217-.363.5-.363.806 0 .408.155.697.39.896.249.21.63.354 1.11.354.732 0 1.26-.209 1.588-.449.35-.257.412-.495.412-.551Z\"></path></svg></button>",
+  "similo_score": 4.311892329318431,
+  "similo_second": 4.038428752585308,
+  "candidates": 168
+ },
+ {
+  "id": "gta1194_044",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add Checkbox (empty)\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "add checkbox (empty)",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "labels milestones",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "square-o",
+   "nearLabel": "",
+   "altNames": [
+    "add checkbox (empty)"
+   ],
+   "slot": {
+    "index": 10,
+    "count": 22
+   },
+   "peerNames": [
+    "bold",
+    "italic",
+    "strikethrough",
+    "big heading",
+    "medium heading",
+    "small heading",
+    "bigger heading",
+    "smaller heading",
+    "code",
+    "quote",
+    "add checkbox (checked)",
+    "generic list",
+    "numbered list",
+    "create link",
+    "insert image",
+    "insert table",
+    "insert horizontal line",
+    "clean block",
+    "revert to simple textarea",
+    "drop files or click here to upload."
+   ],
+   "box": {
+    "x": 0.3989990234375,
+    "y": 0.42913194444444447,
+    "w": 0.0234375,
+    "h": 0.03333333333333333
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "checkbox-empty"
+    ],
+    "attrs": {
+     "type": "button",
+     "title": "Add Checkbox (empty)",
+     "aria-label": "Add Checkbox (empty)",
+     "tabindex": "-1"
+    },
+    "depth": 14,
+    "siblingIndex": 10,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"checkbox-empty\" type=\"button\" title=\"Add Checkbox (empty)\" aria-label=\"Add Checkbox (empty)\" tabindex=\"-1\"><i class=\"fa fa-square-o\"></i></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 11,
+    "count": 15
+   },
+   "peerNames": [
+    "add heading",
+    "add bold text",
+    "add italic text",
+    "quote text",
+    "add code",
+    "add a link",
+    "add a bullet list",
+    "add a numbered list",
+    "add a list of tasks",
+    "mention a user or team",
+    "reference an issue or pull request",
+    "use the legacy editor instead",
+    "drop files or click here to upload.",
+    "create issue"
+   ],
+   "box": {
+    "x": 0.67578125,
+    "y": 0.3120486111111111,
+    "w": 0.0203125,
+    "h": 0.030104166666666668
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "markdown-toolbar-button",
+     "markdown-switch-monospace"
+    ],
+    "attrs": {
+     "role": "button",
+     "data-enable-text": "Enable monospace font",
+     "data-disable-text": "Disable monospace font",
+     "type": "button",
+     "data-tooltip-content": "Enable monospace font",
+     "aria-checked": "false"
+    },
+    "depth": 15,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"markdown-toolbar-button markdown-switch-monospace\" role=\"button\" data-enable-text=\"Enable monospace font\" data-disable-text=\"Disable monospace font\" type=\"button\" data-tooltip-content=\"Enable monospace font\" aria-checked=\"false\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-typography\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M6.71 10H2.332l-.874 2.498a.75.75 0 0 1-1.415-.496l3.39-9.688a1.217 1.217 0 0 1 2.302.018l3.227 9.681a.75.75 0 0 1-1.423.474Zm3.13-4.358C10.53 4.374 11.87 4 13 4c1.5 0 3 .939 3 2.601v5.649a.75.75 0 0 1-1.448.275C13.995 12.82 13.3 13 12.5 13c-.77 0-1.514-.231-2.078-.709-.577-.488-.922-1.199-.922-2.041 0-.694.265-1.411.887-1.944C11 7.78 11.88 7.5 13 7.5h1.5v-.899c0-.54-.5-1.101-1.5-1.101-.869 0-1.528.282-1.84.858a.75.75 0 1 1-1.32-.716M6.21 8.5 4.574 3.594 2.857 8.5Zm8.29.5H13c-.881 0-1.375.22-1.637.444-.253.217-.363.5-.363.806 0 .408.155.697.39.896.249.21.63.354 1.11.354.732 0 1.26-.209 1.588-.449.35-.257.412-.495.412-.551Z\"></path></svg></button>",
+  "similo_score": 4.322096410951083,
+  "similo_second": 4.049067050457649,
+  "candidates": 168
+ },
+ {
+  "id": "gta1194_045",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add Checkbox (checked)\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "add checkbox (checked)",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "labels milestones",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "check-square-o",
+   "nearLabel": "",
+   "altNames": [
+    "add checkbox (checked)"
+   ],
+   "slot": {
+    "index": 11,
+    "count": 22
+   },
+   "peerNames": [
+    "bold",
+    "italic",
+    "strikethrough",
+    "big heading",
+    "medium heading",
+    "small heading",
+    "bigger heading",
+    "smaller heading",
+    "code",
+    "quote",
+    "add checkbox (empty)",
+    "generic list",
+    "numbered list",
+    "create link",
+    "insert image",
+    "insert table",
+    "insert horizontal line",
+    "clean block",
+    "revert to simple textarea",
+    "drop files or click here to upload."
+   ],
+   "box": {
+    "x": 0.4224365234375,
+    "y": 0.42913194444444447,
+    "w": 0.0234375,
+    "h": 0.03333333333333333
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "checkbox-checked"
+    ],
+    "attrs": {
+     "type": "button",
+     "title": "Add Checkbox (checked)",
+     "aria-label": "Add Checkbox (checked)",
+     "tabindex": "-1"
+    },
+    "depth": 14,
+    "siblingIndex": 11,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"checkbox-checked\" type=\"button\" title=\"Add Checkbox (checked)\" aria-label=\"Add Checkbox (checked)\" tabindex=\"-1\"><i class=\"fa fa-check-square-o\"></i></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 11,
+    "count": 15
+   },
+   "peerNames": [
+    "add heading",
+    "add bold text",
+    "add italic text",
+    "quote text",
+    "add code",
+    "add a link",
+    "add a bullet list",
+    "add a numbered list",
+    "add a list of tasks",
+    "mention a user or team",
+    "reference an issue or pull request",
+    "use the legacy editor instead",
+    "drop files or click here to upload.",
+    "create issue"
+   ],
+   "box": {
+    "x": 0.67578125,
+    "y": 0.3120486111111111,
+    "w": 0.0203125,
+    "h": 0.030104166666666668
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "markdown-toolbar-button",
+     "markdown-switch-monospace"
+    ],
+    "attrs": {
+     "role": "button",
+     "data-enable-text": "Enable monospace font",
+     "data-disable-text": "Disable monospace font",
+     "type": "button",
+     "data-tooltip-content": "Enable monospace font",
+     "aria-checked": "false"
+    },
+    "depth": 15,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"markdown-toolbar-button markdown-switch-monospace\" role=\"button\" data-enable-text=\"Enable monospace font\" data-disable-text=\"Disable monospace font\" type=\"button\" data-tooltip-content=\"Enable monospace font\" aria-checked=\"false\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-typography\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M6.71 10H2.332l-.874 2.498a.75.75 0 0 1-1.415-.496l3.39-9.688a1.217 1.217 0 0 1 2.302.018l3.227 9.681a.75.75 0 0 1-1.423.474Zm3.13-4.358C10.53 4.374 11.87 4 13 4c1.5 0 3 .939 3 2.601v5.649a.75.75 0 0 1-1.448.275C13.995 12.82 13.3 13 12.5 13c-.77 0-1.514-.231-2.078-.709-.577-.488-.922-1.199-.922-2.041 0-.694.265-1.411.887-1.944C11 7.78 11.88 7.5 13 7.5h1.5v-.899c0-.54-.5-1.101-1.5-1.101-.869 0-1.528.282-1.84.858a.75.75 0 1 1-1.32-.716M6.21 8.5 4.574 3.594 2.857 8.5Zm8.29.5H13c-.881 0-1.375.22-1.637.444-.253.217-.363.5-.363.806 0 .408.155.697.39.896.249.21.63.354 1.11.354.732 0 1.26-.209 1.588-.449.35-.257.412-.495.412-.551Z\"></path></svg></button>",
+  "similo_score": 4.322096410951083,
+  "similo_second": 4.078877421227534,
+  "candidates": 168
+ },
+ {
+  "id": "gta1194_046",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Generic List\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "generic list",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "labels milestones",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "list-ul",
+   "nearLabel": "",
+   "altNames": [
+    "generic list",
+    "generic list (ctrl-l)"
+   ],
+   "slot": {
+    "index": 12,
+    "count": 22
+   },
+   "peerNames": [
+    "bold",
+    "italic",
+    "strikethrough",
+    "big heading",
+    "medium heading",
+    "small heading",
+    "bigger heading",
+    "smaller heading",
+    "code",
+    "quote",
+    "add checkbox (empty)",
+    "add checkbox (checked)",
+    "numbered list",
+    "create link",
+    "insert image",
+    "insert table",
+    "insert horizontal line",
+    "clean block",
+    "revert to simple textarea",
+    "drop files or click here to upload."
+   ],
+   "box": {
+    "x": 0.4560302734375,
+    "y": 0.42913194444444447,
+    "w": 0.0234375,
+    "h": 0.03333333333333333
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "unordered-list"
+    ],
+    "attrs": {
+     "type": "button",
+     "title": "Generic List (Ctrl-L)",
+     "aria-label": "Generic List",
+     "tabindex": "-1"
+    },
+    "depth": 14,
+    "siblingIndex": 12,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"unordered-list\" type=\"button\" title=\"Generic List (Ctrl-L)\" aria-label=\"Generic List\" tabindex=\"-1\"><i class=\"fa fa-list-ul\"></i></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 11,
+    "count": 15
+   },
+   "peerNames": [
+    "add heading",
+    "add bold text",
+    "add italic text",
+    "quote text",
+    "add code",
+    "add a link",
+    "add a bullet list",
+    "add a numbered list",
+    "add a list of tasks",
+    "mention a user or team",
+    "reference an issue or pull request",
+    "use the legacy editor instead",
+    "drop files or click here to upload.",
+    "create issue"
+   ],
+   "box": {
+    "x": 0.67578125,
+    "y": 0.3120486111111111,
+    "w": 0.0203125,
+    "h": 0.030104166666666668
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "markdown-toolbar-button",
+     "markdown-switch-monospace"
+    ],
+    "attrs": {
+     "role": "button",
+     "data-enable-text": "Enable monospace font",
+     "data-disable-text": "Disable monospace font",
+     "type": "button",
+     "data-tooltip-content": "Enable monospace font",
+     "aria-checked": "false"
+    },
+    "depth": 15,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"markdown-toolbar-button markdown-switch-monospace\" role=\"button\" data-enable-text=\"Enable monospace font\" data-disable-text=\"Disable monospace font\" type=\"button\" data-tooltip-content=\"Enable monospace font\" aria-checked=\"false\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-typography\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M6.71 10H2.332l-.874 2.498a.75.75 0 0 1-1.415-.496l3.39-9.688a1.217 1.217 0 0 1 2.302.018l3.227 9.681a.75.75 0 0 1-1.423.474Zm3.13-4.358C10.53 4.374 11.87 4 13 4c1.5 0 3 .939 3 2.601v5.649a.75.75 0 0 1-1.448.275C13.995 12.82 13.3 13 12.5 13c-.77 0-1.514-.231-2.078-.709-.577-.488-.922-1.199-.922-2.041 0-.694.265-1.411.887-1.944C11 7.78 11.88 7.5 13 7.5h1.5v-.899c0-.54-.5-1.101-1.5-1.101-.869 0-1.528.282-1.84.858a.75.75 0 1 1-1.32-.716M6.21 8.5 4.574 3.594 2.857 8.5Zm8.29.5H13c-.881 0-1.375.22-1.637.444-.253.217-.363.5-.363.806 0 .408.155.697.39.896.249.21.63.354 1.11.354.732 0 1.26-.209 1.588-.449.35-.257.412-.495.412-.551Z\"></path></svg></button>",
+  "similo_score": 4.352708655849042,
+  "similo_second": 4.0809819440746695,
+  "candidates": 168
+ },
+ {
+  "id": "gta1194_047",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Numbered List\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "numbered list",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "labels milestones",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "list-ol",
+   "nearLabel": "",
+   "altNames": [
+    "numbered list",
+    "numbered list (ctrl-alt-l)"
+   ],
+   "slot": {
+    "index": 13,
+    "count": 22
+   },
+   "peerNames": [
+    "bold",
+    "italic",
+    "strikethrough",
+    "big heading",
+    "medium heading",
+    "small heading",
+    "bigger heading",
+    "smaller heading",
+    "code",
+    "quote",
+    "add checkbox (empty)",
+    "add checkbox (checked)",
+    "generic list",
+    "create link",
+    "insert image",
+    "insert table",
+    "insert horizontal line",
+    "clean block",
+    "revert to simple textarea",
+    "drop files or click here to upload."
+   ],
+   "box": {
+    "x": 0.4794677734375,
+    "y": 0.42913194444444447,
+    "w": 0.0234375,
+    "h": 0.03333333333333333
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "ordered-list"
+    ],
+    "attrs": {
+     "type": "button",
+     "title": "Numbered List (Ctrl-Alt-L)",
+     "aria-label": "Numbered List",
+     "tabindex": "-1"
+    },
+    "depth": 14,
+    "siblingIndex": 13,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"ordered-list\" type=\"button\" title=\"Numbered List (Ctrl-Alt-L)\" aria-label=\"Numbered List\" tabindex=\"-1\"><i class=\"fa fa-list-ol\"></i></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 11,
+    "count": 15
+   },
+   "peerNames": [
+    "add heading",
+    "add bold text",
+    "add italic text",
+    "quote text",
+    "add code",
+    "add a link",
+    "add a bullet list",
+    "add a numbered list",
+    "add a list of tasks",
+    "mention a user or team",
+    "reference an issue or pull request",
+    "use the legacy editor instead",
+    "drop files or click here to upload.",
+    "create issue"
+   ],
+   "box": {
+    "x": 0.67578125,
+    "y": 0.3120486111111111,
+    "w": 0.0203125,
+    "h": 0.030104166666666668
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "markdown-toolbar-button",
+     "markdown-switch-monospace"
+    ],
+    "attrs": {
+     "role": "button",
+     "data-enable-text": "Enable monospace font",
+     "data-disable-text": "Disable monospace font",
+     "type": "button",
+     "data-tooltip-content": "Enable monospace font",
+     "aria-checked": "false"
+    },
+    "depth": 15,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"markdown-toolbar-button markdown-switch-monospace\" role=\"button\" data-enable-text=\"Enable monospace font\" data-disable-text=\"Disable monospace font\" type=\"button\" data-tooltip-content=\"Enable monospace font\" aria-checked=\"false\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-typography\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M6.71 10H2.332l-.874 2.498a.75.75 0 0 1-1.415-.496l3.39-9.688a1.217 1.217 0 0 1 2.302.018l3.227 9.681a.75.75 0 0 1-1.423.474Zm3.13-4.358C10.53 4.374 11.87 4 13 4c1.5 0 3 .939 3 2.601v5.649a.75.75 0 0 1-1.448.275C13.995 12.82 13.3 13 12.5 13c-.77 0-1.514-.231-2.078-.709-.577-.488-.922-1.199-.922-2.041 0-.694.265-1.411.887-1.944C11 7.78 11.88 7.5 13 7.5h1.5v-.899c0-.54-.5-1.101-1.5-1.101-.869 0-1.528.282-1.84.858a.75.75 0 1 1-1.32-.716M6.21 8.5 4.574 3.594 2.857 8.5Zm8.29.5H13c-.881 0-1.375.22-1.637.444-.253.217-.363.5-.363.806 0 .408.155.697.39.896.249.21.63.354 1.11.354.732 0 1.26-.209 1.588-.449.35-.257.412-.495.412-.551Z\"></path></svg></button>",
+  "similo_score": 4.34250457421639,
+  "similo_second": 4.070343646202329,
+  "candidates": 168
+ },
+ {
+  "id": "gta1194_048",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Create Link\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "create link",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "labels milestones",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "link",
+   "nearLabel": "",
+   "altNames": [
+    "create link",
+    "create link (ctrl-k)"
+   ],
+   "slot": {
+    "index": 14,
+    "count": 22
+   },
+   "peerNames": [
+    "bold",
+    "italic",
+    "strikethrough",
+    "big heading",
+    "medium heading",
+    "small heading",
+    "bigger heading",
+    "smaller heading",
+    "code",
+    "quote",
+    "add checkbox (empty)",
+    "add checkbox (checked)",
+    "generic list",
+    "numbered list",
+    "insert image",
+    "insert table",
+    "insert horizontal line",
+    "clean block",
+    "revert to simple textarea",
+    "drop files or click here to upload."
+   ],
+   "box": {
+    "x": 0.5130615234375,
+    "y": 0.42913194444444447,
+    "w": 0.0234375,
+    "h": 0.03333333333333333
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "link"
+    ],
+    "attrs": {
+     "type": "button",
+     "title": "Create Link (Ctrl-K)",
+     "aria-label": "Create Link",
+     "tabindex": "-1"
+    },
+    "depth": 14,
+    "siblingIndex": 14,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"link\" type=\"button\" title=\"Create Link (Ctrl-K)\" aria-label=\"Create Link\" tabindex=\"-1\"><i class=\"fa fa-link\"></i></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 11,
+    "count": 15
+   },
+   "peerNames": [
+    "add heading",
+    "add bold text",
+    "add italic text",
+    "quote text",
+    "add code",
+    "add a link",
+    "add a bullet list",
+    "add a numbered list",
+    "add a list of tasks",
+    "mention a user or team",
+    "reference an issue or pull request",
+    "use the legacy editor instead",
+    "drop files or click here to upload.",
+    "create issue"
+   ],
+   "box": {
+    "x": 0.67578125,
+    "y": 0.3120486111111111,
+    "w": 0.0203125,
+    "h": 0.030104166666666668
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "markdown-toolbar-button",
+     "markdown-switch-monospace"
+    ],
+    "attrs": {
+     "role": "button",
+     "data-enable-text": "Enable monospace font",
+     "data-disable-text": "Disable monospace font",
+     "type": "button",
+     "data-tooltip-content": "Enable monospace font",
+     "aria-checked": "false"
+    },
+    "depth": 15,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"markdown-toolbar-button markdown-switch-monospace\" role=\"button\" data-enable-text=\"Enable monospace font\" data-disable-text=\"Disable monospace font\" type=\"button\" data-tooltip-content=\"Enable monospace font\" aria-checked=\"false\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-typography\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M6.71 10H2.332l-.874 2.498a.75.75 0 0 1-1.415-.496l3.39-9.688a1.217 1.217 0 0 1 2.302.018l3.227 9.681a.75.75 0 0 1-1.423.474Zm3.13-4.358C10.53 4.374 11.87 4 13 4c1.5 0 3 .939 3 2.601v5.649a.75.75 0 0 1-1.448.275C13.995 12.82 13.3 13 12.5 13c-.77 0-1.514-.231-2.078-.709-.577-.488-.922-1.199-.922-2.041 0-.694.265-1.411.887-1.944C11 7.78 11.88 7.5 13 7.5h1.5v-.899c0-.54-.5-1.101-1.5-1.101-.869 0-1.528.282-1.84.858a.75.75 0 1 1-1.32-.716M6.21 8.5 4.574 3.594 2.857 8.5Zm8.29.5H13c-.881 0-1.375.22-1.637.444-.253.217-.363.5-.363.806 0 .408.155.697.39.896.249.21.63.354 1.11.354.732 0 1.26-.209 1.588-.449.35-.257.412-.495.412-.551Z\"></path></svg></button>",
+  "similo_score": 4.301688247685777,
+  "similo_second": 4.027790454712967,
+  "candidates": 168
+ },
+ {
+  "id": "gta1194_049",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Insert Image\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "insert image",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "labels milestones",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "image",
+   "nearLabel": "",
+   "altNames": [
+    "insert image",
+    "insert image (ctrl-alt-i)"
+   ],
+   "slot": {
+    "index": 15,
+    "count": 22
+   },
+   "peerNames": [
+    "bold",
+    "italic",
+    "strikethrough",
+    "big heading",
+    "medium heading",
+    "small heading",
+    "bigger heading",
+    "smaller heading",
+    "code",
+    "quote",
+    "add checkbox (empty)",
+    "add checkbox (checked)",
+    "generic list",
+    "numbered list",
+    "create link",
+    "insert table",
+    "insert horizontal line",
+    "clean block",
+    "revert to simple textarea",
+    "drop files or click here to upload."
+   ],
+   "box": {
+    "x": 0.5364990234375,
+    "y": 0.42913194444444447,
+    "w": 0.0234375,
+    "h": 0.03333333333333333
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "image"
+    ],
+    "attrs": {
+     "type": "button",
+     "title": "Insert Image (Ctrl-Alt-I)",
+     "aria-label": "Insert Image",
+     "tabindex": "-1"
+    },
+    "depth": 14,
+    "siblingIndex": 15,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"image\" type=\"button\" title=\"Insert Image (Ctrl-Alt-I)\" aria-label=\"Insert Image\" tabindex=\"-1\"><i class=\"fa fa-image\"></i></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 11,
+    "count": 15
+   },
+   "peerNames": [
+    "add heading",
+    "add bold text",
+    "add italic text",
+    "quote text",
+    "add code",
+    "add a link",
+    "add a bullet list",
+    "add a numbered list",
+    "add a list of tasks",
+    "mention a user or team",
+    "reference an issue or pull request",
+    "use the legacy editor instead",
+    "drop files or click here to upload.",
+    "create issue"
+   ],
+   "box": {
+    "x": 0.67578125,
+    "y": 0.3120486111111111,
+    "w": 0.0203125,
+    "h": 0.030104166666666668
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "markdown-toolbar-button",
+     "markdown-switch-monospace"
+    ],
+    "attrs": {
+     "role": "button",
+     "data-enable-text": "Enable monospace font",
+     "data-disable-text": "Disable monospace font",
+     "type": "button",
+     "data-tooltip-content": "Enable monospace font",
+     "aria-checked": "false"
+    },
+    "depth": 15,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"markdown-toolbar-button markdown-switch-monospace\" role=\"button\" data-enable-text=\"Enable monospace font\" data-disable-text=\"Disable monospace font\" type=\"button\" data-tooltip-content=\"Enable monospace font\" aria-checked=\"false\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-typography\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M6.71 10H2.332l-.874 2.498a.75.75 0 0 1-1.415-.496l3.39-9.688a1.217 1.217 0 0 1 2.302.018l3.227 9.681a.75.75 0 0 1-1.423.474Zm3.13-4.358C10.53 4.374 11.87 4 13 4c1.5 0 3 .939 3 2.601v5.649a.75.75 0 0 1-1.448.275C13.995 12.82 13.3 13 12.5 13c-.77 0-1.514-.231-2.078-.709-.577-.488-.922-1.199-.922-2.041 0-.694.265-1.411.887-1.944C11 7.78 11.88 7.5 13 7.5h1.5v-.899c0-.54-.5-1.101-1.5-1.101-.869 0-1.528.282-1.84.858a.75.75 0 1 1-1.32-.716M6.21 8.5 4.574 3.594 2.857 8.5Zm8.29.5H13c-.881 0-1.375.22-1.637.444-.253.217-.363.5-.363.806 0 .408.155.697.39.896.249.21.63.354 1.11.354.732 0 1.26-.209 1.588-.449.35-.257.412-.495.412-.551Z\"></path></svg></button>",
+  "similo_score": 4.311892329318431,
+  "similo_second": 4.027790454712967,
+  "candidates": 168
+ },
+ {
+  "id": "gta1194_050",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Insert Table\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "insert table",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "labels milestones",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "table",
+   "nearLabel": "",
+   "altNames": [
+    "insert table"
+   ],
+   "slot": {
+    "index": 16,
+    "count": 22
+   },
+   "peerNames": [
+    "bold",
+    "italic",
+    "strikethrough",
+    "big heading",
+    "medium heading",
+    "small heading",
+    "bigger heading",
+    "smaller heading",
+    "code",
+    "quote",
+    "add checkbox (empty)",
+    "add checkbox (checked)",
+    "generic list",
+    "numbered list",
+    "create link",
+    "insert image",
+    "insert horizontal line",
+    "clean block",
+    "revert to simple textarea",
+    "drop files or click here to upload."
+   ],
+   "box": {
+    "x": 0.5599365234375,
+    "y": 0.42913194444444447,
+    "w": 0.0234375,
+    "h": 0.03333333333333333
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "table"
+    ],
+    "attrs": {
+     "type": "button",
+     "title": "Insert Table",
+     "aria-label": "Insert Table",
+     "tabindex": "-1"
+    },
+    "depth": 14,
+    "siblingIndex": 16,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"table\" type=\"button\" title=\"Insert Table\" aria-label=\"Insert Table\" tabindex=\"-1\"><i class=\"fa fa-table\"></i></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 11,
+    "count": 15
+   },
+   "peerNames": [
+    "add heading",
+    "add bold text",
+    "add italic text",
+    "quote text",
+    "add code",
+    "add a link",
+    "add a bullet list",
+    "add a numbered list",
+    "add a list of tasks",
+    "mention a user or team",
+    "reference an issue or pull request",
+    "use the legacy editor instead",
+    "drop files or click here to upload.",
+    "create issue"
+   ],
+   "box": {
+    "x": 0.67578125,
+    "y": 0.3120486111111111,
+    "w": 0.0203125,
+    "h": 0.030104166666666668
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "markdown-toolbar-button",
+     "markdown-switch-monospace"
+    ],
+    "attrs": {
+     "role": "button",
+     "data-enable-text": "Enable monospace font",
+     "data-disable-text": "Disable monospace font",
+     "type": "button",
+     "data-tooltip-content": "Enable monospace font",
+     "aria-checked": "false"
+    },
+    "depth": 15,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"markdown-toolbar-button markdown-switch-monospace\" role=\"button\" data-enable-text=\"Enable monospace font\" data-disable-text=\"Disable monospace font\" type=\"button\" data-tooltip-content=\"Enable monospace font\" aria-checked=\"false\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-typography\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M6.71 10H2.332l-.874 2.498a.75.75 0 0 1-1.415-.496l3.39-9.688a1.217 1.217 0 0 1 2.302.018l3.227 9.681a.75.75 0 0 1-1.423.474Zm3.13-4.358C10.53 4.374 11.87 4 13 4c1.5 0 3 .939 3 2.601v5.649a.75.75 0 0 1-1.448.275C13.995 12.82 13.3 13 12.5 13c-.77 0-1.514-.231-2.078-.709-.577-.488-.922-1.199-.922-2.041 0-.694.265-1.411.887-1.944C11 7.78 11.88 7.5 13 7.5h1.5v-.899c0-.54-.5-1.101-1.5-1.101-.869 0-1.528.282-1.84.858a.75.75 0 1 1-1.32-.716M6.21 8.5 4.574 3.594 2.857 8.5Zm8.29.5H13c-.881 0-1.375.22-1.637.444-.253.217-.363.5-.363.806 0 .408.155.697.39.896.249.21.63.354 1.11.354.732 0 1.26-.209 1.588-.449.35-.257.412-.495.412-.551Z\"></path></svg></button>",
+  "similo_score": 4.311892329318431,
+  "similo_second": 4.038428752585308,
+  "candidates": 168
+ },
+ {
+  "id": "gta1194_051",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Insert Horizontal Line\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "insert horizontal line",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "labels milestones",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "minus",
+   "nearLabel": "",
+   "altNames": [
+    "insert horizontal line"
+   ],
+   "slot": {
+    "index": 17,
+    "count": 22
+   },
+   "peerNames": [
+    "bold",
+    "italic",
+    "strikethrough",
+    "big heading",
+    "medium heading",
+    "small heading",
+    "bigger heading",
+    "smaller heading",
+    "code",
+    "quote",
+    "add checkbox (empty)",
+    "add checkbox (checked)",
+    "generic list",
+    "numbered list",
+    "create link",
+    "insert image",
+    "insert table",
+    "clean block",
+    "revert to simple textarea",
+    "drop files or click here to upload."
+   ],
+   "box": {
+    "x": 0.5833740234375,
+    "y": 0.42913194444444447,
+    "w": 0.0234375,
+    "h": 0.03333333333333333
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "horizontal-rule"
+    ],
+    "attrs": {
+     "type": "button",
+     "title": "Insert Horizontal Line",
+     "aria-label": "Insert Horizontal Line",
+     "tabindex": "-1"
+    },
+    "depth": 14,
+    "siblingIndex": 17,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"horizontal-rule\" type=\"button\" title=\"Insert Horizontal Line\" aria-label=\"Insert Horizontal Line\" tabindex=\"-1\"><i class=\"fa fa-minus\"></i></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 11,
+    "count": 15
+   },
+   "peerNames": [
+    "add heading",
+    "add bold text",
+    "add italic text",
+    "quote text",
+    "add code",
+    "add a link",
+    "add a bullet list",
+    "add a numbered list",
+    "add a list of tasks",
+    "mention a user or team",
+    "reference an issue or pull request",
+    "use the legacy editor instead",
+    "drop files or click here to upload.",
+    "create issue"
+   ],
+   "box": {
+    "x": 0.67578125,
+    "y": 0.3120486111111111,
+    "w": 0.0203125,
+    "h": 0.030104166666666668
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "markdown-toolbar-button",
+     "markdown-switch-monospace"
+    ],
+    "attrs": {
+     "role": "button",
+     "data-enable-text": "Enable monospace font",
+     "data-disable-text": "Disable monospace font",
+     "type": "button",
+     "data-tooltip-content": "Enable monospace font",
+     "aria-checked": "false"
+    },
+    "depth": 15,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"markdown-toolbar-button markdown-switch-monospace\" role=\"button\" data-enable-text=\"Enable monospace font\" data-disable-text=\"Disable monospace font\" type=\"button\" data-tooltip-content=\"Enable monospace font\" aria-checked=\"false\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-typography\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M6.71 10H2.332l-.874 2.498a.75.75 0 0 1-1.415-.496l3.39-9.688a1.217 1.217 0 0 1 2.302.018l3.227 9.681a.75.75 0 0 1-1.423.474Zm3.13-4.358C10.53 4.374 11.87 4 13 4c1.5 0 3 .939 3 2.601v5.649a.75.75 0 0 1-1.448.275C13.995 12.82 13.3 13 12.5 13c-.77 0-1.514-.231-2.078-.709-.577-.488-.922-1.199-.922-2.041 0-.694.265-1.411.887-1.944C11 7.78 11.88 7.5 13 7.5h1.5v-.899c0-.54-.5-1.101-1.5-1.101-.869 0-1.528.282-1.84.858a.75.75 0 1 1-1.32-.716M6.21 8.5 4.574 3.594 2.857 8.5Zm8.29.5H13c-.881 0-1.375.22-1.637.444-.253.217-.363.5-.363.806 0 .408.155.697.39.896.249.21.63.354 1.11.354.732 0 1.26-.209 1.588-.449.35-.257.412-.495.412-.551Z\"></path></svg></button>",
+  "similo_score": 4.352708655849042,
+  "similo_second": 4.0809819440746695,
+  "candidates": 168
+ },
+ {
+  "id": "gta1194_052",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Clean block\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "clean block",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "labels milestones",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "eraser",
+   "nearLabel": "",
+   "altNames": [
+    "clean block",
+    "clean block (ctrl-e)"
+   ],
+   "slot": {
+    "index": 18,
+    "count": 22
+   },
+   "peerNames": [
+    "bold",
+    "italic",
+    "strikethrough",
+    "big heading",
+    "medium heading",
+    "small heading",
+    "bigger heading",
+    "smaller heading",
+    "code",
+    "quote",
+    "add checkbox (empty)",
+    "add checkbox (checked)",
+    "generic list",
+    "numbered list",
+    "create link",
+    "insert image",
+    "insert table",
+    "insert horizontal line",
+    "revert to simple textarea",
+    "drop files or click here to upload."
+   ],
+   "box": {
+    "x": 0.6169677734375,
+    "y": 0.42913194444444447,
+    "w": 0.0234375,
+    "h": 0.03333333333333333
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "clean-block"
+    ],
+    "attrs": {
+     "type": "button",
+     "title": "Clean block (Ctrl-E)",
+     "aria-label": "Clean block",
+     "tabindex": "-1"
+    },
+    "depth": 14,
+    "siblingIndex": 18,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"clean-block\" type=\"button\" title=\"Clean block (Ctrl-E)\" aria-label=\"Clean block\" tabindex=\"-1\"><i class=\"fa fa-eraser\"></i></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 11,
+    "count": 15
+   },
+   "peerNames": [
+    "add heading",
+    "add bold text",
+    "add italic text",
+    "quote text",
+    "add code",
+    "add a link",
+    "add a bullet list",
+    "add a numbered list",
+    "add a list of tasks",
+    "mention a user or team",
+    "reference an issue or pull request",
+    "use the legacy editor instead",
+    "drop files or click here to upload.",
+    "create issue"
+   ],
+   "box": {
+    "x": 0.67578125,
+    "y": 0.3120486111111111,
+    "w": 0.0203125,
+    "h": 0.030104166666666668
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "markdown-toolbar-button",
+     "markdown-switch-monospace"
+    ],
+    "attrs": {
+     "role": "button",
+     "data-enable-text": "Enable monospace font",
+     "data-disable-text": "Disable monospace font",
+     "type": "button",
+     "data-tooltip-content": "Enable monospace font",
+     "aria-checked": "false"
+    },
+    "depth": 15,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"markdown-toolbar-button markdown-switch-monospace\" role=\"button\" data-enable-text=\"Enable monospace font\" data-disable-text=\"Disable monospace font\" type=\"button\" data-tooltip-content=\"Enable monospace font\" aria-checked=\"false\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-typography\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M6.71 10H2.332l-.874 2.498a.75.75 0 0 1-1.415-.496l3.39-9.688a1.217 1.217 0 0 1 2.302.018l3.227 9.681a.75.75 0 0 1-1.423.474Zm3.13-4.358C10.53 4.374 11.87 4 13 4c1.5 0 3 .939 3 2.601v5.649a.75.75 0 0 1-1.448.275C13.995 12.82 13.3 13 12.5 13c-.77 0-1.514-.231-2.078-.709-.577-.488-.922-1.199-.922-2.041 0-.694.265-1.411.887-1.944C11 7.78 11.88 7.5 13 7.5h1.5v-.899c0-.54-.5-1.101-1.5-1.101-.869 0-1.528.282-1.84.858a.75.75 0 1 1-1.32-.716M6.21 8.5 4.574 3.594 2.857 8.5Zm8.29.5H13c-.881 0-1.375.22-1.637.444-.253.217-.363.5-.363.806 0 .408.155.697.39.896.249.21.63.354 1.11.354.732 0 1.26-.209 1.588-.449.35-.257.412-.495.412-.551Z\"></path></svg></button>",
+  "similo_score": 4.3323004925837365,
+  "similo_second": 4.059705348329989,
+  "candidates": 168
+ },
+ {
+  "id": "gta1194_053",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Revert to simple textarea\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "revert to simple textarea",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "labels milestones",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "file",
+   "nearLabel": "",
+   "altNames": [
+    "revert to simple textarea"
+   ],
+   "slot": {
+    "index": 19,
+    "count": 22
+   },
+   "peerNames": [
+    "bold",
+    "italic",
+    "strikethrough",
+    "big heading",
+    "medium heading",
+    "small heading",
+    "bigger heading",
+    "smaller heading",
+    "code",
+    "quote",
+    "add checkbox (empty)",
+    "add checkbox (checked)",
+    "generic list",
+    "numbered list",
+    "create link",
+    "insert image",
+    "insert table",
+    "insert horizontal line",
+    "clean block",
+    "drop files or click here to upload."
+   ],
+   "box": {
+    "x": 0.6505615234375,
+    "y": 0.42913194444444447,
+    "w": 0.0234375,
+    "h": 0.03333333333333333
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "revert-to-textarea"
+    ],
+    "attrs": {
+     "type": "button",
+     "title": "Revert to simple textarea",
+     "aria-label": "Revert to simple textarea",
+     "tabindex": "-1"
+    },
+    "depth": 14,
+    "siblingIndex": 19,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"revert-to-textarea\" type=\"button\" title=\"Revert to simple textarea\" aria-label=\"Revert to simple textarea\" tabindex=\"-1\"><i class=\"fa fa-file\"></i></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 11,
+    "count": 15
+   },
+   "peerNames": [
+    "add heading",
+    "add bold text",
+    "add italic text",
+    "quote text",
+    "add code",
+    "add a link",
+    "add a bullet list",
+    "add a numbered list",
+    "add a list of tasks",
+    "mention a user or team",
+    "reference an issue or pull request",
+    "use the legacy editor instead",
+    "drop files or click here to upload.",
+    "create issue"
+   ],
+   "box": {
+    "x": 0.67578125,
+    "y": 0.3120486111111111,
+    "w": 0.0203125,
+    "h": 0.030104166666666668
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "markdown-toolbar-button",
+     "markdown-switch-monospace"
+    ],
+    "attrs": {
+     "role": "button",
+     "data-enable-text": "Enable monospace font",
+     "data-disable-text": "Disable monospace font",
+     "type": "button",
+     "data-tooltip-content": "Enable monospace font",
+     "aria-checked": "false"
+    },
+    "depth": 15,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"markdown-toolbar-button markdown-switch-monospace\" role=\"button\" data-enable-text=\"Enable monospace font\" data-disable-text=\"Disable monospace font\" type=\"button\" data-tooltip-content=\"Enable monospace font\" aria-checked=\"false\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-typography\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M6.71 10H2.332l-.874 2.498a.75.75 0 0 1-1.415-.496l3.39-9.688a1.217 1.217 0 0 1 2.302.018l3.227 9.681a.75.75 0 0 1-1.423.474Zm3.13-4.358C10.53 4.374 11.87 4 13 4c1.5 0 3 .939 3 2.601v5.649a.75.75 0 0 1-1.448.275C13.995 12.82 13.3 13 12.5 13c-.77 0-1.514-.231-2.078-.709-.577-.488-.922-1.199-.922-2.041 0-.694.265-1.411.887-1.944C11 7.78 11.88 7.5 13 7.5h1.5v-.899c0-.54-.5-1.101-1.5-1.101-.869 0-1.528.282-1.84.858a.75.75 0 1 1-1.32-.716M6.21 8.5 4.574 3.594 2.857 8.5Zm8.29.5H13c-.881 0-1.375.22-1.637.444-.253.217-.363.5-.363.806 0 .408.155.697.39.896.249.21.63.354 1.11.354.732 0 1.26-.209 1.588-.449.35-.257.412-.495.412-.551Z\"></path></svg></button>",
+  "similo_score": 4.354378962456491,
+  "similo_second": 4.110792314844556,
+  "candidates": 168
+ },
+ {
+  "id": "gta1194_054",
+  "page": "/tester/demo/issues/1",
+  "locator": {
+   "by": "id",
+   "value": "edit-title"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "edit",
+   "text": "edit",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "labels milestones",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "edit"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "cancel",
+    "save"
+   ],
+   "box": {
+    "x": 0.8836181640625,
+    "y": 0.2813541666666667,
+    "w": 0.0538818359375,
+    "h": 0.042222222222222223
+   },
+   "dom": {
+    "id": "edit-title",
+    "classes": [
+     "ui",
+     "basic",
+     "button",
+     "secondary",
+     "not-in-edit"
+    ],
+    "attrs": {},
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button id=\"edit-title\" class=\"ui basic button secondary not-in-edit\">Edit</button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "edit",
+   "text": "edit",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "seed issue #1",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "edit"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "new issue"
+   ],
+   "box": {
+    "x": 0.83741455078125,
+    "y": 0.1765625,
+    "w": 0.050146484375,
+    "h": 0.03888888888888889
+   },
+   "dom": {
+    "id": "issue-title-edit-show",
+    "classes": [
+     "ui",
+     "small",
+     "basic",
+     "button"
+    ],
+    "attrs": {},
+    "depth": 8,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button id=\"issue-title-edit-show\" class=\"ui small basic button\">Edit</button>",
+  "similo_score": 5.809650553251899,
+  "similo_second": 3.6140833970631965,
+  "candidates": 256
+ },
+ {
+  "id": "gta1194_055",
+  "page": "/tester/demo/branches",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Create new branch from 'main'\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "create new branch from 'main'",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "default branch",
+   "container": "tr:main c1748eabf6 · initial commit · updated 1 minute ago",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "create new branch from 'main'"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.860595703125,
+    "y": 0.3260416666666667,
+    "w": 0.03125,
+    "h": 0.044444444444444446
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "ui",
+     "basic",
+     "jump",
+     "button",
+     "icon",
+     "tooltip",
+     "show-create-branch-modal"
+    ],
+    "attrs": {
+     "data-content": "Create new branch from 'main'",
+     "data-branch-from": "main",
+     "data-branch-from-urlcomponent": "main",
+     "data-modal": "#create-branch-modal",
+     "data-position": "top right",
+     "aria-label": "Create new branch from 'main'"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "td"
+   }
+  },
+  "before_html": "<button class=\"ui basic jump button icon tooltip show-create-branch-modal\" data-content=\"Create new branch from 'main'\" data-branch-from=\"main\" data-branch-from-urlcomponent=\"main\" data-modal=\"#create-branch-modal\" data-position=\"top right\" aria-label=\"Create new branch from 'main'\">\n\t\t\t\t\t\t\t\t\t\t<svg viewBox=\"0 0 16 16\" class=\"svg octicon-git-branch\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M9.5 3.25a2.25 2.25 0 1 1 3 2.122V6A2.5 2.5 0 0 1 10 8.5H6a1 1 0 0 0-1 1v1.128a2.251 2.251 0 1 1-1.5 0V5.372a2.25 2.25 0 1 1 1.5 0v1.836A2.493 2.493 0 0 1 6 7h4a1 1 0 0 0 1-1v-.628A2.25 2.25 0 0 1 9.5 3.25Zm-6 0a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Zm8.25-.75a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5ZM4.25 12a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Z\"></path></svg>\n\t\t\t\t\t\t\t\t\t</button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "create new branch from \"main\"",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "default branch",
+   "container": "tr:main af173732d3 · initial commit · updated",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "create new branch from \"main\""
+   ],
+   "slot": {
+    "index": 1,
+    "count": 4
+   },
+   "peerNames": [
+    "rename branch \"main\""
+   ],
+   "box": {
+    "x": 0.864208984375,
+    "y": 0.2875,
+    "w": 0.0234375,
+    "h": 0.03333333333333333
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "btn",
+     "interact-bg",
+     "show-create-branch-modal",
+     "tw-p-2"
+    ],
+    "attrs": {
+     "data-modal": "#create-branch-modal",
+     "data-branch-from": "main",
+     "data-branch-from-urlcomponent": "main",
+     "data-tooltip-content": "Create new branch from \"main\"",
+     "aria-label": "Create new branch from \"main\""
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "td"
+   }
+  },
+  "after_html": "<button class=\"btn interact-bg show-create-branch-modal tw-p-2\" data-modal=\"#create-branch-modal\" data-branch-from=\"main\" data-branch-from-urlcomponent=\"main\" data-tooltip-content=\"Create new branch from &quot;main&quot;\" aria-label=\"Create new branch from &quot;main&quot;\">\n\t\t\t\t\t\t\t\t\t\t<svg viewBox=\"0 0 16 16\" class=\"svg octicon-git-branch\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M9.5 3.25a2.25 2.25 0 1 1 3 2.122V6A2.5 2.5 0 0 1 10 8.5H6a1 1 0 0 0-1 1v1.128a2.251 2.251 0 1 1-1.5 0V5.372a2.25 2.25 0 1 1 1.5 0v1.836A2.5 2.5 0 0 1 6 7h4a1 1 0 0 0 1-1v-.628A2.25 2.25 0 0 1 9.5 3.25m-6 0a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0m8.25-.75a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5M4.25 12a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5\"></path></svg>\n\t\t\t\t\t\t\t\t\t</button>",
+  "similo_score": 5.255814869313082,
+  "similo_second": 4.927503172115241,
+  "candidates": 136
+ },
+ {
+  "id": "gta1194_056",
+  "page": "/tester/demo/branches",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Download Branch 'main'\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "menu",
+   "name": "download branch 'main'",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "default branch",
+   "container": "tr:main c1748eabf6 · initial commit · updated 1 minute ago",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "download branch 'main'"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.89765625,
+    "y": 0.3260416666666667,
+    "w": 0.03125,
+    "h": 0.044444444444444446
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "ui",
+     "basic",
+     "jump",
+     "dropdown",
+     "icon",
+     "button",
+     "tooltip"
+    ],
+    "attrs": {
+     "data-content": "Download Branch 'main'",
+     "data-position": "top right",
+     "tabindex": "0",
+     "data-aria-attached": "1",
+     "aria-label": "Download Branch 'main'",
+     "role": "menu",
+     "aria-haspopup": "",
+     "aria-controls": "_aria_auto_id_12",
+     "aria-expanded": "false"
+    },
+    "depth": 10,
+    "siblingIndex": 1,
+    "parentTag": "td"
+   }
+  },
+  "before_html": "<button class=\"ui basic jump dropdown icon button tooltip\" data-content=\"Download Branch 'main'\" data-position=\"top right\" tabindex=\"0\" data-aria-attached=\"1\" aria-label=\"Download Branch 'main'\" role=\"menu\" aria-haspopup=\"\" aria-controls=\"_aria_auto_id_12\" aria-expanded=\"false\">\n\t\t\t\t\t\t\t\t\t\t<svg viewBox=\"0 0 16 16\" class=\"svg octicon-download\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M7.47 10.78 3.72 7.03a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l2.47 2.47V1.75a.75.75 0 0 1 1.5 0v6.69l2.47-2.47a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-3.75 3.75a.75.75 0 0 1-1.06 0ZM3.75 13h8.5a.75.75 0 0 1 0 1.5h-8.5a.75.75 0 0 1 0-1.5Z\"></path></svg>\n\t\t\t\t\t\t\t\t\t\t<div class=\"menu hidden transition\" tabindex=\"-1\" id=\"_aria_auto_id_12\" role=\"\">\n\t\t\t\t\t\t\t\t\t\t\t<a class=\"item archive-link\" href=\"/tester/demo/archive/main.zip\" rel=\"nofollow\" id=\"_aria_auto_id_13\" role=\"menuitem\" tabindex=\"-1\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-file-zip\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M3.5 1.75v11.5c0 .09.048.173.126.217a.75.75 0 0 1-.752 1.298A1.748 1.748 0 0 1 2 13.25V1.75C2 .784 2.784 0 3.75 0h5.586c.464 0 .909.185 1.237.513l2.914 2.914c.329.328.513.773.513 1.237v8.586A1.75 1.75 0 0 1 12.25 15h-.5a.75.75 0 0 1 0-1.5h.5a.25.25 0 0 0 .25-.25V4.664a.25.25 0 0 0-.073-.177L9.513 1.573a.25.25 0 0 0-.177-.073H7.25a.75.75 0 0 1 0 1.5h-.5a.75.75 0 0 1 0-1.5h-3a.25.25 0 0 0-.25.25Zm3.75 8.75h.5c.966 0 1.75.784 1.75 1.75v3a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1-.75-.75v-3c0-",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "create new branch from \"main\"",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "default branch",
+   "container": "tr:main af173732d3 · initial commit · updated",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "create new branch from \"main\""
+   ],
+   "slot": {
+    "index": 1,
+    "count": 4
+   },
+   "peerNames": [
+    "rename branch \"main\""
+   ],
+   "box": {
+    "x": 0.864208984375,
+    "y": 0.2875,
+    "w": 0.0234375,
+    "h": 0.03333333333333333
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "btn",
+     "interact-bg",
+     "show-create-branch-modal",
+     "tw-p-2"
+    ],
+    "attrs": {
+     "data-modal": "#create-branch-modal",
+     "data-branch-from": "main",
+     "data-branch-from-urlcomponent": "main",
+     "data-tooltip-content": "Create new branch from \"main\"",
+     "aria-label": "Create new branch from \"main\""
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "td"
+   }
+  },
+  "after_html": "<button class=\"btn interact-bg show-create-branch-modal tw-p-2\" data-modal=\"#create-branch-modal\" data-branch-from=\"main\" data-branch-from-urlcomponent=\"main\" data-tooltip-content=\"Create new branch from &quot;main&quot;\" aria-label=\"Create new branch from &quot;main&quot;\">\n\t\t\t\t\t\t\t\t\t\t<svg viewBox=\"0 0 16 16\" class=\"svg octicon-git-branch\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M9.5 3.25a2.25 2.25 0 1 1 3 2.122V6A2.5 2.5 0 0 1 10 8.5H6a1 1 0 0 0-1 1v1.128a2.251 2.251 0 1 1-1.5 0V5.372a2.25 2.25 0 1 1 1.5 0v1.836A2.5 2.5 0 0 1 6 7h4a1 1 0 0 0 1-1v-.628A2.25 2.25 0 0 1 9.5 3.25m-6 0a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0m8.25-.75a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5M4.25 12a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5\"></path></svg>\n\t\t\t\t\t\t\t\t\t</button>",
+  "similo_score": 5.0003101457713335,
+  "similo_second": 4.976511373005159,
+  "candidates": 136
+ },
+ {
+  "id": "gta1194_057",
+  "page": "/admin/config",
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"picture.disable_gravatar\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "disable gravatar",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "picture.disable_gravatar",
+   "hrefPath": "",
+   "label": "",
+   "heading": "picture and avatar configuration",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "disable gravatar"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.298046875,
+    "y": 2.781111111111111,
+    "w": 0.03828125,
+    "h": 0.023333333333333334
+   },
+   "dom": {
+    "id": "_aria_auto_id_40",
+    "classes": [
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "picture.disable_gravatar",
+     "version": "0",
+     "title": "Disable Gravatar",
+     "tabindex": "0"
+    },
+    "depth": 9,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input type=\"checkbox\" name=\"picture.disable_gravatar\" version=\"0\" title=\"Disable Gravatar\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_40\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "a",
+   "role": "link",
+   "name": "milestones",
+   "text": "milestones",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "/milestones",
+   "label": "",
+   "heading": "",
+   "container": "nav:navigation bar",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "milestones"
+   ],
+   "slot": {
+    "index": 4,
+    "count": 7
+   },
+   "peerNames": [
+    "dashboard",
+    "notifications",
+    "issues",
+    "pull requests",
+    "explore"
+   ],
+   "box": {
+    "x": 0.20665283203125,
+    "y": 0.007222222222222222,
+    "w": 0.07628173828125,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "item"
+    ],
+    "attrs": {
+     "href": "/milestones"
+    },
+    "depth": 5,
+    "siblingIndex": 3,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<a class=\"item\" href=\"/milestones\">Milestones</a>",
+  "similo_score": 2.160356100685762,
+  "similo_second": 2.137252431056512,
+  "candidates": 118
+ },
+ {
+  "id": "gta1194_058",
+  "page": "/admin/config",
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"picture.enable_federated_avatar\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "enable federated avatars",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "picture.enable_federated_avatar",
+   "hrefPath": "",
+   "label": "",
+   "heading": "picture and avatar configuration",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "enable federated avatars"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.298046875,
+    "y": 2.8422222222222224,
+    "w": 0.03828125,
+    "h": 0.023333333333333334
+   },
+   "dom": {
+    "id": "_aria_auto_id_41",
+    "classes": [
+     "hidden"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "picture.enable_federated_avatar",
+     "version": "0",
+     "title": "Enable Federated Avatars",
+     "tabindex": "0"
+    },
+    "depth": 9,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input type=\"checkbox\" name=\"picture.enable_federated_avatar\" version=\"0\" title=\"Enable Federated Avatars\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_41\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "a",
+   "role": "link",
+   "name": "milestones",
+   "text": "milestones",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "/milestones",
+   "label": "",
+   "heading": "",
+   "container": "nav:navigation bar",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "milestones"
+   ],
+   "slot": {
+    "index": 4,
+    "count": 7
+   },
+   "peerNames": [
+    "dashboard",
+    "notifications",
+    "issues",
+    "pull requests",
+    "explore"
+   ],
+   "box": {
+    "x": 0.20665283203125,
+    "y": 0.007222222222222222,
+    "w": 0.07628173828125,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "item"
+    ],
+    "attrs": {
+     "href": "/milestones"
+    },
+    "depth": 5,
+    "siblingIndex": 3,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<a class=\"item\" href=\"/milestones\">Milestones</a>",
+  "similo_score": 2.1770227673524287,
+  "similo_second": 2.174752431056512,
+  "candidates": 118
+ }
+]

@@ -1,0 +1,651 @@
+[
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/dashboard",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/dashboard/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/site/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/posts/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/posts/?type=draft",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/posts/?type=scheduled",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/posts/?type=published",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/pages/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/tags/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/members/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/settings/",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/posts/analytics/6b230bf654789b00014d9ff6/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tab-ember30"
+  },
+  "tag": "button",
+  "text": "Conversions",
+  "html": "<button class=\"tab tab-selected\" id=\"tab-ember30\" role=\"tab\" aria-selected=\"true\" aria-controls=\"tab-ember30-panel\" tabindex=\"0\" type=\"button\">\n    \n                <h3>\n                    <svg viewBox=\"0 0 20 20\" fill=\"none\"><path d=\"M11.865 10.036A4.241 4.241 0 118.62 2.2a4.241 4.241 0 013.246 7.",
+  "page": "/ghost/#/posts/analytics/6b230bf654789b00014d9ff6/",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/explore/connect/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/whatsnew/?entry=2026-wrapped",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/whatsnew/?entry=lead-magnets",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/whatsnew/?entry=editor-presence",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/whatsnew/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/tags/new/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tag-name"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"gh-input\" id=\"tag-name\" name=\"name\" data-test-input=\"tag-name\" type=\"text\">",
+  "page": "/ghost/#/tags/new/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"name\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"gh-input\" id=\"tag-name\" name=\"name\" data-test-input=\"tag-name\" type=\"text\">",
+  "page": "/ghost/#/tags/new/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Accent color hex value\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input placeholder=\"15171A\" name=\"accent-color\" autocorrect=\"off\" maxlength=\"6\" class=\"gh-input\" aria-label=\"Accent color hex value\" data-test-input=\"accentColor\" type=\"text\">",
+  "page": "/ghost/#/tags/new/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Accent color picker\"]"
+  },
+  "tag": "input",
+  "text": "#ffffff",
+  "html": "<input name=\"accent-color\" class=\"color-picker\" aria-label=\"Accent color picker\" type=\"color\">",
+  "page": "/ghost/#/tags/new/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tag-slug"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"tag-slug\" name=\"slug\" class=\"gh-input\" data-test-input=\"tag-slug\" type=\"text\">",
+  "page": "/ghost/#/tags/new/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"slug\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"tag-slug\" name=\"slug\" class=\"gh-input\" data-test-input=\"tag-slug\" type=\"text\">",
+  "page": "/ghost/#/tags/new/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tag-description"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea id=\"tag-description\" name=\"description\" class=\"gh-input gh-tag-details-textarea\" data-test-input=\"tag-description\"></textarea>",
+  "page": "/ghost/#/tags/new/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"description\"]"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea id=\"tag-description\" name=\"description\" class=\"gh-input gh-tag-details-textarea\" data-test-input=\"tag-description\"></textarea>",
+  "page": "/ghost/#/tags/new/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/tags/news/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tag-name"
+  },
+  "tag": "input",
+  "text": "News",
+  "html": "<input class=\"gh-input\" id=\"tag-name\" name=\"name\" data-test-input=\"tag-name\" type=\"text\">",
+  "page": "/ghost/#/tags/news/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"name\"]"
+  },
+  "tag": "input",
+  "text": "News",
+  "html": "<input class=\"gh-input\" id=\"tag-name\" name=\"name\" data-test-input=\"tag-name\" type=\"text\">",
+  "page": "/ghost/#/tags/news/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Accent color hex value\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input placeholder=\"15171A\" name=\"accent-color\" autocorrect=\"off\" maxlength=\"6\" class=\"gh-input\" aria-label=\"Accent color hex value\" data-test-input=\"accentColor\" type=\"text\">",
+  "page": "/ghost/#/tags/news/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Accent color picker\"]"
+  },
+  "tag": "input",
+  "text": "#ffffff",
+  "html": "<input name=\"accent-color\" class=\"color-picker\" aria-label=\"Accent color picker\" type=\"color\">",
+  "page": "/ghost/#/tags/news/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tag-slug"
+  },
+  "tag": "input",
+  "text": "news",
+  "html": "<input id=\"tag-slug\" name=\"slug\" class=\"gh-input\" data-test-input=\"tag-slug\" type=\"text\">",
+  "page": "/ghost/#/tags/news/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"slug\"]"
+  },
+  "tag": "input",
+  "text": "news",
+  "html": "<input id=\"tag-slug\" name=\"slug\" class=\"gh-input\" data-test-input=\"tag-slug\" type=\"text\">",
+  "page": "/ghost/#/tags/news/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tag-description"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea id=\"tag-description\" name=\"description\" class=\"gh-input gh-tag-details-textarea\" data-test-input=\"tag-description\"></textarea>",
+  "page": "/ghost/#/tags/news/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"description\"]"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea id=\"tag-description\" name=\"description\" class=\"gh-input gh-tag-details-textarea\" data-test-input=\"tag-description\"></textarea>",
+  "page": "/ghost/#/tags/news/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/posts/?tag=news",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/members/import/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/members/new/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "member-name"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input autofocus=\"\" name=\"name\" tabindex=\"1\" id=\"member-name\" class=\"ember-text-field gh-input ember-view\" data-test-input=\"member-name\" type=\"text\">",
+  "page": "/ghost/#/members/new/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"name\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input autofocus=\"\" name=\"name\" tabindex=\"1\" id=\"member-name\" class=\"ember-text-field gh-input ember-view\" data-test-input=\"member-name\" type=\"text\">",
+  "page": "/ghost/#/members/new/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "member-email"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"email\" autocomplete=\"off\" tabindex=\"2\" autocorrect=\"off\" autocapitalize=\"off\" id=\"member-email\" class=\"ember-text-field gh-input ember-view\" data-test-input=\"member-email\" type=\"text\">",
+  "page": "/ghost/#/members/new/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"email\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"email\" autocomplete=\"off\" tabindex=\"2\" autocorrect=\"off\" autocapitalize=\"off\" id=\"member-email\" class=\"ember-text-field gh-input ember-view\" data-test-input=\"member-email\" type=\"text\">",
+  "page": "/ghost/#/members/new/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "ember-power-select-trigger-multiple-input-ember28"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"ember-power-select-trigger-multiple-input\" autocomplete=\"off\" autocorrect=\"off\" autocapitalize=\"off\" spellcheck=\"false\" id=\"ember-power-select-trigger-multiple-input-ember28\" aria-controls=\"ember-power-select-options-ember28\" style=\"width: 100%;\" placeholder=\"\" type=\"search\">",
+  "page": "/ghost/#/members/new/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "member-note"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea name=\"note\" tabindex=\"3\" id=\"member-note\" class=\"gh-member-details-textarea ember-text-area gh-input ember-view\" data-test-input=\"member-note\"></textarea>",
+  "page": "/ghost/#/members/new/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"note\"]"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea name=\"note\" tabindex=\"3\" id=\"member-note\" class=\"gh-member-details-textarea ember-text-area gh-input ember-view\" data-test-input=\"member-note\"></textarea>",
+  "page": "/ghost/#/members/new/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/settings/general/",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Change theme\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#/settings/design/change-theme/\" id=\"ember16\" class=\"ember-view\" aria-label=\"Change theme\" data-test-nav=\"change-theme\"><!----></a>",
+  "page": "/ghost/#/settings/design/",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/settings/navigation/",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/settings/staff/",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/settings/members/",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/settings/newsletters/",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"email-newsletter-enabled\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input class=\"gh-input\" name=\"email-newsletter-enabled\" data-test-checkbox=\"email-newsletter-enabled\" type=\"checkbox\">",
+  "page": "/ghost/#/settings/newsletters/",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/settings/analytics/",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/settings/integrations/",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/settings/code-injection/",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/settings/labs/",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse custom post types\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"gh-nav-button-expand expanded\" aria-label=\"Collapse custom post types\" type=\"button\">\n                                    <svg viewBox=\"0 0 24 24\"><path d=\"M23.25 7.311L12.53 18.03a.72.72 0 01-.53.22.72.72 0 01-.53-.22L.75 7.311\" stroke=\"#000\" stroke-width=\"1.5\" fill=\"none\" stroke-lin",
+  "page": "/ghost/#/settings/history/",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"selectSearchTerm\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"gh-input-with-select-input\" autocomplete=\"off\" autocorrect=\"off\" autocapitalize=\"off\" name=\"selectSearchTerm\" spellcheck=\"false\" placeholder=\"Search staff\" type=\"text\">",
+  "page": "/ghost/#/settings/history/",
+  "count_after": 0
+ }
+]

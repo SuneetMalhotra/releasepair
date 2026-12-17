@@ -1,0 +1,62 @@
+[
+ {
+  "id": "gra1120_001",
+  "page": "/dashboard/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Save dashboard\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gra1120_002",
+  "page": "/dashboard/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard settings\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gra1120_003",
+  "page": "/dashboard/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Refresh dashboard\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gra1120_004",
+  "page": "/alerting/list",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Call to action button New alert rule\"]"
+  },
+  "before_text": "New alert rule",
+  "tag": "a"
+ },
+ {
+  "id": "gra1120_005",
+  "page": "/alerting/list",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Call to action button New recording rule\"]"
+  },
+  "before_text": "New recording rule",
+  "tag": "a"
+ },
+ {
+  "id": "gra1120_006",
+  "page": "/alerting/notifications",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"More\"]"
+  },
+  "before_text": "More",
+  "tag": "button"
+ }
+]

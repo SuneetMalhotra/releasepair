@@ -1,0 +1,849 @@
+[ {
+  "id" : "gra1120_001",
+  "page" : "/dashboard/new",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Save dashboard\"]"
+  },
+  "before_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "save dashboard",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "save dashboard" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "dashboard settings", "add", "time range selected: last 6 hours", "zoom out time range", "refresh dashboard", "auto refresh turned off. choose refresh time interval" ],
+    "box" : {
+      "x" : 0.6186279296875,
+      "y" : 0.04833333333333333,
+      "w" : 0.028125,
+      "h" : 0.035555555555555556
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-1mrmgpk-toolbar-button" ],
+      "attrs" : {
+        "aria-label" : "Save dashboard",
+        "tabindex" : "0"
+      },
+      "depth" : 10,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Save dashboard\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" data-name=\"Layer 1\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M20.71,9.29l-6-6a1,1,0,0,0-.32-.21A1.09,1.09,0,0,0,14,3H6A3,3,0,0,0,3,6V18a3,3,0,0,0,3,3H18a3,3,0,0,0,3-3V10A1,1,0,0,0,20.71,9.29ZM9,5h4V7H9Zm6,14H9V16a1,1,0,0,1,1-1h4a1,1,0,0,1,1,1Zm4-1a1,1,0,0,1-1,1H17V16a3,3,0,0,0-3-3H10a3,3,0,0,0-3,3v3H6a1,1,0,0,1-1-1V6A1,1,0,0,1,6,5H7V8A1,1,0,0,0,8,9h6a1,1,0,0,0,1-1V6.41l4,4Z\"></path></svg></button>",
+  "before_xpath" : "/html[1]/body[1]/div[1]/div[1]/div[1]/header[1]/div[2]/div[2]/div[2]/div[2]/button[1]",
+  "similo_target" : {
+    "tag" : "button",
+    "class" : "css-1mrmgpk-toolbar-button",
+    "name" : null,
+    "id" : null,
+    "href" : null,
+    "alt" : null,
+    "xpath" : "/html[1]/body[1]/div[1]/div[1]/div[1]/header[1]/div[2]/div[2]/div[2]/div[2]/button[1]",
+    "idxpath" : "//*[@id='reactroot']/div[1]/div[1]/header[1]/div[2]/div[2]/div[2]/div[2]/button[1]",
+    "is_button" : "yes",
+    "location" : null,
+    "area" : "1152",
+    "shape" : "112",
+    "visible_text" : null,
+    "neighbor_text" : "search or jump to...⌘+ksign in to...⌘+k to... ⌘+k sign homedashboardsnew dashboardaddlast 6 hours addlast",
+    "x" : "791",
+    "y" : "43",
+    "width" : "36",
+    "height" : "32"
+  },
+  "candidates" : 119,
+  "locator_still_matches_on_B" : false,
+  "status" : "ok",
+  "healed" : true,
+  "after_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "help",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "help" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "search or jump to...", "new", "news" ],
+    "box" : {
+      "x" : 0.88914794921875,
+      "y" : 0.0038888888888888888,
+      "w" : 0.028125,
+      "h" : 0.035555555555555556
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-1mrmgpk-toolbar-button" ],
+      "attrs" : {
+        "aria-label" : "Help"
+      },
+      "depth" : 8,
+      "siblingIndex" : 1,
+      "parentTag" : "div"
+    }
+  },
+  "after_html" : "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Help\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M11.29,15.29a1.58,1.58,0,0,0-.12.15.76.76,0,0,0-.09.18.64.64,0,0,0-.06.18,1.36,1.36,0,0,0,0,.2.84.84,0,0,0,.08.38.9.9,0,0,0,.54.54.94.94,0,0,0,.76,0,.9.9,0,0,0,.54-.54A1,1,0,0,0,13,16a1,1,0,0,0-.29-.71A1,1,0,0,0,11.29,15.29ZM12,2A10,10,0,1,0,22,12,10,10,0,0,0,12,2Zm0,18a8,8,0,1,1,8-8A8,8,0,0,1,12,20ZM12,7A3,3,0,0,0,9.4,8.5a1,1,0,1,0,1.73,1A1,1,0,0,1,12,9a1,1,0,0,1,0,2,1,1,0,0,0-1,1v1a1,1,0,0,0,2,0v-.18A3,3,0,0,0,12,7Z\"></path></svg></button>",
+  "after_tag" : "button",
+  "after_text" : "",
+  "after_xpath" : "/html[1]/body[1]/div[1]/div[1]/div[1]/header[1]/div[1]/div[3]/button[2]",
+  "same_as_locator_on_B" : false,
+  "similo_score" : 5.535,
+  "similo_second" : 5.535,
+  "similo_best_unpruned" : 5.535,
+  "similo_second_unpruned" : 5.535,
+  "similo_ties_at_best" : 2,
+  "similo_best" : {
+    "tag" : "button",
+    "class" : "css-1mrmgpk-toolbar-button",
+    "name" : null,
+    "id" : null,
+    "href" : null,
+    "alt" : null,
+    "xpath" : "/html[1]/body[1]/div[1]/div[1]/div[1]/header[1]/div[1]/div[3]/button[2]",
+    "idxpath" : "//*[@id='reactroot']/div[1]/div[1]/header[1]/div[1]/div[3]/button[2]",
+    "is_button" : "yes",
+    "location" : null,
+    "area" : "1152",
+    "shape" : "112",
+    "visible_text" : null,
+    "neighbor_text" : "search or jump to...⌘+ksign in sign addsettingssave dashboard save last 6 hoursrefresh",
+    "x" : "1138",
+    "y" : "3",
+    "width" : "36",
+    "height" : "32"
+  }
+}, {
+  "id" : "gra1120_002",
+  "page" : "/dashboard/new",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Dashboard settings\"]"
+  },
+  "before_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "dashboard settings",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "dashboard settings" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "save dashboard", "add", "time range selected: last 6 hours", "zoom out time range", "refresh dashboard", "auto refresh turned off. choose refresh time interval" ],
+    "box" : {
+      "x" : 0.6530029296875,
+      "y" : 0.04833333333333333,
+      "w" : 0.028125,
+      "h" : 0.035555555555555556
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-1mrmgpk-toolbar-button" ],
+      "attrs" : {
+        "aria-label" : "Dashboard settings",
+        "tabindex" : "0"
+      },
+      "depth" : 10,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Dashboard settings\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M21.32,9.55l-1.89-.63.89-1.78A1,1,0,0,0,20.13,6L18,3.87a1,1,0,0,0-1.15-.19l-1.78.89-.63-1.89A1,1,0,0,0,13.5,2h-3a1,1,0,0,0-.95.68L8.92,4.57,7.14,3.68A1,1,0,0,0,6,3.87L3.87,6a1,1,0,0,0-.19,1.15l.89,1.78-1.89.63A1,1,0,0,0,2,10.5v3a1,1,0,0,0,.68.95l1.89.63-.89,1.78A1,1,0,0,0,3.87,18L6,20.13a1,1,0,0,0,1.15.19l1.78-.89.63,1.89a1,1,0,0,0,.95.68h3a1,1,0,0,0,.95-.68l.63-1.89,1.78.89A1,1,0,0,0,18,20.13L20.13,18a1,1,0,0,0,.19-1.15l-.89-1.78,1.89-.63A1,1,0,0,0,22,13.5v-3A1,1,0,0,0,21.32,9.55ZM20,12.78l-1.2.4A2,2,0,0,0,17.64,16l.57,1.14-1.1,1.1L16,17.64a2,2,0,0,0-2.79,1.16l-.4,1.2H11.22l-.4-1.2A2,2,0,0,0,8,17.64l-1.14.57-1.1-1.1L6.36,16A2,2,0,0,0,5.2,13.18L4,12.78V11.22l1.2-.4A2,2,0,0,0,6.36,8L5.79,6.89l1.1-1.1L8,6.36A2,2,0,0,0,10.82,5.2l.4-1.2h1.56l.4,1.2A2,2,0,0,0,16,6.36l1.14-.57,1.1,1.1L17.64,8a2,2,0,0,0,1.16,2.79l1.2.4ZM12,8a4,4,0,1,0,4,4A4,4,0,0,0,12,8Zm0,6a2,2,0,1,1,2-2A2,2,0,0,1,12,14Z\"></path></svg></button>",
+  "before_xpath" : "/html[1]/body[1]/div[1]/div[1]/div[1]/header[1]/div[2]/div[2]/div[2]/div[3]/button[1]",
+  "similo_target" : {
+    "tag" : "button",
+    "class" : "css-1mrmgpk-toolbar-button",
+    "name" : null,
+    "id" : null,
+    "href" : null,
+    "alt" : null,
+    "xpath" : "/html[1]/body[1]/div[1]/div[1]/div[1]/header[1]/div[2]/div[2]/div[2]/div[3]/button[1]",
+    "idxpath" : "//*[@id='reactroot']/div[1]/div[1]/header[1]/div[2]/div[2]/div[2]/div[3]/button[1]",
+    "is_button" : "yes",
+    "location" : null,
+    "area" : "1152",
+    "shape" : "112",
+    "visible_text" : null,
+    "neighbor_text" : "search or jump to...⌘+ksign in to...⌘+k to... ⌘+k sign homedashboardsnew dashboardaddlast 6 hours addlast add",
+    "x" : "835",
+    "y" : "43",
+    "width" : "36",
+    "height" : "32"
+  },
+  "candidates" : 119,
+  "locator_still_matches_on_B" : false,
+  "status" : "ok",
+  "healed" : true,
+  "after_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "help",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "help" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "search or jump to...", "new", "news" ],
+    "box" : {
+      "x" : 0.88914794921875,
+      "y" : 0.0038888888888888888,
+      "w" : 0.028125,
+      "h" : 0.035555555555555556
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-1mrmgpk-toolbar-button" ],
+      "attrs" : {
+        "aria-label" : "Help"
+      },
+      "depth" : 8,
+      "siblingIndex" : 1,
+      "parentTag" : "div"
+    }
+  },
+  "after_html" : "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Help\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M11.29,15.29a1.58,1.58,0,0,0-.12.15.76.76,0,0,0-.09.18.64.64,0,0,0-.06.18,1.36,1.36,0,0,0,0,.2.84.84,0,0,0,.08.38.9.9,0,0,0,.54.54.94.94,0,0,0,.76,0,.9.9,0,0,0,.54-.54A1,1,0,0,0,13,16a1,1,0,0,0-.29-.71A1,1,0,0,0,11.29,15.29ZM12,2A10,10,0,1,0,22,12,10,10,0,0,0,12,2Zm0,18a8,8,0,1,1,8-8A8,8,0,0,1,12,20ZM12,7A3,3,0,0,0,9.4,8.5a1,1,0,1,0,1.73,1A1,1,0,0,1,12,9a1,1,0,0,1,0,2,1,1,0,0,0-1,1v1a1,1,0,0,0,2,0v-.18A3,3,0,0,0,12,7Z\"></path></svg></button>",
+  "after_tag" : "button",
+  "after_text" : "",
+  "after_xpath" : "/html[1]/body[1]/div[1]/div[1]/div[1]/header[1]/div[1]/div[3]/button[2]",
+  "same_as_locator_on_B" : false,
+  "similo_score" : 5.545,
+  "similo_second" : 5.545,
+  "similo_best_unpruned" : 5.545,
+  "similo_second_unpruned" : 5.545,
+  "similo_ties_at_best" : 2,
+  "similo_best" : {
+    "tag" : "button",
+    "class" : "css-1mrmgpk-toolbar-button",
+    "name" : null,
+    "id" : null,
+    "href" : null,
+    "alt" : null,
+    "xpath" : "/html[1]/body[1]/div[1]/div[1]/div[1]/header[1]/div[1]/div[3]/button[2]",
+    "idxpath" : "//*[@id='reactroot']/div[1]/div[1]/header[1]/div[1]/div[3]/button[2]",
+    "is_button" : "yes",
+    "location" : null,
+    "area" : "1152",
+    "shape" : "112",
+    "visible_text" : null,
+    "neighbor_text" : "search or jump to...⌘+ksign in sign addsettingssave dashboard save last 6 hoursrefresh",
+    "x" : "1138",
+    "y" : "3",
+    "width" : "36",
+    "height" : "32"
+  }
+}, {
+  "id" : "gra1120_003",
+  "page" : "/dashboard/new",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Refresh dashboard\"]"
+  },
+  "before_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "refresh dashboard",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "refresh dashboard" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "time range selected: last 6 hours", "zoom out time range", "auto refresh turned off. choose refresh time interval" ],
+    "box" : {
+      "x" : 0.9,
+      "y" : 0.04833333333333333,
+      "w" : 0.02734375,
+      "h" : 0.035555555555555556
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-1mrmgpk-toolbar-button" ],
+      "attrs" : {
+        "aria-label" : "Refresh dashboard",
+        "data-testid" : "data-testid RefreshPicker run button",
+        "tabindex" : "0"
+      },
+      "depth" : 11,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Refresh dashboard\" data-testid=\"data-testid RefreshPicker run button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M19.91,15.51H15.38a1,1,0,0,0,0,2h2.4A8,8,0,0,1,4,12a1,1,0,0,0-2,0,10,10,0,0,0,16.88,7.23V21a1,1,0,0,0,2,0V16.5A1,1,0,0,0,19.91,15.51ZM12,2A10,10,0,0,0,5.12,4.77V3a1,1,0,0,0-2,0V7.5a1,1,0,0,0,1,1h4.5a1,1,0,0,0,0-2H6.22A8,8,0,0,1,20,12a1,1,0,0,0,2,0A10,10,0,0,0,12,2Z\"></path></svg></button>",
+  "before_xpath" : "/html[1]/body[1]/div[1]/div[1]/div[1]/header[1]/div[2]/div[2]/div[2]/div[6]/div[2]/button[1]",
+  "similo_target" : {
+    "tag" : "button",
+    "class" : "css-1mrmgpk-toolbar-button",
+    "name" : null,
+    "id" : null,
+    "href" : null,
+    "alt" : null,
+    "xpath" : "/html[1]/body[1]/div[1]/div[1]/div[1]/header[1]/div[2]/div[2]/div[2]/div[6]/div[2]/button[1]",
+    "idxpath" : "//*[@id='reactroot']/div[1]/div[1]/header[1]/div[2]/div[2]/div[2]/div[6]/div[2]/button[1]",
+    "is_button" : "yes",
+    "location" : null,
+    "area" : "1120",
+    "shape" : "109",
+    "visible_text" : null,
+    "neighbor_text" : "search or jump to...⌘+ksign in sign homedashboardsnew dashboardaddlast 6 hours addlast last",
+    "x" : "1152",
+    "y" : "43",
+    "width" : "35",
+    "height" : "32"
+  },
+  "candidates" : 119,
+  "locator_still_matches_on_B" : false,
+  "status" : "ok",
+  "healed" : true,
+  "after_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "help",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "help" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "search or jump to...", "new", "news" ],
+    "box" : {
+      "x" : 0.88914794921875,
+      "y" : 0.0038888888888888888,
+      "w" : 0.028125,
+      "h" : 0.035555555555555556
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-1mrmgpk-toolbar-button" ],
+      "attrs" : {
+        "aria-label" : "Help"
+      },
+      "depth" : 8,
+      "siblingIndex" : 1,
+      "parentTag" : "div"
+    }
+  },
+  "after_html" : "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Help\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M11.29,15.29a1.58,1.58,0,0,0-.12.15.76.76,0,0,0-.09.18.64.64,0,0,0-.06.18,1.36,1.36,0,0,0,0,.2.84.84,0,0,0,.08.38.9.9,0,0,0,.54.54.94.94,0,0,0,.76,0,.9.9,0,0,0,.54-.54A1,1,0,0,0,13,16a1,1,0,0,0-.29-.71A1,1,0,0,0,11.29,15.29ZM12,2A10,10,0,1,0,22,12,10,10,0,0,0,12,2Zm0,18a8,8,0,1,1,8-8A8,8,0,0,1,12,20ZM12,7A3,3,0,0,0,9.4,8.5a1,1,0,1,0,1.73,1A1,1,0,0,1,12,9a1,1,0,0,1,0,2,1,1,0,0,0-1,1v1a1,1,0,0,0,2,0v-.18A3,3,0,0,0,12,7Z\"></path></svg></button>",
+  "after_tag" : "button",
+  "after_text" : "",
+  "after_xpath" : "/html[1]/body[1]/div[1]/div[1]/div[1]/header[1]/div[1]/div[3]/button[2]",
+  "same_as_locator_on_B" : false,
+  "similo_score" : 5.47,
+  "similo_second" : 5.47,
+  "similo_best_unpruned" : 5.47,
+  "similo_second_unpruned" : 5.47,
+  "similo_ties_at_best" : 2,
+  "similo_best" : {
+    "tag" : "button",
+    "class" : "css-1mrmgpk-toolbar-button",
+    "name" : null,
+    "id" : null,
+    "href" : null,
+    "alt" : null,
+    "xpath" : "/html[1]/body[1]/div[1]/div[1]/div[1]/header[1]/div[1]/div[3]/button[2]",
+    "idxpath" : "//*[@id='reactroot']/div[1]/div[1]/header[1]/div[1]/div[3]/button[2]",
+    "is_button" : "yes",
+    "location" : null,
+    "area" : "1152",
+    "shape" : "112",
+    "visible_text" : null,
+    "neighbor_text" : "search or jump to...⌘+ksign in sign addsettingssave dashboard save last 6 hoursrefresh",
+    "x" : "1138",
+    "y" : "3",
+    "width" : "36",
+    "height" : "32"
+  }
+}, {
+  "id" : "gra1120_004",
+  "page" : "/alerting/list",
+  "locator" : {
+    "by" : "css",
+    "value" : "[data-testid=\"data-testid Call to action button New alert rule\"]"
+  },
+  "before_fp" : {
+    "tag" : "a",
+    "role" : "link",
+    "name" : "new alert rule",
+    "text" : "new alert rule",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/alerting/new/alerting",
+    "label" : "",
+    "heading" : "alert rules",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "new alert rule" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "learn more" ],
+    "box" : {
+      "x" : 0.18118896484375,
+      "y" : 0.5122222222222222,
+      "w" : 0.15635986328125,
+      "h" : 0.05333333333333334
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-12jyywo-button" ],
+      "attrs" : {
+        "href" : "alerting/new/alerting",
+        "data-testid" : "data-testid Call to action button New alert rule",
+        "tabindex" : "0"
+      },
+      "depth" : 17,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<a class=\"css-12jyywo-button\" href=\"alerting/new/alerting\" data-testid=\"data-testid Call to action button New alert rule\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" data-name=\"Layer 1\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-9rf7kl-Icon\"><path d=\"M18,13.18V10a6,6,0,0,0-5-5.91V3a1,1,0,0,0-2,0V4.09A6,6,0,0,0,6,10v3.18A3,3,0,0,0,4,16v2a1,1,0,0,0,1,1H8.14a4,4,0,0,0,7.72,0H19a1,1,0,0,0,1-1V16A3,3,0,0,0,18,13.18ZM8,10a4,4,0,0,1,8,0v3H8Zm4,10a2,2,0,0,1-1.72-1h3.44A2,2,0,0,1,12,20Zm6-3H6V16a1,1,0,0,1,1-1H17a1,1,0,0,1,1,1Z\"></path></svg><span class=\"css-1riaxdn\">New alert rule</span></a>",
+  "before_xpath" : "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/main[1]/div[3]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/a[1]",
+  "similo_target" : {
+    "tag" : "a",
+    "class" : "css-12jyywo-button",
+    "name" : null,
+    "id" : null,
+    "href" : "http://127.0.0.1:3001/alerting/new/alerting",
+    "alt" : null,
+    "xpath" : "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/main[1]/div[3]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/a[1]",
+    "idxpath" : "//*[@id='page-scrollbar']/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/a[1]",
+    "is_button" : "no",
+    "location" : null,
+    "area" : "9600",
+    "shape" : "416",
+    "visible_text" : "new alert rule",
+    "neighbor_text" : "you haven't created any alert rules yet new rule learn more",
+    "x" : "231",
+    "y" : "461",
+    "width" : "200",
+    "height" : "48"
+  },
+  "candidates" : 214,
+  "locator_still_matches_on_B" : false,
+  "status" : "ok",
+  "healed" : true,
+  "after_fp" : {
+    "tag" : "a",
+    "role" : "link",
+    "name" : "new alert rule",
+    "text" : "new alert rule",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/alerting/new/alerting",
+    "label" : "",
+    "heading" : "alert rules",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "new alert rule" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "learn more", "new recording rule" ],
+    "box" : {
+      "x" : 0.32308349609375,
+      "y" : 0.803125,
+      "w" : 0.15635986328125,
+      "h" : 0.05333333333333334
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-12jyywo-button" ],
+      "attrs" : {
+        "href" : "alerting/new/alerting",
+        "tabindex" : "0"
+      },
+      "depth" : 16,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "after_html" : "<a class=\"css-12jyywo-button\" href=\"alerting/new/alerting\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-9rf7kl-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"></path></svg><span class=\"css-1riaxdn\">New alert rule</span></a>",
+  "after_tag" : "a",
+  "after_text" : "New alert rule",
+  "after_xpath" : "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/main[1]/div[3]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[2]/a[1]",
+  "same_as_locator_on_B" : false,
+  "similo_score" : 6.875,
+  "similo_second" : 6.23,
+  "similo_best_unpruned" : 6.875,
+  "similo_second_unpruned" : 6.23,
+  "similo_ties_at_best" : 1,
+  "similo_best" : {
+    "tag" : "a",
+    "class" : "css-12jyywo-button",
+    "name" : null,
+    "id" : null,
+    "href" : "http://127.0.0.1:3002/alerting/new/alerting",
+    "alt" : null,
+    "xpath" : "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/main[1]/div[3]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[2]/a[1]",
+    "idxpath" : "//*[@id='pagecontent']/div[3]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[2]/a[1]",
+    "is_button" : "no",
+    "location" : null,
+    "area" : "9600",
+    "shape" : "416",
+    "visible_text" : "new alert rule",
+    "neighbor_text" : "new alert rulenew recording rule",
+    "x" : "413",
+    "y" : "722",
+    "width" : "200",
+    "height" : "48"
+  }
+}, {
+  "id" : "gra1120_005",
+  "page" : "/alerting/list",
+  "locator" : {
+    "by" : "css",
+    "value" : "[data-testid=\"data-testid Call to action button New recording rule\"]"
+  },
+  "before_fp" : {
+    "tag" : "a",
+    "role" : "link",
+    "name" : "new recording rule",
+    "text" : "new recording rule",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/alerting/new/recording",
+    "label" : "",
+    "heading" : "alert rules",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "new recording rule" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.63876953125,
+      "y" : 0.5366666666666666,
+      "w" : 0.19119873046875,
+      "h" : 0.05333333333333334
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-12jyywo-button" ],
+      "attrs" : {
+        "href" : "alerting/new/recording",
+        "data-testid" : "data-testid Call to action button New recording rule",
+        "tabindex" : "0"
+      },
+      "depth" : 17,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<a class=\"css-12jyywo-button\" href=\"alerting/new/recording\" data-testid=\"data-testid Call to action button New recording rule\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-9rf7kl-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"></path></svg><span class=\"css-1riaxdn\">New recording rule</span></a>",
+  "before_xpath" : "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/main[1]/div[3]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[2]/div[1]/a[1]",
+  "similo_target" : {
+    "tag" : "a",
+    "class" : "css-12jyywo-button",
+    "name" : null,
+    "id" : null,
+    "href" : "http://127.0.0.1:3001/alerting/new/recording",
+    "alt" : null,
+    "xpath" : "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/main[1]/div[3]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[2]/div[1]/a[1]",
+    "idxpath" : "//*[@id='page-scrollbar']/div[1]/div[2]/div[2]/div[1]/div[2]/div[1]/a[1]",
+    "is_button" : "no",
+    "location" : null,
+    "area" : "11712",
+    "shape" : "508",
+    "visible_text" : "new recording rule",
+    "neighbor_text" : "new recording rule",
+    "x" : "817",
+    "y" : "483",
+    "width" : "244",
+    "height" : "48"
+  },
+  "candidates" : 214,
+  "locator_still_matches_on_B" : false,
+  "status" : "ok",
+  "healed" : true,
+  "after_fp" : {
+    "tag" : "a",
+    "role" : "link",
+    "name" : "new recording rule",
+    "text" : "new recording rule",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/alerting/new/recording",
+    "label" : "",
+    "heading" : "alert rules",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "new recording rule" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "learn more", "new alert rule" ],
+    "box" : {
+      "x" : 0.485693359375,
+      "y" : 0.803125,
+      "w" : 0.19119873046875,
+      "h" : 0.05333333333333334
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-12jyywo-button" ],
+      "attrs" : {
+        "href" : "alerting/new/recording",
+        "tabindex" : "0"
+      },
+      "depth" : 16,
+      "siblingIndex" : 1,
+      "parentTag" : "div"
+    }
+  },
+  "after_html" : "<a class=\"css-12jyywo-button\" href=\"alerting/new/recording\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-9rf7kl-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"></path></svg><span class=\"css-1riaxdn\">New recording rule</span></a>",
+  "after_tag" : "a",
+  "after_text" : "New recording rule",
+  "after_xpath" : "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/main[1]/div[3]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[2]/a[2]",
+  "same_as_locator_on_B" : false,
+  "similo_score" : 6.99,
+  "similo_second" : 6.290000000000001,
+  "similo_best_unpruned" : 6.99,
+  "similo_second_unpruned" : 6.290000000000001,
+  "similo_ties_at_best" : 1,
+  "similo_best" : {
+    "tag" : "a",
+    "class" : "css-12jyywo-button",
+    "name" : null,
+    "id" : null,
+    "href" : "http://127.0.0.1:3002/alerting/new/recording",
+    "alt" : null,
+    "xpath" : "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/main[1]/div[3]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[2]/a[2]",
+    "idxpath" : "//*[@id='pagecontent']/div[3]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[2]/a[2]",
+    "is_button" : "no",
+    "location" : null,
+    "area" : "11712",
+    "shape" : "508",
+    "visible_text" : "new recording rule",
+    "neighbor_text" : "learn more new alert rulenew recording rule",
+    "x" : "621",
+    "y" : "722",
+    "width" : "244",
+    "height" : "48"
+  }
+}, {
+  "id" : "gra1120_006",
+  "page" : "/alerting/notifications",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"More\"]"
+  },
+  "before_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "more",
+    "text" : "more",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "grafana-default-email",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "more" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.916259765625,
+      "y" : 0.3433333333333333,
+      "w" : 0.048583984375,
+      "h" : 0.02666666666666667
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-1tgagwo-button" ],
+      "attrs" : {
+        "type" : "button",
+        "aria-label" : "More",
+        "aria-disabled" : "false"
+      },
+      "depth" : 20,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<button class=\"css-1tgagwo-button\" type=\"button\" aria-label=\"More\" aria-disabled=\"false\"><span class=\"css-1riaxdn\"><div class=\"css-1wsbt6v\">More <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16\" class=\"css-1d3xu67-Icon\"><path d=\"M17,9.17a1,1,0,0,0-1.41,0L12,12.71,8.46,9.17a1,1,0,0,0-1.41,0,1,1,0,0,0,0,1.42l4.24,4.24a1,1,0,0,0,1.42,0L17,10.59A1,1,0,0,0,17,9.17Z\"></path></svg></div></span></button>",
+  "before_xpath" : "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/main[1]/div[3]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[1]/button[1]",
+  "similo_target" : {
+    "tag" : "button",
+    "class" : "css-1tgagwo-button",
+    "name" : null,
+    "id" : null,
+    "href" : null,
+    "alt" : null,
+    "xpath" : "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/main[1]/div[3]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[1]/button[1]",
+    "idxpath" : "//*[@id='page-scrollbar']/div[1]/div[2]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[1]/button[1]",
+    "is_button" : "yes",
+    "location" : null,
+    "area" : "1488",
+    "shape" : "258",
+    "visible_text" : "more",
+    "neighbor_text" : "add contact pointexport all export edit more emailno delivery attempts email no",
+    "x" : "1172",
+    "y" : "309",
+    "width" : "62",
+    "height" : "24"
+  },
+  "candidates" : 130,
+  "locator_still_matches_on_B" : false,
+  "status" : "ok",
+  "healed" : true,
+  "after_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "more actions for contact point \"grafana-default-email\"",
+    "text" : "more",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "grafana-default-email",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "more actions for contact point \"grafana-default-email\"", "more" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.916259765625,
+      "y" : 0.3433333333333333,
+      "w" : 0.048583984375,
+      "h" : 0.02666666666666667
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-1tgagwo-button" ],
+      "attrs" : {
+        "type" : "button",
+        "aria-label" : "More actions for contact point \"grafana-default-email\"",
+        "aria-disabled" : "false"
+      },
+      "depth" : 19,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "after_html" : "<button class=\"css-1tgagwo-button\" type=\"button\" aria-label=\"More actions for contact point &quot;grafana-default-email&quot;\" aria-disabled=\"false\"><span class=\"css-1riaxdn\"><div class=\"css-1wsbt6v\">More <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16\" class=\"css-1d3xu67-Icon\"><path d=\"M17,9.17a1,1,0,0,0-1.41,0L12,12.71,8.46,9.17a1,1,0,0,0-1.41,0,1,1,0,0,0,0,1.42l4.24,4.24a1,1,0,0,0,1.42,0L17,10.59A1,1,0,0,0,17,9.17Z\"></path></svg></div></span></button>",
+  "after_tag" : "button",
+  "after_text" : "More",
+  "after_xpath" : "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/main[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[1]/button[1]",
+  "same_as_locator_on_B" : false,
+  "similo_score" : 7.28,
+  "similo_second" : 4.89,
+  "similo_best_unpruned" : 7.28,
+  "similo_second_unpruned" : 4.89,
+  "similo_ties_at_best" : 1,
+  "similo_best" : {
+    "tag" : "button",
+    "class" : "css-1tgagwo-button",
+    "name" : null,
+    "id" : null,
+    "href" : null,
+    "alt" : null,
+    "xpath" : "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/main[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[1]/button[1]",
+    "idxpath" : "//*[@id='pagecontent']/div[3]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[1]/button[1]",
+    "is_button" : "yes",
+    "location" : null,
+    "area" : "1488",
+    "shape" : "258",
+    "visible_text" : "more",
+    "neighbor_text" : "create contact pointexport all export edit more emailno delivery attempts email no",
+    "x" : "1172",
+    "y" : "309",
+    "width" : "62",
+    "height" : "24"
+  }
+} ]

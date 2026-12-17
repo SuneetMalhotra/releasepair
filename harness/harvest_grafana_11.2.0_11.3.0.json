@@ -1,0 +1,2323 @@
+[
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Username input field\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"css-8tk2dk-input-input\" name=\"user\" id=\":r0:\" autocapitalize=\"none\" placeholder=\"email or username\" data-testid=\"data-testid Username input field\">",
+  "page": "/login",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"user\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"css-8tk2dk-input-input\" name=\"user\" id=\":r0:\" autocapitalize=\"none\" placeholder=\"email or username\" data-testid=\"data-testid Username input field\">",
+  "page": "/login",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Password input field\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"css-8tk2dk-input-input\" name=\"password\" id=\":r1:\" autocomplete=\"current-password\" placeholder=\"password\" type=\"password\" data-testid=\"data-testid Password input field\" style=\"padding-right: 32px;\">",
+  "page": "/login",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"password\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"css-8tk2dk-input-input\" name=\"password\" id=\":r1:\" autocomplete=\"current-password\" placeholder=\"password\" type=\"password\" data-testid=\"data-testid Password input field\" style=\"padding-right: 32px;\">",
+  "page": "/login",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Show password\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button aria-controls=\":r1:\" role=\"switch\" aria-checked=\"false\" aria-label=\"Show password\" class=\"css-a2noi1\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16\" class=\"css-fmaj2t-Icon\"><path d=\"M21.92,11.6C19.9,6.91,16.1,4",
+  "page": "/login",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Login button\"]"
+  },
+  "tag": "button",
+  "text": "Log in",
+  "html": "<button class=\"css-1b7vft8-button\" type=\"submit\" data-testid=\"data-testid Login button\" aria-disabled=\"false\"><span class=\"css-1riaxdn\">Log in</span></button>",
+  "page": "/login",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "documentation"
+  },
+  "tag": "a",
+  "text": "Documentation",
+  "html": "<a href=\"https://grafana.com/docs/grafana/latest/?utm_source=grafana_footer\" target=\"_blank\" rel=\"noopener noreferrer\" id=\"documentation\">Documentation</a>",
+  "page": "/login",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "support"
+  },
+  "tag": "a",
+  "text": "Support",
+  "html": "<a href=\"https://grafana.com/products/enterprise/?utm_source=grafana_footer\" target=\"_blank\" rel=\"noopener noreferrer\" id=\"support\">Support</a>",
+  "page": "/login",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "community"
+  },
+  "tag": "a",
+  "text": "Community",
+  "html": "<a href=\"https://community.grafana.com/?utm_source=grafana_footer\" target=\"_blank\" rel=\"noopener noreferrer\" id=\"community\">Community</a>",
+  "page": "/login",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "license"
+  },
+  "tag": "a",
+  "text": "Open Source",
+  "html": "<a href=\"https://grafana.com/oss/grafana?utm_source=grafana_footer\" target=\"_blank\" rel=\"noopener noreferrer\" id=\"license\">Open Source</a>",
+  "page": "/login",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "version"
+  },
+  "tag": "a",
+  "text": "Grafana v11.2.0 (2a88694fd3)",
+  "html": "<a href=\"https://github.com/grafana/grafana/blob/main/CHANGELOG.md\" target=\"_blank\" rel=\"noopener noreferrer\" id=\"version\">Grafana v11.2.0 (2a88694fd3)</a>",
+  "page": "/login",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"New\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"New\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"",
+  "page": "/dashboard/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Help\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Help\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M11.29,15.29a1.58,1.58,0,0,0-.12.15.76.76,0,0,0-.09.18.64.64,0,0,0-.06.18,1.36,1.36,0,0,0,0,.2.84.84,0,",
+  "page": "/dashboard/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"News\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"News\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M2.88,16.88a3,3,0,0,0,0,4.24,3,3,0,0,0,4.24,0,3,3,0,0,0-4.24-4.24Zm2.83,2.83a1,1,0,0,1-1.42-1.42,1,1,0,",
+  "page": "/dashboard/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "mega-menu-toggle"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/dashboard/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Toggle menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/dashboard/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Open menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/dashboard/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Home breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Home",
+  "html": "<a data-testid=\"data-testid Home breadcrumb\" class=\"css-6471wp\" title=\"Home\" href=\"/\">Home</a>",
+  "page": "/dashboard/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Dashboards breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Dashboards",
+  "html": "<a data-testid=\"data-testid Dashboards breadcrumb\" class=\"css-6471wp\" title=\"Dashboards\" href=\"/dashboards\">Dashboards</a>",
+  "page": "/dashboard/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Save dashboard\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Save dashboard\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" data-name=\"Layer 1\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M20.71,9.29l-6-6a1,1,0,0,0-.32-.21A1.09,1.09,0,0,0,14,3H6A3,",
+  "page": "/dashboard/new",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard settings\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Dashboard settings\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M21.32,9.55l-1.89-.63.89-1.78A1,1,0,0,0,20.13,6L18,3.87a1,1,0,0,0-1.15-.19l-",
+  "page": "/dashboard/new",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Add button\"]"
+  },
+  "tag": "button",
+  "text": "Add",
+  "html": "<button class=\"css-11me1zu-button\" type=\"button\" data-testid=\"data-testid Add button\" aria-disabled=\"false\"><span class=\"css-1riaxdn\">Add<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M17,9.17a1,1,0,0,0-1.41,0L1",
+  "page": "/dashboard/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid TimePicker Open Button\"]"
+  },
+  "tag": "button",
+  "text": "Last 6 hours",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Time range selected: Last 6 hours\" aria-expanded=\"false\" data-testid=\"data-testid TimePicker Open Button\" aria-controls=\"TimePickerContent\" tabindex=\"0\"><svg id=\"Layer_1\" data-name=\"Layer 1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"",
+  "page": "/dashboard/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Time range selected: Last 6 hours\"]"
+  },
+  "tag": "button",
+  "text": "Last 6 hours",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Time range selected: Last 6 hours\" aria-expanded=\"false\" data-testid=\"data-testid TimePicker Open Button\" aria-controls=\"TimePickerContent\" tabindex=\"0\"><svg id=\"Layer_1\" data-name=\"Layer 1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"",
+  "page": "/dashboard/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Zoom out time range\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Zoom out time range\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M21.71,20.29,18,16.61A9,9,0,1,0,16.61,18l3.68,3.68a1,1,0,0,0,1.42,0A1,1,0,0",
+  "page": "/dashboard/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid RefreshPicker run button\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Refresh dashboard\" data-testid=\"data-testid RefreshPicker run button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M19.91,15.51H15.38a1,1,0,0",
+  "page": "/dashboard/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Refresh dashboard\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Refresh dashboard\" data-testid=\"data-testid RefreshPicker run button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M19.91,15.51H15.38a1,1,0,0",
+  "page": "/dashboard/new",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid RefreshPicker interval button\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Auto refresh turned off. Choose refresh time interval\" aria-expanded=\"false\" data-testid=\"data-testid RefreshPicker interval button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"1",
+  "page": "/dashboard/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Auto refresh turned off. Choose refresh time interval\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Auto refresh turned off. Choose refresh time interval\" aria-expanded=\"false\" data-testid=\"data-testid RefreshPicker interval button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"1",
+  "page": "/dashboard/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Create new panel button\"]"
+  },
+  "tag": "button",
+  "text": "Add visualization",
+  "html": "<button class=\"css-12jyywo-button\" type=\"button\" data-testid=\"data-testid Create new panel button\" aria-disabled=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-9rf7kl-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h",
+  "page": "/dashboard/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Add a panel from the panel library button\"]"
+  },
+  "tag": "button",
+  "text": "Add library panel",
+  "html": "<button class=\"css-1djpn7e-button\" type=\"button\" data-testid=\"data-testid Add a panel from the panel library button\" aria-disabled=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16\" class=\"css-74awvt-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v",
+  "page": "/dashboard/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Import dashboard button\"]"
+  },
+  "tag": "button",
+  "text": "Import dashboard",
+  "html": "<button class=\"css-1djpn7e-button\" type=\"button\" data-testid=\"data-testid Import dashboard button\" aria-disabled=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16\" class=\"css-74awvt-Icon\"><path d=\"M8.71,7.71,11,5.41V15a1,1,0,0,0,2,0V5.41l2.2",
+  "page": "/dashboard/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"New\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"New\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"",
+  "page": "/dashboards",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Help\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Help\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M11.29,15.29a1.58,1.58,0,0,0-.12.15.76.76,0,0,0-.09.18.64.64,0,0,0-.06.18,1.36,1.36,0,0,0,0,.2.84.84,0,",
+  "page": "/dashboards",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"News\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"News\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M2.88,16.88a3,3,0,0,0,0,4.24,3,3,0,0,0,4.24,0,3,3,0,0,0-4.24-4.24Zm2.83,2.83a1,1,0,0,1-1.42-1.42,1,1,0,",
+  "page": "/dashboards",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "mega-menu-toggle"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/dashboards",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Toggle menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/dashboards",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Open menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/dashboards",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Home breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Home",
+  "html": "<a data-testid=\"data-testid Home breadcrumb\" class=\"css-6471wp\" title=\"Home\" href=\"/\">Home</a>",
+  "page": "/dashboards",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Tag filter\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"\" autocapitalize=\"none\" autocomplete=\"off\" autocorrect=\"off\" id=\"react-select-2-input\" spellcheck=\"false\" tabindex=\"0\" type=\"text\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-label=\"Tag filter\" role=\"combobox\" aria-activedescendant=\"\" aria-describedby=\"reac",
+  "page": "/dashboards",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Sort\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"\" autocapitalize=\"none\" autocomplete=\"off\" autocorrect=\"off\" id=\"react-select-3-input\" spellcheck=\"false\" tabindex=\"0\" type=\"text\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-label=\"Sort\" role=\"combobox\" aria-activedescendant=\"\" aria-describedby=\"react-sele",
+  "page": "/dashboards",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"New\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"New\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Help\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Help\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M11.29,15.29a1.58,1.58,0,0,0-.12.15.76.76,0,0,0-.09.18.64.64,0,0,0-.06.18,1.36,1.36,0,0,0,0,.2.84.84,0,",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"News\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"News\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M2.88,16.88a3,3,0,0,0,0,4.24,3,3,0,0,0,4.24,0,3,3,0,0,0-4.24-4.24Zm2.83,2.83a1,1,0,0,1-1.42-1.42,1,1,0,",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "mega-menu-toggle"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Toggle menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Open menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Home breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Home",
+  "html": "<a data-testid=\"data-testid Home breadcrumb\" class=\"css-6471wp\" title=\"Home\" href=\"/\">Home</a>",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Explore breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Explore",
+  "html": "<a data-testid=\"data-testid Explore breadcrumb\" class=\"css-6471wp\" title=\"Explore\" href=\"/explore\">Explore</a>",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Copy shortened URL\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1t85tmk-toolbar-button\" aria-label=\"Copy shortened URL\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M18,14a4,4,0,0,0-3.08,1.48l-5.1-2.35a3.64,3.64,0,0,0,0-2.26l5.1-2.35A4,4,0,1",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Open copy link options\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1t85tmk-toolbar-button\" aria-label=\"Open copy link options\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16\" class=\"css-1d3xu67-Icon\"><path d=\"M17,9.17a1,1,0,0,0-1.41,0L12,12.71,8.46,9.17a1,1,0,0,0-1.41,0,1",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Content outline\"]"
+  },
+  "tag": "button",
+  "text": "Outline",
+  "html": "<button class=\"css-1i4wln0-toolbar-button\" aria-label=\"Content outline\" aria-expanded=\"true\" aria-controls=\"content-outline-container\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M3.5,6a1,1,0,1,0",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "data-source-picker"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"css-8tk2dk-input-input\" id=\"data-source-picker\" data-testid=\"data-testid Select a data source\" aria-label=\"Select a data source\" autocomplete=\"off\" placeholder=\"-- Grafana --\" value=\"\" style=\"padding-left: 32px; padding-right: 28px;\">",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Select a data source\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"css-8tk2dk-input-input\" id=\"data-source-picker\" data-testid=\"data-testid Select a data source\" aria-label=\"Select a data source\" autocomplete=\"off\" placeholder=\"-- Grafana --\" value=\"\" style=\"padding-left: 32px; padding-right: 28px;\">",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Select a data source\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"css-8tk2dk-input-input\" id=\"data-source-picker\" data-testid=\"data-testid Select a data source\" aria-label=\"Select a data source\" autocomplete=\"off\" placeholder=\"-- Grafana --\" value=\"\" style=\"padding-left: 32px; padding-right: 28px;\">",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Split the pane\"]"
+  },
+  "tag": "button",
+  "text": "Split",
+  "html": "<button class=\"css-rf9bj2-toolbar-button\" aria-label=\"Split the pane\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M21,2H3A1,1,0,0,0,2,3V21a1,1,0,0,0,1,1H21a1,1,0,0,0,1-1V3A1,1,0,0,0,21,2ZM11,20H4",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add\"]"
+  },
+  "tag": "button",
+  "text": "Add",
+  "html": "<button class=\"css-rf9bj2-toolbar-button\" aria-label=\"Add\" aria-expanded=\"false\"><div class=\"css-ejhb9\">Add</div><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16\" class=\"css-1d3xu67-Icon\"><path d=\"M17,9.17a1,1,0,0,0-1.41,0L12,12.71,8.46,9.17a1,1,0,",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid TimePicker Open Button\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-rf9bj2-toolbar-button\" aria-label=\"Time range selected: Last 1 hour\" aria-expanded=\"false\" data-testid=\"data-testid TimePicker Open Button\" aria-controls=\"TimePickerContent\" tabindex=\"0\"><svg id=\"Layer_1\" data-name=\"Layer 1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" a",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Time range selected: Last 1 hour\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-rf9bj2-toolbar-button\" aria-label=\"Time range selected: Last 1 hour\" aria-expanded=\"false\" data-testid=\"data-testid TimePicker Open Button\" aria-controls=\"TimePickerContent\" tabindex=\"0\"><svg id=\"Layer_1\" data-name=\"Layer 1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" a",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Zoom out time range\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-rf9bj2-toolbar-button\" aria-label=\"Zoom out time range\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M21.71,20.29,18,16.61A9,9,0,1,0,16.61,18l3.68,3.68a1,1,0,0,0,1.42,0A1,1,0,0,",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid RefreshPicker run button\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-mklfx4-toolbar-button\" aria-label=\"Run query\" data-testid=\"data-testid RefreshPicker run button\" tabindex=\"0\" style=\"width: 35px;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M19.91,15.51H1",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Run query\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-mklfx4-toolbar-button\" aria-label=\"Run query\" data-testid=\"data-testid RefreshPicker run button\" tabindex=\"0\" style=\"width: 35px;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M19.91,15.51H1",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid RefreshPicker interval button\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-mklfx4-toolbar-button\" aria-label=\"Auto refresh turned off. Choose refresh time interval\" aria-expanded=\"false\" data-testid=\"data-testid RefreshPicker interval button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Auto refresh turned off. Choose refresh time interval\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-mklfx4-toolbar-button\" aria-label=\"Auto refresh turned off. Choose refresh time interval\" aria-expanded=\"false\" data-testid=\"data-testid RefreshPicker interval button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse outline\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-yftatx-content-outline-item-button\" aria-label=\"Collapse outline\" aria-expanded=\"true\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"false\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><title>arrow-from-right</title><path d=\"M3,4A1,1,0,0,0,2,5V19a1,1,",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Queries\"]"
+  },
+  "tag": "button",
+  "text": "Queries",
+  "html": "<button class=\"css-1e8vg9s-content-outline-item-button\" aria-label=\"Queries\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"false\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><title>arrow</title><path d=\"M9.71,6.29a1,1,0,0,0-1.42,0l-5,5a1,1,0,0,0,0,1.42l5,5a1,1,0,0,0,1.",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Graph\"]"
+  },
+  "tag": "button",
+  "text": "Graph",
+  "html": "<button class=\"css-1xm8unh-content-outline-item-button\" aria-label=\"Graph\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"false\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><title>graph-bar</title><path d=\"M6,13H2a1,1,0,0,0-1,1v8a1,1,0,0,0,1,1H6a1,1,0,0,0,1-1V14A1,1,0,0",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Table\"]"
+  },
+  "tag": "button",
+  "text": "Table",
+  "html": "<button class=\"css-1xm8unh-content-outline-item-button\" aria-label=\"Table\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"false\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><title>table</title><path d=\"M21,2H3A1,1,0,0,0,2,3V21a1,1,0,0,0,1,1H21a1,1,0,0,0,1-1V3A1,1,0,0,0,",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse query row\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button aria-expanded=\"true\" aria-controls=\"A_1\" aria-label=\"Collapse query row\" class=\"css-jiiitq\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16\" class=\"css-fmaj2t-Icon\"><path d=\"M17,9.17a1,1,0,0,0-1.41,0L12,12.71,8.4",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"query-name-div\"]"
+  },
+  "tag": "button",
+  "text": "A",
+  "html": "<button class=\"css-14y6p6w\" aria-label=\"Query editor row title A\" title=\"Edit query name\" data-testid=\"query-name-div\" type=\"button\"><span class=\"css-1asqoyo\">A</span><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"14\" height=\"14\" class=\"query-name-edit-icon css",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Query editor row title A\"]"
+  },
+  "tag": "button",
+  "text": "A",
+  "html": "<button class=\"css-14y6p6w\" aria-label=\"Query editor row title A\" title=\"Edit query name\" data-testid=\"query-name-div\" type=\"button\"><span class=\"css-1asqoyo\">A</span><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"14\" height=\"14\" class=\"query-name-edit-icon css",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Duplicate query\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" data-testid=\"data-testid Duplicate query\" aria-label=\"Duplicate query\" class=\"css-nk7x89\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16\" class=\"css-fmaj2t-Icon\"><path d=\"M21,8.94a1.31,1.31,0,0,0-.06-.27l0-.09a1",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Duplicate query\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" data-testid=\"data-testid Duplicate query\" aria-label=\"Duplicate query\" class=\"css-nk7x89\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16\" class=\"css-fmaj2t-Icon\"><path d=\"M21,8.94a1.31,1.31,0,0,0-.06-.27l0-.09a1",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Hide response\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" data-testid=\"data-testid Hide response\" aria-pressed=\"false\" aria-label=\"Hide response\" class=\"css-nk7x89\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16\" class=\"css-fmaj2t-Icon\"><path d=\"M21.92,11.6C19.9,6.91,1",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Hide response\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" data-testid=\"data-testid Hide response\" aria-pressed=\"false\" aria-label=\"Hide response\" class=\"css-nk7x89\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16\" class=\"css-fmaj2t-Icon\"><path d=\"M21.92,11.6C19.9,6.91,1",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Remove query\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" data-testid=\"data-testid Remove query\" aria-label=\"Remove query\" class=\"css-nk7x89\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16\" class=\"css-fmaj2t-Icon\"><path d=\"M10,18a1,1,0,0,0,1-1V11a1,1,0,0,0-2,0v6A1,1,0,",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Remove query\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" data-testid=\"data-testid Remove query\" aria-label=\"Remove query\" class=\"css-nk7x89\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16\" class=\"css-fmaj2t-Icon\"><path d=\"M10,18a1,1,0,0,0,1-1V11a1,1,0,0,0-2,0v6A1,1,0,",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add query\"]"
+  },
+  "tag": "button",
+  "text": "Add query",
+  "html": "<button class=\"css-rf9bj2-toolbar-button\" aria-label=\"Add query\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"></path></svg><di",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Query inspector\"]"
+  },
+  "tag": "button",
+  "text": "Query inspector",
+  "html": "<button class=\"css-rf9bj2-toolbar-button\" aria-label=\"Query inspector\"><svg id=\"Layer_1\" data-name=\"Layer 1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M12,2A10,10,0,1,0,22,12,10.01114,10.01114,0,0,0,12,2Zm0,18a8",
+  "page": "/explore",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"New\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"New\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"",
+  "page": "/alerting/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Help\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Help\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M11.29,15.29a1.58,1.58,0,0,0-.12.15.76.76,0,0,0-.09.18.64.64,0,0,0-.06.18,1.36,1.36,0,0,0,0,.2.84.84,0,",
+  "page": "/alerting/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"News\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"News\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M2.88,16.88a3,3,0,0,0,0,4.24,3,3,0,0,0,4.24,0,3,3,0,0,0-4.24-4.24Zm2.83,2.83a1,1,0,0,1-1.42-1.42,1,1,0,",
+  "page": "/alerting/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "mega-menu-toggle"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/alerting/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Toggle menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/alerting/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Open menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/alerting/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Home breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Home",
+  "html": "<a data-testid=\"data-testid Home breadcrumb\" class=\"css-6471wp\" title=\"Home\" href=\"/\">Home</a>",
+  "page": "/alerting/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Alerting breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Alerting",
+  "html": "<a data-testid=\"data-testid Alerting breadcrumb\" class=\"css-6471wp\" title=\"Alerting\" href=\"/alerting\">Alerting</a>",
+  "page": "/alerting/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Close alert\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-gplnz6-button\" type=\"button\" aria-label=\"Close alert\" aria-disabled=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16\" class=\"css-gti615-Icon\"><path d=\"M13.41,12l4.3-4.29a1,1,0,1,0-1.42-1.42L12,10.59,7.71,6.29A1,1,0,0,0,6.",
+  "page": "/alerting/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "data-source-picker"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"\" autocapitalize=\"none\" autocomplete=\"off\" autocorrect=\"off\" id=\"data-source-picker\" spellcheck=\"false\" tabindex=\"0\" type=\"text\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-haspopup=\"true\" role=\"combobox\" aria-activedescendant=\"\" aria-describedby=\"react-select-2-placeholder\" da",
+  "page": "/alerting/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Select a data source-input\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"\" autocapitalize=\"none\" autocomplete=\"off\" autocorrect=\"off\" id=\"data-source-picker\" spellcheck=\"false\" tabindex=\"0\" type=\"text\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-haspopup=\"true\" role=\"combobox\" aria-activedescendant=\"\" aria-describedby=\"react-select-2-placeholder\" da",
+  "page": "/alerting/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "filters-dashboard-picker"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"\" autocapitalize=\"none\" autocomplete=\"off\" autocorrect=\"off\" id=\"filters-dashboard-picker\" spellcheck=\"false\" tabindex=\"0\" type=\"text\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-haspopup=\"true\" role=\"combobox\" aria-activedescendant=\"\" aria-describedby=\"react-select-3-placehold",
+  "page": "/alerting/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "rulesSearchInput"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"css-8tk2dk-input-input\" id=\"rulesSearchInput\" name=\"searchQuery\" placeholder=\"Search\" data-testid=\"search-query-input\" style=\"padding-left: 28px;\">",
+  "page": "/alerting/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"search-query-input\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"css-8tk2dk-input-input\" id=\"rulesSearchInput\" name=\"searchQuery\" placeholder=\"Search\" data-testid=\"search-query-input\" style=\"padding-left: 28px;\">",
+  "page": "/alerting/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"searchQuery\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"css-8tk2dk-input-input\" id=\"rulesSearchInput\" name=\"searchQuery\" placeholder=\"Search\" data-testid=\"search-query-input\" style=\"padding-left: 28px;\">",
+  "page": "/alerting/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Call to action button New alert rule\"]"
+  },
+  "tag": "a",
+  "text": "New alert rule",
+  "html": "<a class=\"css-12jyywo-button\" href=\"alerting/new/alerting\" data-testid=\"data-testid Call to action button New alert rule\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" data-name=\"Layer 1\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-9rf7kl-Icon\"><path d=\"M18,13.18V",
+  "page": "/alerting/list",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Call to action button New recording rule\"]"
+  },
+  "tag": "a",
+  "text": "New recording rule",
+  "html": "<a class=\"css-12jyywo-button\" href=\"alerting/new/recording\" data-testid=\"data-testid Call to action button New recording rule\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-9rf7kl-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0",
+  "page": "/alerting/list",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"New\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"New\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"",
+  "page": "/alerting/notifications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Help\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Help\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M11.29,15.29a1.58,1.58,0,0,0-.12.15.76.76,0,0,0-.09.18.64.64,0,0,0-.06.18,1.36,1.36,0,0,0,0,.2.84.84,0,",
+  "page": "/alerting/notifications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"News\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"News\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M2.88,16.88a3,3,0,0,0,0,4.24,3,3,0,0,0,4.24,0,3,3,0,0,0-4.24-4.24Zm2.83,2.83a1,1,0,0,1-1.42-1.42,1,1,0,",
+  "page": "/alerting/notifications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "mega-menu-toggle"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/alerting/notifications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Toggle menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/alerting/notifications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Open menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/alerting/notifications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Home breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Home",
+  "html": "<a data-testid=\"data-testid Home breadcrumb\" class=\"css-6471wp\" title=\"Home\" href=\"/\">Home</a>",
+  "page": "/alerting/notifications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Alerting breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Alerting",
+  "html": "<a data-testid=\"data-testid Alerting breadcrumb\" class=\"css-6471wp\" title=\"Alerting\" href=\"/alerting\">Alerting</a>",
+  "page": "/alerting/notifications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Alertmanager\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"\" disabled=\"\" autocapitalize=\"none\" autocomplete=\"off\" autocorrect=\"off\" id=\"react-select-3-input\" spellcheck=\"false\" tabindex=\"0\" type=\"text\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-label=\"Alertmanager\" role=\"combobox\" aria-activedescendant=\"\" value=\"\"",
+  "page": "/alerting/notifications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Tab Contact Points\"]"
+  },
+  "tag": "button",
+  "text": "Contact Points1",
+  "html": "<button class=\"css-36fabr-activeTabStyle\" data-testid=\"data-testid Tab Contact Points\" role=\"tab\" aria-selected=\"true\" type=\"button\">Contact Points<span class=\"css-sk1m5b-counter\">1</span></button>",
+  "page": "/alerting/notifications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Tab Notification Templates\"]"
+  },
+  "tag": "button",
+  "text": "Notification Templates",
+  "html": "<button class=\"css-1h7duqw\" data-testid=\"data-testid Tab Notification Templates\" role=\"tab\" aria-selected=\"false\" type=\"button\">Notification Templates</button>",
+  "page": "/alerting/notifications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"search contact points\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"css-8tk2dk-input-input\" aria-label=\"search contact points\" placeholder=\"Search\" value=\"\" style=\"padding-left: 28px;\">",
+  "page": "/alerting/notifications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"clear\"]"
+  },
+  "tag": "button",
+  "text": "Clear",
+  "html": "<button class=\"css-1gud7j5-button\" type=\"button\" aria-label=\"clear\" aria-disabled=\"false\" disabled=\"\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16\" class=\"css-74awvt-Icon\"><path d=\"M13.41,12l4.3-4.29a1,1,0,1,0-1.42-1.42L12,10.59,7.71,6.29A1,1,0",
+  "page": "/alerting/notifications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"add contact point\"]"
+  },
+  "tag": "a",
+  "text": "Add contact point",
+  "html": "<a class=\"css-td06pi-button\" aria-label=\"add contact point\" href=\"/alerting/notifications/receivers/new\" tabindex=\"0\" aria-disabled=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16\" class=\"css-74awvt-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0",
+  "page": "/alerting/notifications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"export all\"]"
+  },
+  "tag": "button",
+  "text": "Export all",
+  "html": "<button class=\"css-8b29hm-button\" type=\"button\" aria-label=\"export all\" aria-disabled=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16\" class=\"css-74awvt-Icon\"><path d=\"M8.29,13.29a1,1,0,0,0,0,1.42l3,3a1,1,0,0,0,1.42,0l3-3a1,1,0,0,0-1.42-1.",
+  "page": "/alerting/notifications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"edit-action\"]"
+  },
+  "tag": "a",
+  "text": "Edit",
+  "html": "<a class=\"css-1tgagwo-button\" type=\"button\" aria-label=\"edit-action\" data-testid=\"edit-action\" href=\"/alerting/notifications/receivers/grafana-default-email/edit\" tabindex=\"0\" aria-disabled=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"14\" height=\"14\" ",
+  "page": "/alerting/notifications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"edit-action\"]"
+  },
+  "tag": "a",
+  "text": "Edit",
+  "html": "<a class=\"css-1tgagwo-button\" type=\"button\" aria-label=\"edit-action\" data-testid=\"edit-action\" href=\"/alerting/notifications/receivers/grafana-default-email/edit\" tabindex=\"0\" aria-disabled=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"14\" height=\"14\" ",
+  "page": "/alerting/notifications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"More\"]"
+  },
+  "tag": "button",
+  "text": "More",
+  "html": "<button class=\"css-1tgagwo-button\" type=\"button\" aria-label=\"More\" aria-disabled=\"false\"><span class=\"css-1riaxdn\"><div class=\"css-1wsbt6v\">More <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16\" class=\"css-1d3xu67-Icon\"><path d=\"M17,9.17a1,1,0,0,0-",
+  "page": "/alerting/notifications",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"New\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"New\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"",
+  "page": "/admin/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Help\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Help\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M11.29,15.29a1.58,1.58,0,0,0-.12.15.76.76,0,0,0-.09.18.64.64,0,0,0-.06.18,1.36,1.36,0,0,0,0,.2.84.84,0,",
+  "page": "/admin/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"News\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"News\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M2.88,16.88a3,3,0,0,0,0,4.24,3,3,0,0,0,4.24,0,3,3,0,0,0-4.24-4.24Zm2.83,2.83a1,1,0,0,1-1.42-1.42,1,1,0,",
+  "page": "/admin/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "mega-menu-toggle"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/admin/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Toggle menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/admin/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Open menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/admin/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Home breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Home",
+  "html": "<a data-testid=\"data-testid Home breadcrumb\" class=\"css-6471wp\" title=\"Home\" href=\"/\">Home</a>",
+  "page": "/admin/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Administration breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Administration",
+  "html": "<a data-testid=\"data-testid Administration breadcrumb\" class=\"css-6471wp\" title=\"Administration\" href=\"/admin\">Administration</a>",
+  "page": "/admin/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Users and access breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Users and access",
+  "html": "<a data-testid=\"data-testid Users and access breadcrumb\" class=\"css-6471wp\" title=\"Users and access\" href=\"/admin/access\">Users and access</a>",
+  "page": "/admin/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Role\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"\" autocapitalize=\"none\" autocomplete=\"off\" autocorrect=\"off\" id=\"react-select-3-input\" spellcheck=\"false\" tabindex=\"0\" type=\"text\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-label=\"Role\" role=\"combobox\" aria-activedescendant=\"\" value=\"\" style=\"color: inher",
+  "page": "/admin/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Delete user \"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-y0lyzx-button\" type=\"button\" aria-label=\"Delete user \" aria-disabled=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"14\" height=\"14\" class=\"css-qm66x3-Icon\"><path d=\"M13.41,12l4.3-4.29a1,1,0,1,0-1.42-1.42L12,10.59,7.71,6.29A1,1,0,0,0,6",
+  "page": "/admin/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"New\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"New\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"",
+  "page": "/playlists",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Help\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Help\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M11.29,15.29a1.58,1.58,0,0,0-.12.15.76.76,0,0,0-.09.18.64.64,0,0,0-.06.18,1.36,1.36,0,0,0,0,.2.84.84,0,",
+  "page": "/playlists",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"News\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"News\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M2.88,16.88a3,3,0,0,0,0,4.24,3,3,0,0,0,4.24,0,3,3,0,0,0-4.24-4.24Zm2.83,2.83a1,1,0,0,1-1.42-1.42,1,1,0,",
+  "page": "/playlists",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "mega-menu-toggle"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/playlists",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Toggle menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/playlists",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Open menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/playlists",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Home breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Home",
+  "html": "<a data-testid=\"data-testid Home breadcrumb\" class=\"css-6471wp\" title=\"Home\" href=\"/\">Home</a>",
+  "page": "/playlists",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Dashboards breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Dashboards",
+  "html": "<a data-testid=\"data-testid Dashboards breadcrumb\" class=\"css-6471wp\" title=\"Dashboards\" href=\"/dashboards\">Dashboards</a>",
+  "page": "/playlists",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"New\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"New\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"",
+  "page": "/org",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Help\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Help\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M11.29,15.29a1.58,1.58,0,0,0-.12.15.76.76,0,0,0-.09.18.64.64,0,0,0-.06.18,1.36,1.36,0,0,0,0,.2.84.84,0,",
+  "page": "/org",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"News\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"News\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M2.88,16.88a3,3,0,0,0,0,4.24,3,3,0,0,0,4.24,0,3,3,0,0,0-4.24-4.24Zm2.83,2.83a1,1,0,0,1-1.42-1.42,1,1,0,",
+  "page": "/org",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "mega-menu-toggle"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/org",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Toggle menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/org",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Open menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/org",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Home breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Home",
+  "html": "<a data-testid=\"data-testid Home breadcrumb\" class=\"css-6471wp\" title=\"Home\" href=\"/\">Home</a>",
+  "page": "/org",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Administration breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Administration",
+  "html": "<a data-testid=\"data-testid Administration breadcrumb\" class=\"css-6471wp\" title=\"Administration\" href=\"/admin\">Administration</a>",
+  "page": "/org",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid General breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "General",
+  "html": "<a data-testid=\"data-testid General breadcrumb\" class=\"css-6471wp\" title=\"General\" href=\"/admin/general\">General</a>",
+  "page": "/org",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "org-name-input"
+  },
+  "tag": "input",
+  "text": "Main Org.",
+  "html": "<input class=\"css-8tk2dk-input-input\" id=\"org-name-input\" type=\"text\" name=\"orgName\">",
+  "page": "/org",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"orgName\"]"
+  },
+  "tag": "input",
+  "text": "Main Org.",
+  "html": "<input class=\"css-8tk2dk-input-input\" id=\"org-name-input\" type=\"text\" name=\"orgName\">",
+  "page": "/org",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "shared-preferences-theme-select"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"\" autocapitalize=\"none\" autocomplete=\"off\" autocorrect=\"off\" id=\"shared-preferences-theme-select\" spellcheck=\"false\" tabindex=\"0\" type=\"text\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-haspopup=\"true\" role=\"combobox\" aria-activedescendant=\"\" value=\"\" style=\"color: inherit; bac",
+  "page": "/org",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "home-dashboard-select"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"\" autocapitalize=\"none\" autocomplete=\"off\" autocorrect=\"off\" id=\"home-dashboard-select\" spellcheck=\"false\" tabindex=\"0\" type=\"text\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-haspopup=\"true\" role=\"combobox\" aria-activedescendant=\"\" aria-describedby=\"react-select-3-placeholder\"",
+  "page": "/org",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "shared-preferences-timezone-picker"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"\" autocapitalize=\"none\" autocomplete=\"off\" autocorrect=\"off\" id=\"shared-preferences-timezone-picker\" spellcheck=\"false\" tabindex=\"0\" type=\"text\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-label=\"Time zone picker\" role=\"combobox\" aria-activedescendant=\"\" va",
+  "page": "/org",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Time zone picker\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"\" autocapitalize=\"none\" autocomplete=\"off\" autocorrect=\"off\" id=\"shared-preferences-timezone-picker\" spellcheck=\"false\" tabindex=\"0\" type=\"text\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-label=\"Time zone picker\" role=\"combobox\" aria-activedescendant=\"\" va",
+  "page": "/org",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "shared-preferences-week-start-picker"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"\" autocapitalize=\"none\" autocomplete=\"off\" autocorrect=\"off\" id=\"shared-preferences-week-start-picker\" spellcheck=\"false\" tabindex=\"0\" type=\"text\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-haspopup=\"true\" role=\"combobox\" aria-activedescendant=\"\" value=\"\" style=\"color: inherit",
+  "page": "/org",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "locale-select"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"\" autocapitalize=\"none\" autocomplete=\"off\" autocorrect=\"off\" id=\"locale-select\" spellcheck=\"false\" tabindex=\"0\" type=\"text\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-haspopup=\"true\" role=\"combobox\" aria-activedescendant=\"\" value=\"\" style=\"color: inherit; background: 0px cente",
+  "page": "/org",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid-shared-prefs-save\"]"
+  },
+  "tag": "button",
+  "text": "Save",
+  "html": "<button class=\"css-td06pi-button\" type=\"submit\" data-testid=\"data-testid-shared-prefs-save\" aria-disabled=\"false\"><span class=\"css-1riaxdn\">Save</span></button>",
+  "page": "/org",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"New\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"New\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"",
+  "page": "/datasources",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Help\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Help\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M11.29,15.29a1.58,1.58,0,0,0-.12.15.76.76,0,0,0-.09.18.64.64,0,0,0-.06.18,1.36,1.36,0,0,0,0,.2.84.84,0,",
+  "page": "/datasources",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"News\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"News\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M2.88,16.88a3,3,0,0,0,0,4.24,3,3,0,0,0,4.24,0,3,3,0,0,0-4.24-4.24Zm2.83,2.83a1,1,0,0,1-1.42-1.42,1,1,0,",
+  "page": "/datasources",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "mega-menu-toggle"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/datasources",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Toggle menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/datasources",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Open menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/datasources",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Home breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Home",
+  "html": "<a data-testid=\"data-testid Home breadcrumb\" class=\"css-6471wp\" title=\"Home\" href=\"/\">Home</a>",
+  "page": "/datasources",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Connections breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Connections",
+  "html": "<a data-testid=\"data-testid Connections breadcrumb\" class=\"css-6471wp\" title=\"Connections\" href=\"/connections\">Connections</a>",
+  "page": "/datasources",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"New\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"New\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"",
+  "page": "/plugins",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Help\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Help\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M11.29,15.29a1.58,1.58,0,0,0-.12.15.76.76,0,0,0-.09.18.64.64,0,0,0-.06.18,1.36,1.36,0,0,0,0,.2.84.84,0,",
+  "page": "/plugins",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"News\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"News\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M2.88,16.88a3,3,0,0,0,0,4.24,3,3,0,0,0,4.24,0,3,3,0,0,0-4.24-4.24Zm2.83,2.83a1,1,0,0,1-1.42-1.42,1,1,0,",
+  "page": "/plugins",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "mega-menu-toggle"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/plugins",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Toggle menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/plugins",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Open menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/plugins",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Home breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Home",
+  "html": "<a data-testid=\"data-testid Home breadcrumb\" class=\"css-6471wp\" title=\"Home\" href=\"/\">Home</a>",
+  "page": "/plugins",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Administration breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Administration",
+  "html": "<a data-testid=\"data-testid Administration breadcrumb\" class=\"css-6471wp\" title=\"Administration\" href=\"/admin\">Administration</a>",
+  "page": "/plugins",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Plugins and data breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Plugins and data",
+  "html": "<a data-testid=\"data-testid Plugins and data breadcrumb\" class=\"css-6471wp\" title=\"Plugins and data\" href=\"/admin/plugins\">Plugins and data</a>",
+  "page": "/plugins",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Plugin type filter\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"\" autocapitalize=\"none\" autocomplete=\"off\" autocorrect=\"off\" id=\"react-select-2-input\" spellcheck=\"false\" tabindex=\"0\" type=\"text\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-label=\"Plugin type filter\" role=\"combobox\" aria-activedescendant=\"\" value=\"\" style",
+  "page": "/plugins",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Sort Plugins List\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"\" autocapitalize=\"none\" autocomplete=\"off\" autocorrect=\"off\" id=\"react-select-3-input\" spellcheck=\"false\" tabindex=\"0\" type=\"text\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-label=\"Sort Plugins List\" role=\"combobox\" aria-activedescendant=\"\" value=\"\" style=",
+  "page": "/plugins",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"New\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"New\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"",
+  "page": "/org/teams",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Help\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Help\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M11.29,15.29a1.58,1.58,0,0,0-.12.15.76.76,0,0,0-.09.18.64.64,0,0,0-.06.18,1.36,1.36,0,0,0,0,.2.84.84,0,",
+  "page": "/org/teams",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"News\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"News\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M2.88,16.88a3,3,0,0,0,0,4.24,3,3,0,0,0,4.24,0,3,3,0,0,0-4.24-4.24Zm2.83,2.83a1,1,0,0,1-1.42-1.42,1,1,0,",
+  "page": "/org/teams",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "mega-menu-toggle"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/org/teams",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Toggle menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/org/teams",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Open menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/org/teams",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Home breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Home",
+  "html": "<a data-testid=\"data-testid Home breadcrumb\" class=\"css-6471wp\" title=\"Home\" href=\"/\">Home</a>",
+  "page": "/org/teams",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Administration breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Administration",
+  "html": "<a data-testid=\"data-testid Administration breadcrumb\" class=\"css-6471wp\" title=\"Administration\" href=\"/admin\">Administration</a>",
+  "page": "/org/teams",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Users and access breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Users and access",
+  "html": "<a data-testid=\"data-testid Users and access breadcrumb\" class=\"css-6471wp\" title=\"Users and access\" href=\"/admin/access\">Users and access</a>",
+  "page": "/org/teams",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"New\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"New\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"",
+  "page": "/dashboard/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Help\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Help\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M11.29,15.29a1.58,1.58,0,0,0-.12.15.76.76,0,0,0-.09.18.64.64,0,0,0-.06.18,1.36,1.36,0,0,0,0,.2.84.84,0,",
+  "page": "/dashboard/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"News\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"News\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M2.88,16.88a3,3,0,0,0,0,4.24,3,3,0,0,0,4.24,0,3,3,0,0,0-4.24-4.24Zm2.83,2.83a1,1,0,0,1-1.42-1.42,1,1,0,",
+  "page": "/dashboard/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "mega-menu-toggle"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/dashboard/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Toggle menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/dashboard/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Open menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/dashboard/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Home breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Home",
+  "html": "<a data-testid=\"data-testid Home breadcrumb\" class=\"css-6471wp\" title=\"Home\" href=\"/\">Home</a>",
+  "page": "/dashboard/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Dashboards breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Dashboards",
+  "html": "<a data-testid=\"data-testid Dashboards breadcrumb\" class=\"css-6471wp\" title=\"Dashboards\" href=\"/dashboards\">Dashboards</a>",
+  "page": "/dashboard/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "url-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"css-8tk2dk-input-input\" id=\"url-input\" placeholder=\"Grafana.com dashboard URL or ID\" type=\"text\" name=\"gcomDashboard\">",
+  "page": "/dashboard/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"gcomDashboard\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"css-8tk2dk-input-input\" id=\"url-input\" placeholder=\"Grafana.com dashboard URL or ID\" type=\"text\" name=\"gcomDashboard\">",
+  "page": "/dashboard/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "dashboard-json-textarea"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea name=\"dashboardJson\" data-testid=\"data-testid-import-dashboard-textarea\" id=\"dashboard-json-textarea\" rows=\"10\" placeholder=\"{\n    &quot;title&quot;: &quot;Example - Repeating Dictionary variables&quot;,\n    &quot;uid&quot;: &quot;_0HnEoN4z&quot;,\n    &quot;panels&quot;: [...]\n    ...\n}\n\" ",
+  "page": "/dashboard/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid-import-dashboard-textarea\"]"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea name=\"dashboardJson\" data-testid=\"data-testid-import-dashboard-textarea\" id=\"dashboard-json-textarea\" rows=\"10\" placeholder=\"{\n    &quot;title&quot;: &quot;Example - Repeating Dictionary variables&quot;,\n    &quot;uid&quot;: &quot;_0HnEoN4z&quot;,\n    &quot;panels&quot;: [...]\n    ...\n}\n\" ",
+  "page": "/dashboard/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"dashboardJson\"]"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea name=\"dashboardJson\" data-testid=\"data-testid-import-dashboard-textarea\" id=\"dashboard-json-textarea\" rows=\"10\" placeholder=\"{\n    &quot;title&quot;: &quot;Example - Repeating Dictionary variables&quot;,\n    &quot;uid&quot;: &quot;_0HnEoN4z&quot;,\n    &quot;panels&quot;: [...]\n    ...\n}\n\" ",
+  "page": "/dashboard/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid-load-dashboard\"]"
+  },
+  "tag": "button",
+  "text": "Load",
+  "html": "<button class=\"css-td06pi-button\" type=\"submit\" data-testid=\"data-testid-load-dashboard\" aria-disabled=\"false\"><span class=\"css-1riaxdn\">Load</span></button>",
+  "page": "/dashboard/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"New\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"New\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"",
+  "page": "/alerting/silences",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Help\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Help\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M11.29,15.29a1.58,1.58,0,0,0-.12.15.76.76,0,0,0-.09.18.64.64,0,0,0-.06.18,1.36,1.36,0,0,0,0,.2.84.84,0,",
+  "page": "/alerting/silences",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"News\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"News\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M2.88,16.88a3,3,0,0,0,0,4.24,3,3,0,0,0,4.24,0,3,3,0,0,0-4.24-4.24Zm2.83,2.83a1,1,0,0,1-1.42-1.42,1,1,0,",
+  "page": "/alerting/silences",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "mega-menu-toggle"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/alerting/silences",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Toggle menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/alerting/silences",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Open menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/alerting/silences",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Home breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Home",
+  "html": "<a data-testid=\"data-testid Home breadcrumb\" class=\"css-6471wp\" title=\"Home\" href=\"/\">Home</a>",
+  "page": "/alerting/silences",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Alerting breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Alerting",
+  "html": "<a data-testid=\"data-testid Alerting breadcrumb\" class=\"css-6471wp\" title=\"Alerting\" href=\"/alerting\">Alerting</a>",
+  "page": "/alerting/silences",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Alertmanager\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"\" disabled=\"\" autocapitalize=\"none\" autocomplete=\"off\" autocorrect=\"off\" id=\"react-select-2-input\" spellcheck=\"false\" tabindex=\"0\" type=\"text\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-label=\"Alertmanager\" role=\"combobox\" aria-activedescendant=\"\" value=\"\"",
+  "page": "/alerting/silences",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"New\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"New\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"",
+  "page": "/org/serviceaccounts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Help\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Help\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M11.29,15.29a1.58,1.58,0,0,0-.12.15.76.76,0,0,0-.09.18.64.64,0,0,0-.06.18,1.36,1.36,0,0,0,0,.2.84.84,0,",
+  "page": "/org/serviceaccounts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"News\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"News\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M2.88,16.88a3,3,0,0,0,0,4.24,3,3,0,0,0,4.24,0,3,3,0,0,0-4.24-4.24Zm2.83,2.83a1,1,0,0,1-1.42-1.42,1,1,0,",
+  "page": "/org/serviceaccounts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "mega-menu-toggle"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/org/serviceaccounts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Toggle menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/org/serviceaccounts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Open menu\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"mega-menu-toggle\" data-testid=\"data-testid Toggle menu\" aria-label=\"Open menu\" class=\"css-1xf831s\" type=\"button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"24\" height=\"24\" class=\"css-fmaj2t-Icon\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1",
+  "page": "/org/serviceaccounts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Home breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Home",
+  "html": "<a data-testid=\"data-testid Home breadcrumb\" class=\"css-6471wp\" title=\"Home\" href=\"/\">Home</a>",
+  "page": "/org/serviceaccounts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Administration breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Administration",
+  "html": "<a data-testid=\"data-testid Administration breadcrumb\" class=\"css-6471wp\" title=\"Administration\" href=\"/admin\">Administration</a>",
+  "page": "/org/serviceaccounts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Users and access breadcrumb\"]"
+  },
+  "tag": "a",
+  "text": "Users and access",
+  "html": "<a data-testid=\"data-testid Users and access breadcrumb\" class=\"css-6471wp\" title=\"Users and access\" href=\"/admin/access\">Users and access</a>",
+  "page": "/org/serviceaccounts",
+  "count_after": 1
+ }
+]

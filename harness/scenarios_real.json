@@ -1,0 +1,552 @@
+[
+ {
+  "id": "g001",
+  "page": "/login",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Username input field\"]"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "g002",
+  "page": "/login",
+  "locator": {
+   "by": "id",
+   "value": "current-password"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "g003",
+  "page": "/login",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Password input field\"]"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "g004",
+  "page": "/login",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Login button\"]"
+  },
+  "before_text": "Log in",
+  "tag": "button"
+ },
+ {
+  "id": "g005",
+  "page": "/dashboard/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle menu\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "g006",
+  "page": "/dashboard/new",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Add panel button\"]"
+  },
+  "before_text": "Add",
+  "tag": "button"
+ },
+ {
+  "id": "g007",
+  "page": "/dashboard/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Save dashboard\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "g008",
+  "page": "/dashboard/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard settings\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "g009",
+  "page": "/dashboard/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Refresh dashboard\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "g010",
+  "page": "/dashboard/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add new panel\"]"
+  },
+  "before_text": "Add visualization",
+  "tag": "button"
+ },
+ {
+  "id": "g011",
+  "page": "/dashboard/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add new row\"]"
+  },
+  "before_text": "Add row",
+  "tag": "button"
+ },
+ {
+  "id": "g012",
+  "page": "/dashboard/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add new panel from panel library\"]"
+  },
+  "before_text": "Import library panel",
+  "tag": "button"
+ },
+ {
+  "id": "g013",
+  "page": "/dashboards",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Tab Dashboards\"]"
+  },
+  "before_text": "Dashboards",
+  "tag": "a"
+ },
+ {
+  "id": "g014",
+  "page": "/dashboards",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Tab Playlists\"]"
+  },
+  "before_text": "Playlists",
+  "tag": "a"
+ },
+ {
+  "id": "g015",
+  "page": "/dashboards",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Close section navigation\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "g016",
+  "page": "/dashboards",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"View by folders\"]"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "g017",
+  "page": "/dashboards",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"View as list\"]"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "g018",
+  "page": "/dashboards",
+  "locator": {
+   "by": "id",
+   "value": "collapse-button-6"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "g019",
+  "page": "/dashboards",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Select folder\"]"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "g020",
+  "page": "/explore",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Copy shortened link\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "g021",
+  "page": "/explore",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add to dashboard\"]"
+  },
+  "before_text": "Add to dashboard",
+  "tag": "button"
+ },
+ {
+  "id": "g022",
+  "page": "/explore",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"toggle collapse and expand query row\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "g023",
+  "page": "/explore",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Duplicate query query operation action\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "g024",
+  "page": "/explore",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Disable/enable query query operation action\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "g025",
+  "page": "/explore",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Remove query query operation action\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "g026",
+  "page": "/explore",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add row button\"]"
+  },
+  "before_text": "Add query",
+  "tag": "button"
+ },
+ {
+  "id": "g027",
+  "page": "/explore",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Query inspector button\"]"
+  },
+  "before_text": "Inspector",
+  "tag": "button"
+ },
+ {
+  "id": "g028",
+  "page": "/alerting/list",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Tab Alerting\"]"
+  },
+  "before_text": "Alerting",
+  "tag": "a"
+ },
+ {
+  "id": "g029",
+  "page": "/alerting/list",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Tab Alert rules\"]"
+  },
+  "before_text": "Alert rules",
+  "tag": "a"
+ },
+ {
+  "id": "g030",
+  "page": "/alerting/list",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Tab Contact points\"]"
+  },
+  "before_text": "Contact points",
+  "tag": "a"
+ },
+ {
+  "id": "g031",
+  "page": "/alerting/list",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Tab Notification policies\"]"
+  },
+  "before_text": "Notification policies",
+  "tag": "a"
+ },
+ {
+  "id": "g032",
+  "page": "/alerting/list",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Tab Silences\"]"
+  },
+  "before_text": "Silences",
+  "tag": "a"
+ },
+ {
+  "id": "g033",
+  "page": "/alerting/list",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Tab Groups\"]"
+  },
+  "before_text": "Groups",
+  "tag": "a"
+ },
+ {
+  "id": "g034",
+  "page": "/alerting/list",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Tab Admin\"]"
+  },
+  "before_text": "Admin",
+  "tag": "a"
+ },
+ {
+  "id": "g035",
+  "page": "/alerting/list",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Call to action button Create alert rule\"]"
+  },
+  "before_text": "Create alert rule",
+  "tag": "a"
+ },
+ {
+  "id": "g036",
+  "page": "/alerting/notifications",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Choose Alertmanager\"]"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "g037",
+  "page": "/alerting/notifications",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"collapse-toggle\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "g038",
+  "page": "/alerting/notifications",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Expand row\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "g039",
+  "page": "/alerting/notifications",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"edit\"]"
+  },
+  "before_text": "",
+  "tag": "a"
+ },
+ {
+  "id": "g040",
+  "page": "/alerting/notifications",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Edit contact point\"]"
+  },
+  "before_text": "",
+  "tag": "a"
+ },
+ {
+  "id": "g041",
+  "page": "/alerting/notifications",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Delete contact point\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "g042",
+  "page": "/org/users",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Delete user\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "g043",
+  "page": "/admin/users",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Tab Administration\"]"
+  },
+  "before_text": "Administration",
+  "tag": "a"
+ },
+ {
+  "id": "g044",
+  "page": "/admin/users",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Tab Data sources\"]"
+  },
+  "before_text": "Data sources",
+  "tag": "a"
+ },
+ {
+  "id": "g045",
+  "page": "/admin/users",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Tab Plugins\"]"
+  },
+  "before_text": "Plugins",
+  "tag": "a"
+ },
+ {
+  "id": "g046",
+  "page": "/admin/users",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Tab Users\"]"
+  },
+  "before_text": "Users",
+  "tag": "a"
+ },
+ {
+  "id": "g047",
+  "page": "/admin/users",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Tab Teams\"]"
+  },
+  "before_text": "Teams",
+  "tag": "a"
+ },
+ {
+  "id": "g048",
+  "page": "/admin/users",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Tab Service accounts\"]"
+  },
+  "before_text": "Service accounts",
+  "tag": "a"
+ },
+ {
+  "id": "g049",
+  "page": "/admin/users",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Tab Default preferences\"]"
+  },
+  "before_text": "Default preferences",
+  "tag": "a"
+ },
+ {
+  "id": "g050",
+  "page": "/playlists",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Call to action button Create Playlist\"]"
+  },
+  "before_text": "Create Playlist",
+  "tag": "a"
+ },
+ {
+  "id": "g051",
+  "page": "/datasources",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Link to Connections\"]"
+  },
+  "before_text": "See data sources in Connections",
+  "tag": "a"
+ },
+ {
+  "id": "g052",
+  "page": "/datasources",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Call to action button Add data source\"]"
+  },
+  "before_text": "Add data source",
+  "tag": "a"
+ },
+ {
+  "id": "g053",
+  "page": "/org/teams",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Call to action button  New team\"]"
+  },
+  "before_text": "New team",
+  "tag": "a"
+ },
+ {
+  "id": "g054",
+  "page": "/alerting/silences",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Call to action button Create silence\"]"
+  },
+  "before_text": "Create silence",
+  "tag": "a"
+ },
+ {
+  "id": "g055",
+  "page": "/org/serviceaccounts",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Call to action button Add service account\"]"
+  },
+  "before_text": "Add service account",
+  "tag": "a"
+ }
+]

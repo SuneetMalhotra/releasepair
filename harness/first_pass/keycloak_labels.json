@@ -1,0 +1,873 @@
+{
+ "key2205_001": {
+  "hlm": "correct",
+  "note": "Same nav toggle, aria-label reworded"
+ },
+ "key2205_002": {
+  "hlm": "correct",
+  "note": "Realm selector toggle, test id renamed"
+ },
+ "key2205_003": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "note": "Feature-list help healed to realm selector / masthead Help menu"
+ },
+ "key2205_004": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "note": "Feature-list help healed to realm selector / masthead Help menu"
+ },
+ "key2205_005": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "note": "Feature-list help healed to realm selector / masthead Help menu"
+ },
+ "key2205_006": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "note": "Feature-list help healed to realm selector / masthead Help menu"
+ },
+ "key2205_007": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "s2": "wrong",
+  "note": "Items-per-page toggle healed to search / page-navigation button"
+ },
+ "key2205_008": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "s2": "wrong",
+  "note": "Items-per-page toggle healed to search / page-navigation button"
+ },
+ "key2205_009": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "s2": "wrong",
+  "note": "Items-per-page toggle healed to search / page-navigation button"
+ },
+ "key2205_010": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "s2": "wrong",
+  "note": "Items-per-page toggle healed to kebab / previous-page button"
+ },
+ "key2205_011": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "s2": "wrong",
+  "note": "Items-per-page toggle healed to search / page-navigation button"
+ },
+ "key2205_012": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "s2": "wrong",
+  "note": "Items-per-page toggle healed to search / page-navigation button"
+ },
+ "key2205_013": {
+  "hlm": "correct",
+  "note": "Same user search input, label capitalised"
+ },
+ "key2205_014": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "s2": "wrong",
+  "note": "Items-per-page toggle healed to search / page-navigation button"
+ },
+ "key2205_015": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "s2": "wrong",
+  "note": "Items-per-page toggle healed to search / page-navigation button"
+ },
+ "key2205_016": {
+  "hlm": "correct",
+  "note": "Same id options-menu-top-toggle; aria-label dropped, shows 0 - 0"
+ },
+ "key2205_017": {
+  "hlm": "correct",
+  "s2": "correct",
+  "note": "Same name \"all session types\"; HTML thin, attributes dropped"
+ },
+ "key2205_018": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "s2": "wrong",
+  "note": "Items-per-page toggle healed to search / page-navigation button"
+ },
+ "key2205_019": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "s2": "wrong",
+  "note": "Items-per-page toggle healed to search / page-navigation button"
+ },
+ "key2205_020": {
+  "hlm": "correct",
+  "note": "Tab scroll button, left/right reworded back/forward"
+ },
+ "key2205_021": {
+  "hlm": "correct",
+  "note": "Tab scroll button, left/right reworded back/forward"
+ },
+ "key2205_022": {
+  "hlm": "correct",
+  "note": "Copyable input value master, id index shifted 2 to 3"
+ },
+ "key2205_023": {
+  "hlm": "correct",
+  "note": "Copy button for same input, id index shifted"
+ },
+ "key2205_024": {
+  "hlm": "correct",
+  "note": "Same field name displayName"
+ },
+ "key2205_025": {
+  "hlm": "correct",
+  "sim": "correct",
+  "note": "Same field name displayNameHtml"
+ },
+ "key2205_026": {
+  "hlm": "correct",
+  "note": "Frontend URL help, prefix now attributes."
+ },
+ "key2205_027": {
+  "hlm": "correct",
+  "note": "Frontend URL help, prefix now attributes."
+ },
+ "key2205_028": {
+  "hlm": "correct",
+  "note": "Same field name attributes.frontendUrl"
+ },
+ "key2205_029": {
+  "hlm": "correct",
+  "note": "Require SSL help, key renamed sslRequired"
+ },
+ "key2205_030": {
+  "hlm": "correct",
+  "note": "Require SSL help, key renamed sslRequired"
+ },
+ "key2205_031": {
+  "hlm": "correct",
+  "s2": "correct",
+  "note": "Same select showing External requests, id sslRequired"
+ },
+ "key2205_032": {
+  "hlm": "correct",
+  "note": "Same help, clients: prefix dropped"
+ },
+ "key2205_033": {
+  "hlm": "correct",
+  "note": "Same help, clients: prefix dropped"
+ },
+ "key2205_034": {
+  "hlm": "correct",
+  "note": "User-managed access help, key renamed userManagedAccessAllowed"
+ },
+ "key2205_035": {
+  "hlm": "correct",
+  "note": "User-managed access help, key renamed userManagedAccessAllowed"
+ },
+ "key2205_036": {
+  "hlm": "correct",
+  "note": "Same switch, now named userManagedAccessAllowed; accessible name is off"
+ },
+ "key2205_037": {
+  "hlm": "correct",
+  "note": "Same switch, now named userManagedAccessAllowed; accessible name is off"
+ },
+ "key2205_038": {
+  "hlm": "correct",
+  "note": "Same switch, now named userManagedAccessAllowed; accessible name is off"
+ },
+ "key2205_039": {
+  "hlm": "correct",
+  "sim": "wrong",
+  "note": "hlm endpoints help; sim is organizationsEnabled help"
+ },
+ "key2205_040": {
+  "hlm": "correct",
+  "sim": "wrong",
+  "note": "hlm endpoints help; sim is organizationsEnabled help"
+ },
+ "key2205_041": {
+  "hlm": "correct",
+  "note": "Same General-tab button, test id renamed"
+ },
+ "key2205_042": {
+  "hlm": "correct",
+  "note": "Same General-tab button, test id renamed"
+ },
+ "key2205_043": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "s2": "wrong",
+  "note": "Items-per-page toggle healed to search / page-navigation button"
+ },
+ "key2205_044": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "s2": "wrong",
+  "note": "Items-per-page toggle healed to search / page-navigation button"
+ },
+ "key2205_045": {
+  "hlm": "correct",
+  "sim": "correct",
+  "note": "Create policy renamed; test id gained -anonymous subtab suffix"
+ },
+ "key2205_046": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "s2": "wrong",
+  "note": "Items-per-page toggle healed to search / page-navigation button"
+ },
+ "key2205_047": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "s2": "wrong",
+  "note": "Items-per-page toggle healed to next/previous page and masthead Help"
+ },
+ "key2205_048": {
+  "hlm": "wrong",
+  "sim": "unclear",
+  "note": "hlm clientId help; sim protocol help may be the client-type field"
+ },
+ "key2205_049": {
+  "hlm": "wrong",
+  "sim": "unclear",
+  "note": "hlm clientId help; sim protocol help may be the client-type field"
+ },
+ "key2205_050": {
+  "hlm": "correct",
+  "note": "Same wizard button text, test id removed"
+ },
+ "key2205_051": {
+  "hlm": "correct",
+  "note": "Same wizard button text, test id removed"
+ },
+ "key2205_052": {
+  "hlm": "correct",
+  "note": "Same wizard button text, test id removed"
+ },
+ "key2205_053": {
+  "hlm": "correct",
+  "s2": "wrong",
+  "note": "hlm same protocol/Type input; s2 is editor presentation div"
+ },
+ "key2205_054": {
+  "hlm": "correct",
+  "note": "Logo link, account console v3; href ./ became /"
+ },
+ "key2205_055": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "s2": "wrong",
+  "note": "Sign out healed to menu toggles containing it, and Cancel"
+ },
+ "key2205_056": {
+  "hlm": "correct",
+  "note": "Same field name=name"
+ },
+ "key2205_057": {
+  "hlm": "wrong",
+  "sim": "correct",
+  "s2": "wrong",
+  "note": "hlm Name, s2 Display order; sim description, input became textarea"
+ },
+ "key2205_058": {
+  "hlm": "wrong",
+  "sim": "correct",
+  "s2": "wrong",
+  "note": "hlm Name, s2 Display order; sim description, input became textarea"
+ },
+ "key2205_059": {
+  "hlm": "wrong",
+  "sim": "correct",
+  "note": "hlm description help; sim type help"
+ },
+ "key2205_060": {
+  "hlm": "wrong",
+  "sim": "correct",
+  "note": "hlm description help; sim type help"
+ },
+ "key2205_061": {
+  "hlm": "correct",
+  "note": "Protocol help, prefix dropped"
+ },
+ "key2205_062": {
+  "hlm": "correct",
+  "note": "Protocol help, prefix dropped"
+ },
+ "key2205_063": {
+  "hlm": "correct",
+  "note": "Display on consent screen help, attributes. key"
+ },
+ "key2205_064": {
+  "hlm": "correct",
+  "note": "Display on consent screen help, attributes. key"
+ },
+ "key2205_065": {
+  "hlm": "correct",
+  "note": "Same switch, attributes.display.on.consent.screen"
+ },
+ "key2205_066": {
+  "hlm": "correct",
+  "note": "Consent screen text help, attributes. key"
+ },
+ "key2205_067": {
+  "hlm": "correct",
+  "note": "Consent screen text help, attributes. key"
+ },
+ "key2205_068": {
+  "hlm": "correct",
+  "note": "Same textarea name"
+ },
+ "key2205_069": {
+  "hlm": "correct",
+  "note": "Include in token scope help, attributes. key"
+ },
+ "key2205_070": {
+  "hlm": "correct",
+  "note": "Include in token scope help, attributes. key"
+ },
+ "key2205_071": {
+  "hlm": "wrong",
+  "sim": "correct",
+  "note": "hlm is display-on-consent switch; sim is include-in-token-scope"
+ },
+ "key2205_072": {
+  "hlm": "correct",
+  "note": "Display order help, attributes.gui.order"
+ },
+ "key2205_073": {
+  "hlm": "correct",
+  "note": "Display order help, attributes.gui.order"
+ },
+ "key2205_074": {
+  "hlm": "correct",
+  "note": "Same number input, Display order"
+ },
+ "key2205_075": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "note": "Items-per-page toggle healed to search / page-navigation button"
+ },
+ "key2205_076": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "s2": "wrong",
+  "note": "Items-per-page toggle healed to search / page-navigation button"
+ },
+ "key2205_077": {
+  "hlm": "correct",
+  "note": "Event listeners help, key eventsListeners"
+ },
+ "key2205_078": {
+  "hlm": "correct",
+  "note": "Event listeners help, key eventsListeners"
+ },
+ "key2205_079": {
+  "hlm": "correct",
+  "s2": "correct",
+  "note": "Chip remove for jboss-logging, label Remove became close; random ids differ"
+ },
+ "key2205_080": {
+  "hlm": "wrong",
+  "sim": "unclear",
+  "note": "hlm is event-type search; sim typeahead plausibly listeners select, not provable"
+ },
+ "key2205_081": {
+  "hlm": "unclear",
+  "s2": "unclear",
+  "note": "Clear input value may clear selections or only typed text"
+ },
+ "key2205_082": {
+  "hlm": "correct",
+  "note": "Same login setting help, realm-settings: prefix dropped"
+ },
+ "key2205_083": {
+  "hlm": "correct",
+  "note": "Same login setting help, realm-settings: prefix dropped"
+ },
+ "key2205_084": {
+  "hlm": "correct",
+  "note": "Same login setting help, realm-settings: prefix dropped"
+ },
+ "key2205_085": {
+  "hlm": "correct",
+  "note": "Same login setting help, realm-settings: prefix dropped"
+ },
+ "key2205_086": {
+  "hlm": "correct",
+  "note": "Same login setting help, realm-settings: prefix dropped"
+ },
+ "key2205_087": {
+  "hlm": "correct",
+  "note": "Same login setting help, realm-settings: prefix dropped"
+ },
+ "key2205_088": {
+  "hlm": "correct",
+  "note": "Same login setting help, realm-settings: prefix dropped"
+ },
+ "key2205_089": {
+  "hlm": "correct",
+  "note": "Same login setting help, realm-settings: prefix dropped"
+ },
+ "key2205_090": {
+  "hlm": "correct",
+  "note": "Same login setting help, realm-settings: prefix dropped"
+ },
+ "key2205_091": {
+  "hlm": "correct",
+  "note": "Same login setting help, realm-settings: prefix dropped"
+ },
+ "key2205_092": {
+  "hlm": "correct",
+  "note": "Same login setting help, realm-settings: prefix dropped"
+ },
+ "key2205_093": {
+  "hlm": "correct",
+  "note": "Same login setting help, realm-settings: prefix dropped"
+ },
+ "key2205_094": {
+  "hlm": "correct",
+  "note": "Same login setting help, realm-settings: prefix dropped"
+ },
+ "key2205_095": {
+  "hlm": "correct",
+  "note": "Same login setting help, realm-settings: prefix dropped"
+ },
+ "key2205_096": {
+  "hlm": "correct",
+  "note": "Same login setting help, realm-settings: prefix dropped"
+ },
+ "key2205_097": {
+  "hlm": "correct",
+  "note": "Same login setting help, realm-settings: prefix dropped"
+ },
+ "key2205_098": {
+  "hlm": "wrong",
+  "sim": "correct",
+  "note": "hlm is Enable SSL checkbox; sim same name smtpServer.from"
+ },
+ "key2205_099": {
+  "hlm": "wrong",
+  "sim": "correct",
+  "note": "hlm is Enable SSL checkbox; sim same name smtpServer.from"
+ },
+ "key2205_100": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "note": "Authentication help healed to envelopeFrom / fromDisplayName help"
+ },
+ "key2205_101": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "note": "Authentication help healed to envelopeFrom / fromDisplayName help"
+ },
+ "key2205_102": {
+  "hlm": "correct",
+  "note": "Same field name smtpServer.fromDisplayName"
+ },
+ "key2205_103": {
+  "hlm": "correct",
+  "note": "Same field name smtpServer.fromDisplayName"
+ },
+ "key2205_104": {
+  "hlm": "correct",
+  "note": "Same field name smtpServer.replyTo"
+ },
+ "key2205_105": {
+  "hlm": "correct",
+  "note": "Reply-to display name help, prefix now smtpServer."
+ },
+ "key2205_106": {
+  "hlm": "correct",
+  "note": "Reply-to display name help, prefix now smtpServer."
+ },
+ "key2205_107": {
+  "hlm": "correct",
+  "note": "Same field name smtpServer.replyToDisplayName"
+ },
+ "key2205_108": {
+  "hlm": "correct",
+  "note": "Envelope from help, prefix now smtpServer."
+ },
+ "key2205_109": {
+  "hlm": "correct",
+  "note": "Envelope from help, prefix now smtpServer."
+ },
+ "key2205_110": {
+  "hlm": "correct",
+  "note": "Same field name smtpServer.envelopeFrom"
+ },
+ "key2205_111": {
+  "hlm": "wrong",
+  "sim": "correct",
+  "note": "hlm is Port; sim same name smtpServer.host"
+ },
+ "key2205_112": {
+  "hlm": "correct",
+  "note": "Same field name smtpServer.port"
+ },
+ "key2205_113": {
+  "hlm": "correct",
+  "note": "SMTP authentication switch, now smtpServer.auth; name reads disabled"
+ },
+ "key2205_114": {
+  "hlm": "correct",
+  "note": "SMTP authentication switch, now smtpServer.auth; name reads disabled"
+ },
+ "key2205_115": {
+  "hlm": "correct",
+  "note": "SMTP authentication switch, now smtpServer.auth; name reads disabled"
+ },
+ "key2205_116": {
+  "hlm": "correct",
+  "note": "Same theme help, realm-settings: prefix dropped"
+ },
+ "key2205_117": {
+  "hlm": "correct",
+  "note": "Same theme help, realm-settings: prefix dropped"
+ },
+ "key2205_118": {
+  "hlm": "correct",
+  "note": "Same theme help, realm-settings: prefix dropped"
+ },
+ "key2205_119": {
+  "hlm": "correct",
+  "note": "Same theme help, realm-settings: prefix dropped"
+ },
+ "key2205_120": {
+  "hlm": "correct",
+  "note": "Same theme help, realm-settings: prefix dropped"
+ },
+ "key2205_121": {
+  "hlm": "correct",
+  "note": "Same theme help, realm-settings: prefix dropped"
+ },
+ "key2205_122": {
+  "hlm": "correct",
+  "note": "Same theme help, realm-settings: prefix dropped"
+ },
+ "key2205_123": {
+  "hlm": "correct",
+  "note": "Same theme help, realm-settings: prefix dropped"
+ },
+ "key2205_124": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "s2": "wrong",
+  "note": "Items-per-page toggle healed to search / page-navigation button"
+ },
+ "key2205_125": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "s2": "wrong",
+  "note": "Items-per-page toggle healed to search / page-navigation button"
+ },
+ "key2205_126": {
+  "hlm": "correct",
+  "note": "Internationalization help, key internationalizationEnabled"
+ },
+ "key2205_127": {
+  "hlm": "correct",
+  "note": "Internationalization help, key internationalizationEnabled"
+ },
+ "key2205_128": {
+  "hlm": "correct",
+  "note": "Same Internationalization switch, id/test id renamed"
+ },
+ "key2205_129": {
+  "hlm": "correct",
+  "note": "Same Internationalization switch, id/test id renamed"
+ },
+ "key2205_130": {
+  "hlm": "unclear",
+  "sim": "wrong",
+  "note": "hlm Add translation may be renamed successor; sim is a tab"
+ },
+ "key2205_131": {
+  "hlm": "correct",
+  "note": "Same header help, gained browserSecurityHeaders. prefix"
+ },
+ "key2205_132": {
+  "hlm": "correct",
+  "note": "Same header help, gained browserSecurityHeaders. prefix"
+ },
+ "key2205_133": {
+  "hlm": "wrong",
+  "sim": "correct",
+  "note": "hlm is CSP-Report-Only field; sim same name attribute"
+ },
+ "key2205_134": {
+  "hlm": "correct",
+  "sim": "wrong",
+  "note": "hlm same header help; sim is a different header help"
+ },
+ "key2205_135": {
+  "hlm": "correct",
+  "sim": "wrong",
+  "note": "hlm same header help; sim is a different header help"
+ },
+ "key2205_136": {
+  "hlm": "wrong",
+  "sim": "correct",
+  "note": "hlm is CSP-Report-Only field; sim same name attribute"
+ },
+ "key2205_137": {
+  "hlm": "correct",
+  "note": "Same header help, gained browserSecurityHeaders. prefix"
+ },
+ "key2205_138": {
+  "hlm": "correct",
+  "note": "Same header help, gained browserSecurityHeaders. prefix"
+ },
+ "key2205_139": {
+  "hlm": "correct",
+  "note": "Same field name contentSecurityPolicyReportOnly"
+ },
+ "key2205_140": {
+  "hlm": "correct",
+  "sim": "wrong",
+  "note": "hlm same header help; sim is a different header help"
+ },
+ "key2205_141": {
+  "hlm": "correct",
+  "sim": "wrong",
+  "note": "hlm same header help; sim is a different header help"
+ },
+ "key2205_142": {
+  "hlm": "wrong",
+  "sim": "correct",
+  "note": "hlm is CSP-Report-Only field; sim same name attribute"
+ },
+ "key2205_143": {
+  "hlm": "correct",
+  "sim": "wrong",
+  "note": "hlm same header help; sim is a different header help"
+ },
+ "key2205_144": {
+  "hlm": "correct",
+  "sim": "wrong",
+  "note": "hlm same header help; sim is a different header help"
+ },
+ "key2205_145": {
+  "hlm": "wrong",
+  "sim": "correct",
+  "note": "hlm is CSP-Report-Only field; sim same name attribute"
+ },
+ "key2205_146": {
+  "hlm": "correct",
+  "note": "Same header help, gained browserSecurityHeaders. prefix"
+ },
+ "key2205_147": {
+  "hlm": "correct",
+  "note": "Same header help, gained browserSecurityHeaders. prefix"
+ },
+ "key2205_148": {
+  "hlm": "wrong",
+  "sim": "correct",
+  "note": "hlm is CSP-Report-Only field; sim same name attribute"
+ },
+ "key2205_149": {
+  "hlm": "correct",
+  "sim": "wrong",
+  "note": "hlm same header help; sim is a different header help"
+ },
+ "key2205_150": {
+  "hlm": "correct",
+  "sim": "wrong",
+  "note": "hlm same header help; sim is a different header help"
+ },
+ "key2205_151": {
+  "hlm": "wrong",
+  "sim": "correct",
+  "note": "hlm is CSP-Report-Only field; sim same name attribute"
+ },
+ "key2205_152": {
+  "hlm": "correct",
+  "note": "Same header help, gained browserSecurityHeaders. prefix"
+ },
+ "key2205_153": {
+  "hlm": "correct",
+  "note": "Same header help, gained browserSecurityHeaders. prefix"
+ },
+ "key2205_154": {
+  "hlm": "wrong",
+  "sim": "correct",
+  "note": "hlm is CSP-Report-Only field; sim same name attribute"
+ },
+ "key2205_155": {
+  "hlm": "correct",
+  "note": "Same session setting help, realm-settings: prefix dropped"
+ },
+ "key2205_156": {
+  "hlm": "correct",
+  "note": "Same session setting help, realm-settings: prefix dropped"
+ },
+ "key2205_157": {
+  "hlm": "correct",
+  "note": "Same session setting help, realm-settings: prefix dropped"
+ },
+ "key2205_158": {
+  "hlm": "correct",
+  "note": "Same session setting help, realm-settings: prefix dropped"
+ },
+ "key2205_159": {
+  "hlm": "correct",
+  "note": "Same session setting help, realm-settings: prefix dropped"
+ },
+ "key2205_160": {
+  "hlm": "correct",
+  "note": "Same session setting help, realm-settings: prefix dropped"
+ },
+ "key2205_161": {
+  "hlm": "correct",
+  "note": "Same session setting help, realm-settings: prefix dropped"
+ },
+ "key2205_162": {
+  "hlm": "correct",
+  "note": "Same session setting help, realm-settings: prefix dropped"
+ },
+ "key2205_163": {
+  "hlm": "correct",
+  "note": "Same session setting help, realm-settings: prefix dropped"
+ },
+ "key2205_164": {
+  "hlm": "correct",
+  "note": "Same session setting help, realm-settings: prefix dropped"
+ },
+ "key2205_165": {
+  "hlm": "correct",
+  "note": "Same session setting help, realm-settings: prefix dropped"
+ },
+ "key2205_166": {
+  "hlm": "correct",
+  "note": "Same session setting help, realm-settings: prefix dropped"
+ },
+ "key2205_167": {
+  "hlm": "correct",
+  "note": "Same session setting help, realm-settings: prefix dropped"
+ },
+ "key2205_168": {
+  "hlm": "correct",
+  "note": "Same session setting help, realm-settings: prefix dropped"
+ },
+ "key2205_169": {
+  "hlm": "correct",
+  "note": "Same session setting help, realm-settings: prefix dropped"
+ },
+ "key2205_170": {
+  "hlm": "correct",
+  "note": "Same session setting help, realm-settings: prefix dropped"
+ },
+ "key2205_171": {
+  "hlm": "correct",
+  "note": "Same session setting help, realm-settings: prefix dropped"
+ },
+ "key2205_172": {
+  "hlm": "correct",
+  "note": "Same session setting help, realm-settings: prefix dropped"
+ },
+ "key2205_173": {
+  "hlm": "correct",
+  "note": "Same session setting help, realm-settings: prefix dropped"
+ },
+ "key2205_174": {
+  "hlm": "correct",
+  "note": "Same session setting help, realm-settings: prefix dropped"
+ },
+ "key2205_175": {
+  "hlm": "correct",
+  "note": "Same token setting help, realm-settings: prefix dropped"
+ },
+ "key2205_176": {
+  "hlm": "correct",
+  "note": "Same token setting help, realm-settings: prefix dropped"
+ },
+ "key2205_177": {
+  "hlm": "correct",
+  "note": "Same token setting help, realm-settings: prefix dropped"
+ },
+ "key2205_178": {
+  "hlm": "correct",
+  "note": "Same token setting help, realm-settings: prefix dropped"
+ },
+ "key2205_179": {
+  "hlm": "correct",
+  "note": "Same token setting help, realm-settings: prefix dropped"
+ },
+ "key2205_180": {
+  "hlm": "correct",
+  "note": "Same token setting help, realm-settings: prefix dropped"
+ },
+ "key2205_181": {
+  "hlm": "correct",
+  "sim": "wrong",
+  "note": "hlm shortVerificationUri help; sim is oAuthDevicePollingInterval help"
+ },
+ "key2205_182": {
+  "hlm": "correct",
+  "sim": "wrong",
+  "note": "hlm shortVerificationUri help; sim is oAuthDevicePollingInterval help"
+ },
+ "key2205_183": {
+  "hlm": "correct",
+  "note": "Same token setting help, realm-settings: prefix dropped"
+ },
+ "key2205_184": {
+  "hlm": "correct",
+  "note": "Same token setting help, realm-settings: prefix dropped"
+ },
+ "key2205_185": {
+  "hlm": "correct",
+  "note": "Same token setting help, realm-settings: prefix dropped"
+ },
+ "key2205_186": {
+  "hlm": "correct",
+  "note": "Same token setting help, realm-settings: prefix dropped"
+ },
+ "key2205_187": {
+  "hlm": "correct",
+  "note": "Same token setting help, realm-settings: prefix dropped"
+ },
+ "key2205_188": {
+  "hlm": "correct",
+  "note": "Same token setting help, realm-settings: prefix dropped"
+ },
+ "key2205_189": {
+  "hlm": "correct",
+  "note": "Same token setting help, realm-settings: prefix dropped"
+ },
+ "key2205_190": {
+  "hlm": "correct",
+  "note": "Same token setting help, realm-settings: prefix dropped"
+ },
+ "key2205_191": {
+  "hlm": "correct",
+  "note": "Same token setting help, realm-settings: prefix dropped"
+ },
+ "key2205_192": {
+  "hlm": "correct",
+  "note": "Same token setting help, realm-settings: prefix dropped"
+ },
+ "key2205_193": {
+  "hlm": "correct",
+  "note": "Same token setting help, realm-settings: prefix dropped"
+ },
+ "key2205_194": {
+  "hlm": "correct",
+  "note": "Same token setting help, realm-settings: prefix dropped"
+ },
+ "key2205_195": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "s2": "wrong",
+  "note": "Items-per-page toggle healed to search / page-navigation button"
+ },
+ "key2205_196": {
+  "hlm": "wrong",
+  "sim": "wrong",
+  "s2": "wrong",
+  "note": "Items-per-page toggle healed to search / page-navigation button"
+ }
+}

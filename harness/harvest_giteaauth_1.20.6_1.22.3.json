@@ -1,0 +1,3049 @@
+[
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Dashboard\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"New Repository\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a data-v-156fe7d0=\"\" class=\"gt-df gt-ac muted\" href=\"/repo/create\" data-tooltip-content=\"New Repository\" aria-label=\"New Repository\"><svg data-v-156fe7d0=\"\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\" width=\"16\" height=\"16\" aria-hidden=\"true\" class=\"svg octicon-plus\"><path d=\"M7.75 2a.75",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Dashboard\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/user/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "username"
+  },
+  "tag": "input",
+  "text": "tester",
+  "html": "<input id=\"username\" name=\"name\" value=\"tester\" data-name=\"tester\" autofocus=\"\" required=\"\" maxlength=\"40\">",
+  "page": "/user/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"name\"]"
+  },
+  "tag": "input",
+  "text": "tester",
+  "html": "<input id=\"username\" name=\"name\" value=\"tester\" data-name=\"tester\" autofocus=\"\" required=\"\" maxlength=\"40\">",
+  "page": "/user/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "full_name"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"full_name\" name=\"full_name\" value=\"\" maxlength=\"100\">",
+  "page": "/user/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"full_name\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"full_name\" name=\"full_name\" value=\"\" maxlength=\"100\">",
+  "page": "/user/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_44"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"keep_email_private\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_44\">",
+  "page": "/user/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"keep_email_private\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"keep_email_private\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_44\">",
+  "page": "/user/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "description"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea id=\"description\" name=\"description\" rows=\"2\" placeholder=\"Tell us a little bit about yourself\" maxlength=\"255\"></textarea>",
+  "page": "/user/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"description\"]"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea id=\"description\" name=\"description\" rows=\"2\" placeholder=\"Tell us a little bit about yourself\" maxlength=\"255\"></textarea>",
+  "page": "/user/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "website"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"website\" name=\"website\" type=\"url\" value=\"\" maxlength=\"255\">",
+  "page": "/user/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"website\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"website\" name=\"website\" type=\"url\" value=\"\" maxlength=\"255\">",
+  "page": "/user/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "location"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"location\" name=\"location\" value=\"\" maxlength=\"50\">",
+  "page": "/user/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"location\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"location\" name=\"location\" value=\"\" maxlength=\"50\">",
+  "page": "/user/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_45"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"keep_activity_private\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_45\">",
+  "page": "/user/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"keep_activity_private\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"keep_activity_private\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_45\">",
+  "page": "/user/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_46"
+  },
+  "tag": "input",
+  "text": "lookup",
+  "html": "<input name=\"source\" value=\"lookup\" type=\"radio\" checked=\"\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_46\">",
+  "page": "/user/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "gravatar"
+  },
+  "tag": "input",
+  "text": "tester@example.test",
+  "html": "<input id=\"gravatar\" name=\"gravatar\" value=\"tester@example.test\">",
+  "page": "/user/settings",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"gravatar\"]"
+  },
+  "tag": "input",
+  "text": "tester@example.test",
+  "html": "<input id=\"gravatar\" name=\"gravatar\" value=\"tester@example.test\">",
+  "page": "/user/settings",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_47"
+  },
+  "tag": "input",
+  "text": "local",
+  "html": "<input name=\"source\" value=\"local\" type=\"radio\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_47\">",
+  "page": "/user/settings",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"avatar\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"avatar\" type=\"file\" accept=\"image/png,image/jpeg,image/gif,image/webp\">",
+  "page": "/user/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Dashboard\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/user/settings/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "old_password"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"old_password\" name=\"old_password\" type=\"password\" autocomplete=\"current-password\" autofocus=\"\" required=\"\">",
+  "page": "/user/settings/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"old_password\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"old_password\" name=\"old_password\" type=\"password\" autocomplete=\"current-password\" autofocus=\"\" required=\"\">",
+  "page": "/user/settings/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "password"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"password\" name=\"password\" type=\"password\" autocomplete=\"new-password\" required=\"\">",
+  "page": "/user/settings/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "retype"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"retype\" name=\"retype\" type=\"password\" autocomplete=\"new-password\" required=\"\">",
+  "page": "/user/settings/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"retype\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"retype\" name=\"retype\" type=\"password\" autocomplete=\"new-password\" required=\"\">",
+  "page": "/user/settings/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "email"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"email\" name=\"email\" type=\"email\" required=\"\">",
+  "page": "/user/settings/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"email\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"email\" name=\"email\" type=\"email\" required=\"\">",
+  "page": "/user/settings/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "password-confirmation"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"password-confirmation\" name=\"password\" type=\"password\" autocomplete=\"off\" required=\"\">",
+  "page": "/user/settings/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Dashboard\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "ui"
+  },
+  "tag": "div",
+  "text": "auto",
+  "html": "<div class=\"ui selection dropdown\" id=\"ui\" tabindex=\"0\" role=\"combobox\" aria-haspopup=\"listbox\" aria-controls=\"_aria_auto_id_12\" aria-expanded=\"false\">\n\t\t\t\t\t\t\t<input name=\"theme\" type=\"hidden\" value=\"auto\">\n\t\t\t\t\t\t\t<svg viewBox=\"0 0 16 16\" class=\"dropdown icon svg octicon-triangle-down\" width=\"14\" he",
+  "page": "/user/settings/appearance",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "language"
+  },
+  "tag": "div",
+  "text": "English",
+  "html": "<div class=\"ui language selection dropdown\" id=\"language\" tabindex=\"0\" role=\"combobox\" aria-haspopup=\"listbox\" aria-controls=\"_aria_auto_id_16\" aria-expanded=\"false\">\n\t\t\t\t\t\t<input name=\"language\" type=\"hidden\" value=\"en-US\">\n\t\t\t\t\t\t<svg viewBox=\"0 0 16 16\" class=\"dropdown icon svg octicon-triangle-do",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_72"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"reference\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_72\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"reference\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"reference\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_72\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_73"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"label\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_73\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"label\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"label\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_73\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_74"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"milestone\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_74\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"milestone\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"milestone\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_74\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_75"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"assignee\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_75\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"assignee\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"assignee\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_75\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_76"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"title\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_76\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"title\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"title\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_76\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_77"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"branch\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_77\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"branch\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"branch\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_77\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_78"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"time_tracking\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_78\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"time_tracking\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"time_tracking\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_78\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_79"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"deadline\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_79\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"deadline\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"deadline\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_79\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_80"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"dependency\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_80\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"dependency\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"dependency\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_80\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_81"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"lock\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_81\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"lock\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"lock\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_81\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_82"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"review_request\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_82\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"review_request\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"review_request\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_82\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_83"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"pull_request_push\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_83\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"pull_request_push\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"pull_request_push\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_83\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_84"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"project\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_84\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"project\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"project\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_84\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_85"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"issue_ref\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_85\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"issue_ref\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"issue_ref\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_85\">",
+  "page": "/user/settings/appearance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Dashboard\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/user/settings/security",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nickname"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"nickname\" name=\"nickname\" type=\"text\" required=\"\">",
+  "page": "/user/settings/security",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"nickname\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"nickname\" name=\"nickname\" type=\"text\" required=\"\">",
+  "page": "/user/settings/security",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "register-webauthn"
+  },
+  "tag": "button",
+  "text": "Add Security Key",
+  "html": "<button id=\"register-webauthn\" class=\"ui green button\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-key\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M10.5 0a5.499 5.499 0 1 1-1.288 10.848l-.932.932a.749.749 0 0 1-.53.22H7v.75a.749.749 0 0 1-.22.53l-.5.5a.749.749 0 0 1-.53.22H5v.75a.749.749 0 0",
+  "page": "/user/settings/security",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Dashboard\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/user/settings/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "name"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"name\" name=\"name\" value=\"\" autofocus=\"\" required=\"\" maxlength=\"255\">",
+  "page": "/user/settings/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"name\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"name\" name=\"name\" value=\"\" autofocus=\"\" required=\"\" maxlength=\"255\">",
+  "page": "/user/settings/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "access-token-scope-activitypub"
+  },
+  "tag": "select",
+  "text": "",
+  "html": "<select class=\"ui selection access-token-select\" name=\"scope\" id=\"access-token-scope-activitypub\"><option value=\"\">No Access</option><option value=\"read:activitypub\">Read</option><option value=\"write:activitypub\">Read and Write</option></select>",
+  "page": "/user/settings/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "access-token-scope-admin"
+  },
+  "tag": "select",
+  "text": "",
+  "html": "<select class=\"ui selection access-token-select\" name=\"scope\" id=\"access-token-scope-admin\"><option value=\"\">No Access</option><option value=\"read:admin\">Read</option><option value=\"write:admin\">Read and Write</option></select>",
+  "page": "/user/settings/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "access-token-scope-issue"
+  },
+  "tag": "select",
+  "text": "",
+  "html": "<select class=\"ui selection access-token-select\" name=\"scope\" id=\"access-token-scope-issue\"><option value=\"\">No Access</option><option value=\"read:issue\">Read</option><option value=\"write:issue\">Read and Write</option></select>",
+  "page": "/user/settings/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "access-token-scope-misc"
+  },
+  "tag": "select",
+  "text": "",
+  "html": "<select class=\"ui selection access-token-select\" name=\"scope\" id=\"access-token-scope-misc\"><option value=\"\">No Access</option><option value=\"read:misc\">Read</option><option value=\"write:misc\">Read and Write</option></select>",
+  "page": "/user/settings/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "access-token-scope-notification"
+  },
+  "tag": "select",
+  "text": "",
+  "html": "<select class=\"ui selection access-token-select\" name=\"scope\" id=\"access-token-scope-notification\"><option value=\"\">No Access</option><option value=\"read:notification\">Read</option><option value=\"write:notification\">Read and Write</option></select>",
+  "page": "/user/settings/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "access-token-scope-organization"
+  },
+  "tag": "select",
+  "text": "",
+  "html": "<select class=\"ui selection access-token-select\" name=\"scope\" id=\"access-token-scope-organization\"><option value=\"\">No Access</option><option value=\"read:organization\">Read</option><option value=\"write:organization\">Read and Write</option></select>",
+  "page": "/user/settings/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "access-token-scope-package"
+  },
+  "tag": "select",
+  "text": "",
+  "html": "<select class=\"ui selection access-token-select\" name=\"scope\" id=\"access-token-scope-package\"><option value=\"\">No Access</option><option value=\"read:package\">Read</option><option value=\"write:package\">Read and Write</option></select>",
+  "page": "/user/settings/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "access-token-scope-repository"
+  },
+  "tag": "select",
+  "text": "",
+  "html": "<select class=\"ui selection access-token-select\" name=\"scope\" id=\"access-token-scope-repository\"><option value=\"\">No Access</option><option value=\"read:repository\">Read</option><option value=\"write:repository\">Read and Write</option></select>",
+  "page": "/user/settings/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "access-token-scope-user"
+  },
+  "tag": "select",
+  "text": "",
+  "html": "<select class=\"ui selection access-token-select\" name=\"scope\" id=\"access-token-scope-user\"><option value=\"\">No Access</option><option value=\"read:user\">Read</option><option value=\"write:user\">Read and Write</option></select>",
+  "page": "/user/settings/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "scoped-access-submit"
+  },
+  "tag": "button",
+  "text": "Generate Token",
+  "html": "<button id=\"scoped-access-submit\" class=\"ui green button\">\n\t\t\t\t\tGenerate Token\n\t\t\t\t</button>",
+  "page": "/user/settings/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "application-name"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"application-name\" name=\"application_name\" value=\"\" required=\"\" maxlength=\"255\">",
+  "page": "/user/settings/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"application_name\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"application-name\" name=\"application_name\" value=\"\" required=\"\" maxlength=\"255\">",
+  "page": "/user/settings/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "redirect-uris"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea name=\"redirect_uris\" id=\"redirect-uris\"></textarea>",
+  "page": "/user/settings/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"redirect_uris\"]"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea name=\"redirect_uris\" id=\"redirect-uris\"></textarea>",
+  "page": "/user/settings/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_40"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"confidential_client\" checked=\"\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_40\">",
+  "page": "/user/settings/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"confidential_client\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"confidential_client\" checked=\"\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_40\">",
+  "page": "/user/settings/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Dashboard\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/user/settings/keys",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "add-ssh-button"
+  },
+  "tag": "button",
+  "text": "Add Key",
+  "html": "<button id=\"add-ssh-button\" class=\"ui primary tiny show-panel button\" data-panel=\"#add-ssh-key-panel\">\n\t\t\tAdd Key\n\t\t</button>",
+  "page": "/user/settings/keys",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Dashboard\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/repo/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "repo_name"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"repo_name\" name=\"repo_name\" value=\"\" autofocus=\"\" required=\"\" maxlength=\"100\">",
+  "page": "/repo/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"repo_name\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"repo_name\" name=\"repo_name\" value=\"\" autofocus=\"\" required=\"\" maxlength=\"100\">",
+  "page": "/repo/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"private\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"private\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_881\">",
+  "page": "/repo/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "description"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea id=\"description\" name=\"description\" placeholder=\"Enter short description (optional)\" maxlength=\"2048\"></textarea>",
+  "page": "/repo/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"description\"]"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea id=\"description\" name=\"description\" placeholder=\"Enter short description (optional)\" maxlength=\"2048\"></textarea>",
+  "page": "/repo/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"auto_init\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"auto_init\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_888\">",
+  "page": "/repo/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "default_branch"
+  },
+  "tag": "input",
+  "text": "main",
+  "html": "<input id=\"default_branch\" name=\"default_branch\" value=\"main\" placeholder=\"main\">",
+  "page": "/repo/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"default_branch\"]"
+  },
+  "tag": "input",
+  "text": "main",
+  "html": "<input id=\"default_branch\" name=\"default_branch\" value=\"main\" placeholder=\"main\">",
+  "page": "/repo/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"template\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"template\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_889\">",
+  "page": "/repo/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Dashboard\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/org/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "org_name"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"org_name\" name=\"org_name\" value=\"\" autofocus=\"\" required=\"\" maxlength=\"40\">",
+  "page": "/org/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"org_name\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"org_name\" name=\"org_name\" value=\"\" autofocus=\"\" required=\"\" maxlength=\"40\">",
+  "page": "/org/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_40"
+  },
+  "tag": "input",
+  "text": "0",
+  "html": "<input class=\"enable-system-radio hidden\" name=\"visibility\" type=\"radio\" value=\"0\" checked=\"\" tabindex=\"0\" id=\"_aria_auto_id_40\">",
+  "page": "/org/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_41"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input class=\"enable-system-radio hidden\" name=\"visibility\" type=\"radio\" value=\"1\" tabindex=\"0\" id=\"_aria_auto_id_41\">",
+  "page": "/org/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_42"
+  },
+  "tag": "input",
+  "text": "2",
+  "html": "<input class=\"enable-system-radio hidden\" name=\"visibility\" type=\"radio\" value=\"2\" tabindex=\"0\" id=\"_aria_auto_id_42\">",
+  "page": "/org/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_43"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"repo_admin_change_team_access\" checked=\"\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_43\">",
+  "page": "/org/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"repo_admin_change_team_access\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"repo_admin_change_team_access\" checked=\"\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_43\">",
+  "page": "/org/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Dashboard\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/tester/demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"RSS Feed\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a class=\"rss-icon gt-ml-3\" href=\"/tester/demo.rss\" data-tooltip-content=\"RSS Feed\" aria-label=\"RSS Feed\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-rss\" width=\"18\" height=\"18\" aria-hidden=\"true\"><path d=\"M2.002 2.725a.75.75 0 0 1 .797-.699C8.79 2.42 13.58 7.21 13.974 13.201a.75.75 0 0 1-1.497.098 ",
+  "page": "/tester/demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "manage_topic"
+  },
+  "tag": "button",
+  "text": "Manage Topics",
+  "html": "<button id=\"manage_topic\" class=\"btn interact-fg gt-ml-2 gt-font-12\">Manage Topics</button>",
+  "page": "/tester/demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-pull-request"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"new-pull-request\" role=\"button\" class=\"ui compact basic button\" href=\"/tester/demo/compare/main...main\" data-tooltip-content=\"New Pull Request\" aria-label=\"New Pull Request\">\n\t\t\t\t\t\t<svg viewBox=\"0 0 16 16\" class=\"svg octicon-git-pull-request\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=",
+  "page": "/tester/demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"New Pull Request\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"new-pull-request\" role=\"button\" class=\"ui compact basic button\" href=\"/tester/demo/compare/main...main\" data-tooltip-content=\"New Pull Request\" aria-label=\"New Pull Request\">\n\t\t\t\t\t\t<svg viewBox=\"0 0 16 16\" class=\"svg octicon-git-pull-request\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=",
+  "page": "/tester/demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "repo-clone-https"
+  },
+  "tag": "button",
+  "text": "HTTP",
+  "html": "<button class=\"ui small compact clone button primary\" id=\"repo-clone-https\" data-link=\"http://127.0.0.1:3001/tester/demo.git\">HTTP</button>",
+  "page": "/tester/demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "repo-clone-ssh"
+  },
+  "tag": "button",
+  "text": "SSH",
+  "html": "<button class=\"ui small compact clone button basic\" id=\"repo-clone-ssh\" data-link=\"git@localhost:tester/demo.git\">\n\t\tSSH\n\t</button>",
+  "page": "/tester/demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "repo-clone-url"
+  },
+  "tag": "input",
+  "text": "http://127.0.0.1:3001/tester/demo.git",
+  "html": "<input id=\"repo-clone-url\" size=\"20\" class=\"js-clone-url\" value=\"http://127.0.0.1:3001/tester/demo.git\" readonly=\"\">",
+  "page": "/tester/demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "clipboard-btn"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"ui basic small compact icon button\" id=\"clipboard-btn\" data-tooltip-content=\"Copy URL\" data-clipboard-target=\"#repo-clone-url\" aria-label=\"Copy URL\">\n\t<svg viewBox=\"0 0 16 16\" class=\"svg octicon-copy\" width=\"14\" height=\"14\" aria-hidden=\"true\"><path d=\"M0 6.75C0 5.784.784 5 1.75 5h1.5a",
+  "page": "/tester/demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Copy URL\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"ui basic small compact icon button\" id=\"clipboard-btn\" data-tooltip-content=\"Copy URL\" data-clipboard-target=\"#repo-clone-url\" aria-label=\"Copy URL\">\n\t<svg viewBox=\"0 0 16 16\" class=\"svg octicon-copy\" width=\"14\" height=\"14\" aria-hidden=\"true\"><path d=\"M0 6.75C0 5.784.784 5 1.75 5h1.5a",
+  "page": "/tester/demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "more-btn"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"more-btn\" class=\"ui basic small compact jump dropdown icon button\" data-tooltip-content=\"More Operations\" role=\"menu\" aria-haspopup=\"\" aria-controls=\"_aria_auto_id_17\" aria-expanded=\"false\" aria-label=\"More Operations\" tabindex=\"0\">\n\t\t\t\t\t\t\t<svg viewBox=\"0 0 16 16\" class=\"svg octicon-keba",
+  "page": "/tester/demo",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"More Operations\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"more-btn\" class=\"ui basic small compact jump dropdown icon button\" data-tooltip-content=\"More Operations\" role=\"menu\" aria-haspopup=\"\" aria-controls=\"_aria_auto_id_17\" aria-expanded=\"false\" aria-label=\"More Operations\" tabindex=\"0\">\n\t\t\t\t\t\t\t<svg viewBox=\"0 0 16 16\" class=\"svg octicon-keba",
+  "page": "/tester/demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Dashboard\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/tester/demo/issues",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"RSS Feed\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a class=\"rss-icon gt-ml-3\" href=\"/tester/demo.rss\" data-tooltip-content=\"RSS Feed\" aria-label=\"RSS Feed\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-rss\" width=\"18\" height=\"18\" aria-hidden=\"true\"><path d=\"M2.002 2.725a.75.75 0 0 1 .797-.699C8.79 2.42 13.58 7.21 13.974 13.201a.75.75 0 0 1-1.497.098 ",
+  "page": "/tester/demo/issues",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"q\" value=\"\" placeholder=\"Search...\" maxlength=\"255\">",
+  "page": "/tester/demo/issues",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Search\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"ui small icon button\" aria-label=\"Search\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-search\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M10.68 11.74a6 6 0 0 1-7.922-8.982 6 6 0 0 1 8.982 7.922l3.04 3.04a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215ZM11.5 7a4.499 4.499 0 1",
+  "page": "/tester/demo/issues",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Shows a maximum of 30 users\"]"
+  },
+  "tag": "div",
+  "text": "Author",
+  "html": "<div class=\"ui dropdown jump item user-remote-search\" data-tooltip-content=\"Shows a maximum of 30 users\" data-search-url=\"/tester/demo/issues/posters\" data-selected-user-id=\"0\" data-action-jump-url=\"/tester/demo/issues?type=all&amp;sort=&amp;state=open&amp;labels=&amp;milestone=0&amp;project=0&amp;a",
+  "page": "/tester/demo/issues",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Check/Uncheck \\\"Seed issue\\\"\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" autocomplete=\"off\" class=\"issue-checkbox gt-mt-2 gt-mr-4\" data-issue-id=\"1\" aria-label=\"Check/Uncheck &quot;Seed issue&quot;\">",
+  "page": "/tester/demo/issues",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Dashboard\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/tester/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"RSS Feed\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a class=\"rss-icon gt-ml-3\" href=\"/tester/demo.rss\" data-tooltip-content=\"RSS Feed\" aria-label=\"RSS Feed\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-rss\" width=\"18\" height=\"18\" aria-hidden=\"true\"><path d=\"M2.002 2.725a.75.75 0 0 1 .797-.699C8.79 2.42 13.58 7.21 13.974 13.201a.75.75 0 0 1-1.497.098 ",
+  "page": "/tester/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "issue_title"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"title\" id=\"issue_title\" placeholder=\"Title\" value=\"\" autofocus=\"\" required=\"\" maxlength=\"255\" autocomplete=\"off\">",
+  "page": "/tester/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"title\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"title\" id=\"issue_title\" placeholder=\"Title\" value=\"\" autofocus=\"\" required=\"\" maxlength=\"255\" autocomplete=\"off\">",
+  "page": "/tester/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add heading\"]"
+  },
+  "tag": "md-header",
+  "text": "",
+  "html": "<md-header class=\"markdown-toolbar-button\" data-tooltip-content=\"Add heading\" aria-label=\"Add heading\" role=\"button\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-heading\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M3.75 2a.75.75 0 0 1 .75.75V7h7V2.75a.75.75 0 0 1 1.5 0v10.5a.75.75 0 0 1-1.5 0",
+  "page": "/tester/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add bold text\"]"
+  },
+  "tag": "md-bold",
+  "text": "",
+  "html": "<md-bold class=\"markdown-toolbar-button\" data-tooltip-content=\"Add bold text\" aria-label=\"Add bold text\" role=\"button\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-bold\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M4 2h4.5a3.501 3.501 0 0 1 2.852 5.53A3.499 3.499 0 0 1 9.5 14H4a1 1 0 0 1-1-1V3",
+  "page": "/tester/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add italic text\"]"
+  },
+  "tag": "md-italic",
+  "text": "",
+  "html": "<md-italic class=\"markdown-toolbar-button\" data-tooltip-content=\"Add italic text\" aria-label=\"Add italic text\" role=\"button\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-italic\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M6 2.75A.75.75 0 0 1 6.75 2h6.5a.75.75 0 0 1 0 1.5h-2.505l-3.858 9H9.25a",
+  "page": "/tester/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Quote text\"]"
+  },
+  "tag": "md-quote",
+  "text": "",
+  "html": "<md-quote class=\"markdown-toolbar-button\" data-tooltip-content=\"Quote text\" aria-label=\"Quote text\" role=\"button\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-quote\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M1.75 2.5h10.5a.75.75 0 0 1 0 1.5H1.75a.75.75 0 0 1 0-1.5Zm4 5h8.5a.75.75 0 0 1 0 1.",
+  "page": "/tester/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add code\"]"
+  },
+  "tag": "md-code",
+  "text": "",
+  "html": "<md-code class=\"markdown-toolbar-button\" data-tooltip-content=\"Add code\" aria-label=\"Add code\" role=\"button\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-code\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0",
+  "page": "/tester/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add a link\"]"
+  },
+  "tag": "md-link",
+  "text": "",
+  "html": "<md-link class=\"markdown-toolbar-button\" data-tooltip-content=\"Add a link\" aria-label=\"Add a link\" role=\"button\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-link\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 ",
+  "page": "/tester/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add a bullet list\"]"
+  },
+  "tag": "md-unordered-list",
+  "text": "",
+  "html": "<md-unordered-list class=\"markdown-toolbar-button\" data-tooltip-content=\"Add a bullet list\" aria-label=\"Add a bullet list\" role=\"button\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-list-unordered\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M5.75 2.5h8.5a.75.75 0 0 1 0 1.5h-8.5a.75.75 0 0 1 0",
+  "page": "/tester/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add a numbered list\"]"
+  },
+  "tag": "md-ordered-list",
+  "text": "",
+  "html": "<md-ordered-list class=\"markdown-toolbar-button\" data-tooltip-content=\"Add a numbered list\" aria-label=\"Add a numbered list\" role=\"button\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-list-ordered\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M5 3.25a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5h",
+  "page": "/tester/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add a list of tasks\"]"
+  },
+  "tag": "md-task-list",
+  "text": "",
+  "html": "<md-task-list class=\"markdown-toolbar-button\" data-tooltip-content=\"Add a list of tasks\" aria-label=\"Add a list of tasks\" role=\"button\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-tasklist\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M2 2h4a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V3a1 1 ",
+  "page": "/tester/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Mention a user or team\"]"
+  },
+  "tag": "md-mention",
+  "text": "",
+  "html": "<md-mention class=\"markdown-toolbar-button\" data-tooltip-content=\"Mention a user or team\" aria-label=\"Mention a user or team\" role=\"button\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-mention\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M4.75 2.37a6.501 6.501 0 0 0 6.5 11.26.75.75 0 0 1 .75 1",
+  "page": "/tester/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Reference an issue or pull request\"]"
+  },
+  "tag": "md-ref",
+  "text": "",
+  "html": "<md-ref class=\"markdown-toolbar-button\" data-tooltip-content=\"Reference an issue or pull request\" aria-label=\"Reference an issue or pull request\" role=\"button\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-cross-reference\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M2.75 3.5a.25.25 0 0 0-.25.2",
+  "page": "/tester/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Use the legacy editor instead\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"markdown-toolbar-button markdown-switch-easymde\" data-tooltip-content=\"Use the legacy editor instead\" aria-label=\"Use the legacy editor instead\" role=\"button\" type=\"button\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-arrow-switch\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M5.",
+  "page": "/tester/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_combo_markdown_editor_1"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea class=\"markdown-text-editor js-quick-submit\" name=\"content\" placeholder=\"Leave a comment\" id=\"_combo_markdown_editor_1\"></textarea>",
+  "page": "/tester/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"content\"]"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea class=\"markdown-text-editor js-quick-submit\" name=\"content\" placeholder=\"Leave a comment\" id=\"_combo_markdown_editor_1\"></textarea>",
+  "page": "/tester/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Dashboard\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/tester/demo/issues/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"RSS Feed\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a class=\"rss-icon gt-ml-3\" href=\"/tester/demo.rss\" data-tooltip-content=\"RSS Feed\" aria-label=\"RSS Feed\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-rss\" width=\"18\" height=\"18\" aria-hidden=\"true\"><path d=\"M2.002 2.725a.75.75 0 0 1 .797-.699C8.79 2.42 13.58 7.21 13.974 13.201a.75.75 0 0 1-1.497.098 ",
+  "page": "/tester/demo/issues/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "edit-title"
+  },
+  "tag": "button",
+  "text": "Edit",
+  "html": "<button id=\"edit-title\" class=\"ui small basic button edit-button not-in-edit\">Edit</button>",
+  "page": "/tester/demo/issues/1",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add heading\"]"
+  },
+  "tag": "md-header",
+  "text": "",
+  "html": "<md-header class=\"markdown-toolbar-button\" data-tooltip-content=\"Add heading\" aria-label=\"Add heading\" role=\"button\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-heading\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M3.75 2a.75.75 0 0 1 .75.75V7h7V2.75a.75.75 0 0 1 1.5 0v10.5a.75.75 0 0 1-1.5 0",
+  "page": "/tester/demo/issues/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add bold text\"]"
+  },
+  "tag": "md-bold",
+  "text": "",
+  "html": "<md-bold class=\"markdown-toolbar-button\" data-tooltip-content=\"Add bold text\" aria-label=\"Add bold text\" role=\"button\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-bold\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M4 2h4.5a3.501 3.501 0 0 1 2.852 5.53A3.499 3.499 0 0 1 9.5 14H4a1 1 0 0 1-1-1V3",
+  "page": "/tester/demo/issues/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add italic text\"]"
+  },
+  "tag": "md-italic",
+  "text": "",
+  "html": "<md-italic class=\"markdown-toolbar-button\" data-tooltip-content=\"Add italic text\" aria-label=\"Add italic text\" role=\"button\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-italic\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M6 2.75A.75.75 0 0 1 6.75 2h6.5a.75.75 0 0 1 0 1.5h-2.505l-3.858 9H9.25a",
+  "page": "/tester/demo/issues/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Quote text\"]"
+  },
+  "tag": "md-quote",
+  "text": "",
+  "html": "<md-quote class=\"markdown-toolbar-button\" data-tooltip-content=\"Quote text\" aria-label=\"Quote text\" role=\"button\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-quote\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M1.75 2.5h10.5a.75.75 0 0 1 0 1.5H1.75a.75.75 0 0 1 0-1.5Zm4 5h8.5a.75.75 0 0 1 0 1.",
+  "page": "/tester/demo/issues/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add code\"]"
+  },
+  "tag": "md-code",
+  "text": "",
+  "html": "<md-code class=\"markdown-toolbar-button\" data-tooltip-content=\"Add code\" aria-label=\"Add code\" role=\"button\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-code\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0",
+  "page": "/tester/demo/issues/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add a link\"]"
+  },
+  "tag": "md-link",
+  "text": "",
+  "html": "<md-link class=\"markdown-toolbar-button\" data-tooltip-content=\"Add a link\" aria-label=\"Add a link\" role=\"button\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-link\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 ",
+  "page": "/tester/demo/issues/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add a bullet list\"]"
+  },
+  "tag": "md-unordered-list",
+  "text": "",
+  "html": "<md-unordered-list class=\"markdown-toolbar-button\" data-tooltip-content=\"Add a bullet list\" aria-label=\"Add a bullet list\" role=\"button\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-list-unordered\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M5.75 2.5h8.5a.75.75 0 0 1 0 1.5h-8.5a.75.75 0 0 1 0",
+  "page": "/tester/demo/issues/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add a numbered list\"]"
+  },
+  "tag": "md-ordered-list",
+  "text": "",
+  "html": "<md-ordered-list class=\"markdown-toolbar-button\" data-tooltip-content=\"Add a numbered list\" aria-label=\"Add a numbered list\" role=\"button\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-list-ordered\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M5 3.25a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5h",
+  "page": "/tester/demo/issues/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add a list of tasks\"]"
+  },
+  "tag": "md-task-list",
+  "text": "",
+  "html": "<md-task-list class=\"markdown-toolbar-button\" data-tooltip-content=\"Add a list of tasks\" aria-label=\"Add a list of tasks\" role=\"button\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-tasklist\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M2 2h4a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V3a1 1 ",
+  "page": "/tester/demo/issues/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Mention a user or team\"]"
+  },
+  "tag": "md-mention",
+  "text": "",
+  "html": "<md-mention class=\"markdown-toolbar-button\" data-tooltip-content=\"Mention a user or team\" aria-label=\"Mention a user or team\" role=\"button\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-mention\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M4.75 2.37a6.501 6.501 0 0 0 6.5 11.26.75.75 0 0 1 .75 1",
+  "page": "/tester/demo/issues/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Reference an issue or pull request\"]"
+  },
+  "tag": "md-ref",
+  "text": "",
+  "html": "<md-ref class=\"markdown-toolbar-button\" data-tooltip-content=\"Reference an issue or pull request\" aria-label=\"Reference an issue or pull request\" role=\"button\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-cross-reference\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M2.75 3.5a.25.25 0 0 0-.25.2",
+  "page": "/tester/demo/issues/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Use the legacy editor instead\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"markdown-toolbar-button markdown-switch-easymde\" data-tooltip-content=\"Use the legacy editor instead\" aria-label=\"Use the legacy editor instead\" role=\"button\" type=\"button\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-arrow-switch\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M5.",
+  "page": "/tester/demo/issues/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_combo_markdown_editor_1"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea class=\"markdown-text-editor js-quick-submit\" name=\"content\" placeholder=\"Leave a comment\" id=\"_combo_markdown_editor_1\"></textarea>",
+  "page": "/tester/demo/issues/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "status-button"
+  },
+  "tag": "button",
+  "text": "Close Issue",
+  "html": "<button id=\"status-button\" class=\"ui red basic button\" tabindex=\"6\" data-status=\"Close Issue\" data-status-and-comment=\"Comment and Close\" data-status-val=\"close\">\n\t\t\t\t\t\t\t\t\t\t\t\tClose Issue\n\t\t\t\t\t\t\t\t\t\t\t</button>",
+  "page": "/tester/demo/issues/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"tester\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/tester\" data-tooltip-content=\"tester\" aria-label=\"tester\">\n\t\t\t\t\t<img class=\"ui avatar gt-vm gt-my-1 gt-mr-2\" src=\"https://secure.gravatar.com/avatar/b51becce08703e1c8703d994f9328a3f?d=identicon&amp;s=56\" title=\"tester\" width=\"28\" height=\"28\">\n\t\t\t\t</a>",
+  "page": "/tester/demo/issues/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Start Time Tracking\"]"
+  },
+  "tag": "button",
+  "text": "Start Timer",
+  "html": "<button class=\"ui fluid button issue-start-time\" data-tooltip-content=\"Start Time Tracking\" aria-label=\"Start Time Tracking\">Start Timer</button>",
+  "page": "/tester/demo/issues/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Manually Add Time\"]"
+  },
+  "tag": "button",
+  "text": "Add Time",
+  "html": "<button class=\"ui fluid button green issue-add-time gt-mt-3\" data-tooltip-content=\"Manually Add Time\" aria-label=\"Manually Add Time\">Add Time</button>",
+  "page": "/tester/demo/issues/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "deadlineDate"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input required=\"\" placeholder=\"yyyy-mm-dd\" type=\"date\" name=\"deadlineDate\" id=\"deadlineDate\">",
+  "page": "/tester/demo/issues/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"deadlineDate\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input required=\"\" placeholder=\"yyyy-mm-dd\" type=\"date\" name=\"deadlineDate\" id=\"deadlineDate\">",
+  "page": "/tester/demo/issues/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Dashboard\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/tester/demo/pulls",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"RSS Feed\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a class=\"rss-icon gt-ml-3\" href=\"/tester/demo.rss\" data-tooltip-content=\"RSS Feed\" aria-label=\"RSS Feed\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-rss\" width=\"18\" height=\"18\" aria-hidden=\"true\"><path d=\"M2.002 2.725a.75.75 0 0 1 .797-.699C8.79 2.42 13.58 7.21 13.974 13.201a.75.75 0 0 1-1.497.098 ",
+  "page": "/tester/demo/pulls",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"q\" value=\"\" placeholder=\"Search...\" maxlength=\"255\">",
+  "page": "/tester/demo/pulls",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Search\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"ui small icon button\" aria-label=\"Search\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-search\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M10.68 11.74a6 6 0 0 1-7.922-8.982 6 6 0 0 1 8.982 7.922l3.04 3.04a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215ZM11.5 7a4.499 4.499 0 1",
+  "page": "/tester/demo/pulls",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Shows a maximum of 30 users\"]"
+  },
+  "tag": "div",
+  "text": "Author",
+  "html": "<div class=\"ui dropdown jump item user-remote-search\" data-tooltip-content=\"Shows a maximum of 30 users\" data-search-url=\"/tester/demo/pulls/posters\" data-selected-user-id=\"0\" data-action-jump-url=\"/tester/demo/pulls?type=all&amp;sort=&amp;state=open&amp;labels=&amp;milestone=0&amp;project=0&amp;ass",
+  "page": "/tester/demo/pulls",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Dashboard\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"RSS Feed\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a class=\"rss-icon gt-ml-3\" href=\"/tester/demo.rss\" data-tooltip-content=\"RSS Feed\" aria-label=\"RSS Feed\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-rss\" width=\"18\" height=\"18\" aria-hidden=\"true\"><path d=\"M2.002 2.725a.75.75 0 0 1 .797-.699C8.79 2.42 13.58 7.21 13.974 13.201a.75.75 0 0 1-1.497.098 ",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_45"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"template\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_45\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"template\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"template\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_45\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_46"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"private\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_46\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"private\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"private\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_46\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "description"
+  },
+  "tag": "textarea",
+  "text": "seed repo",
+  "html": "<textarea id=\"description\" name=\"description\" rows=\"2\" maxlength=\"2048\">seed repo</textarea>",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"description\"]"
+  },
+  "tag": "textarea",
+  "text": "seed repo",
+  "html": "<textarea id=\"description\" name=\"description\" rows=\"2\" maxlength=\"2048\">seed repo</textarea>",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "website"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"website\" name=\"website\" type=\"url\" maxlength=\"1024\" value=\"\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"website\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"website\" name=\"website\" type=\"url\" maxlength=\"1024\" value=\"\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"avatar\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"avatar\" type=\"file\" accept=\"image/png,image/jpeg,image/gif,image/webp\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "push_mirror_address"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"push_mirror_address\" name=\"push_mirror_address\" value=\"\" required=\"\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"push_mirror_address\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"push_mirror_address\" name=\"push_mirror_address\" value=\"\" required=\"\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "push_mirror_username"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"push_mirror_username\" name=\"push_mirror_username\" value=\"\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"push_mirror_username\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"push_mirror_username\" name=\"push_mirror_username\" value=\"\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "push_mirror_password"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"push_mirror_password\" name=\"push_mirror_password\" type=\"password\" value=\"\" autocomplete=\"off\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"push_mirror_password\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"push_mirror_password\" name=\"push_mirror_password\" type=\"password\" value=\"\" autocomplete=\"off\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "push_mirror_sync_on_commit"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input id=\"push_mirror_sync_on_commit\" name=\"push_mirror_sync_on_commit\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"push_mirror_sync_on_commit\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input id=\"push_mirror_sync_on_commit\" name=\"push_mirror_sync_on_commit\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "push_mirror_interval"
+  },
+  "tag": "input",
+  "text": "8h0m0s",
+  "html": "<input id=\"push_mirror_interval\" name=\"push_mirror_interval\" value=\"8h0m0s\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"push_mirror_interval\"]"
+  },
+  "tag": "input",
+  "text": "8h0m0s",
+  "html": "<input id=\"push_mirror_interval\" name=\"push_mirror_interval\" value=\"8h0m0s\">",
+  "page": "/tester/demo/settings",
+  "count_after": 2
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_47"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input class=\"enable-system hidden\" name=\"enable_code\" type=\"checkbox\" checked=\"\" tabindex=\"0\" id=\"_aria_auto_id_47\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enable_code\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input class=\"enable-system hidden\" name=\"enable_code\" type=\"checkbox\" checked=\"\" tabindex=\"0\" id=\"_aria_auto_id_47\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_48"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input class=\"enable-system hidden\" name=\"enable_wiki\" type=\"checkbox\" data-target=\"#wiki_box\" checked=\"\" tabindex=\"0\" id=\"_aria_auto_id_48\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enable_wiki\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input class=\"enable-system hidden\" name=\"enable_wiki\" type=\"checkbox\" data-target=\"#wiki_box\" checked=\"\" tabindex=\"0\" id=\"_aria_auto_id_48\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_49"
+  },
+  "tag": "input",
+  "text": "false",
+  "html": "<input class=\"enable-system-radio hidden\" name=\"enable_external_wiki\" type=\"radio\" value=\"false\" data-target=\"#external_wiki_box\" checked=\"\" tabindex=\"0\" id=\"_aria_auto_id_49\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_50"
+  },
+  "tag": "input",
+  "text": "true",
+  "html": "<input class=\"enable-system-radio hidden\" name=\"enable_external_wiki\" type=\"radio\" value=\"true\" data-target=\"#external_wiki_box\" tabindex=\"0\" id=\"_aria_auto_id_50\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "external_wiki_url"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"external_wiki_url\" name=\"external_wiki_url\" type=\"url\" value=\"\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"external_wiki_url\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"external_wiki_url\" name=\"external_wiki_url\" type=\"url\" value=\"\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_51"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input class=\"enable-system hidden\" name=\"enable_issues\" type=\"checkbox\" data-target=\"#issue_box\" checked=\"\" tabindex=\"0\" id=\"_aria_auto_id_51\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enable_issues\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input class=\"enable-system hidden\" name=\"enable_issues\" type=\"checkbox\" data-target=\"#issue_box\" checked=\"\" tabindex=\"0\" id=\"_aria_auto_id_51\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_52"
+  },
+  "tag": "input",
+  "text": "false",
+  "html": "<input class=\"enable-system-radio hidden\" name=\"enable_external_tracker\" type=\"radio\" value=\"false\" data-context=\"#internal_issue_box\" data-target=\"#external_issue_box\" checked=\"\" tabindex=\"0\" id=\"_aria_auto_id_52\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_53"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"enable_timetracker\" class=\"enable-system hidden\" data-target=\"#only_contributors\" type=\"checkbox\" checked=\"\" tabindex=\"0\" id=\"_aria_auto_id_53\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enable_timetracker\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"enable_timetracker\" class=\"enable-system hidden\" data-target=\"#only_contributors\" type=\"checkbox\" checked=\"\" tabindex=\"0\" id=\"_aria_auto_id_53\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_54"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"allow_only_contributors_to_track_time\" type=\"checkbox\" checked=\"\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_54\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"allow_only_contributors_to_track_time\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"allow_only_contributors_to_track_time\" type=\"checkbox\" checked=\"\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_54\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_55"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"enable_issue_dependencies\" type=\"checkbox\" checked=\"\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_55\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enable_issue_dependencies\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"enable_issue_dependencies\" type=\"checkbox\" checked=\"\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_55\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_56"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"enable_close_issues_via_commit_in_any_branch\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_56\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enable_close_issues_via_commit_in_any_branch\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"enable_close_issues_via_commit_in_any_branch\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_56\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_57"
+  },
+  "tag": "input",
+  "text": "true",
+  "html": "<input class=\"enable-system-radio hidden\" name=\"enable_external_tracker\" type=\"radio\" value=\"true\" data-context=\"#internal_issue_box\" data-target=\"#external_issue_box\" tabindex=\"0\" id=\"_aria_auto_id_57\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "external_tracker_url"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"external_tracker_url\" name=\"external_tracker_url\" type=\"url\" value=\"\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"external_tracker_url\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"external_tracker_url\" name=\"external_tracker_url\" type=\"url\" value=\"\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tracker_url_format"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"tracker_url_format\" name=\"tracker_url_format\" type=\"url\" value=\"\" placeholder=\"e.g. https://github.com/{user}/{repo}/issues/{index}\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"tracker_url_format\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"tracker_url_format\" name=\"tracker_url_format\" type=\"url\" value=\"\" placeholder=\"e.g. https://github.com/{user}/{repo}/issues/{index}\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_58"
+  },
+  "tag": "input",
+  "text": "numeric",
+  "html": "<input class=\"js-tracker-issue-style hidden\" name=\"tracker_issue_style\" type=\"radio\" value=\"numeric\" tabindex=\"0\" id=\"_aria_auto_id_58\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_59"
+  },
+  "tag": "input",
+  "text": "alphanumeric",
+  "html": "<input class=\"js-tracker-issue-style hidden\" name=\"tracker_issue_style\" type=\"radio\" value=\"alphanumeric\" tabindex=\"0\" id=\"_aria_auto_id_59\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_60"
+  },
+  "tag": "input",
+  "text": "regexp",
+  "html": "<input class=\"js-tracker-issue-style hidden\" name=\"tracker_issue_style\" type=\"radio\" value=\"regexp\" tabindex=\"0\" id=\"_aria_auto_id_60\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "external_tracker_regexp_pattern"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"external_tracker_regexp_pattern\" name=\"external_tracker_regexp_pattern\" value=\"\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"external_tracker_regexp_pattern\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"external_tracker_regexp_pattern\" name=\"external_tracker_regexp_pattern\" value=\"\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_61"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input class=\"enable-system hidden\" name=\"enable_projects\" type=\"checkbox\" checked=\"\" tabindex=\"0\" id=\"_aria_auto_id_61\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enable_projects\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input class=\"enable-system hidden\" name=\"enable_projects\" type=\"checkbox\" checked=\"\" tabindex=\"0\" id=\"_aria_auto_id_61\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_62"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input class=\"enable-system hidden\" name=\"enable_releases\" type=\"checkbox\" checked=\"\" tabindex=\"0\" id=\"_aria_auto_id_62\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enable_releases\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input class=\"enable-system hidden\" name=\"enable_releases\" type=\"checkbox\" checked=\"\" tabindex=\"0\" id=\"_aria_auto_id_62\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_63"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input class=\"enable-system hidden\" name=\"enable_packages\" type=\"checkbox\" checked=\"\" tabindex=\"0\" id=\"_aria_auto_id_63\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enable_packages\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input class=\"enable-system hidden\" name=\"enable_packages\" type=\"checkbox\" checked=\"\" tabindex=\"0\" id=\"_aria_auto_id_63\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_64"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input class=\"enable-system hidden\" name=\"enable_pulls\" type=\"checkbox\" data-target=\"#pull_box\" checked=\"\" tabindex=\"0\" id=\"_aria_auto_id_64\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enable_pulls\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input class=\"enable-system hidden\" name=\"enable_pulls\" type=\"checkbox\" data-target=\"#pull_box\" checked=\"\" tabindex=\"0\" id=\"_aria_auto_id_64\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_65"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"pulls_allow_merge\" type=\"checkbox\" checked=\"\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_65\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"pulls_allow_merge\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"pulls_allow_merge\" type=\"checkbox\" checked=\"\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_65\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_66"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"pulls_allow_rebase\" type=\"checkbox\" checked=\"\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_66\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"pulls_allow_rebase\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"pulls_allow_rebase\" type=\"checkbox\" checked=\"\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_66\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_67"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"pulls_allow_rebase_merge\" type=\"checkbox\" checked=\"\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_67\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"pulls_allow_rebase_merge\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"pulls_allow_rebase_merge\" type=\"checkbox\" checked=\"\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_67\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_68"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"pulls_allow_squash\" type=\"checkbox\" checked=\"\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_68\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"pulls_allow_squash\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"pulls_allow_squash\" type=\"checkbox\" checked=\"\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_68\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_69"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"pulls_allow_manual_merge\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_69\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"pulls_allow_manual_merge\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"pulls_allow_manual_merge\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_69\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_70"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"default_allow_maintainer_edit\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_70\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"default_allow_maintainer_edit\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"default_allow_maintainer_edit\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_70\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_71"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"pulls_allow_rebase_update\" type=\"checkbox\" checked=\"\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_71\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"pulls_allow_rebase_update\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"pulls_allow_rebase_update\" type=\"checkbox\" checked=\"\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_71\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_72"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"default_delete_branch_after_merge\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_72\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"default_delete_branch_after_merge\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"default_delete_branch_after_merge\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_72\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_73"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"enable_autodetect_manual_merge\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_73\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enable_autodetect_manual_merge\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"enable_autodetect_manual_merge\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_73\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_74"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"pulls_ignore_whitespace\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_74\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"pulls_ignore_whitespace\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"pulls_ignore_whitespace\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_74\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "trust_model_default"
+  },
+  "tag": "input",
+  "text": "default",
+  "html": "<input type=\"radio\" id=\"trust_model_default\" name=\"trust_model\" checked=\"checked\" value=\"default\" tabindex=\"0\" class=\"hidden\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "trust_model_collaborator"
+  },
+  "tag": "input",
+  "text": "collaborator",
+  "html": "<input type=\"radio\" id=\"trust_model_collaborator\" name=\"trust_model\" value=\"collaborator\" tabindex=\"0\" class=\"hidden\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "trust_model_committer"
+  },
+  "tag": "input",
+  "text": "committer",
+  "html": "<input type=\"radio\" name=\"trust_model\" id=\"trust_model_committer\" value=\"committer\" tabindex=\"0\" class=\"hidden\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "trust_model_collaboratorcommitter"
+  },
+  "tag": "input",
+  "text": "collaboratorcommitter",
+  "html": "<input type=\"radio\" name=\"trust_model\" id=\"trust_model_collaboratorcommitter\" value=\"collaboratorcommitter\" tabindex=\"0\" class=\"hidden\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_75"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"enable_health_check\" type=\"checkbox\" checked=\"\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_75\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enable_health_check\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"enable_health_check\" type=\"checkbox\" checked=\"\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_75\">",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "button[name=\"request_reindex_type\"]"
+  },
+  "tag": "button",
+  "text": "Add to Reindex Queue",
+  "html": "<button class=\"ui green button\" name=\"request_reindex_type\" value=\"stats\">Add to Reindex Queue</button>",
+  "page": "/tester/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Dashboard\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/tester/demo/wiki",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"RSS Feed\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a class=\"rss-icon gt-ml-3\" href=\"/tester/demo.rss\" data-tooltip-content=\"RSS Feed\" aria-label=\"RSS Feed\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-rss\" width=\"18\" height=\"18\" aria-hidden=\"true\"><path d=\"M2.002 2.725a.75.75 0 0 1 .797-.699C8.79 2.42 13.58 7.21 13.974 13.201a.75.75 0 0 1-1.497.098 ",
+  "page": "/tester/demo/wiki",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Dashboard\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/tester/demo/releases",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Dashboard\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/tester/demo/branches",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"RSS Feed\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a class=\"rss-icon gt-ml-3\" href=\"/tester/demo.rss\" data-tooltip-content=\"RSS Feed\" aria-label=\"RSS Feed\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-rss\" width=\"18\" height=\"18\" aria-hidden=\"true\"><path d=\"M2.002 2.725a.75.75 0 0 1 .797-.699C8.79 2.42 13.58 7.21 13.974 13.201a.75.75 0 0 1-1.497.098 ",
+  "page": "/tester/demo/branches",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Switch Default Branch\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a role=\"button\" class=\"right\" href=\"/tester/demo/settings/branches\" data-tooltip-content=\"Switch Default Branch\" aria-label=\"Switch Default Branch\">\n\t\t\t\t\t<svg viewBox=\"0 0 16 16\" class=\"svg octicon-arrow-switch\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M5.22 14.78a.75.75 0 0 0 1.06-1.06L4",
+  "page": "/tester/demo/branches",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Create new branch from \\\"main\\\"\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"btn interact-bg show-create-branch-modal gt-p-3\" data-modal=\"#create-branch-modal\" data-branch-from=\"main\" data-branch-from-urlcomponent=\"main\" data-tooltip-content=\"Create new branch from &quot;main&quot;\" aria-label=\"Create new branch from &quot;main&quot;\">\n\t\t\t\t\t\t\t\t\t\t<svg viewBox=\"",
+  "page": "/tester/demo/branches",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Rename Branch \\\"main\\\"\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"btn interact-bg gt-p-3 show-modal show-rename-branch-modal\" data-is-default-branch=\"true\" data-modal=\"#rename-branch-modal\" data-old-branch-name=\"main\" data-tooltip-content=\"Rename Branch &quot;main&quot;\" aria-label=\"Rename Branch &quot;main&quot;\">\n\t\t\t\t\t\t\t\t\t\t<svg viewBox=\"0 0 16 16\"",
+  "page": "/tester/demo/branches",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Dashboard\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/explore/repos",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"q\" value=\"\" placeholder=\"Search…\" autofocus=\"\">",
+  "page": "/explore/repos",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Dashboard\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/notifications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Dashboard\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/admin/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"q\" value=\"\" placeholder=\"Search...\" autofocus=\"\">",
+  "page": "/admin/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Dashboard\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/admin/config",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_40"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"picture.disable_gravatar\" version=\"0\" title=\"Disable Gravatar\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_40\">",
+  "page": "/admin/config",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"picture.disable_gravatar\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"picture.disable_gravatar\" version=\"0\" title=\"Disable Gravatar\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_40\">",
+  "page": "/admin/config",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_41"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"picture.enable_federated_avatar\" version=\"0\" title=\"Enable Federated Avatars\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_41\">",
+  "page": "/admin/config",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"picture.enable_federated_avatar\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"picture.enable_federated_avatar\" version=\"0\" title=\"Enable Federated Avatars\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_41\">",
+  "page": "/admin/config",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Dashboard\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/issues",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"q\" value=\"\" placeholder=\"Search...\">",
+  "page": "/issues",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Search\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"ui small icon button\" aria-label=\"Search\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-search\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M10.68 11.74a6 6 0 0 1-7.922-8.982 6 6 0 0 1 8.982 7.922l3.04 3.04a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215ZM11.5 7a4.499 4.499 0 1",
+  "page": "/issues",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Dashboard\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/tester",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Change your avatar…\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a class=\"image\" href=\"/user/settings\" data-tooltip-content=\"Change your avatar…\" aria-label=\"Change your avatar…\">\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<img class=\"ui avatar gt-vm\" src=\"https://secure.gravatar.com/avatar/b51becce08703e1c8703d994f9328a3f?d=identicon&amp;s=512\" title=\"tester\" width=\"256\" height=\"256\">\n\t\t\t",
+  "page": "/tester",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"q\" value=\"\" placeholder=\"Search…\" autofocus=\"\">",
+  "page": "/tester",
+  "count_after": 1
+ }
+]

@@ -1,0 +1,14 @@
+node_modules/
+.pw
+login_*.json
+**/target/
+raw/_fp.json
+.DS_Store
+stack/logs/
+stack/screenshots/
+logs_*.txt
+ai_raters/out/*.log
+ai_raters/out/*.rc
+ai_raters/run.log
+submission/
+HANDOFF_PROMPT_*.md

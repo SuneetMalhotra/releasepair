@@ -1,0 +1,761 @@
+{
+ "healguard_version": "0.2.0",
+ "rows": [
+  {
+   "id": "g001",
+   "page": "/login",
+   "locator": "[aria-label=\"Username input field\"]",
+   "score": 0.7880745341614908,
+   "healed": true,
+   "original": "textbox \"username input field\"",
+   "picked": "textbox \"email or username\"",
+   "provisional_label": "correct",
+   "healguard": "same",
+   "reasons": [
+    "same role and accessible name \"username input field\""
+   ]
+  },
+  {
+   "id": "g002",
+   "page": "/login",
+   "locator": "current-password",
+   "score": 0.7978704525288377,
+   "healed": true,
+   "original": "textbox \"password input field\"",
+   "picked": "textbox \"password\"",
+   "provisional_label": "correct",
+   "healguard": "same",
+   "reasons": [
+    "same role and accessible name \"password input field\""
+   ]
+  },
+  {
+   "id": "g003",
+   "page": "/login",
+   "locator": "[aria-label=\"Password input field\"]",
+   "score": 0.7978704525288377,
+   "healed": true,
+   "original": "textbox \"password input field\"",
+   "picked": "textbox \"password\"",
+   "provisional_label": "correct",
+   "healguard": "same",
+   "reasons": [
+    "same role and accessible name \"password input field\""
+   ]
+  },
+  {
+   "id": "g004",
+   "page": "/login",
+   "locator": "[aria-label=\"Login button\"]",
+   "score": 0.8912698412698413,
+   "healed": true,
+   "original": "button \"login button\"",
+   "picked": "button \"log in\"",
+   "provisional_label": "correct",
+   "healguard": "same",
+   "reasons": [
+    "same role and accessible name \"login button\""
+   ]
+  },
+  {
+   "id": "g005",
+   "page": "/dashboard/new",
+   "locator": "[aria-label=\"Toggle menu\"]",
+   "score": 0.8541353383458645,
+   "healed": true,
+   "original": "button \"toggle menu\"",
+   "picked": "button \"zoom out time range\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "accessible name changed: \"toggle menu\" -> \"zoom out time range\""
+   ]
+  },
+  {
+   "id": "g006",
+   "page": "/dashboard/new",
+   "locator": "[data-testid=\"data-testid Add panel button\"]",
+   "score": 0.8510204081632652,
+   "healed": true,
+   "original": "button \"add\"",
+   "picked": "button \"add\"",
+   "provisional_label": "correct",
+   "healguard": "same",
+   "reasons": [
+    "same role and accessible name \"add\""
+   ]
+  },
+  {
+   "id": "g007",
+   "page": "/dashboard/new",
+   "locator": "[aria-label=\"Save dashboard\"]",
+   "score": 0.9307692307692308,
+   "healed": true,
+   "original": "button \"save dashboard\"",
+   "picked": "button \"zoom out time range\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "accessible name changed: \"save dashboard\" -> \"zoom out time range\""
+   ]
+  },
+  {
+   "id": "g008",
+   "page": "/dashboard/new",
+   "locator": "[aria-label=\"Dashboard settings\"]",
+   "score": 0.9397917871602082,
+   "healed": true,
+   "original": "button \"dashboard settings\"",
+   "picked": "button \"zoom out time range\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "accessible name changed: \"dashboard settings\" -> \"zoom out time range\""
+   ]
+  },
+  {
+   "id": "g009",
+   "page": "/dashboard/new",
+   "locator": "[aria-label=\"Refresh dashboard\"]",
+   "score": 0.9271106941838648,
+   "healed": true,
+   "original": "button \"refresh dashboard\"",
+   "picked": "button \"auto refresh turned off. choose refresh time interval\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "accessible name changed: \"refresh dashboard\" -> \"auto refresh turned off. choose refresh time interval\""
+   ]
+  },
+  {
+   "id": "g010",
+   "page": "/dashboard/new",
+   "locator": "[aria-label=\"Add new panel\"]",
+   "score": 0.8976190476190476,
+   "healed": true,
+   "original": "button \"add new panel\"",
+   "picked": "button \"add visualization\"",
+   "provisional_label": "correct",
+   "healguard": "same",
+   "reasons": [
+    "same role and accessible name \"add new panel\""
+   ]
+  },
+  {
+   "id": "g011",
+   "page": "/dashboard/new",
+   "locator": "[aria-label=\"Add new row\"]",
+   "score": 0.8119047619047619,
+   "healed": true,
+   "original": "button \"add new row\"",
+   "picked": "button \"add library panel\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "accessible name changed: \"add new row\" -> \"add library panel\""
+   ]
+  },
+  {
+   "id": "g012",
+   "page": "/dashboard/new",
+   "locator": "[aria-label=\"Add new panel from panel library\"]",
+   "score": 0.871904761904762,
+   "healed": true,
+   "original": "button \"add new panel from panel library\"",
+   "picked": "button \"add library panel\"",
+   "provisional_label": "correct",
+   "healguard": "uncertain",
+   "reasons": [
+    "accessible name changed but overlaps: \"add new panel from panel library\" -> \"add library panel\" (possible copy edit)"
+   ]
+  },
+  {
+   "id": "g013",
+   "page": "/dashboards",
+   "locator": "[aria-label=\"Tab Dashboards\"]",
+   "score": 0.7568351648351648,
+   "healed": true,
+   "original": "tab \"tab dashboards\"",
+   "picked": "link \"create dashboard\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"tab\" -> \"link\""
+   ]
+  },
+  {
+   "id": "g014",
+   "page": "/dashboards",
+   "locator": "[aria-label=\"Tab Playlists\"]",
+   "score": 0.7460317460317459,
+   "healed": true,
+   "original": "tab \"tab playlists\"",
+   "picked": "link \"create dashboard\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"tab\" -> \"link\""
+   ]
+  },
+  {
+   "id": "g015",
+   "page": "/dashboards",
+   "locator": "[aria-label=\"Close section navigation\"]",
+   "score": 0.8456166056166058,
+   "healed": true,
+   "original": "button \"close section navigation\"",
+   "picked": "button \"toggle top search bar\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "accessible name changed: \"close section navigation\" -> \"toggle top search bar\""
+   ]
+  },
+  {
+   "id": "g016",
+   "page": "/dashboards",
+   "locator": "[aria-label=\"View by folders\"]",
+   "score": 0.9033766233766234,
+   "healed": true,
+   "original": "radio \"view by folders\"",
+   "picked": "radio \"\"",
+   "provisional_label": "unlabelled",
+   "healguard": "uncertain",
+   "reasons": [
+    "accessible name lost: \"view by folders\" -> (none); field name, adjacent label or icon still match"
+   ]
+  },
+  {
+   "id": "g017",
+   "page": "/dashboards",
+   "locator": "[aria-label=\"View as list\"]",
+   "score": 0.8729797979797981,
+   "healed": true,
+   "original": "radio \"view as list\"",
+   "picked": "radio \"\"",
+   "provisional_label": "unlabelled",
+   "healguard": "uncertain",
+   "reasons": [
+    "accessible name lost: \"view as list\" -> (none); field name, adjacent label or icon still match"
+   ]
+  },
+  {
+   "id": "g019",
+   "page": "/dashboards",
+   "locator": "[aria-label=\"Select folder\"]",
+   "score": 0.9090909090909091,
+   "healed": true,
+   "original": "checkbox \"select folder\"",
+   "picked": "checkbox \"starred\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "accessible name changed: \"select folder\" -> \"starred\""
+   ]
+  },
+  {
+   "id": "g020",
+   "page": "/explore",
+   "locator": "[aria-label=\"Copy shortened link\"]",
+   "score": 0.8744939271255061,
+   "healed": true,
+   "original": "button \"copy shortened link\"",
+   "picked": "button \"copy shortened url\"",
+   "provisional_label": "correct",
+   "healguard": "uncertain",
+   "reasons": [
+    "accessible name changed but overlaps: \"copy shortened link\" -> \"copy shortened url\" (possible copy edit)"
+   ]
+  },
+  {
+   "id": "g021",
+   "page": "/explore",
+   "locator": "[aria-label=\"Add to dashboard\"]",
+   "score": 0.8100714285714286,
+   "healed": true,
+   "original": "button \"add to dashboard\"",
+   "picked": "button \"add query\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "accessible name changed: \"add to dashboard\" -> \"add query\""
+   ]
+  },
+  {
+   "id": "g022",
+   "page": "/explore",
+   "locator": "[aria-label=\"toggle collapse and expand query row\"]",
+   "score": 0.9019480519480519,
+   "healed": true,
+   "original": "button \"toggle collapse and expand query row\"",
+   "picked": "button \"collapse query row\"",
+   "provisional_label": "correct",
+   "healguard": "uncertain",
+   "reasons": [
+    "accessible name changed but overlaps: \"toggle collapse and expand query row\" -> \"collapse query row\" (possible copy edit)"
+   ]
+  },
+  {
+   "id": "g023",
+   "page": "/explore",
+   "locator": "[aria-label=\"Duplicate query query operation action\"]",
+   "score": 0.89703007518797,
+   "healed": true,
+   "original": "button \"duplicate query query operation action\"",
+   "picked": "button \"duplicate query\"",
+   "provisional_label": "correct",
+   "healguard": "uncertain",
+   "reasons": [
+    "accessible name changed but overlaps: \"duplicate query query operation action\" -> \"duplicate query\" (possible copy edit)"
+   ]
+  },
+  {
+   "id": "g024",
+   "page": "/explore",
+   "locator": "[aria-label=\"Disable/enable query query operation action\"]",
+   "score": 0.8935548172757475,
+   "healed": true,
+   "original": "button \"disable/enable query query operation action\"",
+   "picked": "button \"duplicate query\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "accessible name changed: \"disable/enable query query operation action\" -> \"duplicate query\""
+   ]
+  },
+  {
+   "id": "g025",
+   "page": "/explore",
+   "locator": "[aria-label=\"Remove query query operation action\"]",
+   "score": 0.8959183673469387,
+   "healed": true,
+   "original": "button \"remove query query operation action\"",
+   "picked": "button \"remove query\"",
+   "provisional_label": "correct",
+   "healguard": "uncertain",
+   "reasons": [
+    "accessible name changed but overlaps: \"remove query query operation action\" -> \"remove query\" (possible copy edit)"
+   ]
+  },
+  {
+   "id": "g026",
+   "page": "/explore",
+   "locator": "[aria-label=\"Add row button\"]",
+   "score": 0.8793061224489794,
+   "healed": true,
+   "original": "button \"add row button\"",
+   "picked": "button \"add query\"",
+   "provisional_label": "correct",
+   "healguard": "same",
+   "reasons": [
+    "same role and accessible name \"add row button\""
+   ]
+  },
+  {
+   "id": "g027",
+   "page": "/explore",
+   "locator": "[aria-label=\"Query inspector button\"]",
+   "score": 0.8075064935064935,
+   "healed": true,
+   "original": "button \"query inspector button\"",
+   "picked": "button \"query inspector\"",
+   "provisional_label": "correct",
+   "healguard": "uncertain",
+   "reasons": [
+    "accessible name changed but overlaps: \"query inspector button\" -> \"query inspector\" (possible copy edit)"
+   ]
+  },
+  {
+   "id": "g028",
+   "page": "/alerting/list",
+   "locator": "[aria-label=\"Tab Alerting\"]",
+   "score": 0.7662337662337663,
+   "healed": true,
+   "original": "tab \"tab alerting\"",
+   "picked": "link \"learn more\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"tab\" -> \"link\""
+   ]
+  },
+  {
+   "id": "g029",
+   "page": "/alerting/list",
+   "locator": "[aria-label=\"Tab Alert rules\"]",
+   "score": 0.8127158555729984,
+   "healed": true,
+   "original": "tab \"tab alert rules\"",
+   "picked": "link \"new alert rule\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"tab\" -> \"link\""
+   ]
+  },
+  {
+   "id": "g030",
+   "page": "/alerting/list",
+   "locator": "[aria-label=\"Tab Contact points\"]",
+   "score": 0.758143547273982,
+   "healed": true,
+   "original": "tab \"tab contact points\"",
+   "picked": "link \"new alert rule\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"tab\" -> \"link\""
+   ]
+  },
+  {
+   "id": "g031",
+   "page": "/alerting/list",
+   "locator": "[aria-label=\"Tab Notification policies\"]",
+   "score": 0.7558441558441559,
+   "healed": true,
+   "original": "tab \"tab notification policies\"",
+   "picked": "link \"learn more\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"tab\" -> \"link\""
+   ]
+  },
+  {
+   "id": "g032",
+   "page": "/alerting/list",
+   "locator": "[aria-label=\"Tab Silences\"]",
+   "score": 0.756235827664399,
+   "healed": true,
+   "original": "tab \"tab silences\"",
+   "picked": "link \"new alert rule\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"tab\" -> \"link\""
+   ]
+  },
+  {
+   "id": "g033",
+   "page": "/alerting/list",
+   "locator": "[aria-label=\"Tab Groups\"]",
+   "score": 0.7558441558441559,
+   "healed": true,
+   "original": "tab \"tab groups\"",
+   "picked": "link \"learn more\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"tab\" -> \"link\""
+   ]
+  },
+  {
+   "id": "g034",
+   "page": "/alerting/list",
+   "locator": "[aria-label=\"Tab Admin\"]",
+   "score": 0.7572562358276643,
+   "healed": true,
+   "original": "tab \"tab admin\"",
+   "picked": "link \"new alert rule\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"tab\" -> \"link\""
+   ]
+  },
+  {
+   "id": "g035",
+   "page": "/alerting/list",
+   "locator": "[data-testid=\"data-testid Call to action button Create alert rule\"]",
+   "score": 0.8958783513405363,
+   "healed": true,
+   "original": "link \"create alert rule\"",
+   "picked": "link \"new alert rule\"",
+   "provisional_label": "correct",
+   "healguard": "different",
+   "reasons": [
+    "link target changed: \"/alerting/new\" -> \"/alerting/new/alerting\""
+   ]
+  },
+  {
+   "id": "g036",
+   "page": "/alerting/notifications",
+   "locator": "[aria-label=\"Choose Alertmanager\"]",
+   "score": 0.9850375939849624,
+   "healed": true,
+   "original": "combobox \"choose alertmanager\"",
+   "picked": "combobox \"alertmanager\"",
+   "provisional_label": "correct",
+   "healguard": "uncertain",
+   "reasons": [
+    "accessible name changed but overlaps: \"choose alertmanager\" -> \"alertmanager\" (possible copy edit)"
+   ]
+  },
+  {
+   "id": "g037",
+   "page": "/alerting/notifications",
+   "locator": "[data-testid=\"collapse-toggle\"]",
+   "score": 0.7674603174603174,
+   "healed": true,
+   "original": "button \"expand row\"",
+   "picked": "button \"more actions for contact point \"grafana-default-email\"\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "accessible name changed: \"expand row\" -> \"more actions for contact point \"grafana-default-email\"\""
+   ]
+  },
+  {
+   "id": "g038",
+   "page": "/alerting/notifications",
+   "locator": "[aria-label=\"Expand row\"]",
+   "score": 0.7674603174603174,
+   "healed": true,
+   "original": "button \"expand row\"",
+   "picked": "button \"more actions for contact point \"grafana-default-email\"\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "accessible name changed: \"expand row\" -> \"more actions for contact point \"grafana-default-email\"\""
+   ]
+  },
+  {
+   "id": "g039",
+   "page": "/alerting/notifications",
+   "locator": "[data-testid=\"edit\"]",
+   "score": 0.8414718614718616,
+   "healed": true,
+   "original": "link \"edit contact point\"",
+   "picked": "link \"edit-action\"",
+   "provisional_label": "correct",
+   "healguard": "uncertain",
+   "reasons": [
+    "visible label changed: \"edit contact point\" -> \"edit-action\", but the field name / link target is unchanged"
+   ]
+  },
+  {
+   "id": "g040",
+   "page": "/alerting/notifications",
+   "locator": "[aria-label=\"Edit contact point\"]",
+   "score": 0.8414718614718616,
+   "healed": true,
+   "original": "link \"edit contact point\"",
+   "picked": "link \"edit-action\"",
+   "provisional_label": "correct",
+   "healguard": "uncertain",
+   "reasons": [
+    "visible label changed: \"edit contact point\" -> \"edit-action\", but the field name / link target is unchanged"
+   ]
+  },
+  {
+   "id": "g041",
+   "page": "/alerting/notifications",
+   "locator": "[aria-label=\"Delete contact point\"]",
+   "score": 0.8246031746031747,
+   "healed": true,
+   "original": "button \"delete contact point\"",
+   "picked": "button \"more actions for contact point \"grafana-default-email\"\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "accessible name changed: \"delete contact point\" -> \"more actions for contact point \"grafana-default-email\"\""
+   ]
+  },
+  {
+   "id": "g042",
+   "page": "/org/users",
+   "locator": "[aria-label=\"Delete user\"]",
+   "score": 0.9246031746031746,
+   "healed": true,
+   "original": "button \"delete user\"",
+   "picked": "button \"delete user\"",
+   "provisional_label": "correct",
+   "healguard": "uncertain",
+   "reasons": [
+    "same role and name, but page context (heading/container/label) changed"
+   ]
+  },
+  {
+   "id": "g043",
+   "page": "/admin/users",
+   "locator": "[aria-label=\"Tab Administration\"]",
+   "score": 0.7519170168067226,
+   "healed": true,
+   "original": "tab \"tab administration\"",
+   "picked": "link \"invite\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"tab\" -> \"link\""
+   ]
+  },
+  {
+   "id": "g044",
+   "page": "/admin/users",
+   "locator": "[aria-label=\"Tab Data sources\"]",
+   "score": 0.7411764705882353,
+   "healed": true,
+   "original": "tab \"tab data sources\"",
+   "picked": "link \"invite\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"tab\" -> \"link\""
+   ]
+  },
+  {
+   "id": "g045",
+   "page": "/admin/users",
+   "locator": "[aria-label=\"Tab Plugins\"]",
+   "score": 0.7451943277310925,
+   "healed": true,
+   "original": "tab \"tab plugins\"",
+   "picked": "link \"invite\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"tab\" -> \"link\""
+   ]
+  },
+  {
+   "id": "g046",
+   "page": "/admin/users",
+   "locator": "[aria-label=\"Tab Users\"]",
+   "score": 0.7482692307692308,
+   "healed": true,
+   "original": "tab \"tab users\"",
+   "picked": "link \"invite\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"tab\" -> \"link\""
+   ]
+  },
+  {
+   "id": "g047",
+   "page": "/admin/users",
+   "locator": "[aria-label=\"Tab Teams\"]",
+   "score": 0.7465336134453782,
+   "healed": true,
+   "original": "tab \"tab teams\"",
+   "picked": "link \"invite\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"tab\" -> \"link\""
+   ]
+  },
+  {
+   "id": "g048",
+   "page": "/admin/users",
+   "locator": "[aria-label=\"Tab Service accounts\"]",
+   "score": 0.7486764705882354,
+   "healed": true,
+   "original": "tab \"tab service accounts\"",
+   "picked": "link \"invite\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"tab\" -> \"link\""
+   ]
+  },
+  {
+   "id": "g049",
+   "page": "/admin/users",
+   "locator": "[aria-label=\"Tab Default preferences\"]",
+   "score": 0.7411764705882353,
+   "healed": true,
+   "original": "tab \"tab default preferences\"",
+   "picked": "link \"invite\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"tab\" -> \"link\""
+   ]
+  },
+  {
+   "id": "g050",
+   "page": "/playlists",
+   "locator": "[data-testid=\"data-testid Call to action button Create Playlist\"]",
+   "score": 0.9190476190476191,
+   "healed": true,
+   "original": "link \"create playlist\"",
+   "picked": "link \"create playlist\"",
+   "provisional_label": "correct",
+   "healguard": "uncertain",
+   "reasons": [
+    "same role and name, but page context (heading/container/label) changed"
+   ]
+  },
+  {
+   "id": "g051",
+   "page": "/datasources",
+   "locator": "[aria-label=\"Link to Connections\"]",
+   "score": 0.7969608981804104,
+   "healed": true,
+   "original": "link \"link to connections\"",
+   "picked": "link \"add data source\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "link target changed: \"/connections/your-connections/datasources\" -> \"/connections/datasources/new\""
+   ]
+  },
+  {
+   "id": "g052",
+   "page": "/datasources",
+   "locator": "[data-testid=\"data-testid Call to action button Add data source\"]",
+   "score": 0.9098639455782314,
+   "healed": true,
+   "original": "link \"add data source\"",
+   "picked": "link \"add data source\"",
+   "provisional_label": "correct",
+   "healguard": "different",
+   "reasons": [
+    "link target changed: \"/datasources/new\" -> \"/connections/datasources/new\""
+   ]
+  },
+  {
+   "id": "g053",
+   "page": "/org/teams",
+   "locator": "[data-testid=\"data-testid Call to action button  New team\"]",
+   "score": 0.9190476190476191,
+   "healed": true,
+   "original": "link \"new team\"",
+   "picked": "link \"new team\"",
+   "provisional_label": "correct",
+   "healguard": "same",
+   "reasons": [
+    "same role and accessible name \"new team\""
+   ]
+  },
+  {
+   "id": "g054",
+   "page": "/alerting/silences",
+   "locator": "[data-testid=\"data-testid Call to action button Create silence\"]",
+   "score": 0.9333333333333333,
+   "healed": true,
+   "original": "link \"create silence\"",
+   "picked": "link \"create silence\"",
+   "provisional_label": "correct",
+   "healguard": "same",
+   "reasons": [
+    "same role and accessible name \"create silence\""
+   ]
+  },
+  {
+   "id": "g055",
+   "page": "/org/serviceaccounts",
+   "locator": "[data-testid=\"data-testid Call to action button Add service account\"]",
+   "score": 0.9190476190476191,
+   "healed": true,
+   "original": "link \"add service account\"",
+   "picked": "link \"add service account\"",
+   "provisional_label": "correct",
+   "healguard": "same",
+   "reasons": [
+    "same role and accessible name \"add service account\""
+   ]
+  }
+ ]
+}

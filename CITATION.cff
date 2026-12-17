@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it."
+title: "ReleasePair: harness and per-heal records for self-healing web locators across released versions"
+authors:
+  - family-names: Malhotra
+    given-names: Suneet
+    orcid: "https://orcid.org/0009-0003-8707-9590"
+    affiliation: "Independent Researcher, Los Angeles, CA, USA"
+license: MIT
+doi: "10.5281/zenodo.25314221"
+repository-code: "https://github.com/SuneetMalhotra/releasepair"
+date-released: "2026-12-16"

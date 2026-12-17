@@ -1,0 +1,5238 @@
+[
+ {
+  "locator": {
+   "by": "id",
+   "value": "collapse-button"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse Main menu\"]"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show-settings-link"
+  },
+  "tag": "button",
+  "text": "Screen Options",
+  "html": "<button type=\"button\" id=\"show-settings-link\" class=\"button show-settings\" aria-controls=\"screen-options-wrap\" aria-expanded=\"false\">Screen Options</button>",
+  "page": "/wp-admin/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "contextual-help-link"
+  },
+  "tag": "button",
+  "text": "Help",
+  "html": "<button type=\"button\" id=\"contextual-help-link\" class=\"button show-settings\" aria-controls=\"contextual-help-wrap\" aria-expanded=\"false\">Help</button>",
+  "page": "/wp-admin/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Please update WordPress now\"]"
+  },
+  "tag": "a",
+  "text": "Please update now",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/update-core.php\" aria-label=\"Please update WordPress now\">Please update now</a>",
+  "page": "/wp-admin/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dismiss the welcome panel\"]"
+  },
+  "tag": "a",
+  "text": "Dismiss",
+  "html": "<a class=\"welcome-panel-close\" href=\"http://127.0.0.1:3001/wp-admin/?welcome=0\" aria-label=\"Dismiss the welcome panel\">Dismiss</a>",
+  "page": "/wp-admin/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Edit “Hello world!”\"]"
+  },
+  "tag": "a",
+  "text": "Hello world!",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/post.php?post=1&amp;action=edit\" aria-label=\"Edit “Hello world!”\">Hello world!</a>",
+  "page": "/wp-admin/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Unapprove this comment\"]"
+  },
+  "tag": "a",
+  "text": "Unapprove",
+  "html": "<a href=\"comment.php?action=unapprovecomment&amp;p=1&amp;c=1&amp;_wpnonce=61c91ad48d\" data-wp-lists=\"dim:the-comment-list:comment-1:unapproved:e7e7d3:e7e7d3:new=unapproved\" class=\"vim-u aria-button-if-js\" aria-label=\"Unapprove this comment\" role=\"button\">Unapprove</a>",
+  "page": "/wp-admin/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Reply to this comment\"]"
+  },
+  "tag": "button",
+  "text": "Reply",
+  "html": "<button type=\"button\" onclick=\"window.commentReply &amp;&amp; commentReply.open('1','1');\" class=\"vim-r button-link hide-if-no-js\" aria-label=\"Reply to this comment\">Reply</button>",
+  "page": "/wp-admin/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Edit this comment\"]"
+  },
+  "tag": "a",
+  "text": "Edit",
+  "html": "<a href=\"comment.php?action=editcomment&amp;c=1\" aria-label=\"Edit this comment\">Edit</a>",
+  "page": "/wp-admin/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Mark this comment as spam\"]"
+  },
+  "tag": "a",
+  "text": "Spam",
+  "html": "<a href=\"comment.php?action=spamcomment&amp;p=1&amp;c=1&amp;_wpnonce=a38b65cd31\" data-wp-lists=\"delete:the-comment-list:comment-1::spam=1\" class=\"vim-s vim-destructive aria-button-if-js\" aria-label=\"Mark this comment as spam\" role=\"button\">Spam</a>",
+  "page": "/wp-admin/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Move this comment to the Trash\"]"
+  },
+  "tag": "a",
+  "text": "Trash",
+  "html": "<a href=\"comment.php?action=trashcomment&amp;p=1&amp;c=1&amp;_wpnonce=a38b65cd31\" data-wp-lists=\"delete:the-comment-list:comment-1::trash=1\" class=\"delete vim-d vim-destructive aria-button-if-js\" aria-label=\"Move this comment to the Trash\" role=\"button\">Trash</a>",
+  "page": "/wp-admin/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"View this comment\"]"
+  },
+  "tag": "a",
+  "text": "View",
+  "html": "<a class=\"comment-link\" href=\"http://127.0.0.1:3001/?p=1#comment-1\" aria-label=\"View this comment\">View</a>",
+  "page": "/wp-admin/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "title"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"post_title\" id=\"title\" autocomplete=\"off\">",
+  "page": "/wp-admin/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"post_title\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"post_title\" id=\"title\" autocomplete=\"off\">",
+  "page": "/wp-admin/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "content"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea name=\"content\" id=\"content\" placeholder=\"What’s on your mind?\" class=\"mceEditor\" rows=\"3\" cols=\"15\" autocomplete=\"off\"></textarea>",
+  "page": "/wp-admin/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"content\"]"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea name=\"content\" id=\"content\" placeholder=\"What’s on your mind?\" class=\"mceEditor\" rows=\"3\" cols=\"15\" autocomplete=\"off\"></textarea>",
+  "page": "/wp-admin/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "save-post"
+  },
+  "tag": "input",
+  "text": "Save Draft",
+  "html": "<input type=\"submit\" name=\"save\" id=\"save-post\" class=\"button button-primary\" value=\"Save Draft\">",
+  "page": "/wp-admin/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"save\"]"
+  },
+  "tag": "input",
+  "text": "Save Draft",
+  "html": "<input type=\"submit\" name=\"save\" id=\"save-post\" class=\"button button-primary\" value=\"Save Draft\">",
+  "page": "/wp-admin/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "community-events-location"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"community-events-location\" class=\"regular-text\" type=\"text\" name=\"community-events-location\" placeholder=\"Cincinnati\">",
+  "page": "/wp-admin/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"community-events-location\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"community-events-location\" class=\"regular-text\" type=\"text\" name=\"community-events-location\" placeholder=\"Cincinnati\">",
+  "page": "/wp-admin/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "community-events-submit"
+  },
+  "tag": "input",
+  "text": "Submit",
+  "html": "<input type=\"submit\" name=\"community-events-submit\" id=\"community-events-submit\" class=\"button\" value=\"Submit\">",
+  "page": "/wp-admin/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"community-events-submit\"]"
+  },
+  "tag": "input",
+  "text": "Submit",
+  "html": "<input type=\"submit\" name=\"community-events-submit\" id=\"community-events-submit\" class=\"button\" value=\"Submit\">",
+  "page": "/wp-admin/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "collapse-button"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/#wpbody-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse Main menu\"]"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/#wpbody-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show-settings-link"
+  },
+  "tag": "button",
+  "text": "Screen Options",
+  "html": "<button type=\"button\" id=\"show-settings-link\" class=\"button show-settings\" aria-controls=\"screen-options-wrap\" aria-expanded=\"false\">Screen Options</button>",
+  "page": "/wp-admin/#wpbody-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "contextual-help-link"
+  },
+  "tag": "button",
+  "text": "Help",
+  "html": "<button type=\"button\" id=\"contextual-help-link\" class=\"button show-settings\" aria-controls=\"contextual-help-wrap\" aria-expanded=\"false\">Help</button>",
+  "page": "/wp-admin/#wpbody-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Please update WordPress now\"]"
+  },
+  "tag": "a",
+  "text": "Please update now",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/update-core.php\" aria-label=\"Please update WordPress now\">Please update now</a>",
+  "page": "/wp-admin/#wpbody-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dismiss the welcome panel\"]"
+  },
+  "tag": "a",
+  "text": "Dismiss",
+  "html": "<a class=\"welcome-panel-close\" href=\"http://127.0.0.1:3001/wp-admin/?welcome=0\" aria-label=\"Dismiss the welcome panel\">Dismiss</a>",
+  "page": "/wp-admin/#wpbody-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Edit “Hello world!”\"]"
+  },
+  "tag": "a",
+  "text": "Hello world!",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/post.php?post=1&amp;action=edit\" aria-label=\"Edit “Hello world!”\">Hello world!</a>",
+  "page": "/wp-admin/#wpbody-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Unapprove this comment\"]"
+  },
+  "tag": "a",
+  "text": "Unapprove",
+  "html": "<a href=\"comment.php?action=unapprovecomment&amp;p=1&amp;c=1&amp;_wpnonce=61c91ad48d\" data-wp-lists=\"dim:the-comment-list:comment-1:unapproved:e7e7d3:e7e7d3:new=unapproved\" class=\"vim-u aria-button-if-js\" aria-label=\"Unapprove this comment\" role=\"button\">Unapprove</a>",
+  "page": "/wp-admin/#wpbody-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Reply to this comment\"]"
+  },
+  "tag": "button",
+  "text": "Reply",
+  "html": "<button type=\"button\" onclick=\"window.commentReply &amp;&amp; commentReply.open('1','1');\" class=\"vim-r button-link hide-if-no-js\" aria-label=\"Reply to this comment\">Reply</button>",
+  "page": "/wp-admin/#wpbody-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Edit this comment\"]"
+  },
+  "tag": "a",
+  "text": "Edit",
+  "html": "<a href=\"comment.php?action=editcomment&amp;c=1\" aria-label=\"Edit this comment\">Edit</a>",
+  "page": "/wp-admin/#wpbody-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Mark this comment as spam\"]"
+  },
+  "tag": "a",
+  "text": "Spam",
+  "html": "<a href=\"comment.php?action=spamcomment&amp;p=1&amp;c=1&amp;_wpnonce=a38b65cd31\" data-wp-lists=\"delete:the-comment-list:comment-1::spam=1\" class=\"vim-s vim-destructive aria-button-if-js\" aria-label=\"Mark this comment as spam\" role=\"button\">Spam</a>",
+  "page": "/wp-admin/#wpbody-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Move this comment to the Trash\"]"
+  },
+  "tag": "a",
+  "text": "Trash",
+  "html": "<a href=\"comment.php?action=trashcomment&amp;p=1&amp;c=1&amp;_wpnonce=a38b65cd31\" data-wp-lists=\"delete:the-comment-list:comment-1::trash=1\" class=\"delete vim-d vim-destructive aria-button-if-js\" aria-label=\"Move this comment to the Trash\" role=\"button\">Trash</a>",
+  "page": "/wp-admin/#wpbody-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"View this comment\"]"
+  },
+  "tag": "a",
+  "text": "View",
+  "html": "<a class=\"comment-link\" href=\"http://127.0.0.1:3001/?p=1#comment-1\" aria-label=\"View this comment\">View</a>",
+  "page": "/wp-admin/#wpbody-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "title"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"post_title\" id=\"title\" autocomplete=\"off\">",
+  "page": "/wp-admin/#wpbody-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"post_title\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"post_title\" id=\"title\" autocomplete=\"off\">",
+  "page": "/wp-admin/#wpbody-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "content"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea name=\"content\" id=\"content\" placeholder=\"What’s on your mind?\" class=\"mceEditor\" rows=\"3\" cols=\"15\" autocomplete=\"off\"></textarea>",
+  "page": "/wp-admin/#wpbody-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"content\"]"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea name=\"content\" id=\"content\" placeholder=\"What’s on your mind?\" class=\"mceEditor\" rows=\"3\" cols=\"15\" autocomplete=\"off\"></textarea>",
+  "page": "/wp-admin/#wpbody-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "save-post"
+  },
+  "tag": "input",
+  "text": "Save Draft",
+  "html": "<input type=\"submit\" name=\"save\" id=\"save-post\" class=\"button button-primary\" value=\"Save Draft\">",
+  "page": "/wp-admin/#wpbody-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"save\"]"
+  },
+  "tag": "input",
+  "text": "Save Draft",
+  "html": "<input type=\"submit\" name=\"save\" id=\"save-post\" class=\"button button-primary\" value=\"Save Draft\">",
+  "page": "/wp-admin/#wpbody-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "community-events-location"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"community-events-location\" class=\"regular-text\" type=\"text\" name=\"community-events-location\" placeholder=\"Cincinnati\">",
+  "page": "/wp-admin/#wpbody-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"community-events-location\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"community-events-location\" class=\"regular-text\" type=\"text\" name=\"community-events-location\" placeholder=\"Cincinnati\">",
+  "page": "/wp-admin/#wpbody-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "community-events-submit"
+  },
+  "tag": "input",
+  "text": "Submit",
+  "html": "<input type=\"submit\" name=\"community-events-submit\" id=\"community-events-submit\" class=\"button\" value=\"Submit\">",
+  "page": "/wp-admin/#wpbody-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"community-events-submit\"]"
+  },
+  "tag": "input",
+  "text": "Submit",
+  "html": "<input type=\"submit\" name=\"community-events-submit\" id=\"community-events-submit\" class=\"button\" value=\"Submit\">",
+  "page": "/wp-admin/#wpbody-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "collapse-button"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/#wp-toolbar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse Main menu\"]"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/#wp-toolbar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show-settings-link"
+  },
+  "tag": "button",
+  "text": "Screen Options",
+  "html": "<button type=\"button\" id=\"show-settings-link\" class=\"button show-settings\" aria-controls=\"screen-options-wrap\" aria-expanded=\"false\">Screen Options</button>",
+  "page": "/wp-admin/#wp-toolbar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "contextual-help-link"
+  },
+  "tag": "button",
+  "text": "Help",
+  "html": "<button type=\"button\" id=\"contextual-help-link\" class=\"button show-settings\" aria-controls=\"contextual-help-wrap\" aria-expanded=\"false\">Help</button>",
+  "page": "/wp-admin/#wp-toolbar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Please update WordPress now\"]"
+  },
+  "tag": "a",
+  "text": "Please update now",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/update-core.php\" aria-label=\"Please update WordPress now\">Please update now</a>",
+  "page": "/wp-admin/#wp-toolbar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dismiss the welcome panel\"]"
+  },
+  "tag": "a",
+  "text": "Dismiss",
+  "html": "<a class=\"welcome-panel-close\" href=\"http://127.0.0.1:3001/wp-admin/?welcome=0\" aria-label=\"Dismiss the welcome panel\">Dismiss</a>",
+  "page": "/wp-admin/#wp-toolbar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Edit “Hello world!”\"]"
+  },
+  "tag": "a",
+  "text": "Hello world!",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/post.php?post=1&amp;action=edit\" aria-label=\"Edit “Hello world!”\">Hello world!</a>",
+  "page": "/wp-admin/#wp-toolbar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Unapprove this comment\"]"
+  },
+  "tag": "a",
+  "text": "Unapprove",
+  "html": "<a href=\"comment.php?action=unapprovecomment&amp;p=1&amp;c=1&amp;_wpnonce=61c91ad48d\" data-wp-lists=\"dim:the-comment-list:comment-1:unapproved:e7e7d3:e7e7d3:new=unapproved\" class=\"vim-u aria-button-if-js\" aria-label=\"Unapprove this comment\" role=\"button\">Unapprove</a>",
+  "page": "/wp-admin/#wp-toolbar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Reply to this comment\"]"
+  },
+  "tag": "button",
+  "text": "Reply",
+  "html": "<button type=\"button\" onclick=\"window.commentReply &amp;&amp; commentReply.open('1','1');\" class=\"vim-r button-link hide-if-no-js\" aria-label=\"Reply to this comment\">Reply</button>",
+  "page": "/wp-admin/#wp-toolbar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Edit this comment\"]"
+  },
+  "tag": "a",
+  "text": "Edit",
+  "html": "<a href=\"comment.php?action=editcomment&amp;c=1\" aria-label=\"Edit this comment\">Edit</a>",
+  "page": "/wp-admin/#wp-toolbar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Mark this comment as spam\"]"
+  },
+  "tag": "a",
+  "text": "Spam",
+  "html": "<a href=\"comment.php?action=spamcomment&amp;p=1&amp;c=1&amp;_wpnonce=a38b65cd31\" data-wp-lists=\"delete:the-comment-list:comment-1::spam=1\" class=\"vim-s vim-destructive aria-button-if-js\" aria-label=\"Mark this comment as spam\" role=\"button\">Spam</a>",
+  "page": "/wp-admin/#wp-toolbar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Move this comment to the Trash\"]"
+  },
+  "tag": "a",
+  "text": "Trash",
+  "html": "<a href=\"comment.php?action=trashcomment&amp;p=1&amp;c=1&amp;_wpnonce=a38b65cd31\" data-wp-lists=\"delete:the-comment-list:comment-1::trash=1\" class=\"delete vim-d vim-destructive aria-button-if-js\" aria-label=\"Move this comment to the Trash\" role=\"button\">Trash</a>",
+  "page": "/wp-admin/#wp-toolbar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"View this comment\"]"
+  },
+  "tag": "a",
+  "text": "View",
+  "html": "<a class=\"comment-link\" href=\"http://127.0.0.1:3001/?p=1#comment-1\" aria-label=\"View this comment\">View</a>",
+  "page": "/wp-admin/#wp-toolbar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "title"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"post_title\" id=\"title\" autocomplete=\"off\">",
+  "page": "/wp-admin/#wp-toolbar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"post_title\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"post_title\" id=\"title\" autocomplete=\"off\">",
+  "page": "/wp-admin/#wp-toolbar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "content"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea name=\"content\" id=\"content\" placeholder=\"What’s on your mind?\" class=\"mceEditor\" rows=\"3\" cols=\"15\" autocomplete=\"off\"></textarea>",
+  "page": "/wp-admin/#wp-toolbar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"content\"]"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea name=\"content\" id=\"content\" placeholder=\"What’s on your mind?\" class=\"mceEditor\" rows=\"3\" cols=\"15\" autocomplete=\"off\"></textarea>",
+  "page": "/wp-admin/#wp-toolbar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "save-post"
+  },
+  "tag": "input",
+  "text": "Save Draft",
+  "html": "<input type=\"submit\" name=\"save\" id=\"save-post\" class=\"button button-primary\" value=\"Save Draft\">",
+  "page": "/wp-admin/#wp-toolbar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"save\"]"
+  },
+  "tag": "input",
+  "text": "Save Draft",
+  "html": "<input type=\"submit\" name=\"save\" id=\"save-post\" class=\"button button-primary\" value=\"Save Draft\">",
+  "page": "/wp-admin/#wp-toolbar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "community-events-location"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"community-events-location\" class=\"regular-text\" type=\"text\" name=\"community-events-location\" placeholder=\"Cincinnati\">",
+  "page": "/wp-admin/#wp-toolbar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"community-events-location\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"community-events-location\" class=\"regular-text\" type=\"text\" name=\"community-events-location\" placeholder=\"Cincinnati\">",
+  "page": "/wp-admin/#wp-toolbar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "community-events-submit"
+  },
+  "tag": "input",
+  "text": "Submit",
+  "html": "<input type=\"submit\" name=\"community-events-submit\" id=\"community-events-submit\" class=\"button\" value=\"Submit\">",
+  "page": "/wp-admin/#wp-toolbar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"community-events-submit\"]"
+  },
+  "tag": "input",
+  "text": "Submit",
+  "html": "<input type=\"submit\" name=\"community-events-submit\" id=\"community-events-submit\" class=\"button\" value=\"Submit\">",
+  "page": "/wp-admin/#wp-toolbar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "collapse-button"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/index.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse Main menu\"]"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/index.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show-settings-link"
+  },
+  "tag": "button",
+  "text": "Screen Options",
+  "html": "<button type=\"button\" id=\"show-settings-link\" class=\"button show-settings\" aria-controls=\"screen-options-wrap\" aria-expanded=\"false\">Screen Options</button>",
+  "page": "/wp-admin/index.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "contextual-help-link"
+  },
+  "tag": "button",
+  "text": "Help",
+  "html": "<button type=\"button\" id=\"contextual-help-link\" class=\"button show-settings\" aria-controls=\"contextual-help-wrap\" aria-expanded=\"false\">Help</button>",
+  "page": "/wp-admin/index.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Please update WordPress now\"]"
+  },
+  "tag": "a",
+  "text": "Please update now",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/update-core.php\" aria-label=\"Please update WordPress now\">Please update now</a>",
+  "page": "/wp-admin/index.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dismiss the welcome panel\"]"
+  },
+  "tag": "a",
+  "text": "Dismiss",
+  "html": "<a class=\"welcome-panel-close\" href=\"http://127.0.0.1:3001/wp-admin/?welcome=0\" aria-label=\"Dismiss the welcome panel\">Dismiss</a>",
+  "page": "/wp-admin/index.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Edit “Hello world!”\"]"
+  },
+  "tag": "a",
+  "text": "Hello world!",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/post.php?post=1&amp;action=edit\" aria-label=\"Edit “Hello world!”\">Hello world!</a>",
+  "page": "/wp-admin/index.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Unapprove this comment\"]"
+  },
+  "tag": "a",
+  "text": "Unapprove",
+  "html": "<a href=\"comment.php?action=unapprovecomment&amp;p=1&amp;c=1&amp;_wpnonce=61c91ad48d\" data-wp-lists=\"dim:the-comment-list:comment-1:unapproved:e7e7d3:e7e7d3:new=unapproved\" class=\"vim-u aria-button-if-js\" aria-label=\"Unapprove this comment\" role=\"button\">Unapprove</a>",
+  "page": "/wp-admin/index.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Reply to this comment\"]"
+  },
+  "tag": "button",
+  "text": "Reply",
+  "html": "<button type=\"button\" onclick=\"window.commentReply &amp;&amp; commentReply.open('1','1');\" class=\"vim-r button-link hide-if-no-js\" aria-label=\"Reply to this comment\">Reply</button>",
+  "page": "/wp-admin/index.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Edit this comment\"]"
+  },
+  "tag": "a",
+  "text": "Edit",
+  "html": "<a href=\"comment.php?action=editcomment&amp;c=1\" aria-label=\"Edit this comment\">Edit</a>",
+  "page": "/wp-admin/index.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Mark this comment as spam\"]"
+  },
+  "tag": "a",
+  "text": "Spam",
+  "html": "<a href=\"comment.php?action=spamcomment&amp;p=1&amp;c=1&amp;_wpnonce=a38b65cd31\" data-wp-lists=\"delete:the-comment-list:comment-1::spam=1\" class=\"vim-s vim-destructive aria-button-if-js\" aria-label=\"Mark this comment as spam\" role=\"button\">Spam</a>",
+  "page": "/wp-admin/index.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Move this comment to the Trash\"]"
+  },
+  "tag": "a",
+  "text": "Trash",
+  "html": "<a href=\"comment.php?action=trashcomment&amp;p=1&amp;c=1&amp;_wpnonce=a38b65cd31\" data-wp-lists=\"delete:the-comment-list:comment-1::trash=1\" class=\"delete vim-d vim-destructive aria-button-if-js\" aria-label=\"Move this comment to the Trash\" role=\"button\">Trash</a>",
+  "page": "/wp-admin/index.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"View this comment\"]"
+  },
+  "tag": "a",
+  "text": "View",
+  "html": "<a class=\"comment-link\" href=\"http://127.0.0.1:3001/?p=1#comment-1\" aria-label=\"View this comment\">View</a>",
+  "page": "/wp-admin/index.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "title"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"post_title\" id=\"title\" autocomplete=\"off\">",
+  "page": "/wp-admin/index.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"post_title\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"post_title\" id=\"title\" autocomplete=\"off\">",
+  "page": "/wp-admin/index.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "content"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea name=\"content\" id=\"content\" placeholder=\"What’s on your mind?\" class=\"mceEditor\" rows=\"3\" cols=\"15\" autocomplete=\"off\"></textarea>",
+  "page": "/wp-admin/index.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"content\"]"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea name=\"content\" id=\"content\" placeholder=\"What’s on your mind?\" class=\"mceEditor\" rows=\"3\" cols=\"15\" autocomplete=\"off\"></textarea>",
+  "page": "/wp-admin/index.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "save-post"
+  },
+  "tag": "input",
+  "text": "Save Draft",
+  "html": "<input type=\"submit\" name=\"save\" id=\"save-post\" class=\"button button-primary\" value=\"Save Draft\">",
+  "page": "/wp-admin/index.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"save\"]"
+  },
+  "tag": "input",
+  "text": "Save Draft",
+  "html": "<input type=\"submit\" name=\"save\" id=\"save-post\" class=\"button button-primary\" value=\"Save Draft\">",
+  "page": "/wp-admin/index.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "community-events-location"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"community-events-location\" class=\"regular-text\" type=\"text\" name=\"community-events-location\" placeholder=\"Cincinnati\">",
+  "page": "/wp-admin/index.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"community-events-location\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"community-events-location\" class=\"regular-text\" type=\"text\" name=\"community-events-location\" placeholder=\"Cincinnati\">",
+  "page": "/wp-admin/index.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "community-events-submit"
+  },
+  "tag": "input",
+  "text": "Submit",
+  "html": "<input type=\"submit\" name=\"community-events-submit\" id=\"community-events-submit\" class=\"button\" value=\"Submit\">",
+  "page": "/wp-admin/index.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"community-events-submit\"]"
+  },
+  "tag": "input",
+  "text": "Submit",
+  "html": "<input type=\"submit\" name=\"community-events-submit\" id=\"community-events-submit\" class=\"button\" value=\"Submit\">",
+  "page": "/wp-admin/index.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "collapse-button"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/update-core.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse Main menu\"]"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/update-core.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "contextual-help-link"
+  },
+  "tag": "button",
+  "text": "Help",
+  "html": "<button type=\"button\" id=\"contextual-help-link\" class=\"button show-settings\" aria-controls=\"contextual-help-wrap\" aria-expanded=\"false\">Help</button>",
+  "page": "/wp-admin/update-core.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "upgrade"
+  },
+  "tag": "input",
+  "text": "Update to version 7.2",
+  "html": "<input type=\"submit\" name=\"upgrade\" id=\"upgrade\" class=\"button button-primary regular\" value=\"Update to version 7.2\">",
+  "page": "/wp-admin/update-core.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "upgrade-plugins"
+  },
+  "tag": "input",
+  "text": "Update Plugins",
+  "html": "<input id=\"upgrade-plugins\" class=\"button\" type=\"submit\" value=\"Update Plugins\" name=\"upgrade\">",
+  "page": "/wp-admin/update-core.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "plugins-select-all"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" id=\"plugins-select-all\">",
+  "page": "/wp-admin/update-core.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"View Akismet Anti-Spam: Spam Protection version 5.7.2 details\"]"
+  },
+  "tag": "a",
+  "text": "View version 5.7.2 details.",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=plugin-information&amp;plugin=akismet&amp;section=changelog&amp;TB_iframe=true&amp;width=640&amp;height=662\" class=\"thickbox open-plugin-details-modal\" aria-label=\"View Akismet Anti-Spam: Spam Protection version 5.7.2 details\">View versi",
+  "page": "/wp-admin/update-core.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "plugins-select-all-2"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" id=\"plugins-select-all-2\">",
+  "page": "/wp-admin/update-core.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "upgrade-plugins-2"
+  },
+  "tag": "input",
+  "text": "Update Plugins",
+  "html": "<input id=\"upgrade-plugins-2\" class=\"button\" type=\"submit\" value=\"Update Plugins\" name=\"upgrade\">",
+  "page": "/wp-admin/update-core.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "upgrade-themes"
+  },
+  "tag": "input",
+  "text": "Update Themes",
+  "html": "<input id=\"upgrade-themes\" class=\"button\" type=\"submit\" value=\"Update Themes\" name=\"upgrade\">",
+  "page": "/wp-admin/update-core.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "themes-select-all"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" id=\"themes-select-all\">",
+  "page": "/wp-admin/update-core.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "themes-select-all-2"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" id=\"themes-select-all-2\">",
+  "page": "/wp-admin/update-core.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "upgrade-themes-2"
+  },
+  "tag": "input",
+  "text": "Update Themes",
+  "html": "<input id=\"upgrade-themes-2\" class=\"button\" type=\"submit\" value=\"Update Themes\" name=\"upgrade\">",
+  "page": "/wp-admin/update-core.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "collapse-button"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse Main menu\"]"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show-settings-link"
+  },
+  "tag": "button",
+  "text": "Screen Options",
+  "html": "<button type=\"button\" id=\"show-settings-link\" class=\"button show-settings\" aria-controls=\"screen-options-wrap\" aria-expanded=\"false\">Screen Options</button>",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "contextual-help-link"
+  },
+  "tag": "button",
+  "text": "Help",
+  "html": "<button type=\"button\" id=\"contextual-help-link\" class=\"button show-settings\" aria-controls=\"contextual-help-wrap\" aria-expanded=\"false\">Help</button>",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Please update WordPress now\"]"
+  },
+  "tag": "a",
+  "text": "Please update now",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/update-core.php\" aria-label=\"Please update WordPress now\">Please update now</a>",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "post-search-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"search\" id=\"post-search-input\" name=\"s\" value=\"\">",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"s\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"search\" id=\"post-search-input\" name=\"s\" value=\"\">",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "search-submit"
+  },
+  "tag": "input",
+  "text": "Search Posts",
+  "html": "<input type=\"submit\" id=\"search-submit\" class=\"button\" value=\"Search Posts\">",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "bulk-action-selector-top"
+  },
+  "tag": "select",
+  "text": "Bulk actions\nEdit\nMove to Trash",
+  "html": "<select name=\"action\" id=\"bulk-action-selector-top\">\n<option value=\"-1\">Bulk actions</option>\n\t<option value=\"edit\" class=\"hide-if-no-js\">Edit</option>\n\t<option value=\"trash\">Move to Trash</option>\n</select>",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"action\"]"
+  },
+  "tag": "select",
+  "text": "Bulk actions\nEdit\nMove to Trash",
+  "html": "<select name=\"action\" id=\"bulk-action-selector-top\">\n<option value=\"-1\">Bulk actions</option>\n\t<option value=\"edit\" class=\"hide-if-no-js\">Edit</option>\n\t<option value=\"trash\">Move to Trash</option>\n</select>",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "doaction"
+  },
+  "tag": "input",
+  "text": "Apply",
+  "html": "<input type=\"submit\" id=\"doaction\" class=\"button action\" value=\"Apply\">",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "filter-by-date"
+  },
+  "tag": "select",
+  "text": "All dates\nDecember 2026",
+  "html": "<select name=\"m\" id=\"filter-by-date\">\n\t\t\t<option selected=\"selected\" value=\"0\">All dates</option>\n\t\t<option value=\"202612\">December 2026</option>\n\t\t</select>",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"m\"]"
+  },
+  "tag": "select",
+  "text": "All dates\nDecember 2026",
+  "html": "<select name=\"m\" id=\"filter-by-date\">\n\t\t\t<option selected=\"selected\" value=\"0\">All dates</option>\n\t\t<option value=\"202612\">December 2026</option>\n\t\t</select>",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cat"
+  },
+  "tag": "select",
+  "text": "All Categories\nUncategorized",
+  "html": "<select name=\"cat\" id=\"cat\" class=\"postform\">\n\t<option value=\"0\">All Categories</option>\n\t<option class=\"level-0\" value=\"1\">Uncategorized</option>\n</select>",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"cat\"]"
+  },
+  "tag": "select",
+  "text": "All Categories\nUncategorized",
+  "html": "<select name=\"cat\" id=\"cat\" class=\"postform\">\n\t<option value=\"0\">All Categories</option>\n\t<option class=\"level-0\" value=\"1\">Uncategorized</option>\n</select>",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "post-query-submit"
+  },
+  "tag": "input",
+  "text": "Filter",
+  "html": "<input type=\"submit\" name=\"filter_action\" id=\"post-query-submit\" class=\"button\" value=\"Filter\">",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"filter_action\"]"
+  },
+  "tag": "input",
+  "text": "Filter",
+  "html": "<input type=\"submit\" name=\"filter_action\" id=\"post-query-submit\" class=\"button\" value=\"Filter\">",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb-select-all-1"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input id=\"cb-select-all-1\" type=\"checkbox\">",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb-select-1"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input id=\"cb-select-1\" type=\"checkbox\" name=\"post[]\" value=\"1\">",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"post[]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input id=\"cb-select-1\" type=\"checkbox\" name=\"post[]\" value=\"1\">",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"“Hello world!” (Edit)\"]"
+  },
+  "tag": "a",
+  "text": "Hello world!",
+  "html": "<a class=\"row-title\" href=\"http://127.0.0.1:3001/wp-admin/post.php?post=1&amp;action=edit\" aria-label=\"“Hello world!” (Edit)\">Hello world!</a>",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Edit “Hello world!”\"]"
+  },
+  "tag": "a",
+  "text": "Edit",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/post.php?post=1&amp;action=edit\" aria-label=\"Edit “Hello world!”\">Edit</a>",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Quick edit “Hello world!” inline\"]"
+  },
+  "tag": "button",
+  "text": "Quick Edit",
+  "html": "<button type=\"button\" class=\"button-link editinline\" aria-label=\"Quick edit “Hello world!” inline\" aria-expanded=\"false\">Quick&nbsp;Edit</button>",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Move “Hello world!” to the Trash\"]"
+  },
+  "tag": "a",
+  "text": "Trash",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/post.php?post=1&amp;action=trash&amp;_wpnonce=7d515d6092\" class=\"submitdelete\" aria-label=\"Move “Hello world!” to the Trash\">Trash</a>",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"View “Hello world!”\"]"
+  },
+  "tag": "a",
+  "text": "View",
+  "html": "<a href=\"http://127.0.0.1:3001/?p=1\" rel=\"bookmark\" aria-label=\"View “Hello world!”\">View</a>",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb-select-all-2"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input id=\"cb-select-all-2\" type=\"checkbox\">",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "bulk-action-selector-bottom"
+  },
+  "tag": "select",
+  "text": "Bulk actions\nEdit\nMove to Trash",
+  "html": "<select name=\"action2\" id=\"bulk-action-selector-bottom\">\n<option value=\"-1\">Bulk actions</option>\n\t<option value=\"edit\" class=\"hide-if-no-js\">Edit</option>\n\t<option value=\"trash\">Move to Trash</option>\n</select>",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"action2\"]"
+  },
+  "tag": "select",
+  "text": "Bulk actions\nEdit\nMove to Trash",
+  "html": "<select name=\"action2\" id=\"bulk-action-selector-bottom\">\n<option value=\"-1\">Bulk actions</option>\n\t<option value=\"edit\" class=\"hide-if-no-js\">Edit</option>\n\t<option value=\"trash\">Move to Trash</option>\n</select>",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "doaction2"
+  },
+  "tag": "input",
+  "text": "Apply",
+  "html": "<input type=\"submit\" id=\"doaction2\" class=\"button action\" value=\"Apply\">",
+  "page": "/wp-admin/edit.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"View Posts\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"edit.php?post_type=post\" class=\"components-button edit-post-fullscreen-mode-close\" aria-label=\"View Posts\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 -2 24 24\" width=\"36px\" height=\"36px\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M20 10c0-5.51-4.49-10-10-10C4.48 0 0 4.49 0 10c0 ",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id-12vf37-1"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" aria-pressed=\"false\" id=\"id-12vf37-1\" tabindex=\"0\" data-toolbar-item=\"true\" class=\"components-button edit-post-header-toolbar__inserter-toggle is-primary has-icon\" aria-label=\"Toggle block inserter\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle block inserter\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" aria-pressed=\"false\" id=\"id-12vf37-1\" tabindex=\"0\" data-toolbar-item=\"true\" class=\"components-button edit-post-header-toolbar__inserter-toggle is-primary has-icon\" aria-label=\"Toggle block inserter\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id-12vf37-2"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" id=\"id-12vf37-2\" tabindex=\"-1\" data-toolbar-item=\"true\" aria-expanded=\"false\" aria-haspopup=\"true\" class=\"components-button has-icon\" aria-label=\"Tools\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\"><path",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Tools\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" id=\"id-12vf37-2\" tabindex=\"-1\" data-toolbar-item=\"true\" aria-expanded=\"false\" aria-haspopup=\"true\" class=\"components-button has-icon\" aria-label=\"Tools\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\"><path",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id-12vf37-3"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" id=\"id-12vf37-3\" tabindex=\"-1\" data-toolbar-item=\"true\" aria-disabled=\"true\" class=\"components-button editor-history__undo has-icon\" aria-label=\"Undo\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\"><path d",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Undo\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" id=\"id-12vf37-3\" tabindex=\"-1\" data-toolbar-item=\"true\" aria-disabled=\"true\" class=\"components-button editor-history__undo has-icon\" aria-label=\"Undo\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\"><path d",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id-12vf37-4"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" id=\"id-12vf37-4\" tabindex=\"-1\" data-toolbar-item=\"true\" aria-disabled=\"true\" class=\"components-button editor-history__redo has-icon\" aria-label=\"Redo\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\"><path d",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Redo\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" id=\"id-12vf37-4\" tabindex=\"-1\" data-toolbar-item=\"true\" aria-disabled=\"true\" class=\"components-button editor-history__redo has-icon\" aria-label=\"Redo\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\"><path d",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id-12vf37-5"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" aria-pressed=\"false\" id=\"id-12vf37-5\" tabindex=\"-1\" data-toolbar-item=\"true\" class=\"components-button edit-post-header-toolbar__document-overview-toggle has-icon\" aria-label=\"Document Overview\"><svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" a",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Document Overview\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" aria-pressed=\"false\" id=\"id-12vf37-5\" tabindex=\"-1\" data-toolbar-item=\"true\" class=\"components-button edit-post-header-toolbar__document-overview-toggle has-icon\" aria-label=\"Document Overview\"><svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" a",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Save draft\"]"
+  },
+  "tag": "button",
+  "text": "Save draft",
+  "html": "<button type=\"button\" aria-disabled=\"true\" class=\"components-button is-tertiary\" aria-label=\"Save draft\">Save draft</button>",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Settings\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" aria-pressed=\"true\" aria-expanded=\"true\" class=\"components-button is-pressed has-icon\" aria-label=\"Settings\"><svg width=\"24\" height=\"24\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Options\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" aria-haspopup=\"true\" aria-expanded=\"false\" class=\"components-button components-dropdown-menu__toggle has-icon\" aria-label=\"Options\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M13 19h-2v-2h2v2z",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add default block\"]"
+  },
+  "tag": "p",
+  "text": "Type / to choose a block",
+  "html": "<p tabindex=\"0\" role=\"button\" aria-label=\"Add default block\" class=\"block-editor-default-block-appender__content\">Type / to choose a block</p>",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add block\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" aria-haspopup=\"true\" aria-expanded=\"false\" class=\"components-button block-editor-inserter__toggle has-icon\" aria-label=\"Add block\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M18 11.2h-5.2V6h-1",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Post (selected)\"]"
+  },
+  "tag": "button",
+  "text": "Post",
+  "html": "<button type=\"button\" aria-label=\"Post (selected)\" data-label=\"Post\" class=\"components-button edit-post-sidebar__panel-tab is-active\">Post</button>",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Block\"]"
+  },
+  "tag": "button",
+  "text": "Block",
+  "html": "<button type=\"button\" aria-label=\"Block\" data-label=\"Block\" class=\"components-button edit-post-sidebar__panel-tab \">Block</button>",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Select visibility: Public\"]"
+  },
+  "tag": "button",
+  "text": "Public",
+  "html": "<button type=\"button\" aria-expanded=\"false\" aria-label=\"Select visibility: Public\" class=\"components-button edit-post-post-visibility__toggle is-tertiary\">Public</button>",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Change date: Immediately\"]"
+  },
+  "tag": "button",
+  "text": "Immediately",
+  "html": "<button type=\"button\" aria-expanded=\"false\" aria-label=\"Change date: Immediately\" class=\"components-button edit-post-post-schedule__toggle is-tertiary\">Immediately</button>",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Select template: Single\"]"
+  },
+  "tag": "button",
+  "text": "Single",
+  "html": "<button type=\"button\" aria-expanded=\"false\" aria-label=\"Select template: Single\" class=\"components-button edit-post-post-template__toggle is-tertiary\">Single</button>",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Change URL: 127.0.0.1:3001/?p=5\"]"
+  },
+  "tag": "button",
+  "text": "127.0.0.1:3001/?p=5",
+  "html": "<button type=\"button\" aria-expanded=\"false\" aria-label=\"Change URL: 127.0.0.1:3001/?p=5\" class=\"components-button edit-post-post-url__toggle is-tertiary\">127.0.0.1:3001/?p=5</button>",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "inspector-checkbox-control-0"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input id=\"inspector-checkbox-control-0\" class=\"components-checkbox-control__input\" type=\"checkbox\" value=\"1\">",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "inspector-checkbox-control-1"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input id=\"inspector-checkbox-control-1\" class=\"components-checkbox-control__input\" type=\"checkbox\" value=\"1\">",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "inspector-select-control-0"
+  },
+  "tag": "select",
+  "text": "tester",
+  "html": "<select class=\"components-select-control__input css-1t91ps2 e1mv6sxx2\" id=\"inspector-select-control-0\"><option value=\"1\">tester</option></select>",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Close\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" class=\"components-button has-icon\" aria-label=\"Close\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M13 11.8l6.1-6.3-1-1-6.1 6.2-6.1-6.2-1 1 6.1 6.3-6.5 6.7 1 1 6.5-6.6 6.5 6.6 1-1z\"></path></svg",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Page 1 of 4\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" aria-label=\"Page 1 of 4\" class=\"components-button has-icon\"><svg width=\"8\" height=\"8\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"4\" cy=\"4\" r=\"4\" fill=\"#419ECD\"></circle></svg></button>",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Page 2 of 4\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" aria-label=\"Page 2 of 4\" class=\"components-button has-icon\"><svg width=\"8\" height=\"8\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"4\" cy=\"4\" r=\"4\" fill=\"#E1E3E6\"></circle></svg></button>",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Page 3 of 4\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" aria-label=\"Page 3 of 4\" class=\"components-button has-icon\"><svg width=\"8\" height=\"8\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"4\" cy=\"4\" r=\"4\" fill=\"#E1E3E6\"></circle></svg></button>",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Page 4 of 4\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" aria-label=\"Page 4 of 4\" class=\"components-button has-icon\"><svg width=\"8\" height=\"8\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"4\" cy=\"4\" r=\"4\" fill=\"#E1E3E6\"></circle></svg></button>",
+  "page": "/wp-admin/post-new.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "collapse-button"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse Main menu\"]"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show-settings-link"
+  },
+  "tag": "button",
+  "text": "Screen Options",
+  "html": "<button type=\"button\" id=\"show-settings-link\" class=\"button show-settings\" aria-controls=\"screen-options-wrap\" aria-expanded=\"false\">Screen Options</button>",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "contextual-help-link"
+  },
+  "tag": "button",
+  "text": "Help",
+  "html": "<button type=\"button\" id=\"contextual-help-link\" class=\"button show-settings\" aria-controls=\"contextual-help-wrap\" aria-expanded=\"false\">Help</button>",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Please update WordPress now\"]"
+  },
+  "tag": "a",
+  "text": "Please update now",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/update-core.php\" aria-label=\"Please update WordPress now\">Please update now</a>",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tag-search-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"search\" id=\"tag-search-input\" name=\"s\" value=\"\">",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"s\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"search\" id=\"tag-search-input\" name=\"s\" value=\"\">",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "search-submit"
+  },
+  "tag": "input",
+  "text": "Search Categories",
+  "html": "<input type=\"submit\" id=\"search-submit\" class=\"button\" value=\"Search Categories\">",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tag-name"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"tag-name\" id=\"tag-name\" type=\"text\" value=\"\" size=\"40\" aria-required=\"true\" aria-describedby=\"name-description\">",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"tag-name\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"tag-name\" id=\"tag-name\" type=\"text\" value=\"\" size=\"40\" aria-required=\"true\" aria-describedby=\"name-description\">",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tag-slug"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"slug\" id=\"tag-slug\" type=\"text\" value=\"\" size=\"40\" aria-describedby=\"slug-description\">",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "parent"
+  },
+  "tag": "select",
+  "text": "None\nUncategorized",
+  "html": "<select name=\"parent\" id=\"parent\" class=\"postform\" aria-describedby=\"parent-description\">\n\t<option value=\"-1\">None</option>\n\t<option class=\"level-0\" value=\"1\">Uncategorized</option>\n</select>",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"parent\"]"
+  },
+  "tag": "select",
+  "text": "None\nUncategorized",
+  "html": "<select name=\"parent\" id=\"parent\" class=\"postform\" aria-describedby=\"parent-description\">\n\t<option value=\"-1\">None</option>\n\t<option class=\"level-0\" value=\"1\">Uncategorized</option>\n</select>",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tag-description"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea name=\"description\" id=\"tag-description\" rows=\"5\" cols=\"40\" aria-describedby=\"description-description\"></textarea>",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"description\"]"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea name=\"description\" id=\"tag-description\" rows=\"5\" cols=\"40\" aria-describedby=\"description-description\"></textarea>",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "submit"
+  },
+  "tag": "input",
+  "text": "Add New Category",
+  "html": "<input type=\"submit\" name=\"submit\" id=\"submit\" class=\"button button-primary\" value=\"Add New Category\">",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"submit\"]"
+  },
+  "tag": "input",
+  "text": "Add New Category",
+  "html": "<input type=\"submit\" name=\"submit\" id=\"submit\" class=\"button button-primary\" value=\"Add New Category\">",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "bulk-action-selector-top"
+  },
+  "tag": "select",
+  "text": "Bulk actions\nDelete",
+  "html": "<select name=\"action\" id=\"bulk-action-selector-top\">\n<option value=\"-1\">Bulk actions</option>\n\t<option value=\"delete\">Delete</option>\n</select>",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"action\"]"
+  },
+  "tag": "select",
+  "text": "Bulk actions\nDelete",
+  "html": "<select name=\"action\" id=\"bulk-action-selector-top\">\n<option value=\"-1\">Bulk actions</option>\n\t<option value=\"delete\">Delete</option>\n</select>",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "doaction"
+  },
+  "tag": "input",
+  "text": "Apply",
+  "html": "<input type=\"submit\" id=\"doaction\" class=\"button action\" value=\"Apply\">",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb-select-all-1"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input id=\"cb-select-all-1\" type=\"checkbox\">",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"“Uncategorized” (Edit)\"]"
+  },
+  "tag": "a",
+  "text": "Uncategorized",
+  "html": "<a class=\"row-title\" href=\"http://127.0.0.1:3001/wp-admin/term.php?taxonomy=category&amp;tag_ID=1&amp;post_type=post&amp;wp_http_referer=%2Fwp-admin%2Fedit-tags.php%3Ftaxonomy%3Dcategory\" aria-label=\"“Uncategorized” (Edit)\">Uncategorized</a>",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Edit “Uncategorized”\"]"
+  },
+  "tag": "a",
+  "text": "Edit",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/term.php?taxonomy=category&amp;tag_ID=1&amp;post_type=post&amp;wp_http_referer=%2Fwp-admin%2Fedit-tags.php%3Ftaxonomy%3Dcategory\" aria-label=\"Edit “Uncategorized”\">Edit</a>",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Quick edit “Uncategorized” inline\"]"
+  },
+  "tag": "button",
+  "text": "Quick Edit",
+  "html": "<button type=\"button\" class=\"button-link editinline\" aria-label=\"Quick edit “Uncategorized” inline\" aria-expanded=\"false\">Quick&nbsp;Edit</button>",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"View “Uncategorized” archive\"]"
+  },
+  "tag": "a",
+  "text": "View",
+  "html": "<a href=\"http://127.0.0.1:3001/?cat=1\" aria-label=\"View “Uncategorized” archive\">View</a>",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb-select-all-2"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input id=\"cb-select-all-2\" type=\"checkbox\">",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "bulk-action-selector-bottom"
+  },
+  "tag": "select",
+  "text": "Bulk actions\nDelete",
+  "html": "<select name=\"action2\" id=\"bulk-action-selector-bottom\">\n<option value=\"-1\">Bulk actions</option>\n\t<option value=\"delete\">Delete</option>\n</select>",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"action2\"]"
+  },
+  "tag": "select",
+  "text": "Bulk actions\nDelete",
+  "html": "<select name=\"action2\" id=\"bulk-action-selector-bottom\">\n<option value=\"-1\">Bulk actions</option>\n\t<option value=\"delete\">Delete</option>\n</select>",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "doaction2"
+  },
+  "tag": "input",
+  "text": "Apply",
+  "html": "<input type=\"submit\" id=\"doaction2\" class=\"button action\" value=\"Apply\">",
+  "page": "/wp-admin/edit-tags.php?taxonomy=category",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "collapse-button"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/edit-tags.php?taxonomy=post_tag",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse Main menu\"]"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/edit-tags.php?taxonomy=post_tag",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show-settings-link"
+  },
+  "tag": "button",
+  "text": "Screen Options",
+  "html": "<button type=\"button\" id=\"show-settings-link\" class=\"button show-settings\" aria-controls=\"screen-options-wrap\" aria-expanded=\"false\">Screen Options</button>",
+  "page": "/wp-admin/edit-tags.php?taxonomy=post_tag",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "contextual-help-link"
+  },
+  "tag": "button",
+  "text": "Help",
+  "html": "<button type=\"button\" id=\"contextual-help-link\" class=\"button show-settings\" aria-controls=\"contextual-help-wrap\" aria-expanded=\"false\">Help</button>",
+  "page": "/wp-admin/edit-tags.php?taxonomy=post_tag",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Please update WordPress now\"]"
+  },
+  "tag": "a",
+  "text": "Please update now",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/update-core.php\" aria-label=\"Please update WordPress now\">Please update now</a>",
+  "page": "/wp-admin/edit-tags.php?taxonomy=post_tag",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tag-name"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"tag-name\" id=\"tag-name\" type=\"text\" value=\"\" size=\"40\" aria-required=\"true\" aria-describedby=\"name-description\">",
+  "page": "/wp-admin/edit-tags.php?taxonomy=post_tag",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"tag-name\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"tag-name\" id=\"tag-name\" type=\"text\" value=\"\" size=\"40\" aria-required=\"true\" aria-describedby=\"name-description\">",
+  "page": "/wp-admin/edit-tags.php?taxonomy=post_tag",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tag-slug"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"slug\" id=\"tag-slug\" type=\"text\" value=\"\" size=\"40\" aria-describedby=\"slug-description\">",
+  "page": "/wp-admin/edit-tags.php?taxonomy=post_tag",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tag-description"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea name=\"description\" id=\"tag-description\" rows=\"5\" cols=\"40\" aria-describedby=\"description-description\"></textarea>",
+  "page": "/wp-admin/edit-tags.php?taxonomy=post_tag",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"description\"]"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea name=\"description\" id=\"tag-description\" rows=\"5\" cols=\"40\" aria-describedby=\"description-description\"></textarea>",
+  "page": "/wp-admin/edit-tags.php?taxonomy=post_tag",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "submit"
+  },
+  "tag": "input",
+  "text": "Add New Tag",
+  "html": "<input type=\"submit\" name=\"submit\" id=\"submit\" class=\"button button-primary\" value=\"Add New Tag\">",
+  "page": "/wp-admin/edit-tags.php?taxonomy=post_tag",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"submit\"]"
+  },
+  "tag": "input",
+  "text": "Add New Tag",
+  "html": "<input type=\"submit\" name=\"submit\" id=\"submit\" class=\"button button-primary\" value=\"Add New Tag\">",
+  "page": "/wp-admin/edit-tags.php?taxonomy=post_tag",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb-select-all-1"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input id=\"cb-select-all-1\" type=\"checkbox\">",
+  "page": "/wp-admin/edit-tags.php?taxonomy=post_tag",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb-select-all-2"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input id=\"cb-select-all-2\" type=\"checkbox\">",
+  "page": "/wp-admin/edit-tags.php?taxonomy=post_tag",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "collapse-button"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/upload.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse Main menu\"]"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/upload.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "contextual-help-link"
+  },
+  "tag": "button",
+  "text": "Help",
+  "html": "<button type=\"button\" id=\"contextual-help-link\" class=\"button show-settings\" aria-controls=\"contextual-help-wrap\" aria-expanded=\"false\">Help</button>",
+  "page": "/wp-admin/upload.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Please update WordPress now\"]"
+  },
+  "tag": "a",
+  "text": "Please update now",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/update-core.php\" aria-label=\"Please update WordPress now\">Please update now</a>",
+  "page": "/wp-admin/upload.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "media-attachment-filters"
+  },
+  "tag": "select",
+  "text": "All media items\nImages\nAudio\nVideo\nDocuments\nSpreadsheets\nAr",
+  "html": "<select id=\"media-attachment-filters\" class=\"attachment-filters\"><option value=\"all\">All media items</option><option value=\"image\">Images</option><option value=\"audio\">Audio</option><option value=\"video\">Video</option><option value=\"application/msword,application/vnd.openxmlformats-officedocument.wo",
+  "page": "/wp-admin/upload.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "media-attachment-date-filters"
+  },
+  "tag": "select",
+  "text": "All dates",
+  "html": "<select id=\"media-attachment-date-filters\" class=\"attachment-filters\"><option value=\"all\">All dates</option></select>",
+  "page": "/wp-admin/upload.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "media-search-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"search\" id=\"media-search-input\" class=\"search\">",
+  "page": "/wp-admin/upload.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "collapse-button"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/media-new.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse Main menu\"]"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/media-new.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "contextual-help-link"
+  },
+  "tag": "button",
+  "text": "Help",
+  "html": "<button type=\"button\" id=\"contextual-help-link\" class=\"button show-settings\" aria-controls=\"contextual-help-wrap\" aria-expanded=\"false\">Help</button>",
+  "page": "/wp-admin/media-new.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Please update WordPress now\"]"
+  },
+  "tag": "a",
+  "text": "Please update now",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/update-core.php\" aria-label=\"Please update WordPress now\">Please update now</a>",
+  "page": "/wp-admin/media-new.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "plupload-browse-button"
+  },
+  "tag": "input",
+  "text": "Select Files",
+  "html": "<input id=\"plupload-browse-button\" type=\"button\" value=\"Select Files\" class=\"button\" style=\"position: relative; z-index: 1;\">",
+  "page": "/wp-admin/media-new.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "html5_1k9ujqj8t1ptrvdd19lp1q9p14fq3"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"html5_1k9ujqj8t1ptrvdd19lp1q9p14fq3\" type=\"file\" style=\"font-size: 999px; opacity: 0; position: absolute; top: 0px; left: 0px; width: 100%; height: 100%;\" multiple=\"\" accept=\"\">",
+  "page": "/wp-admin/media-new.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "collapse-button"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse Main menu\"]"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show-settings-link"
+  },
+  "tag": "button",
+  "text": "Screen Options",
+  "html": "<button type=\"button\" id=\"show-settings-link\" class=\"button show-settings\" aria-controls=\"screen-options-wrap\" aria-expanded=\"false\">Screen Options</button>",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "contextual-help-link"
+  },
+  "tag": "button",
+  "text": "Help",
+  "html": "<button type=\"button\" id=\"contextual-help-link\" class=\"button show-settings\" aria-controls=\"contextual-help-wrap\" aria-expanded=\"false\">Help</button>",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Please update WordPress now\"]"
+  },
+  "tag": "a",
+  "text": "Please update now",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/update-core.php\" aria-label=\"Please update WordPress now\">Please update now</a>",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "post-search-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"search\" id=\"post-search-input\" name=\"s\" value=\"\">",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"s\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"search\" id=\"post-search-input\" name=\"s\" value=\"\">",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "search-submit"
+  },
+  "tag": "input",
+  "text": "Search Pages",
+  "html": "<input type=\"submit\" id=\"search-submit\" class=\"button\" value=\"Search Pages\">",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "bulk-action-selector-top"
+  },
+  "tag": "select",
+  "text": "Bulk actions\nEdit\nMove to Trash",
+  "html": "<select name=\"action\" id=\"bulk-action-selector-top\">\n<option value=\"-1\">Bulk actions</option>\n\t<option value=\"edit\" class=\"hide-if-no-js\">Edit</option>\n\t<option value=\"trash\">Move to Trash</option>\n</select>",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"action\"]"
+  },
+  "tag": "select",
+  "text": "Bulk actions\nEdit\nMove to Trash",
+  "html": "<select name=\"action\" id=\"bulk-action-selector-top\">\n<option value=\"-1\">Bulk actions</option>\n\t<option value=\"edit\" class=\"hide-if-no-js\">Edit</option>\n\t<option value=\"trash\">Move to Trash</option>\n</select>",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "doaction"
+  },
+  "tag": "input",
+  "text": "Apply",
+  "html": "<input type=\"submit\" id=\"doaction\" class=\"button action\" value=\"Apply\">",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "filter-by-date"
+  },
+  "tag": "select",
+  "text": "All dates\nDecember 2026",
+  "html": "<select name=\"m\" id=\"filter-by-date\">\n\t\t\t<option selected=\"selected\" value=\"0\">All dates</option>\n\t\t<option value=\"202612\">December 2026</option>\n\t\t</select>",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"m\"]"
+  },
+  "tag": "select",
+  "text": "All dates\nDecember 2026",
+  "html": "<select name=\"m\" id=\"filter-by-date\">\n\t\t\t<option selected=\"selected\" value=\"0\">All dates</option>\n\t\t<option value=\"202612\">December 2026</option>\n\t\t</select>",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "post-query-submit"
+  },
+  "tag": "input",
+  "text": "Filter",
+  "html": "<input type=\"submit\" name=\"filter_action\" id=\"post-query-submit\" class=\"button\" value=\"Filter\">",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"filter_action\"]"
+  },
+  "tag": "input",
+  "text": "Filter",
+  "html": "<input type=\"submit\" name=\"filter_action\" id=\"post-query-submit\" class=\"button\" value=\"Filter\">",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb-select-all-1"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input id=\"cb-select-all-1\" type=\"checkbox\">",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb-select-3"
+  },
+  "tag": "input",
+  "text": "3",
+  "html": "<input id=\"cb-select-3\" type=\"checkbox\" name=\"post[]\" value=\"3\">",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"“Privacy Policy” (Edit)\"]"
+  },
+  "tag": "a",
+  "text": "Privacy Policy",
+  "html": "<a class=\"row-title\" href=\"http://127.0.0.1:3001/wp-admin/post.php?post=3&amp;action=edit\" aria-label=\"“Privacy Policy” (Edit)\">Privacy Policy</a>",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Edit “Privacy Policy”\"]"
+  },
+  "tag": "a",
+  "text": "Edit",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/post.php?post=3&amp;action=edit\" aria-label=\"Edit “Privacy Policy”\">Edit</a>",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Quick edit “Privacy Policy” inline\"]"
+  },
+  "tag": "button",
+  "text": "Quick Edit",
+  "html": "<button type=\"button\" class=\"button-link editinline\" aria-label=\"Quick edit “Privacy Policy” inline\" aria-expanded=\"false\">Quick&nbsp;Edit</button>",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Move “Privacy Policy” to the Trash\"]"
+  },
+  "tag": "a",
+  "text": "Trash",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/post.php?post=3&amp;action=trash&amp;_wpnonce=d4a790b826\" class=\"submitdelete\" aria-label=\"Move “Privacy Policy” to the Trash\">Trash</a>",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Preview “Privacy Policy”\"]"
+  },
+  "tag": "a",
+  "text": "Preview",
+  "html": "<a href=\"http://127.0.0.1:3001/?page_id=3&amp;preview=true\" rel=\"bookmark\" aria-label=\"Preview “Privacy Policy”\">Preview</a>",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb-select-2"
+  },
+  "tag": "input",
+  "text": "2",
+  "html": "<input id=\"cb-select-2\" type=\"checkbox\" name=\"post[]\" value=\"2\">",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"“Sample Page” (Edit)\"]"
+  },
+  "tag": "a",
+  "text": "Sample Page",
+  "html": "<a class=\"row-title\" href=\"http://127.0.0.1:3001/wp-admin/post.php?post=2&amp;action=edit\" aria-label=\"“Sample Page” (Edit)\">Sample Page</a>",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Edit “Sample Page”\"]"
+  },
+  "tag": "a",
+  "text": "Edit",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/post.php?post=2&amp;action=edit\" aria-label=\"Edit “Sample Page”\">Edit</a>",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Quick edit “Sample Page” inline\"]"
+  },
+  "tag": "button",
+  "text": "Quick Edit",
+  "html": "<button type=\"button\" class=\"button-link editinline\" aria-label=\"Quick edit “Sample Page” inline\" aria-expanded=\"false\">Quick&nbsp;Edit</button>",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Move “Sample Page” to the Trash\"]"
+  },
+  "tag": "a",
+  "text": "Trash",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/post.php?post=2&amp;action=trash&amp;_wpnonce=c6d88c97f5\" class=\"submitdelete\" aria-label=\"Move “Sample Page” to the Trash\">Trash</a>",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"View “Sample Page”\"]"
+  },
+  "tag": "a",
+  "text": "View",
+  "html": "<a href=\"http://127.0.0.1:3001/?page_id=2\" rel=\"bookmark\" aria-label=\"View “Sample Page”\">View</a>",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb-select-all-2"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input id=\"cb-select-all-2\" type=\"checkbox\">",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "bulk-action-selector-bottom"
+  },
+  "tag": "select",
+  "text": "Bulk actions\nEdit\nMove to Trash",
+  "html": "<select name=\"action2\" id=\"bulk-action-selector-bottom\">\n<option value=\"-1\">Bulk actions</option>\n\t<option value=\"edit\" class=\"hide-if-no-js\">Edit</option>\n\t<option value=\"trash\">Move to Trash</option>\n</select>",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"action2\"]"
+  },
+  "tag": "select",
+  "text": "Bulk actions\nEdit\nMove to Trash",
+  "html": "<select name=\"action2\" id=\"bulk-action-selector-bottom\">\n<option value=\"-1\">Bulk actions</option>\n\t<option value=\"edit\" class=\"hide-if-no-js\">Edit</option>\n\t<option value=\"trash\">Move to Trash</option>\n</select>",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "doaction2"
+  },
+  "tag": "input",
+  "text": "Apply",
+  "html": "<input type=\"submit\" id=\"doaction2\" class=\"button action\" value=\"Apply\">",
+  "page": "/wp-admin/edit.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"View Pages\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"edit.php?post_type=page\" class=\"components-button edit-post-fullscreen-mode-close\" aria-label=\"View Pages\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 -2 24 24\" width=\"36px\" height=\"36px\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M20 10c0-5.51-4.49-10-10-10C4.48 0 0 4.49 0 10c0 ",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id-esi4am-1"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" aria-pressed=\"false\" id=\"id-esi4am-1\" tabindex=\"0\" data-toolbar-item=\"true\" class=\"components-button edit-post-header-toolbar__inserter-toggle is-primary has-icon\" aria-label=\"Toggle block inserter\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle block inserter\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" aria-pressed=\"false\" id=\"id-esi4am-1\" tabindex=\"0\" data-toolbar-item=\"true\" class=\"components-button edit-post-header-toolbar__inserter-toggle is-primary has-icon\" aria-label=\"Toggle block inserter\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id-esi4am-2"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" id=\"id-esi4am-2\" tabindex=\"-1\" data-toolbar-item=\"true\" aria-expanded=\"false\" aria-haspopup=\"true\" class=\"components-button has-icon\" aria-label=\"Tools\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\"><path",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Tools\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" id=\"id-esi4am-2\" tabindex=\"-1\" data-toolbar-item=\"true\" aria-expanded=\"false\" aria-haspopup=\"true\" class=\"components-button has-icon\" aria-label=\"Tools\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\"><path",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id-esi4am-3"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" id=\"id-esi4am-3\" tabindex=\"-1\" data-toolbar-item=\"true\" aria-disabled=\"true\" class=\"components-button editor-history__undo has-icon\" aria-label=\"Undo\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\"><path d",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Undo\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" id=\"id-esi4am-3\" tabindex=\"-1\" data-toolbar-item=\"true\" aria-disabled=\"true\" class=\"components-button editor-history__undo has-icon\" aria-label=\"Undo\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\"><path d",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id-esi4am-4"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" id=\"id-esi4am-4\" tabindex=\"-1\" data-toolbar-item=\"true\" aria-disabled=\"true\" class=\"components-button editor-history__redo has-icon\" aria-label=\"Redo\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\"><path d",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Redo\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" id=\"id-esi4am-4\" tabindex=\"-1\" data-toolbar-item=\"true\" aria-disabled=\"true\" class=\"components-button editor-history__redo has-icon\" aria-label=\"Redo\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\"><path d",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id-esi4am-5"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" aria-pressed=\"false\" id=\"id-esi4am-5\" tabindex=\"-1\" data-toolbar-item=\"true\" class=\"components-button edit-post-header-toolbar__document-overview-toggle has-icon\" aria-label=\"Document Overview\"><svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" a",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Document Overview\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" aria-pressed=\"false\" id=\"id-esi4am-5\" tabindex=\"-1\" data-toolbar-item=\"true\" class=\"components-button edit-post-header-toolbar__document-overview-toggle has-icon\" aria-label=\"Document Overview\"><svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" a",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Save draft\"]"
+  },
+  "tag": "button",
+  "text": "Save draft",
+  "html": "<button type=\"button\" aria-disabled=\"true\" class=\"components-button is-tertiary\" aria-label=\"Save draft\">Save draft</button>",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Settings\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" aria-pressed=\"true\" aria-expanded=\"true\" class=\"components-button is-pressed has-icon\" aria-label=\"Settings\"><svg width=\"24\" height=\"24\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Options\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" aria-haspopup=\"true\" aria-expanded=\"false\" class=\"components-button components-dropdown-menu__toggle has-icon\" aria-label=\"Options\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M13 19h-2v-2h2v2z",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add default block\"]"
+  },
+  "tag": "p",
+  "text": "Type / to choose a block",
+  "html": "<p tabindex=\"0\" role=\"button\" aria-label=\"Add default block\" class=\"block-editor-default-block-appender__content\">Type / to choose a block</p>",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add block\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" aria-haspopup=\"true\" aria-expanded=\"false\" class=\"components-button block-editor-inserter__toggle has-icon\" aria-label=\"Add block\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M18 11.2h-5.2V6h-1",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Page (selected)\"]"
+  },
+  "tag": "button",
+  "text": "Page",
+  "html": "<button type=\"button\" aria-label=\"Page (selected)\" data-label=\"Page\" class=\"components-button edit-post-sidebar__panel-tab is-active\">Page</button>",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Block\"]"
+  },
+  "tag": "button",
+  "text": "Block",
+  "html": "<button type=\"button\" aria-label=\"Block\" data-label=\"Block\" class=\"components-button edit-post-sidebar__panel-tab \">Block</button>",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Select visibility: Public\"]"
+  },
+  "tag": "button",
+  "text": "Public",
+  "html": "<button type=\"button\" aria-expanded=\"false\" aria-label=\"Select visibility: Public\" class=\"components-button edit-post-post-visibility__toggle is-tertiary\">Public</button>",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Change date: Immediately\"]"
+  },
+  "tag": "button",
+  "text": "Immediately",
+  "html": "<button type=\"button\" aria-expanded=\"false\" aria-label=\"Change date: Immediately\" class=\"components-button edit-post-post-schedule__toggle is-tertiary\">Immediately</button>",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Select template: Page\"]"
+  },
+  "tag": "button",
+  "text": "Page",
+  "html": "<button type=\"button\" aria-expanded=\"false\" aria-label=\"Select template: Page\" class=\"components-button edit-post-post-template__toggle is-tertiary\">Page</button>",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Change URL: 127.0.0.1:3001/?page_id=7\"]"
+  },
+  "tag": "button",
+  "text": "127.0.0.1:3001/?page_id=7",
+  "html": "<button type=\"button\" aria-expanded=\"false\" aria-label=\"Change URL: 127.0.0.1:3001/?page_id=7\" class=\"components-button edit-post-post-url__toggle is-tertiary\">127.0.0.1:3001/?page_id=7</button>",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "inspector-checkbox-control-0"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input id=\"inspector-checkbox-control-0\" class=\"components-checkbox-control__input\" type=\"checkbox\" value=\"1\">",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "inspector-select-control-0"
+  },
+  "tag": "select",
+  "text": "tester",
+  "html": "<select class=\"components-select-control__input css-1t91ps2 e1mv6sxx2\" id=\"inspector-select-control-0\"><option value=\"1\">tester</option></select>",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Close\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" class=\"components-button has-icon\" aria-label=\"Close\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M13 11.8l6.1-6.3-1-1-6.1 6.2-6.1-6.2-1 1 6.1 6.3-6.5 6.7 1 1 6.5-6.6 6.5 6.6 1-1z\"></path></svg",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Page 1 of 4\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" aria-label=\"Page 1 of 4\" class=\"components-button has-icon\"><svg width=\"8\" height=\"8\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"4\" cy=\"4\" r=\"4\" fill=\"#419ECD\"></circle></svg></button>",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Page 2 of 4\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" aria-label=\"Page 2 of 4\" class=\"components-button has-icon\"><svg width=\"8\" height=\"8\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"4\" cy=\"4\" r=\"4\" fill=\"#E1E3E6\"></circle></svg></button>",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Page 3 of 4\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" aria-label=\"Page 3 of 4\" class=\"components-button has-icon\"><svg width=\"8\" height=\"8\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"4\" cy=\"4\" r=\"4\" fill=\"#E1E3E6\"></circle></svg></button>",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Page 4 of 4\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button type=\"button\" aria-label=\"Page 4 of 4\" class=\"components-button has-icon\"><svg width=\"8\" height=\"8\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"4\" cy=\"4\" r=\"4\" fill=\"#E1E3E6\"></circle></svg></button>",
+  "page": "/wp-admin/post-new.php?post_type=page",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "collapse-button"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse Main menu\"]"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show-settings-link"
+  },
+  "tag": "button",
+  "text": "Screen Options",
+  "html": "<button type=\"button\" id=\"show-settings-link\" class=\"button show-settings\" aria-controls=\"screen-options-wrap\" aria-expanded=\"false\">Screen Options</button>",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "contextual-help-link"
+  },
+  "tag": "button",
+  "text": "Help",
+  "html": "<button type=\"button\" id=\"contextual-help-link\" class=\"button show-settings\" aria-controls=\"contextual-help-wrap\" aria-expanded=\"false\">Help</button>",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Please update WordPress now\"]"
+  },
+  "tag": "a",
+  "text": "Please update now",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/update-core.php\" aria-label=\"Please update WordPress now\">Please update now</a>",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "comment-search-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"search\" id=\"comment-search-input\" name=\"s\" value=\"\">",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"s\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"search\" id=\"comment-search-input\" name=\"s\" value=\"\">",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "search-submit"
+  },
+  "tag": "input",
+  "text": "Search Comments",
+  "html": "<input type=\"submit\" id=\"search-submit\" class=\"button\" value=\"Search Comments\">",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "bulk-action-selector-top"
+  },
+  "tag": "select",
+  "text": "Bulk actions\nUnapprove\nApprove\nMark as spam\nMove to Trash",
+  "html": "<select name=\"action\" id=\"bulk-action-selector-top\">\n<option value=\"-1\">Bulk actions</option>\n\t<option value=\"unapprove\">Unapprove</option>\n\t<option value=\"approve\">Approve</option>\n\t<option value=\"spam\">Mark as spam</option>\n\t<option value=\"trash\">Move to Trash</option>\n</select>",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"action\"]"
+  },
+  "tag": "select",
+  "text": "Bulk actions\nUnapprove\nApprove\nMark as spam\nMove to Trash",
+  "html": "<select name=\"action\" id=\"bulk-action-selector-top\">\n<option value=\"-1\">Bulk actions</option>\n\t<option value=\"unapprove\">Unapprove</option>\n\t<option value=\"approve\">Approve</option>\n\t<option value=\"spam\">Mark as spam</option>\n\t<option value=\"trash\">Move to Trash</option>\n</select>",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "doaction"
+  },
+  "tag": "input",
+  "text": "Apply",
+  "html": "<input type=\"submit\" id=\"doaction\" class=\"button action\" value=\"Apply\">",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "filter-by-comment-type"
+  },
+  "tag": "select",
+  "text": "All comment types\nComments",
+  "html": "<select id=\"filter-by-comment-type\" name=\"comment_type\">\t<option value=\"\">All comment types</option>\t<option value=\"comment\">Comments</option>\n</select>",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"comment_type\"]"
+  },
+  "tag": "select",
+  "text": "All comment types\nComments",
+  "html": "<select id=\"filter-by-comment-type\" name=\"comment_type\">\t<option value=\"\">All comment types</option>\t<option value=\"comment\">Comments</option>\n</select>",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "post-query-submit"
+  },
+  "tag": "input",
+  "text": "Filter",
+  "html": "<input type=\"submit\" name=\"filter_action\" id=\"post-query-submit\" class=\"button\" value=\"Filter\">",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"filter_action\"]"
+  },
+  "tag": "input",
+  "text": "Filter",
+  "html": "<input type=\"submit\" name=\"filter_action\" id=\"post-query-submit\" class=\"button\" value=\"Filter\">",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb-select-all-1"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input id=\"cb-select-all-1\" type=\"checkbox\">",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb-select-1"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input id=\"cb-select-1\" type=\"checkbox\" name=\"delete_comments[]\" value=\"1\">",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"delete_comments[]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input id=\"cb-select-1\" type=\"checkbox\" name=\"delete_comments[]\" value=\"1\">",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Unapprove this comment\"]"
+  },
+  "tag": "a",
+  "text": "Unapprove",
+  "html": "<a href=\"comment.php?c=1&amp;action=unapprovecomment&amp;_wpnonce=61c91ad48d\" data-wp-lists=\"dim:the-comment-list:comment-1:unapproved:e7e7d3:e7e7d3:new=unapproved\" class=\"vim-u aria-button-if-js\" aria-label=\"Unapprove this comment\" role=\"button\">Unapprove</a>",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Reply to this comment\"]"
+  },
+  "tag": "button",
+  "text": "Reply",
+  "html": "<button type=\"button\" data-comment-id=\"1\" data-post-id=\"1\" data-action=\"replyto\" class=\"vim-r comment-inline button-link\" aria-expanded=\"false\" aria-label=\"Reply to this comment\">Reply</button>",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Quick edit this comment inline\"]"
+  },
+  "tag": "button",
+  "text": "Quick Edit",
+  "html": "<button type=\"button\" data-comment-id=\"1\" data-post-id=\"1\" data-action=\"edit\" class=\"vim-q comment-inline button-link\" aria-expanded=\"false\" aria-label=\"Quick edit this comment inline\">Quick&nbsp;Edit</button>",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Edit this comment\"]"
+  },
+  "tag": "a",
+  "text": "Edit",
+  "html": "<a href=\"comment.php?action=editcomment&amp;c=1\" aria-label=\"Edit this comment\">Edit</a>",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Mark this comment as spam\"]"
+  },
+  "tag": "a",
+  "text": "Spam",
+  "html": "<a href=\"comment.php?c=1&amp;action=spamcomment&amp;_wpnonce=a38b65cd31\" data-wp-lists=\"delete:the-comment-list:comment-1::spam=1\" class=\"vim-s vim-destructive aria-button-if-js\" aria-label=\"Mark this comment as spam\" role=\"button\">Spam</a>",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Move this comment to the Trash\"]"
+  },
+  "tag": "a",
+  "text": "Trash",
+  "html": "<a href=\"comment.php?c=1&amp;action=trashcomment&amp;_wpnonce=a38b65cd31\" data-wp-lists=\"delete:the-comment-list:comment-1::trash=1\" class=\"delete vim-d vim-destructive aria-button-if-js\" aria-label=\"Move this comment to the Trash\" role=\"button\">Trash</a>",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb-select-all-2"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input id=\"cb-select-all-2\" type=\"checkbox\">",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "bulk-action-selector-bottom"
+  },
+  "tag": "select",
+  "text": "Bulk actions\nUnapprove\nApprove\nMark as spam\nMove to Trash",
+  "html": "<select name=\"action2\" id=\"bulk-action-selector-bottom\">\n<option value=\"-1\">Bulk actions</option>\n\t<option value=\"unapprove\">Unapprove</option>\n\t<option value=\"approve\">Approve</option>\n\t<option value=\"spam\">Mark as spam</option>\n\t<option value=\"trash\">Move to Trash</option>\n</select>",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"action2\"]"
+  },
+  "tag": "select",
+  "text": "Bulk actions\nUnapprove\nApprove\nMark as spam\nMove to Trash",
+  "html": "<select name=\"action2\" id=\"bulk-action-selector-bottom\">\n<option value=\"-1\">Bulk actions</option>\n\t<option value=\"unapprove\">Unapprove</option>\n\t<option value=\"approve\">Approve</option>\n\t<option value=\"spam\">Mark as spam</option>\n\t<option value=\"trash\">Move to Trash</option>\n</select>",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "doaction2"
+  },
+  "tag": "input",
+  "text": "Apply",
+  "html": "<input type=\"submit\" id=\"doaction2\" class=\"button action\" value=\"Apply\">",
+  "page": "/wp-admin/edit-comments.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "collapse-button"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/themes.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse Main menu\"]"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/themes.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "contextual-help-link"
+  },
+  "tag": "button",
+  "text": "Help",
+  "html": "<button type=\"button\" id=\"contextual-help-link\" class=\"button show-settings\" aria-controls=\"contextual-help-wrap\" aria-expanded=\"false\">Help</button>",
+  "page": "/wp-admin/themes.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Please update WordPress now\"]"
+  },
+  "tag": "a",
+  "text": "Please update now",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/update-core.php\" aria-label=\"Please update WordPress now\">Please update now</a>",
+  "page": "/wp-admin/themes.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "wp-filter-search-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input placeholder=\"Search installed themes...\" type=\"search\" aria-describedby=\"live-search-desc\" id=\"wp-filter-search-input\" class=\"wp-filter-search\">",
+  "page": "/wp-admin/themes.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "twentytwentythree-action"
+  },
+  "tag": "button",
+  "text": "Theme Details",
+  "html": "<button type=\"button\" aria-label=\"View Theme Details for Twenty Twenty-Three\" class=\"more-details\" id=\"twentytwentythree-action\">Theme Details</button>",
+  "page": "/wp-admin/themes.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"View Theme Details for Twenty Twenty-Three\"]"
+  },
+  "tag": "button",
+  "text": "Theme Details",
+  "html": "<button type=\"button\" aria-label=\"View Theme Details for Twenty Twenty-Three\" class=\"more-details\" id=\"twentytwentythree-action\">Theme Details</button>",
+  "page": "/wp-admin/themes.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Customize Twenty Twenty-Three\"]"
+  },
+  "tag": "a",
+  "text": "Customize",
+  "html": "<a aria-label=\"Customize Twenty Twenty-Three\" class=\"button button-primary customize load-customize hide-if-no-customize\" href=\"http://127.0.0.1:3001/wp-admin/site-editor.php\">Customize</a>",
+  "page": "/wp-admin/themes.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "twentytwentyone-action"
+  },
+  "tag": "button",
+  "text": "Theme Details",
+  "html": "<button type=\"button\" aria-label=\"View Theme Details for Twenty Twenty-One\" class=\"more-details\" id=\"twentytwentyone-action\">Theme Details</button>",
+  "page": "/wp-admin/themes.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"View Theme Details for Twenty Twenty-One\"]"
+  },
+  "tag": "button",
+  "text": "Theme Details",
+  "html": "<button type=\"button\" aria-label=\"View Theme Details for Twenty Twenty-One\" class=\"more-details\" id=\"twentytwentyone-action\">Theme Details</button>",
+  "page": "/wp-admin/themes.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Activate Twenty Twenty-One\"]"
+  },
+  "tag": "a",
+  "text": "Activate",
+  "html": "<a class=\"button activate\" href=\"http://127.0.0.1:3001/wp-admin/themes.php?action=activate&amp;stylesheet=twentytwentyone&amp;_wpnonce=0cecd0b584\" aria-label=\"Activate Twenty Twenty-One\">Activate</a>",
+  "page": "/wp-admin/themes.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Live Preview Twenty Twenty-One\"]"
+  },
+  "tag": "a",
+  "text": "Live Preview",
+  "html": "<a aria-label=\"Live Preview Twenty Twenty-One\" class=\"button button-primary load-customize hide-if-no-customize\" href=\"http://127.0.0.1:3001/wp-admin/customize.php?theme=twentytwentyone&amp;return=%2Fwp-admin%2Fthemes.php\">Live Preview</a>",
+  "page": "/wp-admin/themes.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "twentytwentytwo-action"
+  },
+  "tag": "button",
+  "text": "Theme Details",
+  "html": "<button type=\"button\" aria-label=\"View Theme Details for Twenty Twenty-Two\" class=\"more-details\" id=\"twentytwentytwo-action\">Theme Details</button>",
+  "page": "/wp-admin/themes.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"View Theme Details for Twenty Twenty-Two\"]"
+  },
+  "tag": "button",
+  "text": "Theme Details",
+  "html": "<button type=\"button\" aria-label=\"View Theme Details for Twenty Twenty-Two\" class=\"more-details\" id=\"twentytwentytwo-action\">Theme Details</button>",
+  "page": "/wp-admin/themes.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Activate Twenty Twenty-Two\"]"
+  },
+  "tag": "a",
+  "text": "Activate",
+  "html": "<a class=\"button activate\" href=\"http://127.0.0.1:3001/wp-admin/themes.php?action=activate&amp;stylesheet=twentytwentytwo&amp;_wpnonce=ff1ab29ad1\" aria-label=\"Activate Twenty Twenty-Two\">Activate</a>",
+  "page": "/wp-admin/themes.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Go back to the dashboard\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"index.php\" aria-label=\"Go back to the dashboard\" class=\"components-button edit-site-layout__view-mode-toggle\"><div class=\"edit-site-layout__view-mode-toggle-icon edit-site-site-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 -2 24 24\" width=\"32px\" height=\"32px\" class=\"edit-site-si",
+  "page": "/wp-admin/site-editor.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Navigate to the Dashboard\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"index.php\" aria-label=\"Navigate to the Dashboard\" class=\"components-button edit-site-sidebar-button has-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.6 7l-1.2-1L8 12l5.4 6 1.2-1-4.6-5z\"></path></svg",
+  "page": "/wp-admin/site-editor.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "/wp_template"
+  },
+  "tag": "button",
+  "text": "Templates",
+  "html": "<button class=\"components-item edit-site-sidebar-navigation-item components-navigator-button e19lxcc00 css-hzx307 e19lxcc00\" data-wp-c16t=\"true\" data-wp-component=\"NavigatorButton\" id=\"/wp_template\"><div data-wp-c16t=\"true\" data-wp-component=\"HStack\" class=\"components-flex components-h-stack css-1f9",
+  "page": "/wp-admin/site-editor.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "/wp_template_part"
+  },
+  "tag": "button",
+  "text": "Template Parts",
+  "html": "<button class=\"components-item edit-site-sidebar-navigation-item components-navigator-button e19lxcc00 css-hzx307 e19lxcc00\" data-wp-c16t=\"true\" data-wp-component=\"NavigatorButton\" id=\"/wp_template_part\"><div data-wp-c16t=\"true\" data-wp-component=\"HStack\" class=\"components-flex components-h-stack cs",
+  "page": "/wp-admin/site-editor.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Saved\"]"
+  },
+  "tag": "button",
+  "text": "Saved",
+  "html": "<button type=\"button\" aria-disabled=\"true\" aria-expanded=\"false\" class=\"components-button edit-site-save-hub__button has-text has-icon\" aria-label=\"Saved\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M16.7 7.1l-6.3 8",
+  "page": "/wp-admin/site-editor.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Drag to resize\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"resizable-editor__drag-handle is-right is-variation-separator\" aria-label=\"Drag to resize\" aria-describedby=\"resizable-editor__resize-help-right\"></button>",
+  "page": "/wp-admin/site-editor.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "iframe[name=\"editor-canvas\"]"
+  },
+  "tag": "iframe",
+  "text": "",
+  "html": "<iframe name=\"editor-canvas\" class=\"edit-site-visual-editor__editor-canvas\" role=\"button\" tabindex=\"0\" srcdoc=\"&lt;!doctype html&gt;&lt;style&gt;html{height:auto!important;}body{margin:0}&lt;/style&gt;&lt;link href=&quot;http://127.0.0.1:3001/wp-includes/css/dist/components/style.min.css?ver=6.2.2&q",
+  "page": "/wp-admin/site-editor.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "collapse-button"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse Main menu\"]"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show-settings-link"
+  },
+  "tag": "button",
+  "text": "Screen Options",
+  "html": "<button type=\"button\" id=\"show-settings-link\" class=\"button show-settings\" aria-controls=\"screen-options-wrap\" aria-expanded=\"false\">Screen Options</button>",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "contextual-help-link"
+  },
+  "tag": "button",
+  "text": "Help",
+  "html": "<button type=\"button\" id=\"contextual-help-link\" class=\"button show-settings\" aria-controls=\"contextual-help-wrap\" aria-expanded=\"false\">Help</button>",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Please update WordPress now\"]"
+  },
+  "tag": "a",
+  "text": "Please update now",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/update-core.php\" aria-label=\"Please update WordPress now\">Please update now</a>",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "plugin-search-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"search\" id=\"plugin-search-input\" class=\"wp-filter-search\" name=\"s\" value=\"\" placeholder=\"Search installed plugins...\" aria-describedby=\"live-search-desc\">",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"s\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"search\" id=\"plugin-search-input\" class=\"wp-filter-search\" name=\"s\" value=\"\" placeholder=\"Search installed plugins...\" aria-describedby=\"live-search-desc\">",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "bulk-action-selector-top"
+  },
+  "tag": "select",
+  "text": "Bulk actions\nActivate\nDeactivate\nUpdate\nDelete\nEnable Auto-u",
+  "html": "<select name=\"action\" id=\"bulk-action-selector-top\">\n<option value=\"-1\">Bulk actions</option>\n\t<option value=\"activate-selected\">Activate</option>\n\t<option value=\"deactivate-selected\">Deactivate</option>\n\t<option value=\"update-selected\">Update</option>\n\t<option value=\"delete-selected\">Delete</option",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"action\"]"
+  },
+  "tag": "select",
+  "text": "Bulk actions\nActivate\nDeactivate\nUpdate\nDelete\nEnable Auto-u",
+  "html": "<select name=\"action\" id=\"bulk-action-selector-top\">\n<option value=\"-1\">Bulk actions</option>\n\t<option value=\"activate-selected\">Activate</option>\n\t<option value=\"deactivate-selected\">Deactivate</option>\n\t<option value=\"update-selected\">Update</option>\n\t<option value=\"delete-selected\">Delete</option",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "doaction"
+  },
+  "tag": "input",
+  "text": "Apply",
+  "html": "<input type=\"submit\" id=\"doaction\" class=\"button action\" value=\"Apply\">",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb-select-all-1"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input id=\"cb-select-all-1\" type=\"checkbox\">",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "activate-akismet"
+  },
+  "tag": "a",
+  "text": "Activate",
+  "html": "<a href=\"plugins.php?action=activate&amp;plugin=akismet%2Fakismet.php&amp;plugin_status=all&amp;paged=1&amp;s&amp;_wpnonce=62b49790cd\" id=\"activate-akismet\" class=\"edit\" aria-label=\"Activate Akismet Anti-Spam: Spam Protection\">Activate</a>",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Activate Akismet Anti-Spam: Spam Protection\"]"
+  },
+  "tag": "a",
+  "text": "Activate",
+  "html": "<a href=\"plugins.php?action=activate&amp;plugin=akismet%2Fakismet.php&amp;plugin_status=all&amp;paged=1&amp;s&amp;_wpnonce=62b49790cd\" id=\"activate-akismet\" class=\"edit\" aria-label=\"Activate Akismet Anti-Spam: Spam Protection\">Activate</a>",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "delete-akismet"
+  },
+  "tag": "a",
+  "text": "Delete",
+  "html": "<a href=\"plugins.php?action=delete-selected&amp;checked%5B0%5D=akismet%2Fakismet.php&amp;plugin_status=all&amp;paged=1&amp;s&amp;_wpnonce=6495ae78ce\" id=\"delete-akismet\" class=\"delete\" aria-label=\"Delete Akismet Anti-Spam: Spam Protection\">Delete</a>",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Delete Akismet Anti-Spam: Spam Protection\"]"
+  },
+  "tag": "a",
+  "text": "Delete",
+  "html": "<a href=\"plugins.php?action=delete-selected&amp;checked%5B0%5D=akismet%2Fakismet.php&amp;plugin_status=all&amp;paged=1&amp;s&amp;_wpnonce=6495ae78ce\" id=\"delete-akismet\" class=\"delete\" aria-label=\"Delete Akismet Anti-Spam: Spam Protection\">Delete</a>",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"More information about Akismet Anti-Spam: Spam Protection\"]"
+  },
+  "tag": "a",
+  "text": "View details",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=plugin-information&amp;plugin=akismet&amp;TB_iframe=true&amp;width=600&amp;height=550\" class=\"thickbox open-plugin-details-modal\" aria-label=\"More information about Akismet Anti-Spam: Spam Protection\" data-title=\"Akismet Anti-Spam: Spam ",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"View Akismet Anti-Spam: Spam Protection version 5.7.2 details\"]"
+  },
+  "tag": "a",
+  "text": "View version 5.7.2 details",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=plugin-information&amp;plugin=akismet&amp;section=changelog&amp;TB_iframe=true&amp;width=600&amp;height=800\" class=\"thickbox open-plugin-details-modal\" aria-label=\"View Akismet Anti-Spam: Spam Protection version 5.7.2 details\">View versi",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Update Akismet Anti-Spam: Spam Protection now\"]"
+  },
+  "tag": "a",
+  "text": "update now",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/update.php?action=upgrade-plugin&amp;plugin=akismet%2Fakismet.php&amp;_wpnonce=6f3df1c9cc\" class=\"update-link\" aria-label=\"Update Akismet Anti-Spam: Spam Protection now\">update now</a>",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "activate-hello-dolly"
+  },
+  "tag": "a",
+  "text": "Activate",
+  "html": "<a href=\"plugins.php?action=activate&amp;plugin=hello.php&amp;plugin_status=all&amp;paged=1&amp;s&amp;_wpnonce=8b9b89eefb\" id=\"activate-hello-dolly\" class=\"edit\" aria-label=\"Activate Hello Dolly\">Activate</a>",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Activate Hello Dolly\"]"
+  },
+  "tag": "a",
+  "text": "Activate",
+  "html": "<a href=\"plugins.php?action=activate&amp;plugin=hello.php&amp;plugin_status=all&amp;paged=1&amp;s&amp;_wpnonce=8b9b89eefb\" id=\"activate-hello-dolly\" class=\"edit\" aria-label=\"Activate Hello Dolly\">Activate</a>",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "delete-hello-dolly"
+  },
+  "tag": "a",
+  "text": "Delete",
+  "html": "<a href=\"plugins.php?action=delete-selected&amp;checked%5B0%5D=hello.php&amp;plugin_status=all&amp;paged=1&amp;s&amp;_wpnonce=6495ae78ce\" id=\"delete-hello-dolly\" class=\"delete\" aria-label=\"Delete Hello Dolly\">Delete</a>",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Delete Hello Dolly\"]"
+  },
+  "tag": "a",
+  "text": "Delete",
+  "html": "<a href=\"plugins.php?action=delete-selected&amp;checked%5B0%5D=hello.php&amp;plugin_status=all&amp;paged=1&amp;s&amp;_wpnonce=6495ae78ce\" id=\"delete-hello-dolly\" class=\"delete\" aria-label=\"Delete Hello Dolly\">Delete</a>",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"More information about Hello Dolly\"]"
+  },
+  "tag": "a",
+  "text": "View details",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=plugin-information&amp;plugin=hello-dolly&amp;TB_iframe=true&amp;width=600&amp;height=550\" class=\"thickbox open-plugin-details-modal\" aria-label=\"More information about Hello Dolly\" data-title=\"Hello Dolly\">View details</a>",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb-select-all-2"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input id=\"cb-select-all-2\" type=\"checkbox\">",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "bulk-action-selector-bottom"
+  },
+  "tag": "select",
+  "text": "Bulk actions\nActivate\nDeactivate\nUpdate\nDelete\nEnable Auto-u",
+  "html": "<select name=\"action2\" id=\"bulk-action-selector-bottom\">\n<option value=\"-1\">Bulk actions</option>\n\t<option value=\"activate-selected\">Activate</option>\n\t<option value=\"deactivate-selected\">Deactivate</option>\n\t<option value=\"update-selected\">Update</option>\n\t<option value=\"delete-selected\">Delete</op",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"action2\"]"
+  },
+  "tag": "select",
+  "text": "Bulk actions\nActivate\nDeactivate\nUpdate\nDelete\nEnable Auto-u",
+  "html": "<select name=\"action2\" id=\"bulk-action-selector-bottom\">\n<option value=\"-1\">Bulk actions</option>\n\t<option value=\"activate-selected\">Activate</option>\n\t<option value=\"deactivate-selected\">Deactivate</option>\n\t<option value=\"update-selected\">Update</option>\n\t<option value=\"delete-selected\">Delete</op",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "doaction2"
+  },
+  "tag": "input",
+  "text": "Apply",
+  "html": "<input type=\"submit\" id=\"doaction2\" class=\"button action\" value=\"Apply\">",
+  "page": "/wp-admin/plugins.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "collapse-button"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Collapse Main menu\"]"
+  },
+  "tag": "button",
+  "text": "Collapse menu",
+  "html": "<button type=\"button\" id=\"collapse-button\" aria-label=\"Collapse Main menu\" aria-expanded=\"true\"><span class=\"collapse-button-icon\" aria-hidden=\"true\"></span><span class=\"collapse-button-label\">Collapse menu</span></button>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "contextual-help-link"
+  },
+  "tag": "button",
+  "text": "Help",
+  "html": "<button type=\"button\" id=\"contextual-help-link\" class=\"button show-settings\" aria-controls=\"contextual-help-wrap\" aria-expanded=\"false\">Help</button>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Please update WordPress now\"]"
+  },
+  "tag": "a",
+  "text": "Please update now",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/update-core.php\" aria-label=\"Please update WordPress now\">Please update now</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "typeselector"
+  },
+  "tag": "select",
+  "text": "Keyword\nAuthor\nTag",
+  "html": "<select name=\"type\" id=\"typeselector\">\n\t\t\t<option value=\"term\" selected=\"selected\">Keyword</option>\n\t\t\t<option value=\"author\">Author</option>\n\t\t\t<option value=\"tag\">Tag</option>\n\t\t</select>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"type\"]"
+  },
+  "tag": "select",
+  "text": "Keyword\nAuthor\nTag",
+  "html": "<select name=\"type\" id=\"typeselector\">\n\t\t\t<option value=\"term\" selected=\"selected\">Keyword</option>\n\t\t\t<option value=\"author\">Author</option>\n\t\t\t<option value=\"tag\">Tag</option>\n\t\t</select>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "search-plugins"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"search\" name=\"s\" id=\"search-plugins\" value=\"\" class=\"wp-filter-search\" placeholder=\"Search plugins...\" aria-describedby=\"live-search-desc\">",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"s\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"search\" name=\"s\" id=\"search-plugins\" value=\"\" class=\"wp-filter-search\" placeholder=\"Search plugins...\" aria-describedby=\"live-search-desc\">",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"More information about WPZOOM AI Connect – MCP Connector for Claude & ChatGPT 0.23.0\"]"
+  },
+  "tag": "a",
+  "text": "More Details",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=plugin-information&amp;plugin=wpzoom-ai-connect&amp;TB_iframe=true&amp;width=600&amp;height=550\" class=\"thickbox open-plugin-details-modal\" aria-label=\"More information about WPZOOM AI Connect – MCP Connector for Claude &amp; ChatGPT 0.2",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"More information about Tabwise 1.1.1\"]"
+  },
+  "tag": "a",
+  "text": "More Details",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=plugin-information&amp;plugin=tabwise&amp;TB_iframe=true&amp;width=600&amp;height=550\" class=\"thickbox open-plugin-details-modal\" aria-label=\"More information about Tabwise 1.1.1\" data-title=\"Tabwise 1.1.1\">More Details</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"More information about Restaurant Menu Designer – AI Menu Import, QR Menu & Allergens 0.4.0\"]"
+  },
+  "tag": "a",
+  "text": "More Details",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=plugin-information&amp;plugin=devenzi-restaurant-menu-designer&amp;TB_iframe=true&amp;width=600&amp;height=550\" class=\"thickbox open-plugin-details-modal\" aria-label=\"More information about Restaurant Menu Designer – AI Menu Import, QR M",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"More information about OptinFlare – Popup Builder, Opt-in Forms & Newsletter Signup 1.2\"]"
+  },
+  "tag": "a",
+  "text": "More Details",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=plugin-information&amp;plugin=optinflare&amp;TB_iframe=true&amp;width=600&amp;height=550\" class=\"thickbox open-plugin-details-modal\" aria-label=\"More information about OptinFlare – Popup Builder, Opt-in Forms &amp; Newsletter Signup 1.2\"",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Install Splitzo – Before & After Photo Comparison Slider 1.0.0 now\"]"
+  },
+  "tag": "a",
+  "text": "Install Now",
+  "html": "<a class=\"install-now button\" data-slug=\"splitzo-before-after-photo-comparison-slider\" href=\"http://127.0.0.1:3001/wp-admin/update.php?action=install-plugin&amp;plugin=splitzo-before-after-photo-comparison-slider&amp;_wpnonce=9254d5aed8\" aria-label=\"Install Splitzo – Before &amp; After Photo Compari",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"More information about Splitzo – Before & After Photo Comparison Slider 1.0.0\"]"
+  },
+  "tag": "a",
+  "text": "More Details",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=plugin-information&amp;plugin=splitzo-before-after-photo-comparison-slider&amp;TB_iframe=true&amp;width=600&amp;height=550\" class=\"thickbox open-plugin-details-modal\" aria-label=\"More information about Splitzo – Before &amp; After Photo ",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"More information about Mailpuff – AI Email Marketing, Newsletters, Opt-in Forms and Lead Generation 1.0.10\"]"
+  },
+  "tag": "a",
+  "text": "More Details",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=plugin-information&amp;plugin=mailpuff&amp;TB_iframe=true&amp;width=600&amp;height=550\" class=\"thickbox open-plugin-details-modal\" aria-label=\"More information about Mailpuff – AI Email Marketing, Newsletters, Opt-in Forms and Lead Gener",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"More information about LAFU Tables 1.3.6\"]"
+  },
+  "tag": "a",
+  "text": "More Details",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=plugin-information&amp;plugin=lafu-tables&amp;TB_iframe=true&amp;width=600&amp;height=550\" class=\"thickbox open-plugin-details-modal\" aria-label=\"More information about LAFU Tables 1.3.6\" data-title=\"LAFU Tables 1.3.6\">More Details</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Install PickyBooking – Visual Table & Seat Booking Map 1.0.36 now\"]"
+  },
+  "tag": "a",
+  "text": "Install Now",
+  "html": "<a class=\"install-now button\" data-slug=\"pickybooking\" href=\"http://127.0.0.1:3001/wp-admin/update.php?action=install-plugin&amp;plugin=pickybooking&amp;_wpnonce=494c87742f\" aria-label=\"Install PickyBooking – Visual Table &amp; Seat Booking Map 1.0.36 now\" data-name=\"PickyBooking – Visual Table &amp",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"More information about PickyBooking – Visual Table & Seat Booking Map 1.0.36\"]"
+  },
+  "tag": "a",
+  "text": "More Details",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=plugin-information&amp;plugin=pickybooking&amp;TB_iframe=true&amp;width=600&amp;height=550\" class=\"thickbox open-plugin-details-modal\" aria-label=\"More information about PickyBooking – Visual Table &amp; Seat Booking Map 1.0.36\" data-tit",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"accessibility (916 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "accessibility",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=accessibility\" class=\"tag-cloud-link tag-link-accessibility tag-link-position-1\" style=\"font-size: 9.9858156028369pt;\" aria-label=\"accessibility (916 plugins)\">accessibility</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"admin (3,058 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "admin",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=admin\" class=\"tag-cloud-link tag-link-admin tag-link-position-2\" style=\"font-size: 15.248226950355pt;\" aria-label=\"admin (3,058 plugins)\">admin</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"ads (667 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "ads",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=ads\" class=\"tag-cloud-link tag-link-ads tag-link-position-3\" style=\"font-size: 8.5957446808511pt;\" aria-label=\"ads (667 plugins)\">ads</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"affiliate (789 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "affiliate",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=affiliate\" class=\"tag-cloud-link tag-link-affiliate tag-link-position-4\" style=\"font-size: 9.3900709219858pt;\" aria-label=\"affiliate (789 plugins)\">affiliate</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"AI (2,953 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "AI",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=AI\" class=\"tag-cloud-link tag-link-ai tag-link-position-5\" style=\"font-size: 15.049645390071pt;\" aria-label=\"AI (2,953 plugins)\">AI</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"ajax (746 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "ajax",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=ajax\" class=\"tag-cloud-link tag-link-ajax tag-link-position-6\" style=\"font-size: 9.0921985815603pt;\" aria-label=\"ajax (746 plugins)\">ajax</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"analytics (1,844 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "analytics",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=analytics\" class=\"tag-cloud-link tag-link-analytics tag-link-position-7\" style=\"font-size: 13.063829787234pt;\" aria-label=\"analytics (1,844 plugins)\">analytics</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"api (827 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "api",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=api\" class=\"tag-cloud-link tag-link-api tag-link-position-8\" style=\"font-size: 9.5886524822695pt;\" aria-label=\"api (827 plugins)\">api</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"automation (832 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "automation",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=automation\" class=\"tag-cloud-link tag-link-automation tag-link-position-9\" style=\"font-size: 9.5886524822695pt;\" aria-label=\"automation (832 plugins)\">automation</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"backup (597 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "backup",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=backup\" class=\"tag-cloud-link tag-link-backup tag-link-position-10\" style=\"font-size: 8.1985815602837pt;\" aria-label=\"backup (597 plugins)\">backup</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"block (1,313 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "block",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=block\" class=\"tag-cloud-link tag-link-block tag-link-position-11\" style=\"font-size: 11.574468085106pt;\" aria-label=\"block (1,313 plugins)\">block</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"blocks (828 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "blocks",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=blocks\" class=\"tag-cloud-link tag-link-blocks tag-link-position-12\" style=\"font-size: 9.5886524822695pt;\" aria-label=\"blocks (828 plugins)\">blocks</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"booking (951 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "booking",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=booking\" class=\"tag-cloud-link tag-link-booking tag-link-position-13\" style=\"font-size: 10.184397163121pt;\" aria-label=\"booking (951 plugins)\">booking</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"buddypress (796 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "buddypress",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=buddypress\" class=\"tag-cloud-link tag-link-buddypress tag-link-position-14\" style=\"font-size: 9.3900709219858pt;\" aria-label=\"buddypress (796 plugins)\">buddypress</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"button (588 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "button",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=button\" class=\"tag-cloud-link tag-link-button tag-link-position-15\" style=\"font-size: 8.0992907801418pt;\" aria-label=\"button (588 plugins)\">button</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"cache (674 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "cache",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=cache\" class=\"tag-cloud-link tag-link-cache tag-link-position-16\" style=\"font-size: 8.6950354609929pt;\" aria-label=\"cache (674 plugins)\">cache</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"calendar (911 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "calendar",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=calendar\" class=\"tag-cloud-link tag-link-calendar tag-link-position-17\" style=\"font-size: 9.9858156028369pt;\" aria-label=\"calendar (911 plugins)\">calendar</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"categories (623 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "categories",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=categories\" class=\"tag-cloud-link tag-link-categories tag-link-position-18\" style=\"font-size: 8.3971631205674pt;\" aria-label=\"categories (623 plugins)\">categories</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"category (716 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "category",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=category\" class=\"tag-cloud-link tag-link-category tag-link-position-19\" style=\"font-size: 8.9929078014184pt;\" aria-label=\"category (716 plugins)\">category</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"chat (1,116 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "chat",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=chat\" class=\"tag-cloud-link tag-link-chat tag-link-position-20\" style=\"font-size: 10.879432624113pt;\" aria-label=\"chat (1,116 plugins)\">chat</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"chatbot (1,348 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "chatbot",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=chatbot\" class=\"tag-cloud-link tag-link-chatbot tag-link-position-21\" style=\"font-size: 11.673758865248pt;\" aria-label=\"chatbot (1,348 plugins)\">chatbot</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"checkout (1,126 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "checkout",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=checkout\" class=\"tag-cloud-link tag-link-checkout tag-link-position-22\" style=\"font-size: 10.879432624113pt;\" aria-label=\"checkout (1,126 plugins)\">checkout</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"comments (2,104 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "comments",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=comments\" class=\"tag-cloud-link tag-link-comments tag-link-position-23\" style=\"font-size: 13.560283687943pt;\" aria-label=\"comments (2,104 plugins)\">comments</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"contact (685 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "contact",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=contact\" class=\"tag-cloud-link tag-link-contact tag-link-position-24\" style=\"font-size: 8.7943262411348pt;\" aria-label=\"contact (685 plugins)\">contact</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"contact form (1,227 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "contact form",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=contact+form\" class=\"tag-cloud-link tag-link-contact-form tag-link-position-25\" style=\"font-size: 11.276595744681pt;\" aria-label=\"contact form (1,227 plugins)\">contact form</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"contact form 7 (1,052 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "contact form 7",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=contact+form+7\" class=\"tag-cloud-link tag-link-contact-form-7 tag-link-position-26\" style=\"font-size: 10.581560283688pt;\" aria-label=\"contact form 7 (1,052 plugins)\">contact form 7</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"content (1,387 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "content",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=content\" class=\"tag-cloud-link tag-link-content tag-link-position-27\" style=\"font-size: 11.77304964539pt;\" aria-label=\"content (1,387 plugins)\">content</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"crm (611 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "crm",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=crm\" class=\"tag-cloud-link tag-link-crm tag-link-position-28\" style=\"font-size: 8.2978723404255pt;\" aria-label=\"crm (611 plugins)\">crm</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"css (666 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "css",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=css\" class=\"tag-cloud-link tag-link-css tag-link-position-29\" style=\"font-size: 8.5957446808511pt;\" aria-label=\"css (666 plugins)\">css</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"custom (571 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "custom",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=custom\" class=\"tag-cloud-link tag-link-custom tag-link-position-30\" style=\"font-size: 8pt;\" aria-label=\"custom (571 plugins)\">custom</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"customer support (883 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "customer support",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=customer+support\" class=\"tag-cloud-link tag-link-customer-support tag-link-position-31\" style=\"font-size: 9.886524822695pt;\" aria-label=\"customer support (883 plugins)\">customer support</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"dashboard (881 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "dashboard",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=dashboard\" class=\"tag-cloud-link tag-link-dashboard tag-link-position-32\" style=\"font-size: 9.886524822695pt;\" aria-label=\"dashboard (881 plugins)\">dashboard</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"e-commerce (1,040 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "e-commerce",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=e-commerce\" class=\"tag-cloud-link tag-link-e-commerce tag-link-position-33\" style=\"font-size: 10.581560283688pt;\" aria-label=\"e-commerce (1,040 plugins)\">e-commerce</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"ecommerce (2,059 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "ecommerce",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=ecommerce\" class=\"tag-cloud-link tag-link-ecommerce tag-link-position-34\" style=\"font-size: 13.460992907801pt;\" aria-label=\"ecommerce (2,059 plugins)\">ecommerce</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"editor (936 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "editor",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=editor\" class=\"tag-cloud-link tag-link-editor tag-link-position-35\" style=\"font-size: 10.085106382979pt;\" aria-label=\"editor (936 plugins)\">editor</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"elementor (1,813 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "elementor",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=elementor\" class=\"tag-cloud-link tag-link-elementor tag-link-position-36\" style=\"font-size: 12.964539007092pt;\" aria-label=\"elementor (1,813 plugins)\">elementor</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"email (1,913 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "email",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=email\" class=\"tag-cloud-link tag-link-email tag-link-position-37\" style=\"font-size: 13.163120567376pt;\" aria-label=\"email (1,913 plugins)\">email</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"embed (929 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "embed",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=embed\" class=\"tag-cloud-link tag-link-embed tag-link-position-38\" style=\"font-size: 10.085106382979pt;\" aria-label=\"embed (929 plugins)\">embed</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"events (837 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "events",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=events\" class=\"tag-cloud-link tag-link-events tag-link-position-39\" style=\"font-size: 9.5886524822695pt;\" aria-label=\"events (837 plugins)\">events</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"export (571 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "export",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=export\" class=\"tag-cloud-link tag-link-export tag-link-position-40\" style=\"font-size: 8pt;\" aria-label=\"export (571 plugins)\">export</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"facebook (1,550 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "facebook",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=facebook\" class=\"tag-cloud-link tag-link-facebook tag-link-position-41\" style=\"font-size: 12.269503546099pt;\" aria-label=\"facebook (1,550 plugins)\">facebook</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"feed (777 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "feed",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=feed\" class=\"tag-cloud-link tag-link-feed tag-link-position-42\" style=\"font-size: 9.290780141844pt;\" aria-label=\"feed (777 plugins)\">feed</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"form (964 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "form",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=form\" class=\"tag-cloud-link tag-link-form tag-link-position-43\" style=\"font-size: 10.184397163121pt;\" aria-label=\"form (964 plugins)\">form</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"forms (986 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "forms",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=forms\" class=\"tag-cloud-link tag-link-forms tag-link-position-44\" style=\"font-size: 10.283687943262pt;\" aria-label=\"forms (986 plugins)\">forms</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"gallery (1,565 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "gallery",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=gallery\" class=\"tag-cloud-link tag-link-gallery tag-link-position-45\" style=\"font-size: 12.269503546099pt;\" aria-label=\"gallery (1,565 plugins)\">gallery</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"GDPR (850 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "GDPR",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=GDPR\" class=\"tag-cloud-link tag-link-gdpr tag-link-position-46\" style=\"font-size: 9.6879432624113pt;\" aria-label=\"GDPR (850 plugins)\">GDPR</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"google (1,575 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "google",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=google\" class=\"tag-cloud-link tag-link-google tag-link-position-47\" style=\"font-size: 12.368794326241pt;\" aria-label=\"google (1,575 plugins)\">google</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"gutenberg (1,661 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "gutenberg",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=gutenberg\" class=\"tag-cloud-link tag-link-gutenberg tag-link-position-48\" style=\"font-size: 12.567375886525pt;\" aria-label=\"gutenberg (1,661 plugins)\">gutenberg</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"image (1,664 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "image",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=image\" class=\"tag-cloud-link tag-link-image tag-link-position-49\" style=\"font-size: 12.567375886525pt;\" aria-label=\"image (1,664 plugins)\">image</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"images (1,898 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "images",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=images\" class=\"tag-cloud-link tag-link-images tag-link-position-50\" style=\"font-size: 13.163120567376pt;\" aria-label=\"images (1,898 plugins)\">images</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"import (676 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "import",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=import\" class=\"tag-cloud-link tag-link-import tag-link-position-51\" style=\"font-size: 8.6950354609929pt;\" aria-label=\"import (676 plugins)\">import</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"javascript (624 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "javascript",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=javascript\" class=\"tag-cloud-link tag-link-javascript tag-link-position-52\" style=\"font-size: 8.3971631205674pt;\" aria-label=\"javascript (624 plugins)\">javascript</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"jquery (664 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "jquery",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=jquery\" class=\"tag-cloud-link tag-link-jquery tag-link-position-53\" style=\"font-size: 8.5957446808511pt;\" aria-label=\"jquery (664 plugins)\">jquery</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"link (624 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "link",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=link\" class=\"tag-cloud-link tag-link-link tag-link-position-54\" style=\"font-size: 8.3971631205674pt;\" aria-label=\"link (624 plugins)\">link</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"links (1,002 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "links",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=links\" class=\"tag-cloud-link tag-link-links tag-link-position-55\" style=\"font-size: 10.382978723404pt;\" aria-label=\"links (1,002 plugins)\">links</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"live chat (1,067 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "live chat",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=live+chat\" class=\"tag-cloud-link tag-link-live-chat tag-link-position-56\" style=\"font-size: 10.68085106383pt;\" aria-label=\"live chat (1,067 plugins)\">live chat</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"login (1,572 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "login",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=login\" class=\"tag-cloud-link tag-link-login tag-link-position-57\" style=\"font-size: 12.368794326241pt;\" aria-label=\"login (1,572 plugins)\">login</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"marketing (817 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "marketing",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=marketing\" class=\"tag-cloud-link tag-link-marketing tag-link-position-58\" style=\"font-size: 9.4893617021277pt;\" aria-label=\"marketing (817 plugins)\">marketing</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"media (1,197 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "media",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=media\" class=\"tag-cloud-link tag-link-media tag-link-position-59\" style=\"font-size: 11.177304964539pt;\" aria-label=\"media (1,197 plugins)\">media</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"menu (867 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "menu",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=menu\" class=\"tag-cloud-link tag-link-menu tag-link-position-60\" style=\"font-size: 9.7872340425532pt;\" aria-label=\"menu (867 plugins)\">menu</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"navigation (632 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "navigation",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=navigation\" class=\"tag-cloud-link tag-link-navigation tag-link-position-61\" style=\"font-size: 8.3971631205674pt;\" aria-label=\"navigation (632 plugins)\">navigation</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"newsletter (737 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "newsletter",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=newsletter\" class=\"tag-cloud-link tag-link-newsletter tag-link-position-62\" style=\"font-size: 9.0921985815603pt;\" aria-label=\"newsletter (737 plugins)\">newsletter</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"page (1,150 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "page",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=page\" class=\"tag-cloud-link tag-link-page tag-link-position-63\" style=\"font-size: 10.978723404255pt;\" aria-label=\"page (1,150 plugins)\">page</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"page builder (571 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "page builder",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=page+builder\" class=\"tag-cloud-link tag-link-page-builder tag-link-position-64\" style=\"font-size: 8pt;\" aria-label=\"page builder (571 plugins)\">page builder</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"pages (791 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "pages",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=pages\" class=\"tag-cloud-link tag-link-pages tag-link-position-65\" style=\"font-size: 9.3900709219858pt;\" aria-label=\"pages (791 plugins)\">pages</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"payment (1,175 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "payment",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=payment\" class=\"tag-cloud-link tag-link-payment tag-link-position-66\" style=\"font-size: 11.078014184397pt;\" aria-label=\"payment (1,175 plugins)\">payment</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"payment gateway (1,442 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "payment gateway",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=payment+gateway\" class=\"tag-cloud-link tag-link-payment-gateway tag-link-position-67\" style=\"font-size: 11.971631205674pt;\" aria-label=\"payment gateway (1,442 plugins)\">payment gateway</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"payments (902 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "payments",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=payments\" class=\"tag-cloud-link tag-link-payments tag-link-position-68\" style=\"font-size: 9.9858156028369pt;\" aria-label=\"payments (902 plugins)\">payments</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"performance (1,425 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "performance",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=performance\" class=\"tag-cloud-link tag-link-performance tag-link-position-69\" style=\"font-size: 11.872340425532pt;\" aria-label=\"performance (1,425 plugins)\">performance</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"popup (806 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "popup",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=popup\" class=\"tag-cloud-link tag-link-popup tag-link-position-70\" style=\"font-size: 9.4893617021277pt;\" aria-label=\"popup (806 plugins)\">popup</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"post (2,782 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "post",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=post\" class=\"tag-cloud-link tag-link-post tag-link-position-71\" style=\"font-size: 14.751773049645pt;\" aria-label=\"post (2,782 plugins)\">post</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"posts (2,273 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "posts",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=posts\" class=\"tag-cloud-link tag-link-posts tag-link-position-72\" style=\"font-size: 13.957446808511pt;\" aria-label=\"posts (2,273 plugins)\">posts</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"privacy (766 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "privacy",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=privacy\" class=\"tag-cloud-link tag-link-privacy tag-link-position-73\" style=\"font-size: 9.1914893617021pt;\" aria-label=\"privacy (766 plugins)\">privacy</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"redirect (637 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "redirect",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=redirect\" class=\"tag-cloud-link tag-link-redirect tag-link-position-74\" style=\"font-size: 8.3971631205674pt;\" aria-label=\"redirect (637 plugins)\">redirect</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"responsive (731 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "responsive",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=responsive\" class=\"tag-cloud-link tag-link-responsive tag-link-position-75\" style=\"font-size: 8.9929078014184pt;\" aria-label=\"responsive (731 plugins)\">responsive</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"reviews (615 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "reviews",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=reviews\" class=\"tag-cloud-link tag-link-reviews tag-link-position-76\" style=\"font-size: 8.2978723404255pt;\" aria-label=\"reviews (615 plugins)\">reviews</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"rss (840 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "rss",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=rss\" class=\"tag-cloud-link tag-link-rss tag-link-position-77\" style=\"font-size: 9.5886524822695pt;\" aria-label=\"rss (840 plugins)\">rss</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"schema (775 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "schema",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=schema\" class=\"tag-cloud-link tag-link-schema tag-link-position-78\" style=\"font-size: 9.290780141844pt;\" aria-label=\"schema (775 plugins)\">schema</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"search (1,059 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "search",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=search\" class=\"tag-cloud-link tag-link-search tag-link-position-79\" style=\"font-size: 10.68085106383pt;\" aria-label=\"search (1,059 plugins)\">search</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"security (2,494 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "security",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=security\" class=\"tag-cloud-link tag-link-security tag-link-position-80\" style=\"font-size: 14.354609929078pt;\" aria-label=\"security (2,494 plugins)\">security</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"seo (4,132 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "seo",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=seo\" class=\"tag-cloud-link tag-link-seo tag-link-position-81\" style=\"font-size: 16.539007092199pt;\" aria-label=\"seo (4,132 plugins)\">seo</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"share (635 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "share",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=share\" class=\"tag-cloud-link tag-link-share tag-link-position-82\" style=\"font-size: 8.3971631205674pt;\" aria-label=\"share (635 plugins)\">share</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"shipping (1,059 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "shipping",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=shipping\" class=\"tag-cloud-link tag-link-shipping tag-link-position-83\" style=\"font-size: 10.68085106383pt;\" aria-label=\"shipping (1,059 plugins)\">shipping</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"shortcode (2,631 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "shortcode",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=shortcode\" class=\"tag-cloud-link tag-link-shortcode tag-link-position-84\" style=\"font-size: 14.553191489362pt;\" aria-label=\"shortcode (2,631 plugins)\">shortcode</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"sidebar (1,348 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "sidebar",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=sidebar\" class=\"tag-cloud-link tag-link-sidebar tag-link-position-85\" style=\"font-size: 11.673758865248pt;\" aria-label=\"sidebar (1,348 plugins)\">sidebar</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"slider (1,102 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "slider",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=slider\" class=\"tag-cloud-link tag-link-slider tag-link-position-86\" style=\"font-size: 10.780141843972pt;\" aria-label=\"slider (1,102 plugins)\">slider</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"social (1,225 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "social",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=social\" class=\"tag-cloud-link tag-link-social tag-link-position-87\" style=\"font-size: 11.276595744681pt;\" aria-label=\"social (1,225 plugins)\">social</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"social media (665 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "social media",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=social+media\" class=\"tag-cloud-link tag-link-social-media tag-link-position-88\" style=\"font-size: 8.5957446808511pt;\" aria-label=\"social media (665 plugins)\">social media</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"spam (1,120 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "spam",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=spam\" class=\"tag-cloud-link tag-link-spam tag-link-position-89\" style=\"font-size: 10.879432624113pt;\" aria-label=\"spam (1,120 plugins)\">spam</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"statistics (651 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "statistics",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=statistics\" class=\"tag-cloud-link tag-link-statistics tag-link-position-90\" style=\"font-size: 8.4964539007092pt;\" aria-label=\"statistics (651 plugins)\">statistics</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"theme (593 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "theme",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=theme\" class=\"tag-cloud-link tag-link-theme tag-link-position-91\" style=\"font-size: 8.0992907801418pt;\" aria-label=\"theme (593 plugins)\">theme</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"tracking (719 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "tracking",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=tracking\" class=\"tag-cloud-link tag-link-tracking tag-link-position-92\" style=\"font-size: 8.9929078014184pt;\" aria-label=\"tracking (719 plugins)\">tracking</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"twitter (1,521 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "twitter",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=twitter\" class=\"tag-cloud-link tag-link-twitter tag-link-position-93\" style=\"font-size: 12.170212765957pt;\" aria-label=\"twitter (1,521 plugins)\">twitter</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"users (589 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "users",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=users\" class=\"tag-cloud-link tag-link-users tag-link-position-94\" style=\"font-size: 8.0992907801418pt;\" aria-label=\"users (589 plugins)\">users</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"video (1,224 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "video",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=video\" class=\"tag-cloud-link tag-link-video tag-link-position-95\" style=\"font-size: 11.276595744681pt;\" aria-label=\"video (1,224 plugins)\">video</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"whatsapp (718 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "whatsapp",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=whatsapp\" class=\"tag-cloud-link tag-link-whatsapp tag-link-position-96\" style=\"font-size: 8.9929078014184pt;\" aria-label=\"whatsapp (718 plugins)\">whatsapp</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"widget (5,219 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "widget",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=widget\" class=\"tag-cloud-link tag-link-widget tag-link-position-97\" style=\"font-size: 17.531914893617pt;\" aria-label=\"widget (5,219 plugins)\">widget</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"widgets (1,091 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "widgets",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=widgets\" class=\"tag-cloud-link tag-link-widgets tag-link-position-98\" style=\"font-size: 10.780141843972pt;\" aria-label=\"widgets (1,091 plugins)\">widgets</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"woocommerce (14,816 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "woocommerce",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=woocommerce\" class=\"tag-cloud-link tag-link-woocommerce tag-link-position-99\" style=\"font-size: 22pt;\" aria-label=\"woocommerce (14,816 plugins)\">woocommerce</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"youtube (766 plugins)\"]"
+  },
+  "tag": "a",
+  "text": "youtube",
+  "html": "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=search&amp;type=tag&amp;s=youtube\" class=\"tag-cloud-link tag-link-youtube tag-link-position-100\" style=\"font-size: 9.1914893617021pt;\" aria-label=\"youtube (766 plugins)\">youtube</a>",
+  "page": "/wp-admin/plugin-install.php",
+  "count_after": 1
+ }
+]

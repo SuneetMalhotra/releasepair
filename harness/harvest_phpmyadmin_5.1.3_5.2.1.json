@@ -1,0 +1,3313 @@
+[
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_settings_icon"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"pma_navigation_settings_icon\" href=\"#\" title=\"Navigation panel settings\"><img src=\"themes/dot.gif\" title=\"Navigation panel settings\" alt=\"Navigation panel settings\" class=\"icon ic_s_cog\"></a>",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_reload"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"pma_navigation_reload\" href=\"#\" title=\"Reload navigation panel\"><img src=\"themes/dot.gif\" title=\"Reload navigation panel\" alt=\"Reload navigation panel\" class=\"icon ic_s_reload\"></a>",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_collapse"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" id=\"pma_navigation_collapse\" title=\"Collapse all\"><img src=\"themes/dot.gif\" title=\"Collapse all\" alt=\"Collapse all\" class=\"icon ic_s_collapseall\"></a>",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_sync"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" id=\"pma_navigation_sync\" title=\"Unlink from main panel\"><img src=\"themes/dot.gif\" title=\"Unlink from main panel\" alt=\"Unlink from main panel\" class=\"icon ic_s_link\"></a>",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navbarDropdown"
+  },
+  "tag": "a",
+  "text": "More",
+  "html": "<a href=\"#\" class=\"nav-link dropdown-toggle\" id=\"navbarDropdown\" role=\"button\" data-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\"><img alt=\"\" title=\"\" src=\"themes/dot.gif\" class=\"icon ic_b_more\">More</a>",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "goto_pagetop"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"goto_pagetop\" href=\"#\"><img src=\"themes/dot.gif\" title=\"Click on the bar to scroll to top of page\" alt=\"Click on the bar to scroll to top of page\" class=\"icon ic_s_top\"></a>",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"always_expand\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"always_expand\">",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"start_history\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"start_history\">",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"current_query\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"current_query\">",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enter_executes\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"enter_executes\">",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"dark_theme\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"dark_theme\">",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "select_collation_connection"
+  },
+  "tag": "select",
+  "text": "Collation\narmscii8_bin\narmscii8_general_ci\narmscii8_general_",
+  "html": "<select lang=\"en\" dir=\"ltr\" name=\"collation_connection\" id=\"select_collation_connection\" class=\"autosubmit\">\n                          <option value=\"\">Collation</option>\n                          <option value=\"\"></option>\n                                                      <optgroup label=\"armsc",
+  "page": "/",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"collation_connection\"]"
+  },
+  "tag": "select",
+  "text": "Collation\narmscii8_bin\narmscii8_general_ci\narmscii8_general_",
+  "html": "<select lang=\"en\" dir=\"ltr\" name=\"collation_connection\" id=\"select_collation_connection\" class=\"autosubmit\">\n                          <option value=\"\">Collation</option>\n                          <option value=\"\"></option>\n                                                      <optgroup label=\"armsc",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "sel-lang"
+  },
+  "tag": "select",
+  "text": "Shqip - Albanian\nالعربية - Arabic\nՀայերէն - Armenian\nAzərbay",
+  "html": "<select name=\"lang\" class=\"autosubmit\" lang=\"en\" dir=\"ltr\" id=\"sel-lang\">\n\n                    <option value=\"sq\">\n        Shqip - Albanian\n        </option>\n                    <option value=\"ar\">\n        العربية - Arabic\n        </option>\n                    <option value=\"hy\">\n        Հայերէն - A",
+  "page": "/",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"lang\"]"
+  },
+  "tag": "select",
+  "text": "Shqip - Albanian\nالعربية - Arabic\nՀայերէն - Armenian\nAzərbay",
+  "html": "<select name=\"lang\" class=\"autosubmit\" lang=\"en\" dir=\"ltr\" id=\"sel-lang\">\n\n                    <option value=\"sq\">\n        Shqip - Albanian\n        </option>\n                    <option value=\"ar\">\n        العربية - Arabic\n        </option>\n                    <option value=\"hy\">\n        Հայերէն - A",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"set_theme\"]"
+  },
+  "tag": "select",
+  "text": "Metro\nOriginal\npmahomme",
+  "html": "<select name=\"set_theme\" lang=\"en\" dir=\"ltr\" class=\"autosubmit\"><option value=\"metro\">Metro</option><option value=\"original\">Original</option><option value=\"pmahomme\" selected=\"selected\">pmahomme</option></select>",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_settings_icon"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"pma_navigation_settings_icon\" href=\"#\" title=\"Navigation panel settings\"><img src=\"themes/dot.gif\" title=\"Navigation panel settings\" alt=\"Navigation panel settings\" class=\"icon ic_s_cog\"></a>",
+  "page": "/index.php?route=/server/databases",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_reload"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"pma_navigation_reload\" href=\"#\" title=\"Reload navigation panel\"><img src=\"themes/dot.gif\" title=\"Reload navigation panel\" alt=\"Reload navigation panel\" class=\"icon ic_s_reload\"></a>",
+  "page": "/index.php?route=/server/databases",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_collapse"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" id=\"pma_navigation_collapse\" title=\"Collapse all\"><img src=\"themes/dot.gif\" title=\"Collapse all\" alt=\"Collapse all\" class=\"icon ic_s_collapseall\"></a>",
+  "page": "/index.php?route=/server/databases",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_sync"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" id=\"pma_navigation_sync\" title=\"Unlink from main panel\"><img src=\"themes/dot.gif\" title=\"Unlink from main panel\" alt=\"Unlink from main panel\" class=\"icon ic_s_link\"></a>",
+  "page": "/index.php?route=/server/databases",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navbarDropdown"
+  },
+  "tag": "a",
+  "text": "More",
+  "html": "<a href=\"#\" class=\"nav-link dropdown-toggle\" id=\"navbarDropdown\" role=\"button\" data-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\"><img alt=\"\" title=\"\" src=\"themes/dot.gif\" class=\"icon ic_b_more\">More</a>",
+  "page": "/index.php?route=/server/databases",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "goto_pagetop"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"goto_pagetop\" href=\"#\"><img src=\"themes/dot.gif\" title=\"Click on the bar to scroll to top of page\" alt=\"Click on the bar to scroll to top of page\" class=\"icon ic_s_top\"></a>",
+  "page": "/index.php?route=/server/databases",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"always_expand\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"always_expand\">",
+  "page": "/index.php?route=/server/databases",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"start_history\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"start_history\">",
+  "page": "/index.php?route=/server/databases",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"current_query\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"current_query\">",
+  "page": "/index.php?route=/server/databases",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enter_executes\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"enter_executes\">",
+  "page": "/index.php?route=/server/databases",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"dark_theme\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"dark_theme\">",
+  "page": "/index.php?route=/server/databases",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "text_create_db"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"new_db\" maxlength=\"64\" class=\"textfield\" value=\"\" id=\"text_create_db\" placeholder=\"Database name\" required=\"\">",
+  "page": "/index.php?route=/server/databases",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"new_db\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"new_db\" maxlength=\"64\" class=\"textfield\" value=\"\" id=\"text_create_db\" placeholder=\"Database name\" required=\"\">",
+  "page": "/index.php?route=/server/databases",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"db_collation\"]"
+  },
+  "tag": "select",
+  "text": "Collation\narmscii8_bin\narmscii8_general_ci\narmscii8_general_",
+  "html": "<select lang=\"en\" dir=\"ltr\" name=\"db_collation\">\n              <option value=\"\">Collation</option>\n              <option value=\"\"></option>\n                              <optgroup label=\"armscii8\" title=\"ARMSCII-8 Armenian\">\n                                      <option value=\"armscii8_bin\" title=\"A",
+  "page": "/index.php?route=/server/databases",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "buttonGo"
+  },
+  "tag": "input",
+  "text": "Create",
+  "html": "<input id=\"buttonGo\" class=\"btn btn-primary\" type=\"submit\" value=\"Create\">",
+  "page": "/index.php?route=/server/databases",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "dbStatsForm_checkall"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" id=\"dbStatsForm_checkall\" class=\"checkall_box\" title=\"Check all\">",
+  "page": "/index.php?route=/server/databases",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_settings_icon"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"pma_navigation_settings_icon\" href=\"#\" title=\"Navigation panel settings\"><img src=\"themes/dot.gif\" title=\"Navigation panel settings\" alt=\"Navigation panel settings\" class=\"icon ic_s_cog\"></a>",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_reload"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"pma_navigation_reload\" href=\"#\" title=\"Reload navigation panel\"><img src=\"themes/dot.gif\" title=\"Reload navigation panel\" alt=\"Reload navigation panel\" class=\"icon ic_s_reload\"></a>",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_collapse"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" id=\"pma_navigation_collapse\" title=\"Collapse all\"><img src=\"themes/dot.gif\" title=\"Collapse all\" alt=\"Collapse all\" class=\"icon ic_s_collapseall\"></a>",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_sync"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" id=\"pma_navigation_sync\" title=\"Unlink from main panel\"><img src=\"themes/dot.gif\" title=\"Unlink from main panel\" alt=\"Unlink from main panel\" class=\"icon ic_s_link\"></a>",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navbarDropdown"
+  },
+  "tag": "a",
+  "text": "More",
+  "html": "<a href=\"#\" class=\"nav-link dropdown-toggle\" id=\"navbarDropdown\" role=\"button\" data-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\"><img alt=\"\" title=\"\" src=\"themes/dot.gif\" class=\"icon ic_b_more\">More</a>",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "goto_pagetop"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"goto_pagetop\" href=\"#\"><img src=\"themes/dot.gif\" title=\"Click on the bar to scroll to top of page\" alt=\"Click on the bar to scroll to top of page\" class=\"icon ic_s_top\"></a>",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"always_expand\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"always_expand\">",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"start_history\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"start_history\">",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"current_query\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"current_query\">",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enter_executes\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"enter_executes\">",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"dark_theme\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"dark_theme\">",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "clear"
+  },
+  "tag": "input",
+  "text": "Clear",
+  "html": "<input type=\"button\" value=\"Clear\" id=\"clear\" class=\"btn btn-secondary button sqlbutton\">",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "format"
+  },
+  "tag": "input",
+  "text": "Format",
+  "html": "<input type=\"button\" value=\"Format\" id=\"format\" class=\"btn btn-secondary button sqlbutton\">",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "saved"
+  },
+  "tag": "input",
+  "text": "Get auto-saved query",
+  "html": "<input type=\"button\" value=\"Get auto-saved query\" id=\"saved\" class=\"btn btn-secondary button sqlbutton\">",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "parameterized"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input class=\"form-check-input\" type=\"checkbox\" name=\"parameterized\" id=\"parameterized\">",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"parameterized\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input class=\"form-check-input\" type=\"checkbox\" name=\"parameterized\" id=\"parameterized\">",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_sql_delimiter"
+  },
+  "tag": "input",
+  "text": ";",
+  "html": "<input class=\"form-control\" type=\"text\" name=\"sql_delimiter\" tabindex=\"131\" size=\"3\" value=\";\" id=\"id_sql_delimiter\">",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"sql_delimiter\"]"
+  },
+  "tag": "input",
+  "text": ";",
+  "html": "<input class=\"form-control\" type=\"text\" name=\"sql_delimiter\" tabindex=\"131\" size=\"3\" value=\";\" id=\"id_sql_delimiter\">",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_show_query"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input class=\"form-check-input\" type=\"checkbox\" name=\"show_query\" value=\"1\" id=\"checkbox_show_query\" tabindex=\"132\">",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"show_query\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input class=\"form-check-input\" type=\"checkbox\" name=\"show_query\" value=\"1\" id=\"checkbox_show_query\" tabindex=\"132\">",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "retain_query_box"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input class=\"form-check-input\" type=\"checkbox\" name=\"retain_query_box\" value=\"1\" id=\"retain_query_box\" tabindex=\"133\">",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"retain_query_box\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input class=\"form-check-input\" type=\"checkbox\" name=\"retain_query_box\" value=\"1\" id=\"retain_query_box\" tabindex=\"133\">",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "rollback_query"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input class=\"form-check-input\" type=\"checkbox\" name=\"rollback_query\" value=\"1\" id=\"rollback_query\" tabindex=\"134\">",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"rollback_query\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input class=\"form-check-input\" type=\"checkbox\" name=\"rollback_query\" value=\"1\" id=\"rollback_query\" tabindex=\"134\">",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "fk_checks"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input class=\"form-check-input\" type=\"checkbox\" name=\"fk_checks\" id=\"fk_checks\" value=\"1\" checked=\"\">",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "button_submit_query"
+  },
+  "tag": "input",
+  "text": "Go",
+  "html": "<input class=\"btn btn-primary ml-1\" type=\"submit\" id=\"button_submit_query\" name=\"SQL\" tabindex=\"200\" value=\"Go\">",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"SQL\"]"
+  },
+  "tag": "input",
+  "text": "Go",
+  "html": "<input class=\"btn btn-primary ml-1\" type=\"submit\" id=\"button_submit_query\" name=\"SQL\" tabindex=\"200\" value=\"Go\">",
+  "page": "/index.php?route=/server/sql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_settings_icon"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"pma_navigation_settings_icon\" href=\"#\" title=\"Navigation panel settings\"><img src=\"themes/dot.gif\" title=\"Navigation panel settings\" alt=\"Navigation panel settings\" class=\"icon ic_s_cog\"></a>",
+  "page": "/index.php?route=/server/status",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_reload"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"pma_navigation_reload\" href=\"#\" title=\"Reload navigation panel\"><img src=\"themes/dot.gif\" title=\"Reload navigation panel\" alt=\"Reload navigation panel\" class=\"icon ic_s_reload\"></a>",
+  "page": "/index.php?route=/server/status",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_collapse"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" id=\"pma_navigation_collapse\" title=\"Collapse all\"><img src=\"themes/dot.gif\" title=\"Collapse all\" alt=\"Collapse all\" class=\"icon ic_s_collapseall\"></a>",
+  "page": "/index.php?route=/server/status",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_sync"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" id=\"pma_navigation_sync\" title=\"Unlink from main panel\"><img src=\"themes/dot.gif\" title=\"Unlink from main panel\" alt=\"Unlink from main panel\" class=\"icon ic_s_link\"></a>",
+  "page": "/index.php?route=/server/status",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navbarDropdown"
+  },
+  "tag": "a",
+  "text": "More",
+  "html": "<a href=\"#\" class=\"nav-link dropdown-toggle\" id=\"navbarDropdown\" role=\"button\" data-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\"><img alt=\"\" title=\"\" src=\"themes/dot.gif\" class=\"icon ic_b_more\">More</a>",
+  "page": "/index.php?route=/server/status",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "goto_pagetop"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"goto_pagetop\" href=\"#\"><img src=\"themes/dot.gif\" title=\"Click on the bar to scroll to top of page\" alt=\"Click on the bar to scroll to top of page\" class=\"icon ic_s_top\"></a>",
+  "page": "/index.php?route=/server/status",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"always_expand\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"always_expand\">",
+  "page": "/index.php?route=/server/status",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"start_history\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"start_history\">",
+  "page": "/index.php?route=/server/status",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"current_query\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"current_query\">",
+  "page": "/index.php?route=/server/status",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enter_executes\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"enter_executes\">",
+  "page": "/index.php?route=/server/status",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"dark_theme\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"dark_theme\">",
+  "page": "/index.php?route=/server/status",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_settings_icon"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"pma_navigation_settings_icon\" href=\"#\" title=\"Navigation panel settings\"><img src=\"themes/dot.gif\" title=\"Navigation panel settings\" alt=\"Navigation panel settings\" class=\"icon ic_s_cog\"></a>",
+  "page": "/index.php?route=/server/export",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_reload"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"pma_navigation_reload\" href=\"#\" title=\"Reload navigation panel\"><img src=\"themes/dot.gif\" title=\"Reload navigation panel\" alt=\"Reload navigation panel\" class=\"icon ic_s_reload\"></a>",
+  "page": "/index.php?route=/server/export",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_collapse"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" id=\"pma_navigation_collapse\" title=\"Collapse all\"><img src=\"themes/dot.gif\" title=\"Collapse all\" alt=\"Collapse all\" class=\"icon ic_s_collapseall\"></a>",
+  "page": "/index.php?route=/server/export",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_sync"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" id=\"pma_navigation_sync\" title=\"Unlink from main panel\"><img src=\"themes/dot.gif\" title=\"Unlink from main panel\" alt=\"Unlink from main panel\" class=\"icon ic_s_link\"></a>",
+  "page": "/index.php?route=/server/export",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navbarDropdown"
+  },
+  "tag": "a",
+  "text": "More",
+  "html": "<a href=\"#\" class=\"nav-link dropdown-toggle\" id=\"navbarDropdown\" role=\"button\" data-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\"><img alt=\"\" title=\"\" src=\"themes/dot.gif\" class=\"icon ic_b_more\">More</a>",
+  "page": "/index.php?route=/server/export",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "goto_pagetop"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"goto_pagetop\" href=\"#\"><img src=\"themes/dot.gif\" title=\"Click on the bar to scroll to top of page\" alt=\"Click on the bar to scroll to top of page\" class=\"icon ic_s_top\"></a>",
+  "page": "/index.php?route=/server/export",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"always_expand\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"always_expand\">",
+  "page": "/index.php?route=/server/export",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"start_history\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"start_history\">",
+  "page": "/index.php?route=/server/export",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"current_query\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"current_query\">",
+  "page": "/index.php?route=/server/export",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enter_executes\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"enter_executes\">",
+  "page": "/index.php?route=/server/export",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"dark_theme\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"dark_theme\">",
+  "page": "/index.php?route=/server/export",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "radio_quick_export"
+  },
+  "tag": "input",
+  "text": "quick",
+  "html": "<input type=\"radio\" name=\"quick_or_custom\" value=\"quick\" id=\"radio_quick_export\" checked=\"\">",
+  "page": "/index.php?route=/server/export",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "radio_custom_export"
+  },
+  "tag": "input",
+  "text": "custom",
+  "html": "<input type=\"radio\" name=\"quick_or_custom\" value=\"custom\" id=\"radio_custom_export\">",
+  "page": "/index.php?route=/server/export",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "plugins"
+  },
+  "tag": "select",
+  "text": "CodeGen\nCSV\nCSV for MS Excel\nJSON\nLaTeX\nMediaWiki Table\nMicr",
+  "html": "<select id=\"plugins\" name=\"what\"><option value=\"codegen\">CodeGen</option>\n<option value=\"csv\">CSV</option>\n<option value=\"excel\">CSV for MS Excel</option>\n<option value=\"json\">JSON</option>\n<option value=\"latex\">LaTeX</option>\n<option value=\"mediawiki\">MediaWiki Table</option>\n<option value=\"htmlwor",
+  "page": "/index.php?route=/server/export",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"what\"]"
+  },
+  "tag": "select",
+  "text": "CodeGen\nCSV\nCSV for MS Excel\nJSON\nLaTeX\nMediaWiki Table\nMicr",
+  "html": "<select id=\"plugins\" name=\"what\"><option value=\"codegen\">CodeGen</option>\n<option value=\"csv\">CSV</option>\n<option value=\"excel\">CSV for MS Excel</option>\n<option value=\"json\">JSON</option>\n<option value=\"latex\">LaTeX</option>\n<option value=\"mediawiki\">MediaWiki Table</option>\n<option value=\"htmlwor",
+  "page": "/index.php?route=/server/export",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "buttonGo"
+  },
+  "tag": "input",
+  "text": "Go",
+  "html": "<input id=\"buttonGo\" class=\"btn btn-primary\" type=\"submit\" value=\"Go\" data-exec-time-limit=\"600\">",
+  "page": "/index.php?route=/server/export",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_settings_icon"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"pma_navigation_settings_icon\" href=\"#\" title=\"Navigation panel settings\"><img src=\"themes/dot.gif\" title=\"Navigation panel settings\" alt=\"Navigation panel settings\" class=\"icon ic_s_cog\"></a>",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_reload"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"pma_navigation_reload\" href=\"#\" title=\"Reload navigation panel\"><img src=\"themes/dot.gif\" title=\"Reload navigation panel\" alt=\"Reload navigation panel\" class=\"icon ic_s_reload\"></a>",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_collapse"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" id=\"pma_navigation_collapse\" title=\"Collapse all\"><img src=\"themes/dot.gif\" title=\"Collapse all\" alt=\"Collapse all\" class=\"icon ic_s_collapseall\"></a>",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_sync"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" id=\"pma_navigation_sync\" title=\"Unlink from main panel\"><img src=\"themes/dot.gif\" title=\"Unlink from main panel\" alt=\"Unlink from main panel\" class=\"icon ic_s_link\"></a>",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navbarDropdown"
+  },
+  "tag": "a",
+  "text": "More",
+  "html": "<a href=\"#\" class=\"nav-link dropdown-toggle\" id=\"navbarDropdown\" role=\"button\" data-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\"><img alt=\"\" title=\"\" src=\"themes/dot.gif\" class=\"icon ic_b_more\">More</a>",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "goto_pagetop"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"goto_pagetop\" href=\"#\"><img src=\"themes/dot.gif\" title=\"Click on the bar to scroll to top of page\" alt=\"Click on the bar to scroll to top of page\" class=\"icon ic_s_top\"></a>",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"always_expand\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"always_expand\">",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"start_history\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"start_history\">",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"current_query\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"current_query\">",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enter_executes\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"enter_executes\">",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"dark_theme\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"dark_theme\">",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "input_import_file"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"file\" name=\"import_file\" id=\"input_import_file\">",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"import_file\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"file\" name=\"import_file\" id=\"input_import_file\">",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "charset_of_file"
+  },
+  "tag": "select",
+  "text": "iso-8859-1\niso-8859-2\niso-8859-3\niso-8859-4\niso-8859-5\niso-8",
+  "html": "<select id=\"charset_of_file\" name=\"charset_of_file\" size=\"1\">\n                                                    <option value=\"iso-8859-1\">\n                                iso-8859-1\n                            </option>\n                                                    <option value=\"iso-8859-2",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"charset_of_file\"]"
+  },
+  "tag": "select",
+  "text": "iso-8859-1\niso-8859-2\niso-8859-3\niso-8859-4\niso-8859-5\niso-8",
+  "html": "<select id=\"charset_of_file\" name=\"charset_of_file\" size=\"1\">\n                                                    <option value=\"iso-8859-1\">\n                                iso-8859-1\n                            </option>\n                                                    <option value=\"iso-8859-2",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_allow_interrupt"
+  },
+  "tag": "input",
+  "text": "yes",
+  "html": "<input type=\"checkbox\" name=\"allow_interrupt\" value=\"yes\" id=\"checkbox_allow_interrupt\" checked=\"checked\">",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"allow_interrupt\"]"
+  },
+  "tag": "input",
+  "text": "yes",
+  "html": "<input type=\"checkbox\" name=\"allow_interrupt\" value=\"yes\" id=\"checkbox_allow_interrupt\" checked=\"checked\">",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "text_skip_queries"
+  },
+  "tag": "input",
+  "text": "0",
+  "html": "<input type=\"number\" name=\"skip_queries\" value=\"0\" id=\"text_skip_queries\" min=\"0\">",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"skip_queries\"]"
+  },
+  "tag": "input",
+  "text": "0",
+  "html": "<input type=\"number\" name=\"skip_queries\" value=\"0\" id=\"text_skip_queries\" min=\"0\">",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "fk_checks"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"fk_checks\" id=\"fk_checks\" value=\"1\" checked=\"\">",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "plugins"
+  },
+  "tag": "select",
+  "text": "CSV\nESRI Shape File\nMediaWiki Table\nOpenDocument Spreadsheet",
+  "html": "<select id=\"plugins\" name=\"format\"><option value=\"csv\">CSV</option>\n<option value=\"shp\">ESRI Shape File</option>\n<option value=\"mediawiki\">MediaWiki Table</option>\n<option value=\"ods\">OpenDocument Spreadsheet</option>\n<option selected=\"selected\" value=\"sql\">SQL</option>\n<option value=\"xml\">XML</opti",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"format\"]"
+  },
+  "tag": "select",
+  "text": "CSV\nESRI Shape File\nMediaWiki Table\nOpenDocument Spreadsheet",
+  "html": "<select id=\"plugins\" name=\"format\"><option value=\"csv\">CSV</option>\n<option value=\"shp\">ESRI Shape File</option>\n<option value=\"mediawiki\">MediaWiki Table</option>\n<option value=\"ods\">OpenDocument Spreadsheet</option>\n<option selected=\"selected\" value=\"sql\">SQL</option>\n<option value=\"xml\">XML</opti",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "select_sql_compatibility"
+  },
+  "tag": "select",
+  "text": "NONE\nANSI\nDB2\nMAXDB\nMYSQL323\nMYSQL40\nMSSQL\nORACLE\nTRADITIONA",
+  "html": "<select name=\"sql_compatibility\" id=\"select_sql_compatibility\"><option value=\"NONE\" selected=\"selected\">NONE</option><option value=\"ANSI\">ANSI</option><option value=\"DB2\">DB2</option><option value=\"MAXDB\">MAXDB</option><option value=\"MYSQL323\">MYSQL323</option><option value=\"MYSQL40\">MYSQL40</option",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"sql_compatibility\"]"
+  },
+  "tag": "select",
+  "text": "NONE\nANSI\nDB2\nMAXDB\nMYSQL323\nMYSQL40\nMSSQL\nORACLE\nTRADITIONA",
+  "html": "<select name=\"sql_compatibility\" id=\"select_sql_compatibility\"><option value=\"NONE\" selected=\"selected\">NONE</option><option value=\"ANSI\">ANSI</option><option value=\"DB2\">DB2</option><option value=\"MAXDB\">MAXDB</option><option value=\"MYSQL323\">MYSQL323</option><option value=\"MYSQL40\">MYSQL40</option",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_sql_no_auto_value_on_zero"
+  },
+  "tag": "input",
+  "text": "something",
+  "html": "<input type=\"checkbox\" name=\"sql_no_auto_value_on_zero\" value=\"something\" id=\"checkbox_sql_no_auto_value_on_zero\" checked=\"checked\">",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"sql_no_auto_value_on_zero\"]"
+  },
+  "tag": "input",
+  "text": "something",
+  "html": "<input type=\"checkbox\" name=\"sql_no_auto_value_on_zero\" value=\"something\" id=\"checkbox_sql_no_auto_value_on_zero\" checked=\"checked\">",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "buttonGo"
+  },
+  "tag": "input",
+  "text": "Go",
+  "html": "<input id=\"buttonGo\" class=\"btn btn-primary\" type=\"submit\" value=\"Go\">",
+  "page": "/index.php?route=/server/import",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_settings_icon"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"pma_navigation_settings_icon\" href=\"#\" title=\"Navigation panel settings\"><img src=\"themes/dot.gif\" title=\"Navigation panel settings\" alt=\"Navigation panel settings\" class=\"icon ic_s_cog\"></a>",
+  "page": "/index.php?route=/server/variables",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_reload"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"pma_navigation_reload\" href=\"#\" title=\"Reload navigation panel\"><img src=\"themes/dot.gif\" title=\"Reload navigation panel\" alt=\"Reload navigation panel\" class=\"icon ic_s_reload\"></a>",
+  "page": "/index.php?route=/server/variables",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_collapse"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" id=\"pma_navigation_collapse\" title=\"Collapse all\"><img src=\"themes/dot.gif\" title=\"Collapse all\" alt=\"Collapse all\" class=\"icon ic_s_collapseall\"></a>",
+  "page": "/index.php?route=/server/variables",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_sync"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" id=\"pma_navigation_sync\" title=\"Unlink from main panel\"><img src=\"themes/dot.gif\" title=\"Unlink from main panel\" alt=\"Unlink from main panel\" class=\"icon ic_s_link\"></a>",
+  "page": "/index.php?route=/server/variables",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navbarDropdown"
+  },
+  "tag": "a",
+  "text": "More",
+  "html": "<a href=\"#\" class=\"nav-link dropdown-toggle\" id=\"navbarDropdown\" role=\"button\" data-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\"><img alt=\"\" title=\"\" src=\"themes/dot.gif\" class=\"icon ic_b_more\">More</a>",
+  "page": "/index.php?route=/server/variables",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "goto_pagetop"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"goto_pagetop\" href=\"#\"><img src=\"themes/dot.gif\" title=\"Click on the bar to scroll to top of page\" alt=\"Click on the bar to scroll to top of page\" class=\"icon ic_s_top\"></a>",
+  "page": "/index.php?route=/server/variables",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"always_expand\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"always_expand\">",
+  "page": "/index.php?route=/server/variables",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"start_history\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"start_history\">",
+  "page": "/index.php?route=/server/variables",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"current_query\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"current_query\">",
+  "page": "/index.php?route=/server/variables",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enter_executes\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"enter_executes\">",
+  "page": "/index.php?route=/server/variables",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"dark_theme\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"dark_theme\">",
+  "page": "/index.php?route=/server/variables",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "filterText"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"filterText\" type=\"text\" id=\"filterText\" value=\"\">",
+  "page": "/index.php?route=/server/variables",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"filterText\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"filterText\" type=\"text\" id=\"filterText\" value=\"\">",
+  "page": "/index.php?route=/server/variables",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_settings_icon"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"pma_navigation_settings_icon\" href=\"#\" title=\"Navigation panel settings\"><img src=\"themes/dot.gif\" title=\"Navigation panel settings\" alt=\"Navigation panel settings\" class=\"icon ic_s_cog\"></a>",
+  "page": "/index.php?route=/server/privileges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_reload"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"pma_navigation_reload\" href=\"#\" title=\"Reload navigation panel\"><img src=\"themes/dot.gif\" title=\"Reload navigation panel\" alt=\"Reload navigation panel\" class=\"icon ic_s_reload\"></a>",
+  "page": "/index.php?route=/server/privileges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_collapse"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" id=\"pma_navigation_collapse\" title=\"Collapse all\"><img src=\"themes/dot.gif\" title=\"Collapse all\" alt=\"Collapse all\" class=\"icon ic_s_collapseall\"></a>",
+  "page": "/index.php?route=/server/privileges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_sync"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" id=\"pma_navigation_sync\" title=\"Unlink from main panel\"><img src=\"themes/dot.gif\" title=\"Unlink from main panel\" alt=\"Unlink from main panel\" class=\"icon ic_s_link\"></a>",
+  "page": "/index.php?route=/server/privileges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navbarDropdown"
+  },
+  "tag": "a",
+  "text": "More",
+  "html": "<a href=\"#\" class=\"nav-link dropdown-toggle\" id=\"navbarDropdown\" role=\"button\" data-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\"><img alt=\"\" title=\"\" src=\"themes/dot.gif\" class=\"icon ic_b_more\">More</a>",
+  "page": "/index.php?route=/server/privileges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "goto_pagetop"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"goto_pagetop\" href=\"#\"><img src=\"themes/dot.gif\" title=\"Click on the bar to scroll to top of page\" alt=\"Click on the bar to scroll to top of page\" class=\"icon ic_s_top\"></a>",
+  "page": "/index.php?route=/server/privileges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"always_expand\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"always_expand\">",
+  "page": "/index.php?route=/server/privileges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"start_history\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"start_history\">",
+  "page": "/index.php?route=/server/privileges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"current_query\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"current_query\">",
+  "page": "/index.php?route=/server/privileges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enter_executes\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"enter_executes\">",
+  "page": "/index.php?route=/server/privileges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"dark_theme\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"dark_theme\">",
+  "page": "/index.php?route=/server/privileges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_sel_users_1"
+  },
+  "tag": "input",
+  "text": "healthcheck&amp;#27;127.0.0.1",
+  "html": "<input type=\"checkbox\" class=\"checkall\" id=\"checkbox_sel_users_1\" value=\"healthcheck&amp;amp;#27;127.0.0.1\" name=\"selected_usr[]\">",
+  "page": "/index.php?route=/server/privileges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_sel_users_2"
+  },
+  "tag": "input",
+  "text": "healthcheck&amp;#27;::1",
+  "html": "<input type=\"checkbox\" class=\"checkall\" id=\"checkbox_sel_users_2\" value=\"healthcheck&amp;amp;#27;::1\" name=\"selected_usr[]\">",
+  "page": "/index.php?route=/server/privileges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_sel_users_3"
+  },
+  "tag": "input",
+  "text": "healthcheck&amp;#27;localhost",
+  "html": "<input type=\"checkbox\" class=\"checkall\" id=\"checkbox_sel_users_3\" value=\"healthcheck&amp;amp;#27;localhost\" name=\"selected_usr[]\">",
+  "page": "/index.php?route=/server/privileges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_sel_users_4"
+  },
+  "tag": "input",
+  "text": "mariadb.sys&amp;#27;localhost",
+  "html": "<input type=\"checkbox\" class=\"checkall\" id=\"checkbox_sel_users_4\" value=\"mariadb.sys&amp;amp;#27;localhost\" name=\"selected_usr[]\">",
+  "page": "/index.php?route=/server/privileges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_sel_users_5"
+  },
+  "tag": "input",
+  "text": "root&amp;#27;%",
+  "html": "<input type=\"checkbox\" class=\"checkall\" id=\"checkbox_sel_users_5\" value=\"root&amp;amp;#27;%\" name=\"selected_usr[]\">",
+  "page": "/index.php?route=/server/privileges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_sel_users_6"
+  },
+  "tag": "input",
+  "text": "root&amp;#27;localhost",
+  "html": "<input type=\"checkbox\" class=\"checkall\" id=\"checkbox_sel_users_6\" value=\"root&amp;amp;#27;localhost\" name=\"selected_usr[]\">",
+  "page": "/index.php?route=/server/privileges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "usersForm_checkall"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" id=\"usersForm_checkall\" class=\"checkall_box\" title=\"Check all\">",
+  "page": "/index.php?route=/server/privileges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "button[name=\"submit_mult\"]"
+  },
+  "tag": "button",
+  "text": "Export",
+  "html": "<button class=\"btn btn-link mult_submit\" type=\"submit\" name=\"submit_mult\" value=\"export\" title=\"Export\">\n        <span class=\"nowrap\"><img src=\"themes/dot.gif\" title=\"Export\" alt=\"Export\" class=\"icon ic_b_tblexport\">&nbsp;Export</span>\n      </button>",
+  "page": "/index.php?route=/server/privileges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "add_user_anchor"
+  },
+  "tag": "a",
+  "text": "Add user account",
+  "html": "<a id=\"add_user_anchor\" href=\"index.php?route=/server/privileges&amp;adduser=1&amp;lang=en\">\n          <span class=\"nowrap\"><img src=\"themes/dot.gif\" title=\"Add user account\" alt=\"Add user account\" class=\"icon ic_b_usradd\">&nbsp;Add user account</span>\n        </a>",
+  "page": "/index.php?route=/server/privileges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "dropUsersDbCheckbox"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input class=\"form-check-input\" type=\"checkbox\" id=\"dropUsersDbCheckbox\" name=\"drop_users_db\">",
+  "page": "/index.php?route=/server/privileges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"drop_users_db\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input class=\"form-check-input\" type=\"checkbox\" id=\"dropUsersDbCheckbox\" name=\"drop_users_db\">",
+  "page": "/index.php?route=/server/privileges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "buttonGo"
+  },
+  "tag": "input",
+  "text": "Go",
+  "html": "<input id=\"buttonGo\" class=\"btn btn-primary ajax\" type=\"submit\" name=\"delete\" value=\"Go\">",
+  "page": "/index.php?route=/server/privileges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"delete\"]"
+  },
+  "tag": "input",
+  "text": "Go",
+  "html": "<input id=\"buttonGo\" class=\"btn btn-primary ajax\" type=\"submit\" name=\"delete\" value=\"Go\">",
+  "page": "/index.php?route=/server/privileges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "reload_privileges_anchor"
+  },
+  "tag": "a",
+  "text": "reload the privileges",
+  "html": "<a href=\"index.php?route=/server/privileges&amp;flush_privileges=1&amp;lang=en\" id=\"reload_privileges_anchor\">reload the privileges</a>",
+  "page": "/index.php?route=/server/privileges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_settings_icon"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"pma_navigation_settings_icon\" href=\"#\" title=\"Navigation panel settings\"><img src=\"themes/dot.gif\" title=\"Navigation panel settings\" alt=\"Navigation panel settings\" class=\"icon ic_s_cog\"></a>",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_reload"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"pma_navigation_reload\" href=\"#\" title=\"Reload navigation panel\"><img src=\"themes/dot.gif\" title=\"Reload navigation panel\" alt=\"Reload navigation panel\" class=\"icon ic_s_reload\"></a>",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_collapse"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" id=\"pma_navigation_collapse\" title=\"Collapse all\"><img src=\"themes/dot.gif\" title=\"Collapse all\" alt=\"Collapse all\" class=\"icon ic_s_collapseall\"></a>",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_sync"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" id=\"pma_navigation_sync\" title=\"Unlink from main panel\"><img src=\"themes/dot.gif\" title=\"Unlink from main panel\" alt=\"Unlink from main panel\" class=\"icon ic_s_link\"></a>",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"searchClause2\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"searchClause\" type=\"text\" name=\"searchClause2\" placeholder=\"Type to filter these, Enter to search all\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navbarDropdown"
+  },
+  "tag": "a",
+  "text": "More",
+  "html": "<a href=\"#\" class=\"nav-link dropdown-toggle\" id=\"navbarDropdown\" role=\"button\" data-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\"><img alt=\"\" title=\"\" src=\"themes/dot.gif\" class=\"icon ic_b_more\">More</a>",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "goto_pagetop"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"goto_pagetop\" href=\"#\"><img src=\"themes/dot.gif\" title=\"Click on the bar to scroll to top of page\" alt=\"Click on the bar to scroll to top of page\" class=\"icon ic_s_top\"></a>",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"always_expand\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"always_expand\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"start_history\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"start_history\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"current_query\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"current_query\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enter_executes\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"enter_executes\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"dark_theme\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"dark_theme\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "filterText"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"filterText\" type=\"text\" id=\"filterText\" value=\"\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"filterText\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"filterText\" type=\"text\" id=\"filterText\" value=\"\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_1"
+  },
+  "tag": "input",
+  "text": "columns_priv",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"columns_priv\" id=\"checkbox_tbl_1\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_2"
+  },
+  "tag": "input",
+  "text": "column_stats",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"column_stats\" id=\"checkbox_tbl_2\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_3"
+  },
+  "tag": "input",
+  "text": "db",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"db\" id=\"checkbox_tbl_3\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_4"
+  },
+  "tag": "input",
+  "text": "event",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"event\" id=\"checkbox_tbl_4\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_5"
+  },
+  "tag": "input",
+  "text": "func",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"func\" id=\"checkbox_tbl_5\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_6"
+  },
+  "tag": "input",
+  "text": "general_log",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"general_log\" id=\"checkbox_tbl_6\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_7"
+  },
+  "tag": "input",
+  "text": "global_priv",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"global_priv\" id=\"checkbox_tbl_7\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_8"
+  },
+  "tag": "input",
+  "text": "gtid_slave_pos",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"gtid_slave_pos\" id=\"checkbox_tbl_8\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_9"
+  },
+  "tag": "input",
+  "text": "help_category",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"help_category\" id=\"checkbox_tbl_9\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_10"
+  },
+  "tag": "input",
+  "text": "help_keyword",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"help_keyword\" id=\"checkbox_tbl_10\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_11"
+  },
+  "tag": "input",
+  "text": "help_relation",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"help_relation\" id=\"checkbox_tbl_11\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_12"
+  },
+  "tag": "input",
+  "text": "help_topic",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"help_topic\" id=\"checkbox_tbl_12\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_13"
+  },
+  "tag": "input",
+  "text": "index_stats",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"index_stats\" id=\"checkbox_tbl_13\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_14"
+  },
+  "tag": "input",
+  "text": "innodb_index_stats",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"innodb_index_stats\" id=\"checkbox_tbl_14\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_15"
+  },
+  "tag": "input",
+  "text": "innodb_table_stats",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"innodb_table_stats\" id=\"checkbox_tbl_15\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_16"
+  },
+  "tag": "input",
+  "text": "plugin",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"plugin\" id=\"checkbox_tbl_16\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_17"
+  },
+  "tag": "input",
+  "text": "proc",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"proc\" id=\"checkbox_tbl_17\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_18"
+  },
+  "tag": "input",
+  "text": "procs_priv",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"procs_priv\" id=\"checkbox_tbl_18\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_19"
+  },
+  "tag": "input",
+  "text": "proxies_priv",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"proxies_priv\" id=\"checkbox_tbl_19\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_20"
+  },
+  "tag": "input",
+  "text": "roles_mapping",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"roles_mapping\" id=\"checkbox_tbl_20\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_21"
+  },
+  "tag": "input",
+  "text": "servers",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"servers\" id=\"checkbox_tbl_21\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_22"
+  },
+  "tag": "input",
+  "text": "slow_log",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"slow_log\" id=\"checkbox_tbl_22\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_23"
+  },
+  "tag": "input",
+  "text": "tables_priv",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"tables_priv\" id=\"checkbox_tbl_23\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_24"
+  },
+  "tag": "input",
+  "text": "table_stats",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"table_stats\" id=\"checkbox_tbl_24\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_25"
+  },
+  "tag": "input",
+  "text": "time_zone",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"time_zone\" id=\"checkbox_tbl_25\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_26"
+  },
+  "tag": "input",
+  "text": "time_zone_leap_second",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"time_zone_leap_second\" id=\"checkbox_tbl_26\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_27"
+  },
+  "tag": "input",
+  "text": "time_zone_name",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"time_zone_name\" id=\"checkbox_tbl_27\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_28"
+  },
+  "tag": "input",
+  "text": "time_zone_transition",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"time_zone_transition\" id=\"checkbox_tbl_28\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_29"
+  },
+  "tag": "input",
+  "text": "time_zone_transition_type",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"time_zone_transition_type\" id=\"checkbox_tbl_29\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_30"
+  },
+  "tag": "input",
+  "text": "transaction_registry",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"transaction_registry\" id=\"checkbox_tbl_30\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_tbl_31"
+  },
+  "tag": "input",
+  "text": "user",
+  "html": "<input type=\"checkbox\" name=\"selected_tbl[]\" class=\"checkall\" value=\"user\" id=\"checkbox_tbl_31\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tablesForm_checkall"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" id=\"tablesForm_checkall\" class=\"checkall_box\" title=\"Check all\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"submit_mult\"]"
+  },
+  "tag": "select",
+  "text": "With selected:\nCopy table\nShow create\nExport\nEmpty\nDrop\nAnal",
+  "html": "<select name=\"submit_mult\" style=\"margin: 0 3em 0 3em;\">\n        <option value=\"With selected:\" selected=\"selected\">With selected:</option>\n        <option value=\"copy_tbl\">Copy table</option>\n        <option value=\"show_create\">Show create</option>\n        <option value=\"export\">Export</option>\n   ",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "printView"
+  },
+  "tag": "a",
+  "text": "Print",
+  "html": "<a href=\"#\" id=\"printView\">\n      <span class=\"nowrap\"><img src=\"themes/dot.gif\" title=\"Print\" alt=\"Print\" class=\"icon ic_b_print\">&nbsp;Print</span>\n    </a>",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"table\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"table\" maxlength=\"64\" size=\"30\" required=\"required\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"num_fields\"]"
+  },
+  "tag": "input",
+  "text": "4",
+  "html": "<input type=\"number\" min=\"1\" name=\"num_fields\" value=\"4\" required=\"required\">",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_settings_icon"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"pma_navigation_settings_icon\" href=\"#\" title=\"Navigation panel settings\"><img src=\"themes/dot.gif\" title=\"Navigation panel settings\" alt=\"Navigation panel settings\" class=\"icon ic_s_cog\"></a>",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_reload"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"pma_navigation_reload\" href=\"#\" title=\"Reload navigation panel\"><img src=\"themes/dot.gif\" title=\"Reload navigation panel\" alt=\"Reload navigation panel\" class=\"icon ic_s_reload\"></a>",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_collapse"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" id=\"pma_navigation_collapse\" title=\"Collapse all\"><img src=\"themes/dot.gif\" title=\"Collapse all\" alt=\"Collapse all\" class=\"icon ic_s_collapseall\"></a>",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_sync"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" id=\"pma_navigation_sync\" title=\"Unlink from main panel\"><img src=\"themes/dot.gif\" title=\"Unlink from main panel\" alt=\"Unlink from main panel\" class=\"icon ic_s_link\"></a>",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"searchClause2\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"searchClause\" type=\"text\" name=\"searchClause2\" placeholder=\"Type to filter these, Enter to search all\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "goto_pagetop"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"goto_pagetop\" href=\"#\"><img src=\"themes/dot.gif\" title=\"Click on the bar to scroll to top of page\" alt=\"Click on the bar to scroll to top of page\" class=\"icon ic_s_top\"></a>",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"always_expand\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"always_expand\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"start_history\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"start_history\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"current_query\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"current_query\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enter_executes\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"enter_executes\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"dark_theme\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"dark_theme\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_row_1"
+  },
+  "tag": "input",
+  "text": "Host",
+  "html": "<input type=\"checkbox\" class=\"checkall\" name=\"selected_fld[]\" value=\"Host\" id=\"checkbox_row_1\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_row_2"
+  },
+  "tag": "input",
+  "text": "Db",
+  "html": "<input type=\"checkbox\" class=\"checkall\" name=\"selected_fld[]\" value=\"Db\" id=\"checkbox_row_2\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_row_3"
+  },
+  "tag": "input",
+  "text": "User",
+  "html": "<input type=\"checkbox\" class=\"checkall\" name=\"selected_fld[]\" value=\"User\" id=\"checkbox_row_3\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_row_4"
+  },
+  "tag": "input",
+  "text": "Select_priv",
+  "html": "<input type=\"checkbox\" class=\"checkall\" name=\"selected_fld[]\" value=\"Select_priv\" id=\"checkbox_row_4\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_row_5"
+  },
+  "tag": "input",
+  "text": "Insert_priv",
+  "html": "<input type=\"checkbox\" class=\"checkall\" name=\"selected_fld[]\" value=\"Insert_priv\" id=\"checkbox_row_5\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_row_6"
+  },
+  "tag": "input",
+  "text": "Update_priv",
+  "html": "<input type=\"checkbox\" class=\"checkall\" name=\"selected_fld[]\" value=\"Update_priv\" id=\"checkbox_row_6\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_row_7"
+  },
+  "tag": "input",
+  "text": "Delete_priv",
+  "html": "<input type=\"checkbox\" class=\"checkall\" name=\"selected_fld[]\" value=\"Delete_priv\" id=\"checkbox_row_7\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_row_8"
+  },
+  "tag": "input",
+  "text": "Create_priv",
+  "html": "<input type=\"checkbox\" class=\"checkall\" name=\"selected_fld[]\" value=\"Create_priv\" id=\"checkbox_row_8\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_row_9"
+  },
+  "tag": "input",
+  "text": "Drop_priv",
+  "html": "<input type=\"checkbox\" class=\"checkall\" name=\"selected_fld[]\" value=\"Drop_priv\" id=\"checkbox_row_9\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_row_10"
+  },
+  "tag": "input",
+  "text": "Grant_priv",
+  "html": "<input type=\"checkbox\" class=\"checkall\" name=\"selected_fld[]\" value=\"Grant_priv\" id=\"checkbox_row_10\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_row_11"
+  },
+  "tag": "input",
+  "text": "References_priv",
+  "html": "<input type=\"checkbox\" class=\"checkall\" name=\"selected_fld[]\" value=\"References_priv\" id=\"checkbox_row_11\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_row_12"
+  },
+  "tag": "input",
+  "text": "Index_priv",
+  "html": "<input type=\"checkbox\" class=\"checkall\" name=\"selected_fld[]\" value=\"Index_priv\" id=\"checkbox_row_12\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_row_13"
+  },
+  "tag": "input",
+  "text": "Alter_priv",
+  "html": "<input type=\"checkbox\" class=\"checkall\" name=\"selected_fld[]\" value=\"Alter_priv\" id=\"checkbox_row_13\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_row_14"
+  },
+  "tag": "input",
+  "text": "Create_tmp_table_priv",
+  "html": "<input type=\"checkbox\" class=\"checkall\" name=\"selected_fld[]\" value=\"Create_tmp_table_priv\" id=\"checkbox_row_14\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_row_15"
+  },
+  "tag": "input",
+  "text": "Lock_tables_priv",
+  "html": "<input type=\"checkbox\" class=\"checkall\" name=\"selected_fld[]\" value=\"Lock_tables_priv\" id=\"checkbox_row_15\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_row_16"
+  },
+  "tag": "input",
+  "text": "Create_view_priv",
+  "html": "<input type=\"checkbox\" class=\"checkall\" name=\"selected_fld[]\" value=\"Create_view_priv\" id=\"checkbox_row_16\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_row_17"
+  },
+  "tag": "input",
+  "text": "Show_view_priv",
+  "html": "<input type=\"checkbox\" class=\"checkall\" name=\"selected_fld[]\" value=\"Show_view_priv\" id=\"checkbox_row_17\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_row_18"
+  },
+  "tag": "input",
+  "text": "Create_routine_priv",
+  "html": "<input type=\"checkbox\" class=\"checkall\" name=\"selected_fld[]\" value=\"Create_routine_priv\" id=\"checkbox_row_18\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_row_19"
+  },
+  "tag": "input",
+  "text": "Alter_routine_priv",
+  "html": "<input type=\"checkbox\" class=\"checkall\" name=\"selected_fld[]\" value=\"Alter_routine_priv\" id=\"checkbox_row_19\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_row_20"
+  },
+  "tag": "input",
+  "text": "Execute_priv",
+  "html": "<input type=\"checkbox\" class=\"checkall\" name=\"selected_fld[]\" value=\"Execute_priv\" id=\"checkbox_row_20\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_row_21"
+  },
+  "tag": "input",
+  "text": "Event_priv",
+  "html": "<input type=\"checkbox\" class=\"checkall\" name=\"selected_fld[]\" value=\"Event_priv\" id=\"checkbox_row_21\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_row_22"
+  },
+  "tag": "input",
+  "text": "Trigger_priv",
+  "html": "<input type=\"checkbox\" class=\"checkall\" name=\"selected_fld[]\" value=\"Trigger_priv\" id=\"checkbox_row_22\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_row_23"
+  },
+  "tag": "input",
+  "text": "Delete_history_priv",
+  "html": "<input type=\"checkbox\" class=\"checkall\" name=\"selected_fld[]\" value=\"Delete_history_priv\" id=\"checkbox_row_23\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "fieldsForm_checkall"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" id=\"fieldsForm_checkall\" class=\"checkall_box\" title=\"Check all\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "printView"
+  },
+  "tag": "a",
+  "text": "Print",
+  "html": "<a href=\"#\" id=\"printView\"><span class=\"nowrap\"><img src=\"themes/dot.gif\" title=\"Print\" alt=\"Print\" class=\"icon ic_b_print\">&nbsp;Print</span></a>",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "move_columns_anchor"
+  },
+  "tag": "a",
+  "text": "Move columns",
+  "html": "<a href=\"#\" id=\"move_columns_anchor\">\n            <span class=\"nowrap\"><img src=\"themes/dot.gif\" title=\"Move columns\" alt=\"Move columns\" class=\"icon ic_b_move\">&nbsp;Move columns</span>\n        </a>",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"num_fields\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"number\" name=\"num_fields\" value=\"1\" onfocus=\"this.select()\" min=\"1\" required=\"\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"after_field\"]"
+  },
+  "tag": "select",
+  "text": "at beginning of table\nafter Host\nafter Db\nafter User\nafter S",
+  "html": "<select name=\"after_field\">\n            <option value=\"first\" data-pos=\"first\">\n                at beginning of table            </option>\n                            <option value=\"Host\">\n                    after Host\n                </option>\n                            <option value=\"Db\">\n      ",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"added_fields\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input class=\"mx-2\" type=\"number\" name=\"added_fields\" value=\"1\" min=\"1\" required=\"\">",
+  "page": "/index.php?route=/table/structure&db=mysql&table=db",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_settings_icon"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"pma_navigation_settings_icon\" href=\"#\" title=\"Navigation panel settings\"><img src=\"themes/dot.gif\" title=\"Navigation panel settings\" alt=\"Navigation panel settings\" class=\"icon ic_s_cog\"></a>",
+  "page": "/index.php?route=/database/search&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_reload"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"pma_navigation_reload\" href=\"#\" title=\"Reload navigation panel\"><img src=\"themes/dot.gif\" title=\"Reload navigation panel\" alt=\"Reload navigation panel\" class=\"icon ic_s_reload\"></a>",
+  "page": "/index.php?route=/database/search&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_collapse"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" id=\"pma_navigation_collapse\" title=\"Collapse all\"><img src=\"themes/dot.gif\" title=\"Collapse all\" alt=\"Collapse all\" class=\"icon ic_s_collapseall\"></a>",
+  "page": "/index.php?route=/database/search&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_sync"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" id=\"pma_navigation_sync\" title=\"Unlink from main panel\"><img src=\"themes/dot.gif\" title=\"Unlink from main panel\" alt=\"Unlink from main panel\" class=\"icon ic_s_link\"></a>",
+  "page": "/index.php?route=/database/search&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"searchClause2\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"searchClause\" type=\"text\" name=\"searchClause2\" placeholder=\"Type to filter these, Enter to search all\">",
+  "page": "/index.php?route=/database/search&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navbarDropdown"
+  },
+  "tag": "a",
+  "text": "More",
+  "html": "<a href=\"#\" class=\"nav-link dropdown-toggle\" id=\"navbarDropdown\" role=\"button\" data-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\"><img alt=\"\" title=\"\" src=\"themes/dot.gif\" class=\"icon ic_b_more\">More</a>",
+  "page": "/index.php?route=/database/search&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "goto_pagetop"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"goto_pagetop\" href=\"#\"><img src=\"themes/dot.gif\" title=\"Click on the bar to scroll to top of page\" alt=\"Click on the bar to scroll to top of page\" class=\"icon ic_s_top\"></a>",
+  "page": "/index.php?route=/database/search&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"always_expand\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"always_expand\">",
+  "page": "/index.php?route=/database/search&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"start_history\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"start_history\">",
+  "page": "/index.php?route=/database/search&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"current_query\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"current_query\">",
+  "page": "/index.php?route=/database/search&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enter_executes\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"enter_executes\">",
+  "page": "/index.php?route=/database/search&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"dark_theme\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"dark_theme\">",
+  "page": "/index.php?route=/database/search&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "criteriaSearchString"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"criteriaSearchString\" name=\"criteriaSearchString\" class=\"w-75\" type=\"text\" value=\"\">",
+  "page": "/index.php?route=/database/search&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"criteriaSearchString\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"criteriaSearchString\" name=\"criteriaSearchString\" class=\"w-75\" type=\"text\" value=\"\">",
+  "page": "/index.php?route=/database/search&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "criteriaSearchTypeRadio1"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"radio\" name=\"criteriaSearchType\" id=\"criteriaSearchTypeRadio1\" value=\"1\" checked=\"\">",
+  "page": "/index.php?route=/database/search&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "criteriaSearchTypeRadio2"
+  },
+  "tag": "input",
+  "text": "2",
+  "html": "<input type=\"radio\" name=\"criteriaSearchType\" id=\"criteriaSearchTypeRadio2\" value=\"2\">",
+  "page": "/index.php?route=/database/search&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "criteriaSearchTypeRadio3"
+  },
+  "tag": "input",
+  "text": "3",
+  "html": "<input type=\"radio\" name=\"criteriaSearchType\" id=\"criteriaSearchTypeRadio3\" value=\"3\">",
+  "page": "/index.php?route=/database/search&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "criteriaSearchTypeRadio4"
+  },
+  "tag": "input",
+  "text": "4",
+  "html": "<input type=\"radio\" name=\"criteriaSearchType\" id=\"criteriaSearchTypeRadio4\" value=\"4\">",
+  "page": "/index.php?route=/database/search&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "criteriaSearchTypeRadio5"
+  },
+  "tag": "input",
+  "text": "5",
+  "html": "<input type=\"radio\" name=\"criteriaSearchType\" id=\"criteriaSearchTypeRadio5\" value=\"5\">",
+  "page": "/index.php?route=/database/search&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"criteriaTables[]\"]"
+  },
+  "tag": "select",
+  "text": "columns_priv\ncolumn_stats\ndb\nevent\nfunc\ngeneral_log\nglobal_p",
+  "html": "<select class=\"resize-vertical\" name=\"criteriaTables[]\" multiple=\"\">\n                                    <option value=\"columns_priv\" selected=\"\">\n                        columns_priv\n                    </option>\n                                    <option value=\"column_stats\" selected=\"\">\n        ",
+  "page": "/index.php?route=/database/search&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "criteriaColumnName"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"criteriaColumnName\" type=\"text\" name=\"criteriaColumnName\" class=\"w-75\" value=\"\">",
+  "page": "/index.php?route=/database/search&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"criteriaColumnName\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"criteriaColumnName\" type=\"text\" name=\"criteriaColumnName\" class=\"w-75\" value=\"\">",
+  "page": "/index.php?route=/database/search&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "buttonGo"
+  },
+  "tag": "input",
+  "text": "Go",
+  "html": "<input id=\"buttonGo\" class=\"btn btn-primary\" type=\"submit\" name=\"submit_search\" value=\"Go\">",
+  "page": "/index.php?route=/database/search&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"submit_search\"]"
+  },
+  "tag": "input",
+  "text": "Go",
+  "html": "<input id=\"buttonGo\" class=\"btn btn-primary\" type=\"submit\" name=\"submit_search\" value=\"Go\">",
+  "page": "/index.php?route=/database/search&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_settings_icon"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"pma_navigation_settings_icon\" href=\"#\" title=\"Navigation panel settings\"><img src=\"themes/dot.gif\" title=\"Navigation panel settings\" alt=\"Navigation panel settings\" class=\"icon ic_s_cog\"></a>",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_reload"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"pma_navigation_reload\" href=\"#\" title=\"Reload navigation panel\"><img src=\"themes/dot.gif\" title=\"Reload navigation panel\" alt=\"Reload navigation panel\" class=\"icon ic_s_reload\"></a>",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_collapse"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" id=\"pma_navigation_collapse\" title=\"Collapse all\"><img src=\"themes/dot.gif\" title=\"Collapse all\" alt=\"Collapse all\" class=\"icon ic_s_collapseall\"></a>",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pma_navigation_sync"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" id=\"pma_navigation_sync\" title=\"Unlink from main panel\"><img src=\"themes/dot.gif\" title=\"Unlink from main panel\" alt=\"Unlink from main panel\" class=\"icon ic_s_link\"></a>",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"searchClause2\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"searchClause\" type=\"text\" name=\"searchClause2\" placeholder=\"Type to filter these, Enter to search all\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navbarDropdown"
+  },
+  "tag": "a",
+  "text": "More",
+  "html": "<a href=\"#\" class=\"nav-link dropdown-toggle\" id=\"navbarDropdown\" role=\"button\" data-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\"><img alt=\"\" title=\"\" src=\"themes/dot.gif\" class=\"icon ic_b_more\">More</a>",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "goto_pagetop"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"goto_pagetop\" href=\"#\"><img src=\"themes/dot.gif\" title=\"Click on the bar to scroll to top of page\" alt=\"Click on the bar to scroll to top of page\" class=\"icon ic_s_top\"></a>",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"always_expand\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"always_expand\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"start_history\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"start_history\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"current_query\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"current_query\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enter_executes\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"enter_executes\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"dark_theme\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"dark_theme\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"table\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"form-control\" type=\"text\" id=\"exampleInputEmail1\" name=\"table\" required=\"\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"num_fields\"]"
+  },
+  "tag": "input",
+  "text": "4",
+  "html": "<input class=\"form-control\" type=\"number\" id=\"exampleInputEmail1\" name=\"num_fields\" min=\"1\" value=\"4\" required=\"\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "renameDbNameInput"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"form-control textfield\" id=\"renameDbNameInput\" type=\"text\" maxlength=\"64\" name=\"newname\" required=\"\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"newname\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"form-control textfield\" id=\"renameDbNameInput\" type=\"text\" maxlength=\"64\" name=\"newname\" required=\"\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "whatRadio1"
+  },
+  "tag": "input",
+  "text": "structure",
+  "html": "<input class=\"form-check-input\" type=\"radio\" name=\"what\" id=\"whatRadio1\" value=\"structure\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "whatRadio2"
+  },
+  "tag": "input",
+  "text": "data",
+  "html": "<input class=\"form-check-input\" type=\"radio\" name=\"what\" id=\"whatRadio2\" value=\"data\" checked=\"\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "whatRadio3"
+  },
+  "tag": "input",
+  "text": "dataonly",
+  "html": "<input class=\"form-check-input\" type=\"radio\" name=\"what\" id=\"whatRadio3\" value=\"dataonly\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_create_database_before_copying"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input class=\"form-check-input\" type=\"checkbox\" name=\"create_database_before_copying\" value=\"1\" id=\"checkbox_create_database_before_copying\" checked=\"\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"create_database_before_copying\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input class=\"form-check-input\" type=\"checkbox\" name=\"create_database_before_copying\" value=\"1\" id=\"checkbox_create_database_before_copying\" checked=\"\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_drop"
+  },
+  "tag": "input",
+  "text": "true",
+  "html": "<input class=\"form-check-input\" type=\"checkbox\" name=\"drop_if_exists\" value=\"true\" id=\"checkbox_drop\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"drop_if_exists\"]"
+  },
+  "tag": "input",
+  "text": "true",
+  "html": "<input class=\"form-check-input\" type=\"checkbox\" name=\"drop_if_exists\" value=\"true\" id=\"checkbox_drop\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_auto_increment"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input class=\"form-check-input\" type=\"checkbox\" name=\"sql_auto_increment\" value=\"1\" id=\"checkbox_auto_increment\" checked=\"\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"sql_auto_increment\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input class=\"form-check-input\" type=\"checkbox\" name=\"sql_auto_increment\" value=\"1\" id=\"checkbox_auto_increment\" checked=\"\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_constraints"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input class=\"form-check-input\" type=\"checkbox\" name=\"add_constraints\" value=\"1\" id=\"checkbox_constraints\" checked=\"\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"add_constraints\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input class=\"form-check-input\" type=\"checkbox\" name=\"add_constraints\" value=\"1\" id=\"checkbox_constraints\" checked=\"\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_privileges"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input class=\"form-check-input\" type=\"checkbox\" name=\"adjust_privileges\" value=\"1\" id=\"checkbox_privileges\" checked=\"\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"adjust_privileges\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input class=\"form-check-input\" type=\"checkbox\" name=\"adjust_privileges\" value=\"1\" id=\"checkbox_privileges\" checked=\"\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_switch"
+  },
+  "tag": "input",
+  "text": "true",
+  "html": "<input class=\"form-check-input\" type=\"checkbox\" name=\"switch_to_new\" value=\"true\" id=\"checkbox_switch\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"switch_to_new\"]"
+  },
+  "tag": "input",
+  "text": "true",
+  "html": "<input class=\"form-check-input\" type=\"checkbox\" name=\"switch_to_new\" value=\"true\" id=\"checkbox_switch\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"submit_copy\"]"
+  },
+  "tag": "input",
+  "text": "Go",
+  "html": "<input class=\"btn btn-primary\" type=\"submit\" name=\"submit_copy\" value=\"Go\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "select_db_collation"
+  },
+  "tag": "select",
+  "text": "armscii8_bin\narmscii8_general_ci\narmscii8_general_nopad_ci\na",
+  "html": "<select class=\"form-control\" lang=\"en\" dir=\"ltr\" name=\"db_collation\" id=\"select_db_collation\">\n              <option value=\"\"></option>\n                              <optgroup label=\"armscii8\" title=\"ARMSCII-8 Armenian\">\n                                      <option value=\"armscii8_bin\" title=\"Armen",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"db_collation\"]"
+  },
+  "tag": "select",
+  "text": "armscii8_bin\narmscii8_general_ci\narmscii8_general_nopad_ci\na",
+  "html": "<select class=\"form-control\" lang=\"en\" dir=\"ltr\" name=\"db_collation\" id=\"select_db_collation\">\n              <option value=\"\"></option>\n                              <optgroup label=\"armscii8\" title=\"ARMSCII-8 Armenian\">\n                                      <option value=\"armscii8_bin\" title=\"Armen",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "checkbox_change_all_tables_collations"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input class=\"form-check-input\" type=\"checkbox\" name=\"change_all_tables_collations\" id=\"checkbox_change_all_tables_collations\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"change_all_tables_collations\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input class=\"form-check-input\" type=\"checkbox\" name=\"change_all_tables_collations\" id=\"checkbox_change_all_tables_collations\">",
+  "page": "/index.php?route=/database/operations&db=mysql",
+  "count_after": 1
+ }
+]

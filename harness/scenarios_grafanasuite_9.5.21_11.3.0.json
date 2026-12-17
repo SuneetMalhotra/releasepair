@@ -1,0 +1,102 @@
+[
+ {
+  "id": "gras9521_001",
+  "page": "/admin/users",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle menu\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gras9521_002",
+  "page": "/dashboard/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add new panel\"]"
+  },
+  "before_text": "Add visualization",
+  "tag": "button"
+ },
+ {
+  "id": "gras9521_003",
+  "page": "/dashboard/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add new row\"]"
+  },
+  "before_text": "Add row",
+  "tag": "button"
+ },
+ {
+  "id": "gras9521_004",
+  "page": "/dashboard/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add new panel from panel library\"]"
+  },
+  "before_text": "Import library panel",
+  "tag": "button"
+ },
+ {
+  "id": "gras9521_005",
+  "page": "/dashboards",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Search section\"]"
+  },
+  "before_text": "General",
+  "tag": "div"
+ },
+ {
+  "id": "gras9521_006",
+  "page": "/explore",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Data source picker select container\"]"
+  },
+  "before_text": "-- Grafana --",
+  "tag": "div"
+ },
+ {
+  "id": "gras9521_007",
+  "page": "/explore",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Query inspector button\"]"
+  },
+  "before_text": "Inspector",
+  "tag": "button"
+ },
+ {
+  "id": "gras9521_008",
+  "page": "/login",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Username input field\"]"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "gras9521_009",
+  "page": "/login",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Password input field\"]"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "gras9521_010",
+  "page": "/login",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Login button\"]"
+  },
+  "before_text": "Log in",
+  "tag": "button"
+ }
+]

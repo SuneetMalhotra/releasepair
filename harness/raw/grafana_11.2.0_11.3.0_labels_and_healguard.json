@@ -1,0 +1,77 @@
+{
+ "healguard_version": "0.2.0",
+ "rows": [
+  {
+   "id": "gra1120_001",
+   "locator": "[aria-label=\"Save dashboard\"]",
+   "score": 0.9003996003996003,
+   "original": "button \"save dashboard\"",
+   "picked": "button \"zoom out time range\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "accessible name changed: \"save dashboard\" -> \"zoom out time range\""
+   ]
+  },
+  {
+   "id": "gra1120_002",
+   "locator": "[aria-label=\"Dashboard settings\"]",
+   "score": 0.9094221567905777,
+   "original": "button \"dashboard settings\"",
+   "picked": "button \"zoom out time range\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "accessible name changed: \"dashboard settings\" -> \"zoom out time range\""
+   ]
+  },
+  {
+   "id": "gra1120_003",
+   "locator": "[aria-label=\"Refresh dashboard\"]",
+   "score": 0.8989055659787365,
+   "original": "button \"refresh dashboard\"",
+   "picked": "button \"auto refresh turned off. choose refresh time interval\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "accessible name changed: \"refresh dashboard\" -> \"auto refresh turned off. choose refresh time interval\""
+   ]
+  },
+  {
+   "id": "gra1120_004",
+   "locator": "[data-testid=\"data-testid Call to action button New alert rule\"]",
+   "score": 0.9714285714285714,
+   "original": "link \"new alert rule\"",
+   "picked": "link \"new alert rule\"",
+   "provisional_label": "correct",
+   "healguard": "same",
+   "reasons": [
+    "same role and accessible name \"new alert rule\""
+   ]
+  },
+  {
+   "id": "gra1120_005",
+   "locator": "[data-testid=\"data-testid Call to action button New recording rule\"]",
+   "score": 0.9714285714285714,
+   "original": "link \"new recording rule\"",
+   "picked": "link \"new recording rule\"",
+   "provisional_label": "correct",
+   "healguard": "same",
+   "reasons": [
+    "same role and accessible name \"new recording rule\""
+   ]
+  },
+  {
+   "id": "gra1120_006",
+   "locator": "[aria-label=\"More\"]",
+   "score": 0.9542857142857143,
+   "original": "button \"more\"",
+   "picked": "button \"more actions for contact point \"grafana-default-email\"\"",
+   "provisional_label": "correct",
+   "healguard": "same",
+   "reasons": [
+    "same role and accessible name \"more\""
+   ]
+  }
+ ]
+}

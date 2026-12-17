@@ -1,0 +1,22 @@
+{
+  "title": "ReleasePair: harness and per-heal records for self-healing web locators across released versions of 21 applications",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Malhotra, Suneet",
+      "affiliation": "Independent Researcher, Los Angeles, CA, USA",
+      "orcid": "0009-0003-8707-9590"
+    }
+  ],
+  "description": "Harness, raw records and analysis scripts for an empirical study of what self-healing web locators return when an application is upgraded. 24 release pairs of 21 open-source applications; 2,202 harvested locators; 412 breaks; per-break records for Healenium (unmodified), the Similo authors' code and a Similo-style re-implementation. Labels: four AI labelling passes agree on 602 of the 681 labelled rows and that label is used; the author labelled the other 79 rows from a blind sheet. One human rater.",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "web testing",
+    "self-healing tests",
+    "locators",
+    "test repair",
+    "software evolution",
+    "empirical study"
+  ],
+  "access_right": "open"
+}

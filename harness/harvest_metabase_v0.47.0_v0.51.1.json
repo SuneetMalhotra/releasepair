@@ -1,0 +1,2323 @@
+[
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_open icon\" class=\"Icon Icon-sidebar_open css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><path fi",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_open icon\" class=\"Icon Icon-sidebar_open css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><path fi",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_open icon\" class=\"Icon Icon-sidebar_open css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><path fi",
+  "page": "/collection/root",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_open icon\" class=\"Icon Icon-sidebar_open css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><path fi",
+  "page": "/collection/root",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"collection-name-heading\"]"
+  },
+  "tag": "textarea",
+  "text": "Our analytics",
+  "html": "<textarea placeholder=\"Add title\" disabled=\"\" data-testid=\"collection-name-heading\" class=\"css-1c3h3rw eoa5drl0\">Our analytics</textarea>",
+  "page": "/collection/root",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Upload data\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button aria-label=\"Upload data\" class=\"Button e16vm5g0 Button--onlyIcon p1 css-11v6dh8 emiw9oj2\"><div class=\"css-zxs4gr emiw9oj1\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 32 32\" role=\"img\" aria-label=\"upload icon\" class=\"Icon Icon-upload\" width=\"20\" height=\"20\"><path",
+  "page": "/collection/root",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_open icon\" class=\"Icon Icon-sidebar_open css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><path fi",
+  "page": "/collection/1-test-user-s-personal-collection",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_open icon\" class=\"Icon Icon-sidebar_open css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><path fi",
+  "page": "/collection/1-test-user-s-personal-collection",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"collection-name-heading\"]"
+  },
+  "tag": "textarea",
+  "text": "Test User's Personal Collection",
+  "html": "<textarea placeholder=\"Add title\" disabled=\"\" data-testid=\"collection-name-heading\" class=\"css-1c3h3rw eoa5drl0\">Test User's Personal Collection</textarea>",
+  "page": "/collection/1-test-user-s-personal-collection",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Upload data\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button aria-label=\"Upload data\" class=\"Button e16vm5g0 Button--onlyIcon p1 css-11v6dh8 emiw9oj2\"><div class=\"css-zxs4gr emiw9oj1\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 32 32\" role=\"img\" aria-label=\"upload icon\" class=\"Icon Icon-upload\" width=\"20\" height=\"20\"><path",
+  "page": "/collection/1-test-user-s-personal-collection",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_open icon\" class=\"Icon Icon-sidebar_open css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><path fi",
+  "page": "/browse",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_open icon\" class=\"Icon Icon-sidebar_open css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><path fi",
+  "page": "/browse",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"exit-admin\"]"
+  },
+  "tag": "a",
+  "text": "Exit admin",
+  "html": "<a data-metabase-event=\"Navbar;Exit Admin\" data-testid=\"exit-admin\" class=\"e1nb3k9i3 css-1bcnbqx emeibx70\" href=\"/\">Exit admin</a>",
+  "page": "/admin/databases/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "1"
+  },
+  "tag": "button",
+  "text": "PostgreSQL",
+  "html": "<button type=\"button\" data-testid=\"select-button\" class=\"flex-full css-deuxar emphlav2\" id=\"1\"><span data-testid=\"select-button-content\" class=\"css-u7ytkp emphlav0\"><span>PostgreSQL</span></span><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"ch",
+  "page": "/admin/databases/create",
+  "count_after": -1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "2"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input placeholder=\"Our PostgreSQL\" id=\"2\" name=\"name\" class=\"css-1ptb05u edcfyzd5\" value=\"\">",
+  "page": "/admin/databases/create",
+  "count_after": -1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"name\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input placeholder=\"Our PostgreSQL\" id=\"2\" name=\"name\" class=\"css-1ptb05u edcfyzd5\" value=\"\">",
+  "page": "/admin/databases/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "3"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input placeholder=\"name.database.com\" id=\"3\" name=\"details.host\" class=\"css-1ptb05u edcfyzd5\" value=\"\">",
+  "page": "/admin/databases/create",
+  "count_after": -1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"details.host\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input placeholder=\"name.database.com\" id=\"3\" name=\"details.host\" class=\"css-1ptb05u edcfyzd5\" value=\"\">",
+  "page": "/admin/databases/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "4"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input placeholder=\"5432\" id=\"4\" name=\"details.port\" class=\"css-1oysi0f edcfyzd5\" value=\"\">",
+  "page": "/admin/databases/create",
+  "count_after": -1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"details.port\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input placeholder=\"5432\" id=\"4\" name=\"details.port\" class=\"css-1oysi0f edcfyzd5\" value=\"\">",
+  "page": "/admin/databases/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "5"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input placeholder=\"birds_of_the_world\" id=\"5\" name=\"details.dbname\" class=\"css-1ptb05u edcfyzd5\" value=\"\">",
+  "page": "/admin/databases/create",
+  "count_after": -1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"details.dbname\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input placeholder=\"birds_of_the_world\" id=\"5\" name=\"details.dbname\" class=\"css-1ptb05u edcfyzd5\" value=\"\">",
+  "page": "/admin/databases/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "6"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input placeholder=\"username\" id=\"6\" name=\"details.user\" class=\"css-1ptb05u edcfyzd5\" value=\"\">",
+  "page": "/admin/databases/create",
+  "count_after": -1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"details.user\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input placeholder=\"username\" id=\"6\" name=\"details.user\" class=\"css-1ptb05u edcfyzd5\" value=\"\">",
+  "page": "/admin/databases/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "7"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input placeholder=\"••••••••\" type=\"password\" id=\"7\" name=\"details.password\" class=\"css-1ptb05u edcfyzd5\" value=\"\">",
+  "page": "/admin/databases/create",
+  "count_after": -1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"details.password\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input placeholder=\"••••••••\" type=\"password\" id=\"7\" name=\"details.password\" class=\"css-1ptb05u edcfyzd5\" value=\"\">",
+  "page": "/admin/databases/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "8"
+  },
+  "tag": "button",
+  "text": "All",
+  "html": "<button type=\"button\" data-testid=\"select-button\" class=\"flex-full css-deuxar emphlav2\" id=\"8\"><span data-testid=\"select-button-content\" class=\"css-u7ytkp emphlav0\"><span>All</span></span><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"chevrondo",
+  "page": "/admin/databases/create",
+  "count_after": -1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "9"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input placeholder=\"false\" id=\"9\" name=\"details.ssl\" class=\"css-3je4v e1j36t5d0\" type=\"checkbox\" role=\"switch\" aria-checked=\"false\">",
+  "page": "/admin/databases/create",
+  "count_after": -1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"details.ssl\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input placeholder=\"false\" id=\"9\" name=\"details.ssl\" class=\"css-3je4v e1j36t5d0\" type=\"checkbox\" role=\"switch\" aria-checked=\"false\">",
+  "page": "/admin/databases/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "10"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input placeholder=\"Enable this SSH tunnel?\" id=\"10\" name=\"details.tunnel-enabled\" class=\"css-3je4v e1j36t5d0\" type=\"checkbox\" role=\"switch\" aria-checked=\"false\">",
+  "page": "/admin/databases/create",
+  "count_after": -1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"details.tunnel-enabled\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input placeholder=\"Enable this SSH tunnel?\" id=\"10\" name=\"details.tunnel-enabled\" class=\"css-3je4v e1j36t5d0\" type=\"checkbox\" role=\"switch\" aria-checked=\"false\">",
+  "page": "/admin/databases/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/table/7",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/table/7",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Created At\"]"
+  },
+  "tag": "div",
+  "text": "Created At",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Created At\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"calendar icon\" class=\"Icon Icon-calendar flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M5.25 9.5V8h1.5v",
+  "page": "/auto/dashboard/table/7",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Source\"]"
+  },
+  "tag": "div",
+  "text": "Source",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Source\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2",
+  "page": "/auto/dashboard/table/7",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Active Subscription\"]"
+  },
+  "tag": "div",
+  "text": "Active Subscription",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Active Subscription\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75",
+  "page": "/auto/dashboard/table/7",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Plan\"]"
+  },
+  "tag": "div",
+  "text": "Plan",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Plan\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2.2",
+  "page": "/auto/dashboard/table/7",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Zoom in\"]"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a class=\"leaflet-control-zoom-in\" href=\"#\" title=\"Zoom in\" role=\"button\" aria-label=\"Zoom in\">+</a>",
+  "page": "/auto/dashboard/table/7",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Zoom out\"]"
+  },
+  "tag": "a",
+  "text": "−",
+  "html": "<a class=\"leaflet-control-zoom-out leaflet-disabled\" href=\"#\" title=\"Zoom out\" role=\"button\" aria-label=\"Zoom out\">−</a>",
+  "page": "/auto/dashboard/table/7",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/table/5",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/table/5",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Created At\"]"
+  },
+  "tag": "div",
+  "text": "Created At",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Created At\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"calendar icon\" class=\"Icon Icon-calendar flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M5.25 9.5V8h1.5v",
+  "page": "/auto/dashboard/table/5",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Source\"]"
+  },
+  "tag": "div",
+  "text": "Source",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Source\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2",
+  "page": "/auto/dashboard/table/5",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"State\"]"
+  },
+  "tag": "div",
+  "text": "State",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"State\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"location icon\" class=\"Icon Icon-location flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M7.589 14.627 8 14l.4",
+  "page": "/auto/dashboard/table/5",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"City\"]"
+  },
+  "tag": "div",
+  "text": "City",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"City\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2.2",
+  "page": "/auto/dashboard/table/5",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Zoom in\"]"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a class=\"leaflet-control-zoom-in\" href=\"#\" title=\"Zoom in\" role=\"button\" aria-label=\"Zoom in\">+</a>",
+  "page": "/auto/dashboard/table/5",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Zoom out\"]"
+  },
+  "tag": "a",
+  "text": "−",
+  "html": "<a class=\"leaflet-control-zoom-out leaflet-disabled\" href=\"#\" title=\"Zoom out\" role=\"button\" aria-label=\"Zoom out\">−</a>",
+  "page": "/auto/dashboard/table/5",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Previous page\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button aria-label=\"Previous page\" direction=\"previous\" disabled=\"\" class=\"css-llhaxk engs4hs0\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"chevronleft icon\" class=\"Icon Icon-chevronleft\" width=\"16\" height=\"16\"><path d=\"M11.53 1.47a.75.75 0 ",
+  "page": "/auto/dashboard/table/5",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Next page\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button aria-label=\"Next page\" direction=\"next\" class=\"css-1ioxs60 engs4hs0\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"chevronright icon\" class=\"Icon Icon-chevronright\" width=\"16\" height=\"16\"><path d=\"M4.47 14.53a.75.75 0 0 1 0-1.06L9.94 8",
+  "page": "/auto/dashboard/table/5",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/table/2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/table/2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Created At\"]"
+  },
+  "tag": "div",
+  "text": "Created At",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Created At\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"calendar icon\" class=\"Icon Icon-calendar flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M5.25 9.5V8h1.5v",
+  "page": "/auto/dashboard/table/2",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Source\"]"
+  },
+  "tag": "div",
+  "text": "Source",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Source\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2",
+  "page": "/auto/dashboard/table/2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"State\"]"
+  },
+  "tag": "div",
+  "text": "State",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"State\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"location icon\" class=\"Icon Icon-location flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M7.589 14.627 8 14l.4",
+  "page": "/auto/dashboard/table/2",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Category\"]"
+  },
+  "tag": "div",
+  "text": "Category",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Category\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3",
+  "page": "/auto/dashboard/table/2",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Previous page\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button aria-label=\"Previous page\" direction=\"previous\" disabled=\"\" class=\"css-llhaxk engs4hs0\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"chevronleft icon\" class=\"Icon Icon-chevronleft\" width=\"16\" height=\"16\"><path d=\"M11.53 1.47a.75.75 0 ",
+  "page": "/auto/dashboard/table/2",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Next page\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button aria-label=\"Next page\" direction=\"next\" class=\"css-1ioxs60 engs4hs0\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"chevronright icon\" class=\"Icon Icon-chevronright\" width=\"16\" height=\"16\"><path d=\"M4.47 14.53a.75.75 0 0 1 0-1.06L9.94 8",
+  "page": "/auto/dashboard/table/2",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Zoom in\"]"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a class=\"leaflet-control-zoom-in\" href=\"#\" title=\"Zoom in\" role=\"button\" aria-label=\"Zoom in\">+</a>",
+  "page": "/auto/dashboard/table/2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Zoom out\"]"
+  },
+  "tag": "a",
+  "text": "−",
+  "html": "<a class=\"leaflet-control-zoom-out\" href=\"#\" title=\"Zoom out\" role=\"button\" aria-label=\"Zoom out\">−</a>",
+  "page": "/auto/dashboard/table/2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/table/3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/table/3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Source\"]"
+  },
+  "tag": "div",
+  "text": "Source",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Source\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2",
+  "page": "/auto/dashboard/table/3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Button Label\"]"
+  },
+  "tag": "div",
+  "text": "Button Label",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Button Label\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0",
+  "page": "/auto/dashboard/table/3",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Active Subscription\"]"
+  },
+  "tag": "div",
+  "text": "Active Subscription",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Active Subscription\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75",
+  "page": "/auto/dashboard/table/3",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Country\"]"
+  },
+  "tag": "div",
+  "text": "Country",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Country\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"location icon\" class=\"Icon Icon-location flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M7.589 14.627 8 14l",
+  "page": "/auto/dashboard/table/3",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Zoom in\"]"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a class=\"leaflet-control-zoom-in\" href=\"#\" title=\"Zoom in\" role=\"button\" aria-label=\"Zoom in\">+</a>",
+  "page": "/auto/dashboard/table/3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Zoom out\"]"
+  },
+  "tag": "a",
+  "text": "−",
+  "html": "<a class=\"leaflet-control-zoom-out leaflet-disabled\" href=\"#\" title=\"Zoom out\" role=\"button\" aria-label=\"Zoom out\">−</a>",
+  "page": "/auto/dashboard/table/3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/table/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/table/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Created At\"]"
+  },
+  "tag": "div",
+  "text": "Created At",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Created At\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"calendar icon\" class=\"Icon Icon-calendar flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M5.25 9.5V8h1.5v",
+  "page": "/auto/dashboard/table/1",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Category\"]"
+  },
+  "tag": "div",
+  "text": "Category",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Category\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3",
+  "page": "/auto/dashboard/table/1",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/table/4",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/table/4",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Source\"]"
+  },
+  "tag": "div",
+  "text": "Source",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Source\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2",
+  "page": "/auto/dashboard/table/4",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Active Subscription\"]"
+  },
+  "tag": "div",
+  "text": "Active Subscription",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Active Subscription\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75",
+  "page": "/auto/dashboard/table/4",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Rating Mapped\"]"
+  },
+  "tag": "div",
+  "text": "Rating Mapped",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Rating Mapped\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 ",
+  "page": "/auto/dashboard/table/4",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Country\"]"
+  },
+  "tag": "div",
+  "text": "Country",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Country\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"location icon\" class=\"Icon Icon-location flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M7.589 14.627 8 14l",
+  "page": "/auto/dashboard/table/4",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Zoom in\"]"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a class=\"leaflet-control-zoom-in\" href=\"#\" title=\"Zoom in\" role=\"button\" aria-label=\"Zoom in\">+</a>",
+  "page": "/auto/dashboard/table/4",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Zoom out\"]"
+  },
+  "tag": "a",
+  "text": "−",
+  "html": "<a class=\"leaflet-control-zoom-out leaflet-disabled\" href=\"#\" title=\"Zoom out\" role=\"button\" aria-label=\"Zoom out\">−</a>",
+  "page": "/auto/dashboard/table/4",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/table/6",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/table/6",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Source\"]"
+  },
+  "tag": "div",
+  "text": "Source",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Source\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2",
+  "page": "/auto/dashboard/table/6",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Active Subscription\"]"
+  },
+  "tag": "div",
+  "text": "Active Subscription",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Active Subscription\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75",
+  "page": "/auto/dashboard/table/6",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Plan\"]"
+  },
+  "tag": "div",
+  "text": "Plan",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Plan\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2.2",
+  "page": "/auto/dashboard/table/6",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Country\"]"
+  },
+  "tag": "div",
+  "text": "Country",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Country\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"location icon\" class=\"Icon Icon-location flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M7.589 14.627 8 14l",
+  "page": "/auto/dashboard/table/6",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Zoom in\"]"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a class=\"leaflet-control-zoom-in\" href=\"#\" title=\"Zoom in\" role=\"button\" aria-label=\"Zoom in\">+</a>",
+  "page": "/auto/dashboard/table/6",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Zoom out\"]"
+  },
+  "tag": "a",
+  "text": "−",
+  "html": "<a class=\"leaflet-control-zoom-out leaflet-disabled\" href=\"#\" title=\"Zoom out\" role=\"button\" aria-label=\"Zoom out\">−</a>",
+  "page": "/auto/dashboard/table/6",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/table/8",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/table/8",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Created At\"]"
+  },
+  "tag": "div",
+  "text": "Created At",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Created At\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"calendar icon\" class=\"Icon Icon-calendar flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M5.25 9.5V8h1.5v",
+  "page": "/auto/dashboard/table/8",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Category\"]"
+  },
+  "tag": "div",
+  "text": "Category",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Category\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3",
+  "page": "/auto/dashboard/table/8",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_open icon\" class=\"Icon Icon-sidebar_open css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><path fi",
+  "page": "/collection/root/timelines",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_open icon\" class=\"Icon Icon-sidebar_open css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><path fi",
+  "page": "/collection/root/timelines",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"collection-name-heading\"]"
+  },
+  "tag": "textarea",
+  "text": "Our analytics",
+  "html": "<textarea placeholder=\"Add title\" disabled=\"\" data-testid=\"collection-name-heading\" class=\"css-1c3h3rw eoa5drl0\">Our analytics</textarea>",
+  "page": "/collection/root/timelines",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Upload data\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button aria-label=\"Upload data\" class=\"Button e16vm5g0 Button--onlyIcon p1 css-11v6dh8 emiw9oj2\"><div class=\"css-zxs4gr emiw9oj1\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 32 32\" role=\"img\" aria-label=\"upload icon\" class=\"Icon Icon-upload\" width=\"20\" height=\"20\"><path",
+  "page": "/collection/root/timelines",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_open icon\" class=\"Icon Icon-sidebar_open css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><path fi",
+  "page": "/collection/1-test-user-s-personal-collection/timelines",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_open icon\" class=\"Icon Icon-sidebar_open css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><path fi",
+  "page": "/collection/1-test-user-s-personal-collection/timelines",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"collection-name-heading\"]"
+  },
+  "tag": "textarea",
+  "text": "Test User's Personal Collection",
+  "html": "<textarea placeholder=\"Add title\" disabled=\"\" data-testid=\"collection-name-heading\" class=\"css-1c3h3rw eoa5drl0\">Test User's Personal Collection</textarea>",
+  "page": "/collection/1-test-user-s-personal-collection/timelines",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Upload data\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button aria-label=\"Upload data\" class=\"Button e16vm5g0 Button--onlyIcon p1 css-11v6dh8 emiw9oj2\"><div class=\"css-zxs4gr emiw9oj1\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 32 32\" role=\"img\" aria-label=\"upload icon\" class=\"Icon Icon-upload\" width=\"20\" height=\"20\"><path",
+  "page": "/collection/1-test-user-s-personal-collection/timelines",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_open icon\" class=\"Icon Icon-sidebar_open css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><path fi",
+  "page": "/reference",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_open icon\" class=\"Icon Icon-sidebar_open css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><path fi",
+  "page": "/reference",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_open icon\" class=\"Icon Icon-sidebar_open css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><path fi",
+  "page": "/browse/1-sample-database",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_open icon\" class=\"Icon Icon-sidebar_open css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><path fi",
+  "page": "/browse/1-sample-database",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"exit-admin\"]"
+  },
+  "tag": "a",
+  "text": "Exit admin",
+  "html": "<a data-metabase-event=\"Navbar;Exit Admin\" data-testid=\"exit-admin\" class=\"e1nb3k9i3 css-1bcnbqx emeibx70\" href=\"/\">Exit admin</a>",
+  "page": "/admin",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"exit-admin\"]"
+  },
+  "tag": "a",
+  "text": "Exit admin",
+  "html": "<a data-metabase-event=\"Navbar;Exit Admin\" data-testid=\"exit-admin\" class=\"e1nb3k9i3 css-1bcnbqx emeibx70\" href=\"/\">Exit admin</a>",
+  "page": "/admin/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"exit-admin\"]"
+  },
+  "tag": "a",
+  "text": "Exit admin",
+  "html": "<a data-metabase-event=\"Navbar;Exit Admin\" data-testid=\"exit-admin\" class=\"e1nb3k9i3 css-1bcnbqx emeibx70\" href=\"/\">Exit admin</a>",
+  "page": "/admin/databases",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"exit-admin\"]"
+  },
+  "tag": "a",
+  "text": "Exit admin",
+  "html": "<a data-metabase-event=\"Navbar;Exit Admin\" data-testid=\"exit-admin\" class=\"e1nb3k9i3 css-1bcnbqx emeibx70\" href=\"/\">Exit admin</a>",
+  "page": "/admin/datamodel",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Hide all\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"float-right text-brand-hover css-1d05lek e1wfq3ym0\" aria-label=\"Hide all\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"eye_crossed_out icon\" class=\"Icon Icon-eye_crossed_out\" width=\"18\" height=\"18\"><path fill-rule",
+  "page": "/admin/datamodel",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"exit-admin\"]"
+  },
+  "tag": "a",
+  "text": "Exit admin",
+  "html": "<a data-metabase-event=\"Navbar;Exit Admin\" data-testid=\"exit-admin\" class=\"e1nb3k9i3 css-1bcnbqx emeibx70\" href=\"/\">Exit admin</a>",
+  "page": "/admin/people",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"exit-admin\"]"
+  },
+  "tag": "a",
+  "text": "Exit admin",
+  "html": "<a data-metabase-event=\"Navbar;Exit Admin\" data-testid=\"exit-admin\" class=\"e1nb3k9i3 css-1bcnbqx emeibx70\" href=\"/\">Exit admin</a>",
+  "page": "/admin/permissions",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"input-left-icon-button\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"input-left-icon-button\" disabled=\"\" type=\"button\" class=\"css-j8wedt edcfyzd3\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" fill-rule=\"evenodd\" clip-rule=\"evenodd\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"search icon\" class=\"Icon Icon-search\" width=\"16\" height=\"1",
+  "page": "/admin/permissions",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Administrators\"]"
+  },
+  "tag": "li",
+  "text": "Administrators",
+  "html": "<li role=\"menuitem\" aria-label=\"Administrators\" tabindex=\"0\" class=\"e1vedt100 css-14t2j2m ew64ucb4\" aria-selected=\"false\" aria-expanded=\"false\"><button hidden=\"\" class=\"css-16c3yon ew64ucb3\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"chevro",
+  "page": "/admin/permissions",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"All Users\"]"
+  },
+  "tag": "li",
+  "text": "All Users",
+  "html": "<li role=\"menuitem\" aria-label=\"All Users\" tabindex=\"0\" class=\"e1vedt100 css-14t2j2m ew64ucb4\" aria-selected=\"false\" aria-expanded=\"false\"><button hidden=\"\" class=\"css-16c3yon ew64ucb3\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"chevronrigh",
+  "page": "/admin/permissions",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"exit-admin\"]"
+  },
+  "tag": "a",
+  "text": "Exit admin",
+  "html": "<a data-metabase-event=\"Navbar;Exit Admin\" data-testid=\"exit-admin\" class=\"e1nb3k9i3 css-1bcnbqx emeibx70\" href=\"/\">Exit admin</a>",
+  "page": "/admin/troubleshooting",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/field/53",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/field/53",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Created At\"]"
+  },
+  "tag": "div",
+  "text": "Created At",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Created At\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"calendar icon\" class=\"Icon Icon-calendar flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M5.25 9.5V8h1.5v",
+  "page": "/auto/dashboard/field/53",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Source\"]"
+  },
+  "tag": "div",
+  "text": "Source",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Source\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2",
+  "page": "/auto/dashboard/field/53",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Country\"]"
+  },
+  "tag": "div",
+  "text": "Country",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Country\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"location icon\" class=\"Icon Icon-location flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M7.589 14.627 8 14l",
+  "page": "/auto/dashboard/field/53",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Active Subscription\"]"
+  },
+  "tag": "div",
+  "text": "Active Subscription",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Active Subscription\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75",
+  "page": "/auto/dashboard/field/53",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/field/54",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/field/54",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Created At\"]"
+  },
+  "tag": "div",
+  "text": "Created At",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Created At\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"calendar icon\" class=\"Icon Icon-calendar flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M5.25 9.5V8h1.5v",
+  "page": "/auto/dashboard/field/54",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Source\"]"
+  },
+  "tag": "div",
+  "text": "Source",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Source\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2",
+  "page": "/auto/dashboard/field/54",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Country\"]"
+  },
+  "tag": "div",
+  "text": "Country",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Country\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"location icon\" class=\"Icon Icon-location flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M7.589 14.627 8 14l",
+  "page": "/auto/dashboard/field/54",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Legacy Plan\"]"
+  },
+  "tag": "div",
+  "text": "Legacy Plan",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Legacy Plan\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 ",
+  "page": "/auto/dashboard/field/54",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/field/60",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/field/60",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Created At\"]"
+  },
+  "tag": "div",
+  "text": "Created At",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Created At\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"calendar icon\" class=\"Icon Icon-calendar flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M5.25 9.5V8h1.5v",
+  "page": "/auto/dashboard/field/60",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Country\"]"
+  },
+  "tag": "div",
+  "text": "Country",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Country\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"location icon\" class=\"Icon Icon-location flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M7.589 14.627 8 14l",
+  "page": "/auto/dashboard/field/60",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Active Subscription\"]"
+  },
+  "tag": "div",
+  "text": "Active Subscription",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Active Subscription\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75",
+  "page": "/auto/dashboard/field/60",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Plan\"]"
+  },
+  "tag": "div",
+  "text": "Plan",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Plan\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2.2",
+  "page": "/auto/dashboard/field/60",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/field/62",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/field/62",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Created At\"]"
+  },
+  "tag": "div",
+  "text": "Created At",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Created At\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"calendar icon\" class=\"Icon Icon-calendar flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M5.25 9.5V8h1.5v",
+  "page": "/auto/dashboard/field/62",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Source\"]"
+  },
+  "tag": "div",
+  "text": "Source",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Source\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2",
+  "page": "/auto/dashboard/field/62",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Country\"]"
+  },
+  "tag": "div",
+  "text": "Country",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Country\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"location icon\" class=\"Icon Icon-location flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M7.589 14.627 8 14l",
+  "page": "/auto/dashboard/field/62",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Active Subscription\"]"
+  },
+  "tag": "div",
+  "text": "Active Subscription",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Active Subscription\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75",
+  "page": "/auto/dashboard/field/62",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/field/57",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/field/57",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Created At\"]"
+  },
+  "tag": "div",
+  "text": "Created At",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Created At\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"calendar icon\" class=\"Icon Icon-calendar flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M5.25 9.5V8h1.5v",
+  "page": "/auto/dashboard/field/57",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Source\"]"
+  },
+  "tag": "div",
+  "text": "Source",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Source\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2",
+  "page": "/auto/dashboard/field/57",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Country\"]"
+  },
+  "tag": "div",
+  "text": "Country",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Country\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"location icon\" class=\"Icon Icon-location flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M7.589 14.627 8 14l",
+  "page": "/auto/dashboard/field/57",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Active Subscription\"]"
+  },
+  "tag": "div",
+  "text": "Active Subscription",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Active Subscription\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75",
+  "page": "/auto/dashboard/field/57",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/field/64",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/field/64",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Created At\"]"
+  },
+  "tag": "div",
+  "text": "Created At",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Created At\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"calendar icon\" class=\"Icon Icon-calendar flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M5.25 9.5V8h1.5v",
+  "page": "/auto/dashboard/field/64",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Source\"]"
+  },
+  "tag": "div",
+  "text": "Source",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Source\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2",
+  "page": "/auto/dashboard/field/64",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Active Subscription\"]"
+  },
+  "tag": "div",
+  "text": "Active Subscription",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Active Subscription\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75",
+  "page": "/auto/dashboard/field/64",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Plan\"]"
+  },
+  "tag": "div",
+  "text": "Plan",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Plan\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2.2",
+  "page": "/auto/dashboard/field/64",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/field/33",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/field/33",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Created At\"]"
+  },
+  "tag": "div",
+  "text": "Created At",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Created At\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"calendar icon\" class=\"Icon Icon-calendar flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M5.25 9.5V8h1.5v",
+  "page": "/auto/dashboard/field/33",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Source\"]"
+  },
+  "tag": "div",
+  "text": "Source",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Source\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2",
+  "page": "/auto/dashboard/field/33",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"State\"]"
+  },
+  "tag": "div",
+  "text": "State",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"State\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"location icon\" class=\"Icon Icon-location flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M7.589 14.627 8 14l.4",
+  "page": "/auto/dashboard/field/33",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Previous page\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button aria-label=\"Previous page\" direction=\"previous\" disabled=\"\" class=\"css-llhaxk engs4hs0\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"chevronleft icon\" class=\"Icon Icon-chevronleft\" width=\"16\" height=\"16\"><path d=\"M11.53 1.47a.75.75 0 ",
+  "page": "/auto/dashboard/field/33",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Next page\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button aria-label=\"Next page\" direction=\"next\" class=\"css-1ioxs60 engs4hs0\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"chevronright icon\" class=\"Icon Icon-chevronright\" width=\"16\" height=\"16\"><path d=\"M4.47 14.53a.75.75 0 0 1 0-1.06L9.94 8",
+  "page": "/auto/dashboard/field/33",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/field/34",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/field/34",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Created At\"]"
+  },
+  "tag": "div",
+  "text": "Created At",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Created At\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"calendar icon\" class=\"Icon Icon-calendar flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M5.25 9.5V8h1.5v",
+  "page": "/auto/dashboard/field/34",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Source\"]"
+  },
+  "tag": "div",
+  "text": "Source",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Source\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2",
+  "page": "/auto/dashboard/field/34",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Previous page\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button aria-label=\"Previous page\" direction=\"previous\" disabled=\"\" class=\"css-llhaxk engs4hs0\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"chevronleft icon\" class=\"Icon Icon-chevronleft\" width=\"16\" height=\"16\"><path d=\"M11.53 1.47a.75.75 0 ",
+  "page": "/auto/dashboard/field/34",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Next page\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button aria-label=\"Next page\" direction=\"next\" class=\"css-1ioxs60 engs4hs0\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"chevronright icon\" class=\"Icon Icon-chevronright\" width=\"16\" height=\"16\"><path d=\"M4.47 14.53a.75.75 0 0 1 0-1.06L9.94 8",
+  "page": "/auto/dashboard/field/34",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/field/42",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/field/42",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Created At\"]"
+  },
+  "tag": "div",
+  "text": "Created At",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Created At\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"calendar icon\" class=\"Icon Icon-calendar flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M5.25 9.5V8h1.5v",
+  "page": "/auto/dashboard/field/42",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Source\"]"
+  },
+  "tag": "div",
+  "text": "Source",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Source\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2",
+  "page": "/auto/dashboard/field/42",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"State\"]"
+  },
+  "tag": "div",
+  "text": "State",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"State\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"location icon\" class=\"Icon Icon-location flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M7.589 14.627 8 14l.4",
+  "page": "/auto/dashboard/field/42",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/field/31",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/field/31",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Created At\"]"
+  },
+  "tag": "div",
+  "text": "Created At",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Created At\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"calendar icon\" class=\"Icon Icon-calendar flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M5.25 9.5V8h1.5v",
+  "page": "/auto/dashboard/field/31",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"State\"]"
+  },
+  "tag": "div",
+  "text": "State",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"State\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"location icon\" class=\"Icon Icon-location flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M7.589 14.627 8 14l.4",
+  "page": "/auto/dashboard/field/31",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/field/41",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/field/41",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Created At\"]"
+  },
+  "tag": "div",
+  "text": "Created At",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Created At\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"calendar icon\" class=\"Icon Icon-calendar flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M5.25 9.5V8h1.5v",
+  "page": "/auto/dashboard/field/41",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Source\"]"
+  },
+  "tag": "div",
+  "text": "Source",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Source\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2",
+  "page": "/auto/dashboard/field/41",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"State\"]"
+  },
+  "tag": "div",
+  "text": "State",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"State\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"location icon\" class=\"Icon Icon-location flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M7.589 14.627 8 14l.4",
+  "page": "/auto/dashboard/field/41",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Previous page\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button aria-label=\"Previous page\" direction=\"previous\" disabled=\"\" class=\"css-llhaxk engs4hs0\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"chevronleft icon\" class=\"Icon Icon-chevronleft\" width=\"16\" height=\"16\"><path d=\"M11.53 1.47a.75.75 0 ",
+  "page": "/auto/dashboard/field/41",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Next page\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button aria-label=\"Next page\" direction=\"next\" class=\"css-1ioxs60 engs4hs0\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"chevronright icon\" class=\"Icon Icon-chevronright\" width=\"16\" height=\"16\"><path d=\"M4.47 14.53a.75.75 0 0 1 0-1.06L9.94 8",
+  "page": "/auto/dashboard/field/41",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/table/2/rule/TransactionTable/Seasonality",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/table/2/rule/TransactionTable/Seasonality",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Source\"]"
+  },
+  "tag": "div",
+  "text": "Source",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Source\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2",
+  "page": "/auto/dashboard/table/2/rule/TransactionTable/Seasonality",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Created At\"]"
+  },
+  "tag": "div",
+  "text": "Created At",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Created At\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"calendar icon\" class=\"Icon Icon-calendar flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M5.25 9.5V8h1.5v",
+  "page": "/auto/dashboard/table/2/rule/TransactionTable/Seasonality",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"State\"]"
+  },
+  "tag": "div",
+  "text": "State",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"State\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"location icon\" class=\"Icon Icon-location flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M7.589 14.627 8 14l.4",
+  "page": "/auto/dashboard/table/2/rule/TransactionTable/Seasonality",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Category\"]"
+  },
+  "tag": "div",
+  "text": "Category",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Category\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3",
+  "page": "/auto/dashboard/table/2/rule/TransactionTable/Seasonality",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/table/2/rule/TransactionTable/ByState",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/table/2/rule/TransactionTable/ByState",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Created At\"]"
+  },
+  "tag": "div",
+  "text": "Created At",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Created At\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"calendar icon\" class=\"Icon Icon-calendar flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M5.25 9.5V8h1.5v",
+  "page": "/auto/dashboard/table/2/rule/TransactionTable/ByState",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Source\"]"
+  },
+  "tag": "div",
+  "text": "Source",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Source\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2",
+  "page": "/auto/dashboard/table/2/rule/TransactionTable/ByState",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"State\"]"
+  },
+  "tag": "div",
+  "text": "State",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"State\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"location icon\" class=\"Icon Icon-location flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M7.589 14.627 8 14l.4",
+  "page": "/auto/dashboard/table/2/rule/TransactionTable/ByState",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Category\"]"
+  },
+  "tag": "div",
+  "text": "Category",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Category\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3",
+  "page": "/auto/dashboard/table/2/rule/TransactionTable/ByState",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/table/2/rule/TransactionTable/ByProduct",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/table/2/rule/TransactionTable/ByProduct",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Source\"]"
+  },
+  "tag": "div",
+  "text": "Source",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Source\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2",
+  "page": "/auto/dashboard/table/2/rule/TransactionTable/ByProduct",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Created At\"]"
+  },
+  "tag": "div",
+  "text": "Created At",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Created At\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"calendar icon\" class=\"Icon Icon-calendar flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M5.25 9.5V8h1.5v",
+  "page": "/auto/dashboard/table/2/rule/TransactionTable/ByProduct",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"State\"]"
+  },
+  "tag": "div",
+  "text": "State",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"State\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"location icon\" class=\"Icon Icon-location flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M7.589 14.627 8 14l.4",
+  "page": "/auto/dashboard/table/2/rule/TransactionTable/ByProduct",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Category\"]"
+  },
+  "tag": "div",
+  "text": "Category",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Category\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3",
+  "page": "/auto/dashboard/table/2/rule/TransactionTable/ByProduct",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/table/2/rule/TransactionTable/BySource",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/table/2/rule/TransactionTable/BySource",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Source\"]"
+  },
+  "tag": "div",
+  "text": "Source",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Source\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2",
+  "page": "/auto/dashboard/table/2/rule/TransactionTable/BySource",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Created At\"]"
+  },
+  "tag": "div",
+  "text": "Created At",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Created At\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"calendar icon\" class=\"Icon Icon-calendar flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M5.25 9.5V8h1.5v",
+  "page": "/auto/dashboard/table/2/rule/TransactionTable/BySource",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"State\"]"
+  },
+  "tag": "div",
+  "text": "State",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"State\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"location icon\" class=\"Icon Icon-location flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M7.589 14.627 8 14l.4",
+  "page": "/auto/dashboard/table/2/rule/TransactionTable/BySource",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Category\"]"
+  },
+  "tag": "div",
+  "text": "Category",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Category\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3",
+  "page": "/auto/dashboard/table/2/rule/TransactionTable/BySource",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sidebar-toggle\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/table/3#show=all",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle sidebar\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button data-testid=\"sidebar-toggle\" aria-label=\"Toggle sidebar\" class=\"css-11d5pqr e11nlem11\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"sidebar_closed icon\" class=\"Icon Icon-sidebar_closed css-8s5cwr e11nlem10\" width=\"24\" height=\"24\"><pat",
+  "page": "/auto/dashboard/table/3#show=all",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Source\"]"
+  },
+  "tag": "div",
+  "text": "Source",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Source\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2",
+  "page": "/auto/dashboard/table/3#show=all",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Button Label\"]"
+  },
+  "tag": "div",
+  "text": "Button Label",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Button Label\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0",
+  "page": "/auto/dashboard/table/3#show=all",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Active Subscription\"]"
+  },
+  "tag": "div",
+  "text": "Active Subscription",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Active Subscription\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75",
+  "page": "/auto/dashboard/table/3#show=all",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Country\"]"
+  },
+  "tag": "div",
+  "text": "Country",
+  "html": "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Country\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"location icon\" class=\"Icon Icon-location flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M7.589 14.627 8 14l",
+  "page": "/auto/dashboard/table/3#show=all",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Zoom in\"]"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a class=\"leaflet-control-zoom-in\" href=\"#\" title=\"Zoom in\" role=\"button\" aria-label=\"Zoom in\">+</a>",
+  "page": "/auto/dashboard/table/3#show=all",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Zoom out\"]"
+  },
+  "tag": "a",
+  "text": "−",
+  "html": "<a class=\"leaflet-control-zoom-out leaflet-disabled\" href=\"#\" title=\"Zoom out\" role=\"button\" aria-label=\"Zoom out\">−</a>",
+  "page": "/auto/dashboard/table/3#show=all",
+  "count_after": 1
+ }
+]

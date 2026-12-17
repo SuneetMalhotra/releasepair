@@ -1,0 +1,464 @@
+[
+ {
+  "locator": {
+   "by": "id",
+   "value": "update-every"
+  },
+  "tag": "select",
+  "text": "Refresh every 5 seconds\nRefresh every 10 seconds\nRefresh eve",
+  "html": "<select id=\"update-every\">\n        \n         <option value=\"5000\">Refresh every 5 seconds</option>\n        \n        <option value=\"10000\">Refresh every 10 seconds</option>\n        <option value=\"30000\">Refresh every 30 seconds</option>\n        \n         <option value=\"\">Do not refresh</option>\n     ",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show-vhost"
+  },
+  "tag": "select",
+  "text": "All\n/",
+  "html": "<select id=\"show-vhost\">\n        <option value=\"\">All</option>\n      <option value=\"/\">/</option></select>",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "update-every"
+  },
+  "tag": "select",
+  "text": "Refresh every 5 seconds\nRefresh every 10 seconds\nRefresh eve",
+  "html": "<select id=\"update-every\">\n        \n         <option value=\"5000\">Refresh every 5 seconds</option>\n        \n        <option value=\"10000\">Refresh every 10 seconds</option>\n        <option value=\"30000\">Refresh every 30 seconds</option>\n        \n         <option value=\"\">Do not refresh</option>\n     ",
+  "page": "/#/cluster-name",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show-vhost"
+  },
+  "tag": "select",
+  "text": "All\n/",
+  "html": "<select id=\"show-vhost\">\n        <option value=\"\">All</option>\n      <option value=\"/\">/</option></select>",
+  "page": "/#/cluster-name",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "update-every"
+  },
+  "tag": "select",
+  "text": "Refresh every 5 seconds\nRefresh every 10 seconds\nRefresh eve",
+  "html": "<select id=\"update-every\">\n        \n         <option value=\"5000\">Refresh every 5 seconds</option>\n        \n        <option value=\"10000\">Refresh every 10 seconds</option>\n        <option value=\"30000\">Refresh every 30 seconds</option>\n        \n         <option value=\"\">Do not refresh</option>\n     ",
+  "page": "/#/users/guest",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show-vhost"
+  },
+  "tag": "select",
+  "text": "All\n/",
+  "html": "<select id=\"show-vhost\">\n        <option value=\"\">All</option>\n      <option value=\"/\">/</option></select>",
+  "page": "/#/users/guest",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"configure\"]"
+  },
+  "tag": "input",
+  "text": ".*",
+  "html": "<input type=\"text\" name=\"configure\" value=\".*\">",
+  "page": "/#/users/guest",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"exchange\"]"
+  },
+  "tag": "select",
+  "text": "(AMQP default)\namq.direct\namq.fanout\namq.headers\namq.match\na",
+  "html": "<select name=\"exchange\">\n        \n           <option value=\"\">(AMQP default)</option>\n        \n           <option value=\"amq.direct\">amq.direct</option>\n        \n           <option value=\"amq.fanout\">amq.fanout</option>\n        \n           <option value=\"amq.headers\">amq.headers</option>\n        \n  ",
+  "page": "/#/users/guest",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "update-every"
+  },
+  "tag": "select",
+  "text": "Refresh every 5 seconds\nRefresh every 10 seconds\nRefresh eve",
+  "html": "<select id=\"update-every\">\n        \n         <option value=\"5000\">Refresh every 5 seconds</option>\n        \n        <option value=\"10000\">Refresh every 10 seconds</option>\n        <option value=\"30000\">Refresh every 30 seconds</option>\n        \n         <option value=\"\">Do not refresh</option>\n     ",
+  "page": "/#/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show-vhost"
+  },
+  "tag": "select",
+  "text": "All\n/",
+  "html": "<select id=\"show-vhost\">\n        <option value=\"\">All</option>\n      <option value=\"/\">/</option></select>",
+  "page": "/#/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "update-every"
+  },
+  "tag": "select",
+  "text": "Refresh every 5 seconds\nRefresh every 10 seconds\nRefresh eve",
+  "html": "<select id=\"update-every\">\n        \n         <option value=\"5000\">Refresh every 5 seconds</option>\n        \n        <option value=\"10000\">Refresh every 10 seconds</option>\n        <option value=\"30000\">Refresh every 30 seconds</option>\n        \n         <option value=\"\">Do not refresh</option>\n     ",
+  "page": "/#/connections",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show-vhost"
+  },
+  "tag": "select",
+  "text": "All\n/",
+  "html": "<select id=\"show-vhost\">\n        <option value=\"\">All</option>\n      <option value=\"/\">/</option></select>",
+  "page": "/#/connections",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "connections-page"
+  },
+  "tag": "select",
+  "text": "",
+  "html": "<select id=\"connections-page\" class=\"pagination_class pagination_class_select\"></select>",
+  "page": "/#/connections",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "connections-name"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"connections-name\" data-page-start=\"1\" class=\"pagination_class pagination_class_input\" type=\"text\" value=\"\">",
+  "page": "/#/connections",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "connections-filter-regex-mode"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" data-page-start=\"1\" class=\"pagination_class pagination_class_checkbox\" id=\"connections-filter-regex-mode\">",
+  "page": "/#/connections",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "connections-pagesize"
+  },
+  "tag": "input",
+  "text": "100",
+  "html": "<input id=\"connections-pagesize\" data-page-start=\"1\" class=\"pagination_class shortinput pagination_class_input\" type=\"text\" value=\"100\" onkeypress=\"return isNumberKey(event)\">",
+  "page": "/#/connections",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "update-every"
+  },
+  "tag": "select",
+  "text": "Refresh every 5 seconds\nRefresh every 10 seconds\nRefresh eve",
+  "html": "<select id=\"update-every\">\n        \n         <option value=\"5000\">Refresh every 5 seconds</option>\n        \n        <option value=\"10000\">Refresh every 10 seconds</option>\n        <option value=\"30000\">Refresh every 30 seconds</option>\n        \n         <option value=\"\">Do not refresh</option>\n     ",
+  "page": "/#/channels",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show-vhost"
+  },
+  "tag": "select",
+  "text": "All\n/",
+  "html": "<select id=\"show-vhost\">\n        <option value=\"\">All</option>\n      <option value=\"/\">/</option></select>",
+  "page": "/#/channels",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "channels-page"
+  },
+  "tag": "select",
+  "text": "",
+  "html": "<select id=\"channels-page\" class=\"pagination_class pagination_class_select\"></select>",
+  "page": "/#/channels",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "channels-name"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"channels-name\" data-page-start=\"1\" class=\"pagination_class pagination_class_input\" type=\"text\" value=\"\">",
+  "page": "/#/channels",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "channels-filter-regex-mode"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" data-page-start=\"1\" class=\"pagination_class pagination_class_checkbox\" id=\"channels-filter-regex-mode\">",
+  "page": "/#/channels",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "channels-pagesize"
+  },
+  "tag": "input",
+  "text": "100",
+  "html": "<input id=\"channels-pagesize\" data-page-start=\"1\" class=\"pagination_class shortinput pagination_class_input\" type=\"text\" value=\"100\" onkeypress=\"return isNumberKey(event)\">",
+  "page": "/#/channels",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "update-every"
+  },
+  "tag": "select",
+  "text": "Refresh every 5 seconds\nRefresh every 10 seconds\nRefresh eve",
+  "html": "<select id=\"update-every\">\n        \n         <option value=\"5000\">Refresh every 5 seconds</option>\n        \n        <option value=\"10000\">Refresh every 10 seconds</option>\n        <option value=\"30000\">Refresh every 30 seconds</option>\n        \n         <option value=\"\">Do not refresh</option>\n     ",
+  "page": "/#/exchanges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show-vhost"
+  },
+  "tag": "select",
+  "text": "All\n/",
+  "html": "<select id=\"show-vhost\">\n        <option value=\"\">All</option>\n      <option value=\"/\">/</option></select>",
+  "page": "/#/exchanges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "exchanges-page"
+  },
+  "tag": "select",
+  "text": "1",
+  "html": "<select id=\"exchanges-page\" class=\"pagination_class pagination_class_select\"> <option selected=\"selected\" value=\"1\">1</option></select>",
+  "page": "/#/exchanges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "exchanges-name"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"exchanges-name\" data-page-start=\"1\" class=\"pagination_class pagination_class_input\" type=\"text\" value=\"\">",
+  "page": "/#/exchanges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "exchanges-filter-regex-mode"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" data-page-start=\"1\" class=\"pagination_class pagination_class_checkbox\" id=\"exchanges-filter-regex-mode\">",
+  "page": "/#/exchanges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "exchanges-pagesize"
+  },
+  "tag": "input",
+  "text": "100",
+  "html": "<input id=\"exchanges-pagesize\" data-page-start=\"1\" class=\"pagination_class shortinput pagination_class_input\" type=\"text\" value=\"100\" onkeypress=\"return isNumberKey(event)\">",
+  "page": "/#/exchanges",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "update-every"
+  },
+  "tag": "select",
+  "text": "Refresh every 5 seconds\nRefresh every 10 seconds\nRefresh eve",
+  "html": "<select id=\"update-every\">\n        \n         <option value=\"5000\">Refresh every 5 seconds</option>\n        \n        <option value=\"10000\">Refresh every 10 seconds</option>\n        <option value=\"30000\">Refresh every 30 seconds</option>\n        \n         <option value=\"\">Do not refresh</option>\n     ",
+  "page": "/#/queues",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show-vhost"
+  },
+  "tag": "select",
+  "text": "All\n/",
+  "html": "<select id=\"show-vhost\">\n        <option value=\"\">All</option>\n      <option value=\"/\">/</option></select>",
+  "page": "/#/queues",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "queues-page"
+  },
+  "tag": "select",
+  "text": "",
+  "html": "<select id=\"queues-page\" class=\"pagination_class pagination_class_select\"></select>",
+  "page": "/#/queues",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "queues-name"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"queues-name\" data-page-start=\"1\" class=\"pagination_class pagination_class_input\" type=\"text\" value=\"\">",
+  "page": "/#/queues",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "queues-filter-regex-mode"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" data-page-start=\"1\" class=\"pagination_class pagination_class_checkbox\" id=\"queues-filter-regex-mode\">",
+  "page": "/#/queues",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "queues-pagesize"
+  },
+  "tag": "input",
+  "text": "100",
+  "html": "<input id=\"queues-pagesize\" data-page-start=\"1\" class=\"pagination_class shortinput pagination_class_input\" type=\"text\" value=\"100\" onkeypress=\"return isNumberKey(event)\">",
+  "page": "/#/queues",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "update-every"
+  },
+  "tag": "select",
+  "text": "Refresh every 5 seconds\nRefresh every 10 seconds\nRefresh eve",
+  "html": "<select id=\"update-every\">\n        \n         <option value=\"5000\">Refresh every 5 seconds</option>\n        \n        <option value=\"10000\">Refresh every 10 seconds</option>\n        <option value=\"30000\">Refresh every 30 seconds</option>\n        \n         <option value=\"\">Do not refresh</option>\n     ",
+  "page": "/#/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show-vhost"
+  },
+  "tag": "select",
+  "text": "All\n/",
+  "html": "<select id=\"show-vhost\">\n        <option value=\"\">All</option>\n      <option value=\"/\">/</option></select>",
+  "page": "/#/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "users-page"
+  },
+  "tag": "select",
+  "text": "1",
+  "html": "<select id=\"users-page\" class=\"pagination_class pagination_class_select\"> <option selected=\"selected\" value=\"1\">1</option></select>",
+  "page": "/#/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "users-name"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"users-name\" data-page-start=\"1\" class=\"pagination_class pagination_class_input\" type=\"text\" value=\"\">",
+  "page": "/#/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "users-filter-regex-mode"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" data-page-start=\"1\" class=\"pagination_class pagination_class_checkbox\" id=\"users-filter-regex-mode\">",
+  "page": "/#/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "users-pagesize"
+  },
+  "tag": "input",
+  "text": "100",
+  "html": "<input id=\"users-pagesize\" data-page-start=\"1\" class=\"pagination_class shortinput pagination_class_input\" type=\"text\" value=\"100\" onkeypress=\"return isNumberKey(event)\">",
+  "page": "/#/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "update-every"
+  },
+  "tag": "select",
+  "text": "Refresh every 5 seconds\nRefresh every 10 seconds\nRefresh eve",
+  "html": "<select id=\"update-every\">\n        \n         <option value=\"5000\">Refresh every 5 seconds</option>\n        \n        <option value=\"10000\">Refresh every 10 seconds</option>\n        <option value=\"30000\">Refresh every 30 seconds</option>\n        \n         <option value=\"\">Do not refresh</option>\n     ",
+  "page": "/#/nodes/rabbit%4060c232454f07",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show-vhost"
+  },
+  "tag": "select",
+  "text": "All\n/",
+  "html": "<select id=\"show-vhost\">\n        <option value=\"\">All</option>\n      <option value=\"/\">/</option></select>",
+  "page": "/#/nodes/rabbit%4060c232454f07",
+  "count_after": 1
+ }
+]

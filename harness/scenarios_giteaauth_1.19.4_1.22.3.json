@@ -1,0 +1,582 @@
+[
+ {
+  "id": "gta1194_001",
+  "page": "/user/settings",
+  "locator": {
+   "by": "id",
+   "value": "gravatar"
+  },
+  "before_text": "tester@example.test",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_002",
+  "page": "/user/settings",
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"gravatar\"]"
+  },
+  "before_text": "tester@example.test",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_003",
+  "page": "/user/settings",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_47"
+  },
+  "before_text": "local",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_004",
+  "page": "/user/settings/appearance",
+  "locator": {
+   "by": "id",
+   "value": "ui"
+  },
+  "before_text": "auto",
+  "tag": "div"
+ },
+ {
+  "id": "gta1194_005",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_41"
+  },
+  "before_text": "repo:status",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_006",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_42"
+  },
+  "before_text": "public_repo",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_007",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_43"
+  },
+  "before_text": "admin:org",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_008",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_48"
+  },
+  "before_text": "read:public_key",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_009",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_49"
+  },
+  "before_text": "admin:repo_hook",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_010",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_50"
+  },
+  "before_text": "write:repo_hook",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_011",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_51"
+  },
+  "before_text": "read:repo_hook",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_012",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_52"
+  },
+  "before_text": "admin:org_hook",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_013",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_53"
+  },
+  "before_text": "notification",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_014",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_54"
+  },
+  "before_text": "user",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_015",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_55"
+  },
+  "before_text": "read:user",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_016",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_56"
+  },
+  "before_text": "user:email",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_017",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_57"
+  },
+  "before_text": "user:follow",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_018",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_58"
+  },
+  "before_text": "delete_repo",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_019",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_59"
+  },
+  "before_text": "package",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_020",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_60"
+  },
+  "before_text": "write:package",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_021",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_61"
+  },
+  "before_text": "read:package",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_022",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_62"
+  },
+  "before_text": "delete:package",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_023",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_63"
+  },
+  "before_text": "admin:gpg_key",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_024",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_64"
+  },
+  "before_text": "write:gpg_key",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_025",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_65"
+  },
+  "before_text": "read:gpg_key",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_026",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_66"
+  },
+  "before_text": "admin:application",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_027",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_67"
+  },
+  "before_text": "write:application",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_028",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_68"
+  },
+  "before_text": "read:application",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_029",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_69"
+  },
+  "before_text": "sudo",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_030",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "redirect-uri"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_031",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"redirect_uri\"]"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_032",
+  "page": "/user/settings/applications",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_70"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_033",
+  "page": "/tester/demo",
+  "locator": {
+   "by": "id",
+   "value": "more-btn"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gta1194_034",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Bold\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gta1194_035",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Italic\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gta1194_036",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Strikethrough\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gta1194_037",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Big Heading\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gta1194_038",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Medium Heading\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gta1194_039",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Small Heading\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gta1194_040",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Bigger Heading\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gta1194_041",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Smaller Heading\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gta1194_042",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Code\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gta1194_043",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Quote\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gta1194_044",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add Checkbox (empty)\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gta1194_045",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add Checkbox (checked)\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gta1194_046",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Generic List\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gta1194_047",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Numbered List\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gta1194_048",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Create Link\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gta1194_049",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Insert Image\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gta1194_050",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Insert Table\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gta1194_051",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Insert Horizontal Line\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gta1194_052",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Clean block\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gta1194_053",
+  "page": "/tester/demo/issues/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Revert to simple textarea\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gta1194_054",
+  "page": "/tester/demo/issues/1",
+  "locator": {
+   "by": "id",
+   "value": "edit-title"
+  },
+  "before_text": "Edit",
+  "tag": "button"
+ },
+ {
+  "id": "gta1194_055",
+  "page": "/tester/demo/branches",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Create new branch from 'main'\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gta1194_056",
+  "page": "/tester/demo/branches",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Download Branch 'main'\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gta1194_057",
+  "page": "/admin/config",
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"picture.disable_gravatar\"]"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "gta1194_058",
+  "page": "/admin/config",
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"picture.enable_federated_avatar\"]"
+  },
+  "before_text": "on",
+  "tag": "input"
+ }
+]

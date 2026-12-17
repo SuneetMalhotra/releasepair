@@ -1,0 +1,572 @@
+[
+ {
+  "id": "nex27apa_001",
+  "page": "/apps/files/",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Search\"]"
+  },
+  "before_text": "",
+  "tag": "a"
+ },
+ {
+  "id": "nex27apa_002",
+  "page": "/apps/files/",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Open settings menu\"]"
+  },
+  "before_text": "",
+  "tag": "a"
+ },
+ {
+  "id": "nex27apa_003",
+  "page": "/apps/files/",
+  "locator": {
+   "by": "id",
+   "value": "showgridview"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "nex27apa_004",
+  "page": "/apps/files/",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle grid view\"]"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "nex27apa_005",
+  "page": "/apps/files/",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"New file/folder menu\"]"
+  },
+  "before_text": "New",
+  "tag": "a"
+ },
+ {
+  "id": "nex27apa_006",
+  "page": "/apps/files/",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Strikethrough\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "nex27apa_007",
+  "page": "/apps/files/",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Headings\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "nex27apa_008",
+  "page": "/apps/files/",
+  "locator": {
+   "by": "id",
+   "value": "select_all_files"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "nex27apa_009",
+  "page": "/apps/files/",
+  "locator": {
+   "by": "id",
+   "value": "select-files-17"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "nex27apa_010",
+  "page": "/apps/files/",
+  "locator": {
+   "by": "id",
+   "value": "select-files-7"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "nex27apa_011",
+  "page": "/apps/files/",
+  "locator": {
+   "by": "id",
+   "value": "select-files-22"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "nex27apa_012",
+  "page": "/apps/files/",
+  "locator": {
+   "by": "id",
+   "value": "select-files-49"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "nex27apa_013",
+  "page": "/apps/files/",
+  "locator": {
+   "by": "id",
+   "value": "select-files-48"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "nex27apa_014",
+  "page": "/apps/files/",
+  "locator": {
+   "by": "id",
+   "value": "select-files-50"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "nex27apa_015",
+  "page": "/apps/files/",
+  "locator": {
+   "by": "id",
+   "value": "select-files-53"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "nex27apa_016",
+  "page": "/apps/files/",
+  "locator": {
+   "by": "id",
+   "value": "select-files-52"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "nex27apa_017",
+  "page": "/apps/files/",
+  "locator": {
+   "by": "id",
+   "value": "select-files-51"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "nex27apa_018",
+  "page": "/apps/files/",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Close modal\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "nex27apa_019",
+  "page": "/apps/photos/",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Actions\"]"
+  },
+  "before_text": "Add",
+  "tag": "button"
+ },
+ {
+  "id": "nex27apa_020",
+  "page": "/apps/photos/",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Open the full size \\\"Nextcloud intro.mp4\\\" image\"]"
+  },
+  "before_text": "Nextcloud intro.mp4",
+  "tag": "a"
+ },
+ {
+  "id": "nex27apa_021",
+  "page": "/apps/photos/",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Open the full size \\\"Nextcloud.png\\\" image\"]"
+  },
+  "before_text": "Nextcloud.png",
+  "tag": "a"
+ },
+ {
+  "id": "nex27apa_022",
+  "page": "/apps/photos/",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Open the full size \\\"Birdie.jpg\\\" image\"]"
+  },
+  "before_text": "Birdie.jpg",
+  "tag": "a"
+ },
+ {
+  "id": "nex27apa_023",
+  "page": "/apps/photos/",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Open the full size \\\"Gorilla.jpg\\\" image\"]"
+  },
+  "before_text": "Gorilla.jpg",
+  "tag": "a"
+ },
+ {
+  "id": "nex27apa_024",
+  "page": "/apps/photos/",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Open the full size \\\"Frog.jpg\\\" image\"]"
+  },
+  "before_text": "Frog.jpg",
+  "tag": "a"
+ },
+ {
+  "id": "nex27apa_025",
+  "page": "/settings/user/theming",
+  "locator": {
+   "by": "id",
+   "value": "checkbox-radio-switch-pbobt"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "nex27apa_026",
+  "page": "/settings/user/theming",
+  "locator": {
+   "by": "id",
+   "value": "checkbox-radio-switch-qnhdy"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "nex27apa_027",
+  "page": "/settings/user/theming",
+  "locator": {
+   "by": "id",
+   "value": "checkbox-radio-switch-zhrlb"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "nex27apa_028",
+  "page": "/settings/user/theming",
+  "locator": {
+   "by": "id",
+   "value": "checkbox-radio-switch-pdvnq"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "nex27apa_029",
+  "page": "/settings/user/theming",
+  "locator": {
+   "by": "id",
+   "value": "checkbox-radio-switch-vlnko"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "nex27apa_030",
+  "page": "/settings/user/theming",
+  "locator": {
+   "by": "id",
+   "value": "checkbox-radio-switch-lzhce"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "nex27apa_031",
+  "page": "/settings/user/theming",
+  "locator": {
+   "by": "id",
+   "value": "checkbox-radio-switch-juujr"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "nex27apa_032",
+  "page": "/settings/user/theming",
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"shortcuts_disabled\"]"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "nex27apa_033",
+  "page": "/settings/user/theming",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Soft floral (Hannah MacLean, CC0)\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "nex27apa_034",
+  "page": "/settings/user/theming",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Morning fog (Ted Moravec, Public Domain)\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "nex27apa_035",
+  "page": "/settings/user/theming",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Underwater ocean (Stefanus Martanto Setyo Husodo, CC0)\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "nex27apa_036",
+  "page": "/settings/user/theming",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Rhythm and blues (Zolt\u00e1n V\u00f6r\u00f6s, CC BY)\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "nex27apa_037",
+  "page": "/settings/user/theming",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Butterfly wing scale (Anatoly Mikhaltsov, CC BY-SA)\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "nex27apa_038",
+  "page": "/settings/user/theming",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Cetonia aurata take off composition (Bernie, Public Domain)\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "nex27apa_039",
+  "page": "/settings/user/theming",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Ribbed red metal (Dejan Krsmanovic, CC BY)\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "nex27apa_040",
+  "page": "/settings/user/theming",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Pedra azul milky way (Eduardo Neves, CC BY-SA)\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "nex27apa_041",
+  "page": "/settings/user/theming",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Barents bloom (European Space Agency, CC BY-SA)\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "nex27apa_042",
+  "page": "/settings/user/theming",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Flippity floppity (Hannes Fritz, CC BY-SA)\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "nex27apa_043",
+  "page": "/settings/user/theming",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Roulette (Hannes Fritz, CC BY-SA)\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "nex27apa_044",
+  "page": "/settings/user/theming",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Sea spray (Hannes Fritz, CC BY-SA)\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "nex27apa_045",
+  "page": "/settings/user/theming",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"New zealand fern (Bernard Spragg, CC0)\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "nex27apa_046",
+  "page": "/settings/user/theming",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Pink tapioca bubbles (Rawpixel, CC BY)\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "nex27apa_047",
+  "page": "/settings/user/theming",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Waxing crescent moon (NASA, Public Domain)\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "nex27apa_048",
+  "page": "/settings/user/theming",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Cityscape (Tommy Chau, CC BY)\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "nex27apa_049",
+  "page": "/settings/user/theming",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Lion rock hill (Tommy Chau, CC BY)\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "nex27apa_050",
+  "page": "/settings/user/theming",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Yellow bricks (Lali Masriera, CC BY)\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "nex27apa_051",
+  "page": "/settings/user",
+  "locator": {
+   "by": "id",
+   "value": "checkbox-radio-switch-zrbia"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "nex27apa_052",
+  "page": "/settings/user",
+  "locator": {
+   "by": "id",
+   "value": "email"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "nex27apa_053",
+  "page": "/settings/user",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Email options\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "nex27apa_054",
+  "page": "/settings/user",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Change scope level of twitter, current scope is local\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "nex27apa_055",
+  "page": "/settings/admin/overview",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Search for options\"]"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "nex27apa_056",
+  "page": "/settings/users",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Edit User\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "nex27apa_057",
+  "page": "/settings/users",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle user actions menu\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ }
+]

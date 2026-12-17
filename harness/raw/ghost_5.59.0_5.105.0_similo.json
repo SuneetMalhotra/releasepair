@@ -1,0 +1,456 @@
+[
+ {
+  "id": "gho5590_001",
+  "page": "/ghost/#/posts/analytics/6b230bf654789b00014d9ff6/",
+  "locator": {
+   "by": "id",
+   "value": "tab-ember30"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "tab",
+   "name": "conversions",
+   "text": "conversions",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "coming soon",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "conversions"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.30703125,
+    "y": 0.3084375,
+    "w": 0.6359375,
+    "h": 0.04555555555555556
+   },
+   "dom": {
+    "id": "tab-ember30",
+    "classes": [
+     "tab",
+     "tab-selected"
+    ],
+    "attrs": {
+     "role": "tab",
+     "aria-selected": "true",
+     "aria-controls": "tab-ember30-panel",
+     "tabindex": "0",
+     "type": "button"
+    },
+    "depth": 8,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"tab tab-selected\" id=\"tab-ember30\" role=\"tab\" aria-selected=\"true\" aria-controls=\"tab-ember30-panel\" tabindex=\"0\" type=\"button\">\n    \n                <h3>\n                    <svg viewBox=\"0 0 20 20\" fill=\"none\"><path d=\"M11.865 10.036A4.241 4.241 0 118.62 2.2a4.241 4.241 0 013.246 7.836zM2.283 17.753A8.747 8.747 0 0113.35 13.79a8.75 8.75 0 014.37 3.962\" stroke=\"#15171A\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg>\n                        Conversions\n                </h3>\n                <p><svg viewBox=\"0 0 16 16\" fill=\"none\"><path d=\"M9.692 8.029a3.394 3.394 0 11-2.597-6.27 3.394 3.394 0 012.597 6.27zM2 14.202a6.998 6.998 0 018.853-3.17 7 7 0 013.496 3.17\" stroke=\"#7E8B99\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg><span class=\"analytics-tab-label\">Conversions</span></p>\n            \n</button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "×",
+   "text": "×",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "nav",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 2,
+    "count": 4
+   },
+   "peerNames": [
+    "search site (ctrl/⌘ + k)",
+    "collapse custom post types"
+   ],
+   "box": {
+    "x": 0.204248046875,
+    "y": 0.7579513888888889,
+    "w": 0.019189453125,
+    "h": 0.035555555555555556
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "gh-sidebar-banner-close"
+    ],
+    "attrs": {
+     "type": "button"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"gh-sidebar-banner-close\" type=\"button\">×</button>",
+  "similo_score": 2.6737108947229755,
+  "similo_second": 2.6425033549586745,
+  "candidates": 90
+ },
+ {
+  "id": "gho5590_002",
+  "page": "/ghost/#/settings/design/",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Change theme\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "a",
+   "role": "link",
+   "name": "change theme",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "#/settings/design/change-theme/",
+   "label": "",
+   "heading": "",
+   "container": "nav",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "change theme"
+   ],
+   "slot": {
+    "index": 2,
+    "count": 3
+   },
+   "peerNames": [
+    "settings",
+    "site design"
+   ],
+   "box": {
+    "x": 0,
+    "y": 0.9132291666666666,
+    "w": 0.28046875,
+    "h": 0.066875
+   },
+   "dom": {
+    "id": "ember16",
+    "classes": [
+     "ember-view"
+    ],
+    "attrs": {
+     "href": "#/settings/design/change-theme/",
+     "aria-label": "Change theme",
+     "data-test-nav": "change-theme"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<a href=\"#/settings/design/change-theme/\" id=\"ember16\" class=\"ember-view\" aria-label=\"Change theme\" data-test-nav=\"change-theme\"><!----></a>",
+  "healed": true,
+  "after_fp": {
+   "tag": "a",
+   "role": "",
+   "name": "design & branding",
+   "text": "design & branding",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "site",
+   "container": "li:",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "design & branding"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 9
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.1,
+    "y": 0.6777777777777778,
+    "w": 0.1875,
+    "h": 0.042222222222222223
+   },
+   "dom": {
+    "id": "design",
+    "classes": [
+     "w-100",
+     "mt-1",
+     "flex",
+     "h-[38px]",
+     "cursor-pointer",
+     "items-center",
+     "rounded-lg",
+     "px-3",
+     "py-2",
+     "text-left",
+     "text-[14px]",
+     "font-medium"
+    ],
+    "attrs": {},
+    "depth": 15,
+    "siblingIndex": 0,
+    "parentTag": "li"
+   }
+  },
+  "after_html": "<a class=\"w-100 mt-1 flex h-[38px] cursor-pointer items-center rounded-lg px-3 py-2 text-left text-[14px] font-medium transition-all hover:bg-grey-200 focus:bg-grey-100 dark:text-grey-600 dark:hover:bg-grey-950 dark:focus:bg-grey-925 bg-grey-250 text-black dark:bg-grey-925 dark:text-white\" id=\"design\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"-0.75 -0.75 24 24\" height=\"24\" width=\"24\" class=\"pointer-events-none  mr-[7px] h-[18px] w-[18px]\"><path stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M7.03125 0.703125H2.8125a1.40625 1.40625 0 0 0 -1.40625 1.40625v18.28125a1.40625 1.40625 0 0 0 1.40625 1.40625h4.21875a1.40625 1.40625 0 0 0 1.40625 -1.40625V2.109375A1.40625 1.40625 0 0 0 7.03125 0.703125Z\" stroke-width=\"1.5\"></path><path stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"m11.025 0.80625 3.9000000000000004 1.6125a1.415625 1.415625 0 0 1 0.7687499999999999 1.875L8.4375 20.390625\" stroke-width=\"1.5\"></path><path stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"m17.8875 5.428125 2.8125 3.121875a1.40625 1.40625 0 0 1 -0.09375 1.9875L8.26875 21.046875\" stroke-width=\"1.5\"></path><path stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M1.40625 6.796875H8.4375\" stroke-width=\"1.5\"></path><path stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M1.40625 12.890625H8.4375\" stroke-width=\"1.5\"></path><path stroke=\"currentColor\" d=\"M4.86 18.9890625a0.3515625",
+  "similo_score": 3.6788196487423397,
+  "similo_second": 3.6456201568862534,
+  "candidates": 620
+ },
+ {
+  "id": "gho5590_003",
+  "page": "/ghost/#/settings/newsletters/",
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"email-newsletter-enabled\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "email-newsletter-enabled",
+   "hrefPath": "",
+   "label": "",
+   "heading": "enable newsletter sending",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.9046875,
+    "y": 0.2396875,
+    "w": 0.0015625,
+    "h": 0.0022222222222222222
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "gh-input"
+    ],
+    "attrs": {
+     "name": "email-newsletter-enabled",
+     "data-test-checkbox": "email-newsletter-enabled",
+     "type": "checkbox"
+    },
+    "depth": 14,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "before_html": "<input class=\"gh-input\" name=\"email-newsletter-enabled\" data-test-checkbox=\"email-newsletter-enabled\" type=\"checkbox\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "switch",
+   "name": "",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "newsletter sending",
+   "container": "",
+   "dupIndex": 4,
+   "dupCount": 5,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "on"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.81796875,
+    "y": 0.0006597222222222222,
+    "w": 0.021875,
+    "h": 0.017777777777777778
+   },
+   "dom": {
+    "id": ":ro:",
+    "classes": [
+     "data-[state=checked]:bg-black",
+     "dark:data-[state=checked]:bg-green",
+     "appearance-none",
+     "rounded-full",
+     "bg-grey-300",
+     "transition",
+     "duration-100",
+     "dark:bg-grey-800",
+     "enabled:hover:cursor-pointer",
+     "disabled:opacity-40",
+     "enabled:group-hover:opacity-80",
+     "min-w-[28px]"
+    ],
+    "attrs": {
+     "type": "button",
+     "role": "switch",
+     "aria-checked": "true",
+     "data-state": "checked",
+     "value": "on"
+    },
+    "depth": 18,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button type=\"button\" role=\"switch\" aria-checked=\"true\" data-state=\"checked\" value=\"on\" class=\"data-[state=checked]:bg-black dark:data-[state=checked]:bg-green appearance-none rounded-full bg-grey-300 transition duration-100 dark:bg-grey-800 enabled:hover:cursor-pointer disabled:opacity-40 enabled:group-hover:opacity-80  min-w-[28px] h-4 w-7  order-2\" id=\":ro:\"><span data-state=\"checked\" class=\" h-3 w-3 data-[state=checked]:translate-x-[14px] block translate-x-0.5 rounded-full bg-white transition-transform duration-100 will-change-transform\"></span></button>",
+  "similo_score": 3.17025612605363,
+  "similo_second": 3.065374799639351,
+  "candidates": 620
+ },
+ {
+  "id": "gho5590_004",
+  "page": "/ghost/#/settings/history/",
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"selectSearchTerm\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "search staff",
+   "text": "",
+   "type": "text",
+   "nameAttr": "selectsearchterm",
+   "hrefPath": "",
+   "label": "",
+   "heading": "history",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "search staff"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.78203125,
+    "y": 0.09222222222222222,
+    "w": 0.1671875,
+    "h": 0.03666666666666667
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "gh-input-with-select-input"
+    ],
+    "attrs": {
+     "autocomplete": "off",
+     "autocorrect": "off",
+     "autocapitalize": "off",
+     "name": "selectSearchTerm",
+     "spellcheck": "false",
+     "placeholder": "Search staff",
+     "type": "text"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"gh-input-with-select-input\" autocomplete=\"off\" autocorrect=\"off\" autocapitalize=\"off\" name=\"selectSearchTerm\" spellcheck=\"false\" placeholder=\"Search staff\" type=\"text\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "search",
+   "text": "",
+   "type": "text",
+   "nameAttr": ":r2:",
+   "hrefPath": "",
+   "label": "search",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "search",
+    "search settings"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.1,
+    "y": 0.044444444444444446,
+    "w": 0.1875,
+    "h": 0.044444444444444446
+   },
+   "dom": {
+    "id": ":r2:",
+    "classes": [
+     "mr-12",
+     "flex",
+     "h-10",
+     "w-full",
+     "items-center",
+     "rounded-lg",
+     "border",
+     "border-transparent",
+     "bg-white",
+     "px-[33px]",
+     "py-1.5",
+     "text-[14px]"
+    ],
+    "attrs": {
+     "placeholder": "Search settings",
+     "type": "text",
+     "autocomplete": "off",
+     "title": "",
+     "name": ":r2:",
+     "value": ""
+    },
+    "depth": 16,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<input class=\"mr-12 flex h-10 w-full items-center rounded-lg border border-transparent bg-white px-[33px] py-1.5 text-[14px] shadow-[0_0_1px_rgba(21,23,26,0.25),0_1px_3px_rgba(0,0,0,0.03),0_8px_10px_-12px_rgba(0,0,0,.1)] transition-colors hover:shadow-sm focus:border-green focus:bg-white focus:shadow-[0_0_0_2px_rgba(48,207,67,0.25)] focus:outline-2 dark:border-transparent dark:bg-grey-925 dark:text-white dark:placeholder:text-grey-800 dark:focus:border-green dark:focus:bg-grey-950 tablet:mr-0\" id=\":r2:\" placeholder=\"Search settings\" type=\"text\" autocomplete=\"off\" title=\"\" name=\":r2:\" value=\"\">",
+  "similo_score": 4.81888479696572,
+  "similo_second": 3.1115662798100496,
+  "candidates": 620
+ }
+]

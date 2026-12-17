@@ -1,0 +1,806 @@
+[ {
+  "id" : "gta1206_001",
+  "page" : "/user/settings",
+  "locator" : {
+    "by" : "id",
+    "value" : "gravatar"
+  },
+  "before_fp" : {
+    "tag" : "input",
+    "role" : "textbox",
+    "name" : "avatar email address",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "gravatar",
+    "hrefPath" : "",
+    "label" : "avatar email address",
+    "heading" : "avatar",
+    "container" : "form",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "avatar email address",
+    "altNames" : [ "avatar email address" ],
+    "slot" : {
+      "index" : 1,
+      "count" : 3
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.2923828125,
+      "y" : 1.307422391017173,
+      "w" : 0.6490234375,
+      "h" : 0.05019815059445178
+    },
+    "dom" : {
+      "id" : "gravatar",
+      "classes" : [ ],
+      "attrs" : {
+        "name" : "gravatar",
+        "value" : "tester@example.test"
+      },
+      "depth" : 10,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<input id=\"gravatar\" name=\"gravatar\" value=\"tester@example.test\">",
+  "url_after" : "http://localhost:3002/user/settings",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<input id=\"new-avatar\" name=\"avatar\" type=\"file\" accept=\"image/png,image/jpeg,image/gif,image/webp\" dir=\"auto\">",
+  "after_fp" : {
+    "tag" : "input",
+    "role" : "textbox",
+    "name" : "choose new avatar",
+    "text" : "",
+    "type" : "file",
+    "nameAttr" : "avatar",
+    "hrefPath" : "",
+    "label" : "choose new avatar",
+    "heading" : "avatar",
+    "container" : "form",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "choose new avatar",
+    "altNames" : [ "choose new avatar" ],
+    "slot" : {
+      "index" : 1,
+      "count" : 2
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.35201416015625,
+      "y" : 1.2872977212681638,
+      "w" : 0.26171875,
+      "h" : 0.0607661822985469
+    },
+    "dom" : {
+      "id" : "new-avatar",
+      "classes" : [ ],
+      "attrs" : {
+        "name" : "avatar",
+        "type" : "file",
+        "accept" : "image/png,image/jpeg,image/gif,image/webp",
+        "dir" : "auto",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 10,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.87,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"input#new-avatar\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "gta1206_002",
+  "page" : "/user/settings",
+  "locator" : {
+    "by" : "css",
+    "value" : "input[name=\"gravatar\"]"
+  },
+  "before_fp" : {
+    "tag" : "input",
+    "role" : "textbox",
+    "name" : "avatar email address",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "gravatar",
+    "hrefPath" : "",
+    "label" : "avatar email address",
+    "heading" : "avatar",
+    "container" : "form",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "avatar email address",
+    "altNames" : [ "avatar email address" ],
+    "slot" : {
+      "index" : 1,
+      "count" : 3
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.2923828125,
+      "y" : 1.307422391017173,
+      "w" : 0.6490234375,
+      "h" : 0.05019815059445178
+    },
+    "dom" : {
+      "id" : "gravatar",
+      "classes" : [ ],
+      "attrs" : {
+        "name" : "gravatar",
+        "value" : "tester@example.test"
+      },
+      "depth" : 10,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<input id=\"gravatar\" name=\"gravatar\" value=\"tester@example.test\">",
+  "url_after" : "http://localhost:3002/user/settings",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<input id=\"new-avatar\" name=\"avatar\" type=\"file\" accept=\"image/png,image/jpeg,image/gif,image/webp\" dir=\"auto\">",
+  "after_fp" : {
+    "tag" : "input",
+    "role" : "textbox",
+    "name" : "choose new avatar",
+    "text" : "",
+    "type" : "file",
+    "nameAttr" : "avatar",
+    "hrefPath" : "",
+    "label" : "choose new avatar",
+    "heading" : "avatar",
+    "container" : "form",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "choose new avatar",
+    "altNames" : [ "choose new avatar" ],
+    "slot" : {
+      "index" : 1,
+      "count" : 2
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.35201416015625,
+      "y" : 1.2872977212681638,
+      "w" : 0.26171875,
+      "h" : 0.0607661822985469
+    },
+    "dom" : {
+      "id" : "new-avatar",
+      "classes" : [ ],
+      "attrs" : {
+        "name" : "avatar",
+        "type" : "file",
+        "accept" : "image/png,image/jpeg,image/gif,image/webp",
+        "dir" : "auto",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 10,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.87,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"input#new-avatar\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "gta1206_003",
+  "page" : "/user/settings",
+  "locator" : {
+    "by" : "id",
+    "value" : "_aria_auto_id_47"
+  },
+  "before_fp" : {
+    "tag" : "input",
+    "role" : "radio",
+    "name" : "use custom avatar",
+    "text" : "",
+    "type" : "radio",
+    "nameAttr" : "source",
+    "hrefPath" : "",
+    "label" : "use custom avatar",
+    "heading" : "avatar",
+    "container" : "form",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "use custom avatar" ],
+    "slot" : {
+      "index" : 1,
+      "count" : 2
+    },
+    "peerNames" : [ "look up avatar by email address" ],
+    "box" : {
+      "x" : 0.2814453125,
+      "y" : 1.3774356010568032,
+      "w" : 0.01328125,
+      "h" : 0.022457067371202115
+    },
+    "dom" : {
+      "id" : "_aria_auto_id_47",
+      "classes" : [ "hidden" ],
+      "attrs" : {
+        "name" : "source",
+        "value" : "local",
+        "type" : "radio",
+        "tabindex" : "0"
+      },
+      "depth" : 11,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<input name=\"source\" value=\"local\" type=\"radio\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_47\">",
+  "url_after" : "http://localhost:3002/user/settings",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<input name=\"source\" value=\"local\" type=\"radio\" id=\"_aria_auto_id_2\">",
+  "after_fp" : {
+    "tag" : "input",
+    "role" : "radio",
+    "name" : "use custom avatar",
+    "text" : "",
+    "type" : "radio",
+    "nameAttr" : "source",
+    "hrefPath" : "",
+    "label" : "use custom avatar",
+    "heading" : "avatar",
+    "container" : "form",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "use custom avatar" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.2359375,
+      "y" : 1.2450255944517834,
+      "w" : 0.01171875,
+      "h" : 0.019815059445178335
+    },
+    "dom" : {
+      "id" : "_aria_auto_id_2",
+      "classes" : [ ],
+      "attrs" : {
+        "name" : "source",
+        "value" : "local",
+        "type" : "radio",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 11,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.8464285714285714,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"input#_aria_auto_id_2\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "gta1206_004",
+  "page" : "/user/settings/appearance",
+  "locator" : {
+    "by" : "id",
+    "value" : "ui"
+  },
+  "before_fp" : {
+    "tag" : "div",
+    "role" : "combobox",
+    "name" : "auto",
+    "text" : "auto",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "theme",
+    "heading" : "select default theme",
+    "container" : "form",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "theme",
+    "nearLabel" : "theme",
+    "altNames" : [ "theme", "auto" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.2814453125,
+      "y" : 0.22783190224570674,
+      "w" : 0.6599609375,
+      "h" : 0.05019815059445178
+    },
+    "dom" : {
+      "id" : "ui",
+      "classes" : [ "ui", "selection", "dropdown" ],
+      "attrs" : {
+        "tabindex" : "0",
+        "role" : "combobox",
+        "aria-haspopup" : "listbox",
+        "aria-controls" : "_aria_auto_id_12",
+        "aria-expanded" : "false"
+      },
+      "depth" : 11,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<div class=\"ui selection dropdown\" id=\"ui\" tabindex=\"0\" role=\"combobox\" aria-haspopup=\"listbox\" aria-controls=\"_aria_auto_id_12\" aria-expanded=\"false\">\n\t\t\t\t\t\t\t<input name=\"theme\" type=\"hidden\" value=\"auto\">\n\t\t\t\t\t\t\t<svg viewBox=\"0 0 16 16\" class=\"dropdown icon svg octicon-triangle-down\" width=\"14\" height=\"14\" aria-hidden=\"true\"><path d=\"m4.427 7.427 3.396 3.396a.25.25 0 0 0 .354 0l3.396-3.396A.25.25 0 0 0 11.396 7H4.604a.25.25 0 0 0-.177.427Z\"></path></svg>\n\t\t\t\t\t\t\t<div class=\"text\">auto</div>\n\n\t\t\t\t\t\t\t<div class=\"menu\" tabindex=\"-1\" id=\"_aria_auto_id_12\" role=\"listbox\">\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<div class=\"item active selected\" data-value=\"auto\" id=\"_aria_auto_id_13\" role=\"option\" tabindex=\"-1\">\n\t\t\t\t\t\t\t\t\tauto\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<div class=\"item\" data-value=\"gitea\" id=\"_aria_auto_id_14\" role=\"option\" tabindex=\"-1\">\n\t\t\t\t\t\t\t\t\tgitea\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<div class=\"item\" data-value=\"arc-green\" id=\"_aria_auto_id_15\" role=\"option\" tabindex=\"-1\">\n\t\t\t\t\t\t\t\t\tarc-green\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>",
+  "url_after" : "http://localhost:3002/user/settings/appearance",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<div class=\"ui language selection dropdown\" id=\"language\" tabindex=\"0\" role=\"combobox\" aria-haspopup=\"listbox\" aria-controls=\"_aria_auto_id_27\" aria-expanded=\"false\">\n\t\t\t\t\t\t<input name=\"language\" type=\"hidden\" value=\"en-US\">\n\t\t\t\t\t\t<svg viewBox=\"0 0 16 16\" class=\"dropdown icon svg octicon-triangle-down\" aria-hidden=\"true\" width=\"14\" height=\"14\"><path d=\"m4.427 7.427 3.396 3.396a.25.25 0 0 0 .354 0l3.396-3.396A.25.25 0 0 0 11.396 7H4.604a.25.25 0 0 0-.177.427\"></path></svg>\n\t\t\t\t\t\t<div class=\"text\">English</div>\n\t\t\t\t\t\t<div class=\"menu\" tabindex=\"-1\" id=\"_aria_auto_id_27\" role=\"listbox\">\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item\" data-value=\"id-ID\" id=\"_aria_auto_id_28\" role=\"option\" tabindex=\"-1\">Bahasa Indonesia</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item\" data-value=\"de-DE\" id=\"_aria_auto_id_29\" role=\"option\" tabindex=\"-1\">Deutsch</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item active selected\" data-value=\"en-US\" id=\"_aria_auto_id_30\" role=\"option\" tabindex=\"-1\">English</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item\" data-value=\"es-ES\" id=\"_aria_auto_id_31\" role=\"option\" tabindex=\"-1\">Español</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item\" data-value=\"fr-FR\" id=\"_aria_auto_id_32\" role=\"option\" tabindex=\"-1\">Français</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item\" data-value=\"it-IT\" id=\"_aria_auto_id_33\" role=\"option\" tabindex=\"-1\">Italiano</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item\" data-value=\"lv-LV\" id=\"_aria_auto_id_34\" role=\"option\" tabindex=\"-1\">Latviešu</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item\" data-value=\"hu-HU\" id=\"_aria_auto_id_35\" role=\"option\" tabindex=\"-1\">Magyar nyelv</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item\" data-value=\"nl-NL\" id=\"_aria_auto_id_36\" role=\"option\" tabindex=\"-1\">Nederlands</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item\" data-value=\"pl-PL\" id=\"_aria_auto_id_37\" role=\"option\" tabindex=\"-1\">Polski</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item\" data-value=\"pt-PT\" id=\"_aria_auto_id_38\" role=\"option\" tabindex=\"-1\">Português de Portugal</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item\" data-value=\"pt-BR\" id=\"_aria_auto_id_39\" role=\"option\" tabindex=\"-1\">Português do Brasil</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item\" data-value=\"fi-FI\" id=\"_aria_auto_id_40\" role=\"option\" tabindex=\"-1\">Suomi</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item\" data-value=\"sv-SE\" id=\"_aria_auto_id_41\" role=\"option\" tabindex=\"-1\">Svenska</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item\" data-value=\"tr-TR\" id=\"_aria_auto_id_42\" role=\"option\" tabindex=\"-1\">Türkçe</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item\" data-value=\"cs-CZ\" id=\"_aria_auto_id_43\" role=\"option\" tabindex=\"-1\">Čeština</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item\" data-value=\"el-GR\" id=\"_aria_auto_id_44\" role=\"option\" tabindex=\"-1\">Ελληνικά</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item\" data-value=\"bg-BG\" id=\"_aria_auto_id_45\" role=\"option\" tabindex=\"-1\">Български</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item\" data-value=\"ru-RU\" id=\"_aria_auto_id_46\" role=\"option\" tabindex=\"-1\">Русский</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item\" data-value=\"uk-UA\" id=\"_aria_auto_id_47\" role=\"option\" tabindex=\"-1\">Українська</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item\" data-value=\"fa-IR\" id=\"_aria_auto_id_48\" role=\"option\" tabindex=\"-1\">فارسی</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item\" data-value=\"ml-IN\" id=\"_aria_auto_id_49\" role=\"option\" tabindex=\"-1\">മലയാളം</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item\" data-value=\"ja-JP\" id=\"_aria_auto_id_50\" role=\"option\" tabindex=\"-1\">日本語</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item\" data-value=\"zh-CN\" id=\"_aria_auto_id_51\" role=\"option\" tabindex=\"-1\">简体中文</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item\" data-value=\"zh-TW\" id=\"_aria_auto_id_52\" role=\"option\" tabindex=\"-1\">繁體中文（台灣）</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item\" data-value=\"zh-HK\" id=\"_aria_auto_id_53\" role=\"option\" tabindex=\"-1\">繁體中文（香港）</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"item\" data-value=\"ko-KR\" id=\"_aria_auto_id_54\" role=\"option\" tabindex=\"-1\">한국어</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>",
+  "after_fp" : {
+    "tag" : "div",
+    "role" : "combobox",
+    "name" : "english",
+    "text" : "english",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "language",
+    "container" : "form",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "language",
+    "nearLabel" : "",
+    "altNames" : [ "english" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.2359375,
+      "y" : 0.47630449141347425,
+      "w" : 0.71640625,
+      "h" : 0.059445178335535004
+    },
+    "dom" : {
+      "id" : "language",
+      "classes" : [ "ui", "language", "selection", "dropdown" ],
+      "attrs" : {
+        "tabindex" : "0",
+        "role" : "combobox",
+        "aria-haspopup" : "listbox",
+        "aria-controls" : "_aria_auto_id_27",
+        "aria-expanded" : "false",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 10,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.7419047619047618,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"div#language\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "gta1206_005",
+  "page" : "/tester/demo",
+  "locator" : {
+    "by" : "id",
+    "value" : "more-btn"
+  },
+  "before_fp" : {
+    "tag" : "button",
+    "role" : "menu",
+    "name" : "more operations",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "tester / demo",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "more operations" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.94609375,
+      "y" : 0.34926106340819024,
+      "w" : 0.02890625,
+      "h" : 0.03963011889035667
+    },
+    "dom" : {
+      "id" : "more-btn",
+      "classes" : [ "ui", "basic", "small", "compact", "jump", "dropdown", "icon", "button" ],
+      "attrs" : {
+        "data-tooltip-content" : "More Operations",
+        "role" : "menu",
+        "aria-haspopup" : "",
+        "aria-controls" : "_aria_auto_id_17",
+        "aria-expanded" : "false",
+        "aria-label" : "More Operations",
+        "tabindex" : "0"
+      },
+      "depth" : 8,
+      "siblingIndex" : 3,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<button id=\"more-btn\" class=\"ui basic small compact jump dropdown icon button\" data-tooltip-content=\"More Operations\" role=\"menu\" aria-haspopup=\"\" aria-controls=\"_aria_auto_id_17\" aria-expanded=\"false\" aria-label=\"More Operations\" tabindex=\"0\">\n\t\t\t\t\t\t\t<svg viewBox=\"0 0 16 16\" class=\"svg octicon-kebab-horizontal\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"></path></svg>\n\t\t\t\t\t\t\t<div class=\"menu hidden transition\" id=\"_aria_auto_id_17\" role=\"\" tabindex=\"-1\">\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t<a class=\"item archive-link\" href=\"/tester/demo/archive/main.zip\" rel=\"nofollow\" id=\"_aria_auto_id_18\" role=\"menuitem\" tabindex=\"-1\"><svg viewBox=\"0 0 16 16\" class=\"gt-mr-3 svg octicon-file-zip\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M3.5 1.75v11.5c0 .09.048.173.126.217a.75.75 0 0 1-.752 1.298A1.748 1.748 0 0 1 2 13.25V1.75C2 .784 2.784 0 3.75 0h5.586c.464 0 .909.185 1.237.513l2.914 2.914c.329.328.513.773.513 1.237v8.586A1.75 1.75 0 0 1 12.25 15h-.5a.75.75 0 0 1 0-1.5h.5a.25.25 0 0 0 .25-.25V4.664a.25.25 0 0 0-.073-.177L9.513 1.573a.25.25 0 0 0-.177-.073H7.25a.75.75 0 0 1 0 1.5h-.5a.75.75 0 0 1 0-1.5h-3a.25.25 0 0 0-.25.25Zm3.75 8.75h.5c.966 0 1.75.784 1.75 1.75v3a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1-.75-.75v-3c0-.966.784-1.75 1.75-1.75ZM6 5.25a.75.75 0 0 1 .75-.75h.5a.75.75 0 0 1 0 1.5h-.5A.75.75 0 0 1 6 5.25Zm.75 2.25h.5a.75.75 0 0 1 0 1.5h-.5a.75.75 0 0 1 0-1.5ZM8 6.75A.75.75 0 0 1 8.75 6h.5a.75.75 0 0 1 0 1.5h-.5A.75.75 0 0 1 8 6.75ZM8.75 3h.5a.75.75 0 0 1 0 1.5h-.5a.75.75 0 0 1 0-1.5ZM8 9.75A.75.75 0 0 1 8.75 9h.5a.75.75 0 0 1 0 1.5h-.5A.75.75 0 0 1 8 9.75Zm-1 2.5v2.25h1v-2.25a.25.25 0 0 0-.25-.25h-.5a.25.25 0 0 0-.25.25Z\"></path></svg>Download ZIP</a>\n\t\t\t\t\t\t\t\t\t<a class=\"item archive-link\" href=\"/tester/demo/archive/main.tar.gz\" rel=\"nofollow\" id=\"_aria_auto_id_19\" role=\"menuitem\" tabindex=\"-1\"><svg viewBox=\"0 0 16 16\" class=\"gt-mr-3 svg octicon-file-zip\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M3.5 1.75v11.5c0 .09.048.173.126.217a.75.75 0 0 1-.752 1.298A1.748 1.748 0 0 1 2 13.25V1.75C2 .784 2.784 0 3.75 0h5.586c.464 0 .909.185 1.237.513l2.914 2.914c.329.328.513.773.513 1.237v8.586A1.75 1.75 0 0 1 12.25 15h-.5a.75.75 0 0 1 0-1.5h.5a.25.25 0 0 0 .25-.25V4.664a.25.25 0 0 0-.073-.177L9.513 1.573a.25.25 0 0 0-.177-.073H7.25a.75.75 0 0 1 0 1.5h-.5a.75.75 0 0 1 0-1.5h-3a.25.25 0 0 0-.25.25Zm3.75 8.75h.5c.966 0 1.75.784 1.75 1.75v3a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1-.75-.75v-3c0-.966.784-1.75 1.75-1.75ZM6 5.25a.75.75 0 0 1 .75-.75h.5a.75.75 0 0 1 0 1.5h-.5A.75.75 0 0 1 6 5.25Zm.75 2.25h.5a.75.75 0 0 1 0 1.5h-.5a.75.75 0 0 1 0-1.5ZM8 6.75A.75.75 0 0 1 8.75 6h.5a.75.75 0 0 1 0 1.5h-.5A.75.75 0 0 1 8 6.75ZM8.75 3h.5a.75.75 0 0 1 0 1.5h-.5a.75.75 0 0 1 0-1.5ZM8 9.75A.75.75 0 0 1 8.75 9h.5a.75.75 0 0 1 0 1.5h-.5A.75.75 0 0 1 8 9.75Zm-1 2.5v2.25h1v-2.25a.25.25 0 0 0-.25-.25h-.5a.25.25 0 0 0-.25.25Z\"></path></svg>Download TAR.GZ</a>\n\t\t\t\t\t\t\t\t\t<a class=\"item archive-link\" href=\"/tester/demo/archive/main.bundle\" rel=\"nofollow\" id=\"_aria_auto_id_20\" role=\"menuitem\" tabindex=\"-1\"><svg viewBox=\"0 0 16 16\" class=\"gt-mr-3 svg octicon-package\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"m8.878.392 5.25 3.045c.54.314.872.89.872 1.514v6.098a1.75 1.75 0 0 1-.872 1.514l-5.25 3.045a1.75 1.75 0 0 1-1.756 0l-5.25-3.045A1.75 1.75 0 0 1 1 11.049V4.951c0-.624.332-1.201.872-1.514L7.122.392a1.75 1.75 0 0 1 1.756 0ZM7.875 1.69l-4.63 2.685L8 7.133l4.755-2.758-4.63-2.685a.248.248 0 0 0-.25 0ZM2.5 5.677v5.372c0 .09.047.171.125.216l4.625 2.683V8.432Zm6.25 8.271 4.625-2.683a.25.25 0 0 0 .125-.216V5.677L8.75 8.432Z\"></path></svg>Download BUNDLE</a>\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<a class=\"item js-clone-url-vsc\" href=\"vscode://vscode.git/clone?url=http%3A%2F%2F127.0.0.1%3A3001%2Ftester%2Fdemo.git\" id=\"_aria_auto_id_21\" role=\"menuitem\" tabindex=\"-1\"><svg viewBox=\"-1 -1 34 34\" class=\"gt-mr-3 svg gitea-vscode\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M30.9 3.4 24.3.3a2 2 0 0 0-2.3.4L9.4 12.2 3.9 8c-.5-.4-1.2-.4-1.7 0L.4 9.8c-.5.5-.5 1.4 0 2L5.2 16 .4 20.3c-.5.6-.5 1.5 0 2L2.2 24c.5.5 1.2.5 1.7 0l5.5-4L22 31.2a2 2 0 0 0 2.3.4l6.6-3.2a2 2 0 0 0 1.1-1.8V5.2a2 2 0 0 0-1.1-1.8zM24 23.3 14.4 16 24 8.7z\"></path></svg>Clone in VS Code</a>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</button>",
+  "url_after" : "http://localhost:3002/tester/demo",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<button class=\"ui small jump dropdown icon button\" data-tooltip-content=\"More Operations\" role=\"menu\" aria-haspopup=\"\" aria-controls=\"_aria_auto_id_17\" aria-expanded=\"false\" aria-label=\"More Operations\" tabindex=\"0\">\n\t\t\t\t\t\t\t<svg viewBox=\"0 0 16 16\" class=\"svg octicon-kebab-horizontal\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3M1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3m13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3\"></path></svg>\n\t\t\t\t\t\t\t<div class=\"menu hidden transition\" id=\"_aria_auto_id_17\" role=\"\" tabindex=\"-1\">\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t<a class=\"item archive-link\" href=\"/tester/demo/archive/main.zip\" rel=\"nofollow\" id=\"_aria_auto_id_18\" role=\"menuitem\" tabindex=\"-1\"><svg viewBox=\"0 0 16 16\" class=\"tw-mr-2 svg octicon-file-zip\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M3.5 1.75v11.5c0 .09.048.173.126.217a.75.75 0 0 1-.752 1.298A1.75 1.75 0 0 1 2 13.25V1.75C2 .784 2.784 0 3.75 0h5.586c.464 0 .909.185 1.237.513l2.914 2.914c.329.328.513.773.513 1.237v8.586A1.75 1.75 0 0 1 12.25 15h-.5a.75.75 0 0 1 0-1.5h.5a.25.25 0 0 0 .25-.25V4.664a.25.25 0 0 0-.073-.177L9.513 1.573a.25.25 0 0 0-.177-.073H7.25a.75.75 0 0 1 0 1.5h-.5a.75.75 0 0 1 0-1.5h-3a.25.25 0 0 0-.25.25m3.75 8.75h.5c.966 0 1.75.784 1.75 1.75v3a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1-.75-.75v-3c0-.966.784-1.75 1.75-1.75M6 5.25a.75.75 0 0 1 .75-.75h.5a.75.75 0 0 1 0 1.5h-.5A.75.75 0 0 1 6 5.25m.75 2.25h.5a.75.75 0 0 1 0 1.5h-.5a.75.75 0 0 1 0-1.5M8 6.75A.75.75 0 0 1 8.75 6h.5a.75.75 0 0 1 0 1.5h-.5A.75.75 0 0 1 8 6.75M8.75 3h.5a.75.75 0 0 1 0 1.5h-.5a.75.75 0 0 1 0-1.5M8 9.75A.75.75 0 0 1 8.75 9h.5a.75.75 0 0 1 0 1.5h-.5A.75.75 0 0 1 8 9.75m-1 2.5v2.25h1v-2.25a.25.25 0 0 0-.25-.25h-.5a.25.25 0 0 0-.25.25\"></path></svg>Download ZIP</a>\n\t\t\t\t\t\t\t\t\t<a class=\"item archive-link\" href=\"/tester/demo/archive/main.tar.gz\" rel=\"nofollow\" id=\"_aria_auto_id_19\" role=\"menuitem\" tabindex=\"-1\"><svg viewBox=\"0 0 16 16\" class=\"tw-mr-2 svg octicon-file-zip\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M3.5 1.75v11.5c0 .09.048.173.126.217a.75.75 0 0 1-.752 1.298A1.75 1.75 0 0 1 2 13.25V1.75C2 .784 2.784 0 3.75 0h5.586c.464 0 .909.185 1.237.513l2.914 2.914c.329.328.513.773.513 1.237v8.586A1.75 1.75 0 0 1 12.25 15h-.5a.75.75 0 0 1 0-1.5h.5a.25.25 0 0 0 .25-.25V4.664a.25.25 0 0 0-.073-.177L9.513 1.573a.25.25 0 0 0-.177-.073H7.25a.75.75 0 0 1 0 1.5h-.5a.75.75 0 0 1 0-1.5h-3a.25.25 0 0 0-.25.25m3.75 8.75h.5c.966 0 1.75.784 1.75 1.75v3a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1-.75-.75v-3c0-.966.784-1.75 1.75-1.75M6 5.25a.75.75 0 0 1 .75-.75h.5a.75.75 0 0 1 0 1.5h-.5A.75.75 0 0 1 6 5.25m.75 2.25h.5a.75.75 0 0 1 0 1.5h-.5a.75.75 0 0 1 0-1.5M8 6.75A.75.75 0 0 1 8.75 6h.5a.75.75 0 0 1 0 1.5h-.5A.75.75 0 0 1 8 6.75M8.75 3h.5a.75.75 0 0 1 0 1.5h-.5a.75.75 0 0 1 0-1.5M8 9.75A.75.75 0 0 1 8.75 9h.5a.75.75 0 0 1 0 1.5h-.5A.75.75 0 0 1 8 9.75m-1 2.5v2.25h1v-2.25a.25.25 0 0 0-.25-.25h-.5a.25.25 0 0 0-.25.25\"></path></svg>Download TAR.GZ</a>\n\t\t\t\t\t\t\t\t\t<a class=\"item archive-link\" href=\"/tester/demo/archive/main.bundle\" rel=\"nofollow\" id=\"_aria_auto_id_20\" role=\"menuitem\" tabindex=\"-1\"><svg viewBox=\"0 0 16 16\" class=\"tw-mr-2 svg octicon-package\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"m8.878.392 5.25 3.045c.54.314.872.89.872 1.514v6.098a1.75 1.75 0 0 1-.872 1.514l-5.25 3.045a1.75 1.75 0 0 1-1.756 0l-5.25-3.045A1.75 1.75 0 0 1 1 11.049V4.951c0-.624.332-1.201.872-1.514L7.122.392a1.75 1.75 0 0 1 1.756 0M7.875 1.69l-4.63 2.685L8 7.133l4.755-2.758-4.63-2.685a.25.25 0 0 0-.25 0M2.5 5.677v5.372c0 .09.047.171.125.216l4.625 2.683V8.432Zm6.25 8.271 4.625-2.683a.25.25 0 0 0 .125-.216V5.677L8.75 8.432Z\"></path></svg>Download BUNDLE</a>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t<a class=\"item js-clone-url-editor\" data-href-template=\"vscode://vscode.git/clone?url={url}\" href=\"vscode://vscode.git/clone?url=http%3A%2F%2Flocalhost%3A3002%2Ftester%2Fdemo.git\" id=\"_aria_auto_id_21\" role=\"menuitem\" tabindex=\"-1\"><svg viewBox=\"-1 -1 34 34\" class=\"tw-mr-2 svg gitea-vscode\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M30.9 3.4 24.3.3a2 2 0 0 0-2.3.4L9.4 12.2 3.9 8c-.5-.4-1.2-.4-1.7 0L.4 9.8c-.5.5-.5 1.4 0 2L5.2 16 .4 20.3c-.5.6-.5 1.5 0 2L2.2 24c.5.5 1.2.5 1.7 0l5.5-4L22 31.2a2 2 0 0 0 2.3.4l6.6-3.2a2 2 0 0 0 1.1-1.8V5.2a2 2 0 0 0-1.1-1.8M24 23.3 14.4 16 24 8.7z\"></path></svg>Open with VS Code</a>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t<a class=\"item js-clone-url-editor\" data-href-template=\"vscodium://vscode.git/clone?url={url}\" href=\"vscodium://vscode.git/clone?url=http%3A%2F%2Flocalhost%3A3002%2Ftester%2Fdemo.git\" id=\"_aria_auto_id_22\" role=\"menuitem\" tabindex=\"-1\"><svg xml:space=\"preserve\" fill-rule=\"evenodd\" stroke-linejoin=\"round\" stroke-miterlimit=\"2\" clip-rule=\"evenodd\" viewBox=\"0 0 16 16\" class=\"tw-mr-2 svg gitea-vscodium\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path fill-rule=\"nonzero\" d=\"m10.2.2.5-.3c.3 0 .5.2.7.4l.2.8-.2 1-.8 2.4c-.3 1-.4 2 0 2.9l.8-2c.2 0 .4.1.4.3l-.3 1L9.2 13l3.1-2.9c.3-.2.7-.5.8-1a2 2 0 0 0-.3-1c-.2-.5-.5-.9-.6-1.4l.1-.7c.1-.1.3-.2.5-.1.2 0 .3.2.4.4.3.5.4 1.2.5 1.8l.6-1.2c0-.2.2-.4.4-.6l.4-.2c.2 0 .4.3.4.4v.6l-.8 1.6-1.4 1.8 1-.4c.2 0 .6.2.7.5 0 .2 0 .4-.2.5-.3.2-.6.2-1 .2-1 0-2.2.6-2.9 1.4L9.6 15c-.4.4-.9 1-1.4.8-.8-.1-.8-1.3-1-1.8 0-.3-.2-.6-.4-.7-.3-.2-.5-.3-.8-.3-.6-.1-1.2 0-1.8-.2l-.8-.4-.4-.7c-.3-.6-.3-1.2-.5-1.8A4 4 0 0 0 1 8l-.4-.4v-.4c.2-.2.5-.2.7 0 .5.2.5.8 1 1.1V6.2s.3-.1.4 0l.2.5L3 9c.4-.4.6-1 .5-1.5L3.4 7l.3-.2c.2 0 .3.2.4.3v.7c0 .6-.3 1.1-.4 1.7-.2.4-.3 1-.1 1.4.1.5.5.9.9 1 .5.3 1.1.4 1.7.4-.4-.6-.7-1.2-.7-2 0-.7.4-1.3.6-2C6.3 7 5.7 5.8 4.8 5l-1.5-.7c-.4-.2-.7-.7-.7-1.2.3-.1.7 0 1 .1L5 4.5l.6.1c.2-.3 0-.6-.2-.8-.3-.5-1-.6-1.3-1a.9.9 0 0 1-.2-.8c0-.2.3-.4.5-.4.4 0 .7.3.9.5.8.8 1.2 1.8 1.4 3s0 2.5-.2 3.7c0 .3-.2.5-.1.8l.2.2c.2 0 .4 0 .5-.2.4-.3.8-.8.9-1.3l.1-1.2.1-.6.4-.2.3.3v.6c-.1.5-.2 1-.5 1.6a2 2 0 0 1-.6 1l-1 1c-.1.2-.2.6-.1.9 0 .2.2.4.4.5.4.2.8.2 1 0 .3-.1.5-.4.7-.6l.5-1.4.4-2.5C9.7 7 9.6 6 9 5.2c-.2-.4-.5-.7-1-1l-1-.8c-.2-.3-.4-.7-.3-1.2h.6c.4.1.7.4.9.8s.4.8.9 1l-1-2c-.1-.3-.3-.5-.2-.8 0-.2.2-.4.4-.4s.4.1.5.3l.2.5 1 3.1a4 4 0 0 0 .4-2.3L10 1V.2Z\"></path></svg>Open with VSCodium</a>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t<a class=\"item js-clone-url-editor\" data-href-template=\"jetbrains://idea/checkout/git?idea.required.plugins.id=Git4Idea&amp;checkout.repo={url}\" href=\"jetbrains://idea/checkout/git?idea.required.plugins.id=Git4Idea&amp;checkout.repo=http%3A%2F%2Flocalhost%3A3002%2Ftester%2Fdemo.git\" id=\"_aria_auto_id_23\" role=\"menuitem\" tabindex=\"-1\"><svg xml:space=\"preserve\" viewBox=\"0 0 70 70\" class=\"tw-mr-2 svg gitea-jetbrains\" aria-hidden=\"true\" width=\"16\" height=\"16\"><linearGradient id=\"gitea-jetbrains__a\" x1=\".79\" x2=\"33.317\" y1=\"40.089\" y2=\"40.089\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".258\" style=\"stop-color:#f97a12\"></stop><stop offset=\".459\" style=\"stop-color:#b07b58\"></stop><stop offset=\".724\" style=\"stop-color:#577bae\"></stop><stop offset=\".91\" style=\"stop-color:#1e7ce5\"></stop><stop offset=\"1\" style=\"stop-color:#087cfa\"></stop></linearGradient><path d=\"M17.7 54.6.8 41.2l8.4-15.6L33.3 35z\" style=\"fill:url(#gitea-jetbrains__a)\"></path><linearGradient id=\"gitea-jetbrains__b\" x1=\"25.767\" x2=\"79.424\" y1=\"24.88\" y2=\"54.57\" gradientUnits=\"userSpaceOnUse\"><stop offset=\"0\" style=\"stop-color:#f97a12\"></stop><stop offset=\".072\" style=\"stop-color:#cb7a3e\"></stop><stop offset=\".154\" style=\"stop-color:#9e7b6a\"></stop><stop offset=\".242\" style=\"stop-color:#757b91\"></stop><stop offset=\".334\" style=\"stop-color:#537bb1\"></stop><stop offset=\".432\" style=\"stop-color:#387ccc\"></stop><stop offset=\".538\" style=\"stop-color:#237ce0\"></stop><stop offset=\".655\" style=\"stop-color:#147cef\"></stop><stop offset=\".792\" style=\"stop-color:#0b7cf7\"></stop><stop offset=\"1\" style=\"stop-color:#087cfa\"></stop></linearGradient><path d=\"m70 18.7-1.3 40.5L41.8 70 25.6 59.6 49.3 35 38.9 12.3l9.3-11.2z\" style=\"fill:url(#gitea-jetbrains__b)\"></path><linearGradient id=\"gitea-jetbrains__c\" x1=\"63.228\" x2=\"48.29\" y1=\"42.915\" y2=\"-1.719\" gradientUnits=\"userSpaceOnUse\"><stop offset=\"0\" style=\"stop-color:#fe315d\"></stop><stop offset=\".078\" style=\"stop-color:#cb417e\"></stop><stop offset=\".16\" style=\"stop-color:#9e4e9b\"></stop><stop offset=\".247\" style=\"stop-color:#755bb4\"></stop><stop offset=\".339\" style=\"stop-color:#5365ca\"></stop><stop offset=\".436\" style=\"stop-color:#386ddb\"></stop><stop offset=\".541\" style=\"stop-color:#2374e9\"></stop><stop offset=\".658\" style=\"stop-color:#1478f3\"></stop><stop offset=\".794\" style=\"stop-color:#0b7bf8\"></stop><stop offset=\"1\" style=\"stop-color:#087cfa\"></stop></linearGradient><path d=\"M70 18.7 48.7 43.9l-9.8-31.6 9.3-11.2z\" style=\"fill:url(#gitea-jetbrains__c)\"></path><linearGradient id=\"gitea-jetbrains__d\" x1=\"10.72\" x2=\"55.524\" y1=\"16.473\" y2=\"90.58\" gradientUnits=\"userSpaceOnUse\"><stop offset=\"0\" style=\"stop-color:#fe315d\"></stop><stop offset=\".04\" style=\"stop-color:#f63462\"></stop><stop offset=\".104\" style=\"stop-color:#df3a71\"></stop><stop offset=\".167\" style=\"stop-color:#c24383\"></stop><stop offset=\".291\" style=\"stop-color:#ad4a91\"></stop><stop offset=\".55\" style=\"stop-color:#755bb4\"></stop><stop offset=\".917\" style=\"stop-color:#1d76ed\"></stop><stop offset=\"1\" style=\"stop-color:#087cfa\"></stop></linearGradient><path d=\"M33.7 58.1 5.6 68.3l4.5-15.8L16 33.1 0 27.7 10.1 0l22 2.7 21.6 24.7z\" style=\"fill:url(#gitea-jetbrains__d)\"></path><path d=\"M13.7 13.5h43.2v43.2H13.7z\" style=\"fill:#000\"></path><path d=\"M17.7 48.6h16.2v2.7H17.7zM29.4 22.4v-3.3h-9v3.3H23v11.3h-2.6V37h9v-3.3h-2.5V22.4zM38 37.3c-1.4 0-2.6-.3-3.5-.8s-1.7-1.2-2.3-1.9l2.5-2.8c.5.6 1 1 1.5 1.3s1.1.5 1.7.5c.7 0 1.3-.2 1.8-.7.4-.5.6-1.2.6-2.3V19.1h4v11.7c0 1.1-.1 2-.4 2.8s-.7 1.4-1.3 2c-.5.5-1.2 1-2 1.2-.8.3-1.6.5-2.6.5\" style=\"fill:#fff\"></path></svg>Open with Intellij IDEA</a>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</button>",
+  "after_fp" : {
+    "tag" : "button",
+    "role" : "menu",
+    "name" : "more operations",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "more operations" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.9421875,
+      "y" : 0.3225932959048877,
+      "w" : 0.0328125,
+      "h" : 0.03963011889035667
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "ui", "small", "jump", "dropdown", "icon", "button" ],
+      "attrs" : {
+        "data-tooltip-content" : "More Operations",
+        "role" : "menu",
+        "aria-haspopup" : "",
+        "aria-controls" : "_aria_auto_id_17",
+        "aria-expanded" : "false",
+        "aria-label" : "More Operations",
+        "tabindex" : "0",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 8,
+      "siblingIndex" : 3,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.7457284580498867,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"button.small.button.ui.icon.dropdown.jump\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "gta1206_006",
+  "page" : "/tester/demo/issues",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Search\"]"
+  },
+  "before_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "search",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "labels milestones",
+    "container" : "form",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "search" ],
+    "slot" : {
+      "index" : 1,
+      "count" : 2
+    },
+    "peerNames" : [ "go to" ],
+    "box" : {
+      "x" : 0.8545654296875,
+      "y" : 0.22787318361955086,
+      "w" : 0.0300048828125,
+      "h" : 0.0467717965653897
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "ui", "small", "icon", "button" ],
+      "attrs" : {
+        "aria-label" : "Search"
+      },
+      "depth" : 8,
+      "siblingIndex" : 1,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<button class=\"ui small icon button\" aria-label=\"Search\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-search\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M10.68 11.74a6 6 0 0 1-7.922-8.982 6 6 0 0 1 8.982 7.922l3.04 3.04a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215ZM11.5 7a4.499 4.499 0 1 0-8.997 0A4.499 4.499 0 0 0 11.5 7Z\"></path></svg></button>",
+  "url_after" : "http://localhost:3002/tester/demo/issues",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<button class=\"ui small icon button\" aria-label=\"Search...\"><svg viewBox=\"0 0 16 16\" class=\"svg octicon-search\" aria-hidden=\"true\" width=\"16\" height=\"16\"><path d=\"M10.68 11.74a6 6 0 0 1-7.922-8.982 6 6 0 0 1 8.982 7.922l3.04 3.04a.749.749 0 0 1-.326 1.275.75.75 0 0 1-.734-.215ZM11.5 7a4.499 4.499 0 1 0-8.997 0A4.499 4.499 0 0 0 11.5 7\"></path></svg></button>",
+  "after_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "search...",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "labels milestones",
+    "container" : "form",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "search..." ],
+    "slot" : {
+      "index" : 1,
+      "count" : 2
+    },
+    "peerNames" : [ "go to" ],
+    "box" : {
+      "x" : 0.85189208984375,
+      "y" : 0.20661327608982827,
+      "w" : 0.0331298828125,
+      "h" : 0.0467717965653897
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "ui", "small", "icon", "button" ],
+      "attrs" : {
+        "aria-label" : "Search...",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 8,
+      "siblingIndex" : 1,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.9714285714285714,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"div.small.input.search.ui.action.fluid > button.small.button.ui.icon:nth-child(10)\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "gta1206_007",
+  "page" : "/tester/demo/issues/1",
+  "locator" : {
+    "by" : "id",
+    "value" : "edit-title"
+  },
+  "before_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "edit",
+    "text" : "edit",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "seed issue #1",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "edit" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "new issue", "cancel", "save" ],
+    "box" : {
+      "x" : 0.828173828125,
+      "y" : 0.23156786657859973,
+      "w" : 0.050146484375,
+      "h" : 0.0467717965653897
+    },
+    "dom" : {
+      "id" : "edit-title",
+      "classes" : [ "ui", "small", "basic", "button", "edit-button", "not-in-edit" ],
+      "attrs" : { },
+      "depth" : 8,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<button id=\"edit-title\" class=\"ui small basic button edit-button not-in-edit\">Edit</button>",
+  "url_after" : "http://localhost:3002/tester/demo/issues/1",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<button id=\"issue-title-edit-show\" class=\"ui small basic button\">Edit</button>",
+  "after_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "edit",
+    "text" : "edit",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "seed issue #1",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "edit" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "new issue" ],
+    "box" : {
+      "x" : 0.82257080078125,
+      "y" : 0.209915785997358,
+      "w" : 0.053271484375,
+      "h" : 0.046235138705416116
+    },
+    "dom" : {
+      "id" : "issue-title-edit-show",
+      "classes" : [ "ui", "small", "basic", "button" ],
+      "attrs" : {
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 8,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.8225108225108225,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"button#issue-title-edit-show\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "gta1206_008",
+  "page" : "/admin/config",
+  "locator" : {
+    "by" : "css",
+    "value" : "input[name=\"picture.disable_gravatar\"]"
+  },
+  "before_fp" : {
+    "tag" : "input",
+    "role" : "checkbox",
+    "name" : "disable gravatar",
+    "text" : "",
+    "type" : "checkbox",
+    "nameAttr" : "picture.disable_gravatar",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "picture and avatar configuration",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "disable gravatar" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.48125,
+      "y" : 3.591809775429326,
+      "w" : 0.03828125,
+      "h" : 0.02774108322324967
+    },
+    "dom" : {
+      "id" : "_aria_auto_id_40",
+      "classes" : [ "hidden" ],
+      "attrs" : {
+        "type" : "checkbox",
+        "name" : "picture.disable_gravatar",
+        "version" : "0",
+        "title" : "Disable Gravatar",
+        "tabindex" : "0"
+      },
+      "depth" : 11,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<input type=\"checkbox\" name=\"picture.disable_gravatar\" version=\"0\" title=\"Disable Gravatar\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_40\">",
+  "url_after" : "http://localhost:3002/admin/config",
+  "locator_still_matches_without_healing" : false,
+  "healed" : false,
+  "hlm_healing_result" : null,
+  "status" : "ok"
+}, {
+  "id" : "gta1206_009",
+  "page" : "/admin/config",
+  "locator" : {
+    "by" : "css",
+    "value" : "input[name=\"picture.enable_federated_avatar\"]"
+  },
+  "before_fp" : {
+    "tag" : "input",
+    "role" : "checkbox",
+    "name" : "enable federated avatars",
+    "text" : "",
+    "type" : "checkbox",
+    "nameAttr" : "picture.enable_federated_avatar",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "picture and avatar configuration",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "enable federated avatars" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.48125,
+      "y" : 3.6750330250990753,
+      "w" : 0.03828125,
+      "h" : 0.02774108322324967
+    },
+    "dom" : {
+      "id" : "_aria_auto_id_41",
+      "classes" : [ "hidden" ],
+      "attrs" : {
+        "type" : "checkbox",
+        "name" : "picture.enable_federated_avatar",
+        "version" : "0",
+        "title" : "Enable Federated Avatars",
+        "tabindex" : "0"
+      },
+      "depth" : 11,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<input type=\"checkbox\" name=\"picture.enable_federated_avatar\" version=\"0\" title=\"Enable Federated Avatars\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_41\">",
+  "url_after" : "http://localhost:3002/admin/config",
+  "locator_still_matches_without_healing" : false,
+  "healed" : false,
+  "hlm_healing_result" : null,
+  "status" : "ok"
+} ]

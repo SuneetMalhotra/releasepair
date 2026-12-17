@@ -1,0 +1,1962 @@
+[
+ {
+  "id": "key2205_001",
+  "page": "/admin/master/console/",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Global navigation\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_002",
+  "page": "/admin/master/console/",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"realmSelectorToggle\"]"
+  },
+  "before_text": "master",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_003",
+  "page": "/admin/master/console/",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-dashboard:enabledFeatures\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_004",
+  "page": "/admin/master/console/",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"dashboard:enabledFeatures\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_005",
+  "page": "/admin/master/console/",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-dashboard:disabledFeatures\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_006",
+  "page": "/admin/master/console/",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"dashboard:disabledFeatures\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_007",
+  "page": "/admin/master/console/#/master/clients",
+  "locator": {
+   "by": "id",
+   "value": "clients:clientList-top-toggle"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_008",
+  "page": "/admin/master/console/#/master/clients",
+  "locator": {
+   "by": "id",
+   "value": "clients:clientList-bottom-toggle"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_009",
+  "page": "/admin/master/console/#/master/client-scopes",
+  "locator": {
+   "by": "id",
+   "value": "client-scopes:clientScopeList-top-toggle"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_010",
+  "page": "/admin/master/console/#/master/client-scopes",
+  "locator": {
+   "by": "id",
+   "value": "client-scopes:clientScopeList-bottom-toggle"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_011",
+  "page": "/admin/master/console/#/master/roles",
+  "locator": {
+   "by": "id",
+   "value": "roles:roleList-top-toggle"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_012",
+  "page": "/admin/master/console/#/master/roles",
+  "locator": {
+   "by": "id",
+   "value": "roles:roleList-bottom-toggle"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_013",
+  "page": "/admin/master/console/#/master/users",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"search\"]"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_014",
+  "page": "/admin/master/console/#/master/users",
+  "locator": {
+   "by": "id",
+   "value": "users:title-top-toggle"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_015",
+  "page": "/admin/master/console/#/master/users",
+  "locator": {
+   "by": "id",
+   "value": "users:title-bottom-toggle"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_016",
+  "page": "/admin/master/console/#/master/groups",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Items per page\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_017",
+  "page": "/admin/master/console/#/master/sessions",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Options menu\"]"
+  },
+  "before_text": "All session types",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_018",
+  "page": "/admin/master/console/#/master/sessions",
+  "locator": {
+   "by": "id",
+   "value": "sessions:title-top-toggle"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_019",
+  "page": "/admin/master/console/#/master/sessions",
+  "locator": {
+   "by": "id",
+   "value": "sessions:title-bottom-toggle"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_020",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Scroll left\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_021",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Scroll right\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_022",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "id",
+   "value": "text-input-2"
+  },
+  "before_text": "master",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_023",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "id",
+   "value": "copy-button-2"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_024",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "id",
+   "value": "kc-display-name"
+  },
+  "before_text": "Keycloak",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_025",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "id",
+   "value": "kc-html-display-name"
+  },
+  "before_text": "<div class=\"kc-logo-text\"><span>Keycloak</span></div>",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_026",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:frontendUrl\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_027",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:frontendUrl\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_028",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "id",
+   "value": "kc-frontend-url"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_029",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:requireSsl\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_030",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:requireSsl\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_031",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "id",
+   "value": "kc-require-ssl"
+  },
+  "before_text": "External requests",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_032",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-clients:acrToLoAMapping\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_033",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"clients:acrToLoAMapping\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_034",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:userManagedAccess\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_035",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:userManagedAccess\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_036",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "id",
+   "value": "kc-user-managed-access"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_037",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"user-managed-access-switch\"]"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_038",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"User-managed access\"]"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_039",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:endpoints\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_040",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:endpoints\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_041",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"general-tab-save\"]"
+  },
+  "before_text": "Save",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_042",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"general-tab-revert\"]"
+  },
+  "before_text": "Revert",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_043",
+  "page": "/admin/master/console/#/master/authentication",
+  "locator": {
+   "by": "id",
+   "value": "authentication:title-top-toggle"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_044",
+  "page": "/admin/master/console/#/master/authentication",
+  "locator": {
+   "by": "id",
+   "value": "authentication:title-bottom-toggle"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_045",
+  "page": "/admin/master/console/#/master/clients/client-registration",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"createPolicy\"]"
+  },
+  "before_text": "Create policy",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_046",
+  "page": "/admin/master/console/#/master/clients/client-registration",
+  "locator": {
+   "by": "id",
+   "value": "clients:initialAccessToken-top-toggle"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_047",
+  "page": "/admin/master/console/#/master/clients/client-registration",
+  "locator": {
+   "by": "id",
+   "value": "clients:initialAccessToken-bottom-toggle"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_048",
+  "page": "/admin/master/console/#/master/clients/add-client",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-clients:clientType\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_049",
+  "page": "/admin/master/console/#/master/clients/add-client",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"clients:clientType\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_050",
+  "page": "/admin/master/console/#/master/clients/add-client",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"next\"]"
+  },
+  "before_text": "Next",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_051",
+  "page": "/admin/master/console/#/master/clients/add-client",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"back\"]"
+  },
+  "before_text": "Back",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_052",
+  "page": "/admin/master/console/#/master/clients/add-client",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"cancel\"]"
+  },
+  "before_text": "Cancel",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_053",
+  "page": "/admin/master/console/#/master/clients/import-client",
+  "locator": {
+   "by": "id",
+   "value": "kc-type"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_054",
+  "page": "/realms/master/account/",
+  "locator": {
+   "by": "id",
+   "value": "landingLogo"
+  },
+  "before_text": "",
+  "tag": "a"
+ },
+ {
+  "id": "key2205_055",
+  "page": "/realms/master/account/",
+  "locator": {
+   "by": "id",
+   "value": "landingSignOutButton"
+  },
+  "before_text": "Sign out",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_056",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "id",
+   "value": "kc-name"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_057",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "id",
+   "value": "kc-description"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_058",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"description\"]"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_059",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-client-scopes:type\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_060",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"client-scopes:type\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_061",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-client-scopes:protocol\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_062",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"client-scopes:protocol\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_063",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-client-scopes:displayOnConsentScreen\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_064",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"client-scopes:displayOnConsentScreen\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_065",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "id",
+   "value": "kc-display-on-consent-screen"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_066",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-client-scopes:consentScreenText\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_067",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"client-scopes:consentScreenText\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_068",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "id",
+   "value": "kc-consent-screen-text"
+  },
+  "before_text": "",
+  "tag": "textarea"
+ },
+ {
+  "id": "key2205_069",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-client-scopes:includeInTokenScope\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_070",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"client-scopes:includeInTokenScope\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_071",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "id",
+   "value": "kc-include-in-token-scope"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_072",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-client-scopes:guiOrder\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_073",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"client-scopes:guiOrder\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_074",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "id",
+   "value": "kc-gui-order"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_075",
+  "page": "/admin/master/console/#/master/realm-settings/user-registration",
+  "locator": {
+   "by": "id",
+   "value": "clients:clientScopeList-top-toggle"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_076",
+  "page": "/admin/master/console/#/master/realm-settings/user-registration",
+  "locator": {
+   "by": "id",
+   "value": "clients:clientScopeList-bottom-toggle"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_077",
+  "page": "/admin/master/console/#/master/realm-settings/events",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:eventListeners\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_078",
+  "page": "/admin/master/console/#/master/realm-settings/events",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:eventListeners\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_079",
+  "page": "/admin/master/console/#/master/realm-settings/events",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Remove\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_080",
+  "page": "/admin/master/console/#/master/realm-settings/events",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Select\"]"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_081",
+  "page": "/admin/master/console/#/master/realm-settings/events",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Clear all\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_082",
+  "page": "/admin/master/console/#/master/realm-settings/login",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:registrationAllowed\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_083",
+  "page": "/admin/master/console/#/master/realm-settings/login",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:registrationAllowed\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_084",
+  "page": "/admin/master/console/#/master/realm-settings/login",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:resetPasswordAllowed\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_085",
+  "page": "/admin/master/console/#/master/realm-settings/login",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:resetPasswordAllowed\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_086",
+  "page": "/admin/master/console/#/master/realm-settings/login",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:rememberMe\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_087",
+  "page": "/admin/master/console/#/master/realm-settings/login",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:rememberMe\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_088",
+  "page": "/admin/master/console/#/master/realm-settings/login",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:registrationEmailAsUsername\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_089",
+  "page": "/admin/master/console/#/master/realm-settings/login",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:registrationEmailAsUsername\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_090",
+  "page": "/admin/master/console/#/master/realm-settings/login",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:loginWithEmailAllowed\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_091",
+  "page": "/admin/master/console/#/master/realm-settings/login",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:loginWithEmailAllowed\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_092",
+  "page": "/admin/master/console/#/master/realm-settings/login",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:duplicateEmailsAllowed\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_093",
+  "page": "/admin/master/console/#/master/realm-settings/login",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:duplicateEmailsAllowed\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_094",
+  "page": "/admin/master/console/#/master/realm-settings/login",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:verifyEmail\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_095",
+  "page": "/admin/master/console/#/master/realm-settings/login",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:verifyEmail\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_096",
+  "page": "/admin/master/console/#/master/realm-settings/login",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:editUsernameAllowed\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_097",
+  "page": "/admin/master/console/#/master/realm-settings/login",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:editUsernameAllowed\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_098",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "id",
+   "value": "kc-sender-email-address"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_099",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sender-email-address\"]"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_100",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:authentication\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_101",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:authentication\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_102",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "id",
+   "value": "kc-from-display-name"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_103",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"from-display-name\"]"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_104",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "id",
+   "value": "kc-reply-to"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_105",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:replyToDisplayName\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_106",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:replyToDisplayName\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_107",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "id",
+   "value": "kc-reply-to-display-name"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_108",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:envelopeFrom\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_109",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:envelopeFrom\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_110",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "id",
+   "value": "kc-envelope-from"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_111",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "id",
+   "value": "kc-host"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_112",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "id",
+   "value": "kc-port"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_113",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "id",
+   "value": "kc-authentication-switch"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_114",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"email-authentication-switch\"]"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_115",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Authentication\"]"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_116",
+  "page": "/admin/master/console/#/master/realm-settings/themes",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:loginTheme\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_117",
+  "page": "/admin/master/console/#/master/realm-settings/themes",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:loginTheme\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_118",
+  "page": "/admin/master/console/#/master/realm-settings/themes",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:accountTheme\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_119",
+  "page": "/admin/master/console/#/master/realm-settings/themes",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:accountTheme\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_120",
+  "page": "/admin/master/console/#/master/realm-settings/themes",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:adminTheme\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_121",
+  "page": "/admin/master/console/#/master/realm-settings/themes",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:adminTheme\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_122",
+  "page": "/admin/master/console/#/master/realm-settings/themes",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:emailTheme\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_123",
+  "page": "/admin/master/console/#/master/realm-settings/themes",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:emailTheme\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_124",
+  "page": "/admin/master/console/#/master/realm-settings/keys",
+  "locator": {
+   "by": "id",
+   "value": "realm-settings:keysList-top-toggle"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_125",
+  "page": "/admin/master/console/#/master/realm-settings/keys",
+  "locator": {
+   "by": "id",
+   "value": "realm-settings:keysList-bottom-toggle"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_126",
+  "page": "/admin/master/console/#/master/realm-settings/localization",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:internationalization\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_127",
+  "page": "/admin/master/console/#/master/realm-settings/localization",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:internationalization\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_128",
+  "page": "/admin/master/console/#/master/realm-settings/localization",
+  "locator": {
+   "by": "id",
+   "value": "kc-l-internationalization"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_129",
+  "page": "/admin/master/console/#/master/realm-settings/localization",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"internationalization-disabled\"]"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_130",
+  "page": "/admin/master/console/#/master/realm-settings/localization",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"add-bundle-button\"]"
+  },
+  "before_text": "Add message bundle",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_131",
+  "page": "/admin/master/console/#/master/realm-settings/security-defenses",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-xFrameOptions\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_132",
+  "page": "/admin/master/console/#/master/realm-settings/security-defenses",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"xFrameOptions\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_133",
+  "page": "/admin/master/console/#/master/realm-settings/security-defenses",
+  "locator": {
+   "by": "id",
+   "value": "xFrameOptions"
+  },
+  "before_text": "SAMEORIGIN",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_134",
+  "page": "/admin/master/console/#/master/realm-settings/security-defenses",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-contentSecurityPolicy\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_135",
+  "page": "/admin/master/console/#/master/realm-settings/security-defenses",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"contentSecurityPolicy\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_136",
+  "page": "/admin/master/console/#/master/realm-settings/security-defenses",
+  "locator": {
+   "by": "id",
+   "value": "contentSecurityPolicy"
+  },
+  "before_text": "frame-src 'self'; frame-ancestors 'self'; object-src 'none';",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_137",
+  "page": "/admin/master/console/#/master/realm-settings/security-defenses",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-contentSecurityPolicyReportOnly\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_138",
+  "page": "/admin/master/console/#/master/realm-settings/security-defenses",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"contentSecurityPolicyReportOnly\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_139",
+  "page": "/admin/master/console/#/master/realm-settings/security-defenses",
+  "locator": {
+   "by": "id",
+   "value": "contentSecurityPolicyReportOnly"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_140",
+  "page": "/admin/master/console/#/master/realm-settings/security-defenses",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-xContentTypeOptions\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_141",
+  "page": "/admin/master/console/#/master/realm-settings/security-defenses",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"xContentTypeOptions\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_142",
+  "page": "/admin/master/console/#/master/realm-settings/security-defenses",
+  "locator": {
+   "by": "id",
+   "value": "xContentTypeOptions"
+  },
+  "before_text": "nosniff",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_143",
+  "page": "/admin/master/console/#/master/realm-settings/security-defenses",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-xRobotsTag\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_144",
+  "page": "/admin/master/console/#/master/realm-settings/security-defenses",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"xRobotsTag\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_145",
+  "page": "/admin/master/console/#/master/realm-settings/security-defenses",
+  "locator": {
+   "by": "id",
+   "value": "xRobotsTag"
+  },
+  "before_text": "none",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_146",
+  "page": "/admin/master/console/#/master/realm-settings/security-defenses",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-xXSSProtection\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_147",
+  "page": "/admin/master/console/#/master/realm-settings/security-defenses",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"xXSSProtection\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_148",
+  "page": "/admin/master/console/#/master/realm-settings/security-defenses",
+  "locator": {
+   "by": "id",
+   "value": "xXSSProtection"
+  },
+  "before_text": "1; mode=block",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_149",
+  "page": "/admin/master/console/#/master/realm-settings/security-defenses",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-strictTransportSecurity\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_150",
+  "page": "/admin/master/console/#/master/realm-settings/security-defenses",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"strictTransportSecurity\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_151",
+  "page": "/admin/master/console/#/master/realm-settings/security-defenses",
+  "locator": {
+   "by": "id",
+   "value": "strictTransportSecurity"
+  },
+  "before_text": "max-age=31536000; includeSubDomains",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_152",
+  "page": "/admin/master/console/#/master/realm-settings/security-defenses",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-referrerPolicy\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_153",
+  "page": "/admin/master/console/#/master/realm-settings/security-defenses",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"referrerPolicy\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_154",
+  "page": "/admin/master/console/#/master/realm-settings/security-defenses",
+  "locator": {
+   "by": "id",
+   "value": "referrerPolicy"
+  },
+  "before_text": "no-referrer",
+  "tag": "input"
+ },
+ {
+  "id": "key2205_155",
+  "page": "/admin/master/console/#/master/realm-settings/sessions",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:SSOSessionIdle\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_156",
+  "page": "/admin/master/console/#/master/realm-settings/sessions",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:SSOSessionIdle\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_157",
+  "page": "/admin/master/console/#/master/realm-settings/sessions",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:SSOSessionMax\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_158",
+  "page": "/admin/master/console/#/master/realm-settings/sessions",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:SSOSessionMax\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_159",
+  "page": "/admin/master/console/#/master/realm-settings/sessions",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:SSOSessionIdleRememberMe\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_160",
+  "page": "/admin/master/console/#/master/realm-settings/sessions",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:SSOSessionIdleRememberMe\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_161",
+  "page": "/admin/master/console/#/master/realm-settings/sessions",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:SSOSessionMaxRememberMe\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_162",
+  "page": "/admin/master/console/#/master/realm-settings/sessions",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:SSOSessionMaxRememberMe\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_163",
+  "page": "/admin/master/console/#/master/realm-settings/sessions",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:clientSessionIdle\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_164",
+  "page": "/admin/master/console/#/master/realm-settings/sessions",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:clientSessionIdle\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_165",
+  "page": "/admin/master/console/#/master/realm-settings/sessions",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:clientSessionMax\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_166",
+  "page": "/admin/master/console/#/master/realm-settings/sessions",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:clientSessionMax\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_167",
+  "page": "/admin/master/console/#/master/realm-settings/sessions",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:offlineSessionIdle\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_168",
+  "page": "/admin/master/console/#/master/realm-settings/sessions",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:offlineSessionIdle\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_169",
+  "page": "/admin/master/console/#/master/realm-settings/sessions",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:offlineSessionMaxLimited\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_170",
+  "page": "/admin/master/console/#/master/realm-settings/sessions",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:offlineSessionMaxLimited\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_171",
+  "page": "/admin/master/console/#/master/realm-settings/sessions",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:loginTimeout\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_172",
+  "page": "/admin/master/console/#/master/realm-settings/sessions",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:loginTimeout\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_173",
+  "page": "/admin/master/console/#/master/realm-settings/sessions",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:loginActionTimeout\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_174",
+  "page": "/admin/master/console/#/master/realm-settings/sessions",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:loginActionTimeout\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_175",
+  "page": "/admin/master/console/#/master/realm-settings/tokens",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:algorithm\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_176",
+  "page": "/admin/master/console/#/master/realm-settings/tokens",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:algorithm\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_177",
+  "page": "/admin/master/console/#/master/realm-settings/tokens",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:oAuthDeviceCodeLifespan\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_178",
+  "page": "/admin/master/console/#/master/realm-settings/tokens",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:oAuthDeviceCodeLifespan\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_179",
+  "page": "/admin/master/console/#/master/realm-settings/tokens",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:oAuthDevicePollingInterval\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_180",
+  "page": "/admin/master/console/#/master/realm-settings/tokens",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:oAuthDevicePollingInterval\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_181",
+  "page": "/admin/master/console/#/master/realm-settings/tokens",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:shortVerificationUri\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_182",
+  "page": "/admin/master/console/#/master/realm-settings/tokens",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:shortVerificationUri\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_183",
+  "page": "/admin/master/console/#/master/realm-settings/tokens",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:revokeRefreshToken\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_184",
+  "page": "/admin/master/console/#/master/realm-settings/tokens",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:revokeRefreshToken\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_185",
+  "page": "/admin/master/console/#/master/realm-settings/tokens",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:accessTokenLifespan\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_186",
+  "page": "/admin/master/console/#/master/realm-settings/tokens",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:accessTokenLifespan\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_187",
+  "page": "/admin/master/console/#/master/realm-settings/tokens",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:accessTokenLifespanImplicitFlow\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_188",
+  "page": "/admin/master/console/#/master/realm-settings/tokens",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:accessTokenLifespanImplicitFlow\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_189",
+  "page": "/admin/master/console/#/master/realm-settings/tokens",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:clientLoginTimeout\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_190",
+  "page": "/admin/master/console/#/master/realm-settings/tokens",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:clientLoginTimeout\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_191",
+  "page": "/admin/master/console/#/master/realm-settings/tokens",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:userInitiatedActionLifespan\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_192",
+  "page": "/admin/master/console/#/master/realm-settings/tokens",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:userInitiatedActionLifespan\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_193",
+  "page": "/admin/master/console/#/master/realm-settings/tokens",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"help-label-realm-settings:defaultAdminInitiated\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_194",
+  "page": "/admin/master/console/#/master/realm-settings/tokens",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"realm-settings:defaultAdminInitiated\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_195",
+  "page": "/admin/master/console/#/master/realm-settings/client-policies",
+  "locator": {
+   "by": "id",
+   "value": "realm-settings:profiles-top-toggle"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "key2205_196",
+  "page": "/admin/master/console/#/master/realm-settings/client-policies",
+  "locator": {
+   "by": "id",
+   "value": "realm-settings:profiles-bottom-toggle"
+  },
+  "before_text": "",
+  "tag": "button"
+ }
+]

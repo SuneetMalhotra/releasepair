@@ -1,0 +1,182 @@
+[
+ {
+  "id": "keys2205_001",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "id",
+   "value": "kc-display-name"
+  },
+  "before_text": "Keycloak",
+  "tag": "input"
+ },
+ {
+  "id": "keys2205_002",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "id",
+   "value": "kc-frontend-url"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "keys2205_003",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "id",
+   "value": "kc-require-ssl"
+  },
+  "before_text": "External requests",
+  "tag": "button"
+ },
+ {
+  "id": "keys2205_004",
+  "page": "/admin/master/console/#/master/clients/add-client",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"cancel\"]"
+  },
+  "before_text": "Cancel",
+  "tag": "button"
+ },
+ {
+  "id": "keys2205_005",
+  "page": "/admin/master/console/#/master/clients/add-client",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"next\"]"
+  },
+  "before_text": "Next",
+  "tag": "button"
+ },
+ {
+  "id": "keys2205_006",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "id",
+   "value": "kc-consent-screen-text"
+  },
+  "before_text": "",
+  "tag": "textarea"
+ },
+ {
+  "id": "keys2205_007",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "id",
+   "value": "kc-description"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "keys2205_008",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "id",
+   "value": "kc-gui-order"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "keys2205_009",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "id",
+   "value": "kc-name"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "keys2205_010",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"from-display-name\"]"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "keys2205_011",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sender-email-address\"]"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "keys2205_012",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "id",
+   "value": "kc-authentication-switch"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "keys2205_013",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "id",
+   "value": "kc-host"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "keys2205_014",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "id",
+   "value": "kc-port"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "keys2205_015",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "id",
+   "value": "kc-reply-to"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "keys2205_016",
+  "page": "/admin/master/console/#/master/realm-settings/localization",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"add-bundle-button\"]"
+  },
+  "before_text": "Add message bundle",
+  "tag": "button"
+ },
+ {
+  "id": "keys2205_017",
+  "page": "/admin/master/console/#/master/realm-settings/localization",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"internationalization-disabled\"]"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "keys2205_018",
+  "page": "/admin/master/console/#/master/realm-settings/security-defenses",
+  "locator": {
+   "by": "id",
+   "value": "xFrameOptions"
+  },
+  "before_text": "SAMEORIGIN",
+  "tag": "input"
+ }
+]

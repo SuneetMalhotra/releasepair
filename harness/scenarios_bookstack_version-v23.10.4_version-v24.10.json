@@ -1,0 +1,22 @@
+[
+ {
+  "id": "booversi_001",
+  "page": "/create-shelf",
+  "locator": {
+   "by": "id",
+   "value": "description"
+  },
+  "before_text": "",
+  "tag": "textarea"
+ },
+ {
+  "id": "booversi_002",
+  "page": "/create-shelf",
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"description\"]"
+  },
+  "before_text": "",
+  "tag": "textarea"
+ }
+]

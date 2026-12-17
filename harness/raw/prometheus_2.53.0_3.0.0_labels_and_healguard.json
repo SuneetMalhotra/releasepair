@@ -1,0 +1,149 @@
+{
+ "healguard_version": "0.2.0",
+ "rows": [
+  {
+   "id": "pro2530_001",
+   "locator": "use-local-time-checkbox",
+   "score": 0.6826785714285715,
+   "original": "checkbox \"use local time\"",
+   "picked": "radio \"\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"checkbox\" -> \"radio\""
+   ]
+  },
+  {
+   "id": "pro2530_002",
+   "locator": "query-history-checkbox",
+   "score": 0.6826785714285715,
+   "original": "checkbox \"enable query history\"",
+   "picked": "radio \"\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"checkbox\" -> \"radio\""
+   ]
+  },
+  {
+   "id": "pro2530_003",
+   "locator": "autocomplete-checkbox",
+   "score": 0.6992857142857143,
+   "original": "checkbox \"enable autocomplete\"",
+   "picked": "radio \"\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"checkbox\" -> \"radio\""
+   ]
+  },
+  {
+   "id": "pro2530_004",
+   "locator": "highlighting-checkbox",
+   "score": 0.6992857142857143,
+   "original": "checkbox \"enable highlighting\"",
+   "picked": "radio \"\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"checkbox\" -> \"radio\""
+   ]
+  },
+  {
+   "id": "pro2530_005",
+   "locator": "linter-checkbox",
+   "score": 0.6992857142857143,
+   "original": "checkbox \"enable linter\"",
+   "picked": "radio \"\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"checkbox\" -> \"radio\""
+   ]
+  },
+  {
+   "id": "pro2530_006",
+   "locator": "inactive-toggler",
+   "score": 0.6992857142857143,
+   "original": "checkbox \"inactive (0)\"",
+   "picked": "radio \"\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"checkbox\" -> \"radio\""
+   ]
+  },
+  {
+   "id": "pro2530_007",
+   "locator": "pending-toggler",
+   "score": 0.6992857142857143,
+   "original": "checkbox \"pending (0)\"",
+   "picked": "radio \"\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"checkbox\" -> \"radio\""
+   ]
+  },
+  {
+   "id": "pro2530_008",
+   "locator": "firing-toggler",
+   "score": 0.6992857142857143,
+   "original": "checkbox \"firing (0)\"",
+   "picked": "radio \"\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"checkbox\" -> \"radio\""
+   ]
+  },
+  {
+   "id": "pro2530_009",
+   "locator": "show-annotations-toggler",
+   "score": 0.6850299662198975,
+   "original": "checkbox \"show annotations\"",
+   "picked": "textbox \"filter by rule name or labels\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"checkbox\" -> \"textbox\""
+   ]
+  },
+  {
+   "id": "pro2530_010",
+   "locator": "healthy-toggler",
+   "score": 0.6992857142857143,
+   "original": "checkbox \"healthy\"",
+   "picked": "radio \"\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"checkbox\" -> \"radio\""
+   ]
+  },
+  {
+   "id": "pro2530_011",
+   "locator": "unhealthy-toggler",
+   "score": 0.6992857142857143,
+   "original": "checkbox \"unhealthy\"",
+   "picked": "radio \"\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"checkbox\" -> \"radio\""
+   ]
+  },
+  {
+   "id": "pro2530_012",
+   "locator": "unknown-toggler",
+   "score": 0.6992857142857143,
+   "original": "checkbox \"unknown\"",
+   "picked": "radio \"\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "role changed: \"checkbox\" -> \"radio\""
+   ]
+  }
+ ]
+}

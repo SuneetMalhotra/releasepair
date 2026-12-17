@@ -1,0 +1,79 @@
+[
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"idInput\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"idInput\" placeholder=\"Lookup by Trace ID...\" class=\"ant-input\" type=\"text\" value=\"\">",
+  "page": "/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "rc_select_0"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"search\" autocomplete=\"off\" class=\"ant-select-selection-search-input\" role=\"combobox\" aria-haspopup=\"listbox\" aria-owns=\"rc_select_0_list\" aria-autocomplete=\"list\" aria-controls=\"rc_select_0_list\" aria-activedescendant=\"rc_select_0_list_0\" value=\"\" id=\"rc_select_0\">",
+  "page": "/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "rc_select_1"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"search\" disabled=\"\" autocomplete=\"off\" class=\"ant-select-selection-search-input\" role=\"combobox\" aria-expanded=\"false\" aria-haspopup=\"listbox\" aria-owns=\"rc_select_1_list\" aria-autocomplete=\"list\" aria-controls=\"rc_select_1_list\" aria-activedescendant=\"rc_select_1_list_0\" value=\"\" id=\"r",
+  "page": "/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "rc_select_2"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"search\" autocomplete=\"off\" class=\"ant-select-selection-search-input\" role=\"combobox\" aria-haspopup=\"listbox\" aria-owns=\"rc_select_2_list\" aria-autocomplete=\"list\" aria-controls=\"rc_select_2_list\" aria-activedescendant=\"rc_select_2_list_0\" value=\"\" id=\"rc_select_2\">",
+  "page": "/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"idInput\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"idInput\" placeholder=\"Lookup by Trace ID...\" class=\"ant-input\" type=\"text\" value=\"\">",
+  "page": "/dependencies",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"idInput\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"idInput\" placeholder=\"Lookup by Trace ID...\" class=\"ant-input\" type=\"text\" value=\"\">",
+  "page": "/monitor",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"idInput\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"idInput\" placeholder=\"Lookup by Trace ID...\" class=\"ant-input\" type=\"text\" value=\"\">",
+  "page": "/trace/compare",
+  "count_after": 1
+ }
+]

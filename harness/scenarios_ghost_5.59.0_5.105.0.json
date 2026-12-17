@@ -1,0 +1,42 @@
+[
+ {
+  "id": "gho5590_001",
+  "page": "/ghost/#/posts/analytics/6b230bf654789b00014d9ff6/",
+  "locator": {
+   "by": "id",
+   "value": "tab-ember30"
+  },
+  "before_text": "Conversions",
+  "tag": "button"
+ },
+ {
+  "id": "gho5590_002",
+  "page": "/ghost/#/settings/design/",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Change theme\"]"
+  },
+  "before_text": "",
+  "tag": "a"
+ },
+ {
+  "id": "gho5590_003",
+  "page": "/ghost/#/settings/newsletters/",
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"email-newsletter-enabled\"]"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "gho5590_004",
+  "page": "/ghost/#/settings/history/",
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"selectSearchTerm\"]"
+  },
+  "before_text": "",
+  "tag": "input"
+ }
+]

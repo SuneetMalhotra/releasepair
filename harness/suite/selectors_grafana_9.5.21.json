@@ -1,0 +1,1252 @@
+[
+{
+"by": "css",
+"value": "[aria-label=\"Username input field\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Password input field\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Login button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Skip change password button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Data source settings page name input field\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Data source settings page Delete button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Data source settings page read only message\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Data source settings page Save and Test button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Data source settings page Alert\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Datasource settings page basic settings\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Confirm Modal Danger Button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Add new panel\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Add new row\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Add new panel from panel library\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Dashboard navigation\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Dashboard navigation\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid public dashboard tag\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Dashboard submenu\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid template variable\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Variable options\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid dashboard-settings-close\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Dashboard settings page delete dashboard button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Dashboard settings aside actions Save button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Dashboard settings aside actions Save As button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Time zone picker select container\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Tab General\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Call to action button Add annotation query\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Call to action button Add annotation query\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Annotations settings name input\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Call to action button Add variable\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Call to action button Add variable\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Variable editor New variable button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Variable editor Table\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Variable editor Header link\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Variable editor Header mode New\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Variable editor Header mode Edit\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Variable editor Form Name field\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Variable editor Form Name field\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Variable editor Form Type select\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Variable editor Form Type select\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Variable editor Form Label field\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Variable editor Form Label field\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Variable editor Form Hide select\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Variable editor Form Hide select\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Variable editor Form Multi switch\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Variable editor Form IncludeAll switch\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Variable editor Form IncludeAll field\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Variable editor Form IncludeAll field\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Variable editor Preview of Values option\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Variable editor Submit button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Variable editor Apply button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Data source picker select container\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Variable editor Form Query Refresh select\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Variable editor Form Query Refresh select\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Variable editor Form Query RegEx field\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Variable editor Form Query RegEx field\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Variable editor Form Query Sort select\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Variable editor Form Query Sort select\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Variable editor Form Default Variable Query Editor textarea\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Variable editor Form Query UseTags switch\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Variable editor Form Query TagsQuery field\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Variable editor Form Query TagsValuesQuery field\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Variable editor Form Constant Query field\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Variable editor Form Constant Query field\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid datasource variable datasource type\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Variable editor Form TextBox Query field\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Variable editor Form TextBox Query field\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid custom-variable-input\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid interval variable intervals input\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Save dashboard title field\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Save dashboard button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Dashboard settings Save Dashboard Modal Save button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Dashboard settings Save Dashboard Modal Save variables checkbox\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Dashboard settings Save Dashboard Modal Save timerange checkbox\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Link to rendered image\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Share dashboard or panel\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Tab Public dashboard\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid public dashboard will be public checkbox\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid public dashboard limited datasources checkbox\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid public dashboard cost may increase checkbox\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid public dashboard pause switch\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid public dashboard on off switch for annotations\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid public dashboard create button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid public dashboard delete button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid public dashboard copy url input\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid public dashboard copy url button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid public dashboard disabled template variables alert\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid public dashboard unsupported data sources alert\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid public dashboard no upsert permissions alert\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid public dashboard on off switch for time range\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid email sharing config container\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid public dashboard share type\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid public dashboard email sharing input\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid public dashboard email sharing invite button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid public dashboard email sharing list\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid public dashboard delete email button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid public dashboard reshare link button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"public-dashboard-page\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"public-dashboard-not-available\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"public-dashboard-title\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"public-dashboard-paused-description\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"request-view-access-form\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"request-view-access-recipient-input\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"request-view-access-submit-button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Explore\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Explore Graph\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Explore Table\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid explorer scroll view\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Plugins list page\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Plugins list\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Plugins list item\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Unsigned plugins notice\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Plugin page\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Plugin signature info\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Plugin disabled info\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Playlist name\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Playlist interval\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Delete playlist item\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"public-dashboard-link-button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"public-dashboard-configuration-button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"public-dashboard-remove-button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid TimePicker Open Button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Time Range from field\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Time Range to field\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid TimePicker submit button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Time Range calendar\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Open time range calendar\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Close time range Calendar\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid-absolute-time-range-narrow\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Role to add new permission to\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Built-in role picker\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Permission Level\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Test Data Query scenario select container\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Test Data Query scenario select\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"TestData max\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"TestData min\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"TestData noise\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"TestData series count\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"TestData spread\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"TestData start value\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"TestData drop values\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Datasource HTTP settings url\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Trace ID\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Add exemplar config button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Internal link switch\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Exemplar marker\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"SubMenu container\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"SubMenu icon\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Graph container\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Legend section\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"gpl show legend\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Bar gauge value\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Bar gauge value\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Pie Chart Slice\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"table header\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"table-footer\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Drawer expand\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Drawer contract\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Drawer close\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Panel editor content\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Panel editor option pane content\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Panel editor option pane select\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Panel editor data pane content\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Apply changes and go back to dashboard\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"toggle-viz-picker\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"toggle-viz-options\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"toggle-table-view\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"show measure tools\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Panel inspector Data content\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Panel inspector Stats content\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Panel inspector Json content\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Panel inspector Query content\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Panel inspector Query refresh button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"RefreshPicker run button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"RefreshPicker interval button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid RefreshPicker run button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid RefreshPicker interval button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Query editor tab content\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Query inspector button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Rich history button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Query editor add query button\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Query text\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Query editor row\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Alert editor tab content\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Transform editor tab content\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Transform mode label\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Transform calculations label\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"root Action field property editor\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"root Location field property editor\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Auto location option\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Coords location option\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"root Latitude field field property editor\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"root Longitude field field property editor\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Geohash location option\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"root Geohash field field property editor\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Lookup location option\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"root Lookup field field property editor\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"root Gazetteer field property editor\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"search transformations\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Configuration\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Toggle menu\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Reporting\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Nav menu item\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Nav toolbar\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Go Back\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Select option\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Field config editor content\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Field overrides editor content\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Folder picker select container\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Folder picker select container\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Select a folder\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Readonly folder picker select container\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Select a data source\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Time zone picker select container\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Choose starting day of the week\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Choose starting day of the week\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid SpanBar--wrapper\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Query field\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Query patterns\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Select label\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Select value\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Select match operator\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Search section\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Search section\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Search items\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Search items\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Search cards\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Dashboard search item\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Dashboard link container\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Dashboard link dropdown\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid Dashboard link\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Loading indicator\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Data link\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Code editor container\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid-import-dashboard-textarea\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid-load-dashboard\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid-import-dashboard-title\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid-import-dashboard-submit\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Unified alert editor tab content\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid-colorswatch\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid-user-profile-save\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid-shared-prefs-save\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid-user-orgs-table\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid-user-sessions-table\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid-file-upload-input-field\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid-file-upload-file-name\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"debug-overlay\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Role\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[aria-label=\"Dashboard insights\"]",
+"src": "e2e-selectors"
+},
+{
+"by": "css",
+"value": "[data-testid=\"data-testid variable-option\"]",
+"src": "e2e-selectors"
+}
+]

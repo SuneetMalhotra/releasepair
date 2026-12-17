@@ -1,0 +1,202 @@
+[
+ {
+  "id": "gra10410_001",
+  "page": "/dashboard/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Save dashboard\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gra10410_002",
+  "page": "/dashboard/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard settings\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gra10410_003",
+  "page": "/dashboard/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Refresh dashboard\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gra10410_004",
+  "page": "/dashboards",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Call to action button Create Dashboard\"]"
+  },
+  "before_text": "Create Dashboard",
+  "tag": "a"
+ },
+ {
+  "id": "gra10410_005",
+  "page": "/explore",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Open shortened link menu\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gra10410_006",
+  "page": "/explore",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add to dashboard\"]"
+  },
+  "before_text": "Add to dashboard",
+  "tag": "button"
+ },
+ {
+  "id": "gra10410_007",
+  "page": "/explore",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Disable query\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gra10410_008",
+  "page": "/explore",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Disable query\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gra10410_009",
+  "page": "/alerting/list",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Call to action button New alert rule\"]"
+  },
+  "before_text": "New alert rule",
+  "tag": "a"
+ },
+ {
+  "id": "gra10410_010",
+  "page": "/alerting/list",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Call to action button New recording rule\"]"
+  },
+  "before_text": "New recording rule",
+  "tag": "a"
+ },
+ {
+  "id": "gra10410_011",
+  "page": "/alerting/notifications",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Choose Alertmanager\"]"
+  },
+  "before_text": "",
+  "tag": "input"
+ },
+ {
+  "id": "gra10410_012",
+  "page": "/alerting/notifications",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Tab Contact Points\"]"
+  },
+  "before_text": "Contact Points1",
+  "tag": "button"
+ },
+ {
+  "id": "gra10410_013",
+  "page": "/alerting/notifications",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Tab Notification Templates\"]"
+  },
+  "before_text": "Notification Templates",
+  "tag": "button"
+ },
+ {
+  "id": "gra10410_014",
+  "page": "/alerting/notifications",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"more-actions\"]"
+  },
+  "before_text": "More",
+  "tag": "button"
+ },
+ {
+  "id": "gra10410_015",
+  "page": "/alerting/notifications",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"more-actions\"]"
+  },
+  "before_text": "More",
+  "tag": "button"
+ },
+ {
+  "id": "gra10410_016",
+  "page": "/playlists",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Call to action button Create Playlist\"]"
+  },
+  "before_text": "Create Playlist",
+  "tag": "a"
+ },
+ {
+  "id": "gra10410_017",
+  "page": "/datasources",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Call to action button Add data source\"]"
+  },
+  "before_text": "Add data source",
+  "tag": "a"
+ },
+ {
+  "id": "gra10410_018",
+  "page": "/org/teams",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Call to action button  New team\"]"
+  },
+  "before_text": "New team",
+  "tag": "a"
+ },
+ {
+  "id": "gra10410_019",
+  "page": "/alerting/silences",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Call to action button Create silence\"]"
+  },
+  "before_text": "Create silence",
+  "tag": "a"
+ },
+ {
+  "id": "gra10410_020",
+  "page": "/org/serviceaccounts",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Call to action button Add service account\"]"
+  },
+  "before_text": "Add service account",
+  "tag": "a"
+ }
+]

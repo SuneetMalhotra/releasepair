@@ -1,0 +1,132 @@
+[
+ {
+  "id": "pro2530_001",
+  "page": "/graph",
+  "locator": {
+   "by": "id",
+   "value": "use-local-time-checkbox"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "pro2530_002",
+  "page": "/graph",
+  "locator": {
+   "by": "id",
+   "value": "query-history-checkbox"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "pro2530_003",
+  "page": "/graph",
+  "locator": {
+   "by": "id",
+   "value": "autocomplete-checkbox"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "pro2530_004",
+  "page": "/graph",
+  "locator": {
+   "by": "id",
+   "value": "highlighting-checkbox"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "pro2530_005",
+  "page": "/graph",
+  "locator": {
+   "by": "id",
+   "value": "linter-checkbox"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "pro2530_006",
+  "page": "/alerts",
+  "locator": {
+   "by": "id",
+   "value": "inactive-toggler"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "pro2530_007",
+  "page": "/alerts",
+  "locator": {
+   "by": "id",
+   "value": "pending-toggler"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "pro2530_008",
+  "page": "/alerts",
+  "locator": {
+   "by": "id",
+   "value": "firing-toggler"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "pro2530_009",
+  "page": "/alerts",
+  "locator": {
+   "by": "id",
+   "value": "show-annotations-toggler"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "pro2530_010",
+  "page": "/targets",
+  "locator": {
+   "by": "id",
+   "value": "healthy-toggler"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "pro2530_011",
+  "page": "/targets",
+  "locator": {
+   "by": "id",
+   "value": "unhealthy-toggler"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "pro2530_012",
+  "page": "/targets",
+  "locator": {
+   "by": "id",
+   "value": "unknown-toggler"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "pro2530_013",
+  "page": "/targets",
+  "locator": {
+   "by": "id",
+   "value": "pool-prometheus"
+  },
+  "before_text": "prometheus (1/1 up)",
+  "tag": "a"
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"post ​/pet\"]"
+  },
+  "tag": "button",
+  "text": "POST\n/pet\nAdd a new pet to the store",
+  "html": "<button aria-label=\"post ​/pet\" aria-expanded=\"false\" class=\"opblock-summary-control\"><span class=\"opblock-summary-method\">POST</span><span class=\"opblock-summary-path\" data-path=\"/pet\"><a class=\"nostyle\" href=\"#/pet/addPet\"><span>/pet</span></a></span><div class=\"opblock-summary-description\">Add a ",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"put ​/pet\"]"
+  },
+  "tag": "button",
+  "text": "PUT\n/pet\nUpdate an existing pet",
+  "html": "<button aria-label=\"put ​/pet\" aria-expanded=\"false\" class=\"opblock-summary-control\"><span class=\"opblock-summary-method\">PUT</span><span class=\"opblock-summary-path\" data-path=\"/pet\"><a class=\"nostyle\" href=\"#/pet/updatePet\"><span>/pet</span></a></span><div class=\"opblock-summary-description\">Updat",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"get ​/pet​/findByStatus\"]"
+  },
+  "tag": "button",
+  "text": "GET\n/pet/findByStatus\nFinds Pets by status",
+  "html": "<button aria-label=\"get ​/pet​/findByStatus\" aria-expanded=\"false\" class=\"opblock-summary-control\"><span class=\"opblock-summary-method\">GET</span><span class=\"opblock-summary-path\" data-path=\"/pet/findByStatus\"><a class=\"nostyle\" href=\"#/pet/findPetsByStatus\"><span>/pet<wbr>/findByStatus</span></a><",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"get ​/pet​/findByTags\"]"
+  },
+  "tag": "button",
+  "text": "GET\n/pet/findByTags\nFinds Pets by tags",
+  "html": "<button aria-label=\"get ​/pet​/findByTags\" aria-expanded=\"false\" class=\"opblock-summary-control\"><span class=\"opblock-summary-method\">GET</span><span class=\"opblock-summary-path__deprecated\" data-path=\"/pet/findByTags\"><a class=\"nostyle\" href=\"#/pet/findPetsByTags\"><span>/pet<wbr>/findByTags</span><",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"get ​/pet​/{petId}\"]"
+  },
+  "tag": "button",
+  "text": "GET\n/pet/{petId}\nFind pet by ID",
+  "html": "<button aria-label=\"get ​/pet​/{petId}\" aria-expanded=\"false\" class=\"opblock-summary-control\"><span class=\"opblock-summary-method\">GET</span><span class=\"opblock-summary-path\" data-path=\"/pet/{petId}\"><a class=\"nostyle\" href=\"#/pet/getPetById\"><span>/pet<wbr>/{petId}</span></a></span><div class=\"opb",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"post ​/pet​/{petId}\"]"
+  },
+  "tag": "button",
+  "text": "POST\n/pet/{petId}\nUpdates a pet in the store with form data",
+  "html": "<button aria-label=\"post ​/pet​/{petId}\" aria-expanded=\"false\" class=\"opblock-summary-control\"><span class=\"opblock-summary-method\">POST</span><span class=\"opblock-summary-path\" data-path=\"/pet/{petId}\"><a class=\"nostyle\" href=\"#/pet/updatePetWithForm\"><span>/pet<wbr>/{petId}</span></a></span><div c",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"delete ​/pet​/{petId}\"]"
+  },
+  "tag": "button",
+  "text": "DELETE\n/pet/{petId}\nDeletes a pet",
+  "html": "<button aria-label=\"delete ​/pet​/{petId}\" aria-expanded=\"false\" class=\"opblock-summary-control\"><span class=\"opblock-summary-method\">DELETE</span><span class=\"opblock-summary-path\" data-path=\"/pet/{petId}\"><a class=\"nostyle\" href=\"#/pet/deletePet\"><span>/pet<wbr>/{petId}</span></a></span><div class",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"post ​/pet​/{petId}​/uploadImage\"]"
+  },
+  "tag": "button",
+  "text": "POST\n/pet/{petId}/uploadImage\nuploads an image",
+  "html": "<button aria-label=\"post ​/pet​/{petId}​/uploadImage\" aria-expanded=\"false\" class=\"opblock-summary-control\"><span class=\"opblock-summary-method\">POST</span><span class=\"opblock-summary-path\" data-path=\"/pet/{petId}/uploadImage\"><a class=\"nostyle\" href=\"#/pet/uploadFile\"><span>/pet<wbr>/{petId}<wbr>/",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"get ​/store​/inventory\"]"
+  },
+  "tag": "button",
+  "text": "GET\n/store/inventory\nReturns pet inventories by status",
+  "html": "<button aria-label=\"get ​/store​/inventory\" aria-expanded=\"false\" class=\"opblock-summary-control\"><span class=\"opblock-summary-method\">GET</span><span class=\"opblock-summary-path\" data-path=\"/store/inventory\"><a class=\"nostyle\" href=\"#/store/getInventory\"><span>/store<wbr>/inventory</span></a></span",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"get ​/store​/order​/{orderId}\"]"
+  },
+  "tag": "button",
+  "text": "GET\n/store/order/{orderId}\nFind purchase order by ID",
+  "html": "<button aria-label=\"get ​/store​/order​/{orderId}\" aria-expanded=\"false\" class=\"opblock-summary-control\"><span class=\"opblock-summary-method\">GET</span><span class=\"opblock-summary-path\" data-path=\"/store/order/{orderId}\"><a class=\"nostyle\" href=\"#/store/getOrderById\"><span>/store<wbr>/order<wbr>/{o",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"delete ​/store​/order​/{orderId}\"]"
+  },
+  "tag": "button",
+  "text": "DELETE\n/store/order/{orderId}\nDelete purchase order by ID",
+  "html": "<button aria-label=\"delete ​/store​/order​/{orderId}\" aria-expanded=\"false\" class=\"opblock-summary-control\"><span class=\"opblock-summary-method\">DELETE</span><span class=\"opblock-summary-path\" data-path=\"/store/order/{orderId}\"><a class=\"nostyle\" href=\"#/store/deleteOrder\"><span>/store<wbr>/order<wb",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"post ​/store​/order\"]"
+  },
+  "tag": "button",
+  "text": "POST\n/store/order\nPlace an order for a pet",
+  "html": "<button aria-label=\"post ​/store​/order\" aria-expanded=\"false\" class=\"opblock-summary-control\"><span class=\"opblock-summary-method\">POST</span><span class=\"opblock-summary-path\" data-path=\"/store/order\"><a class=\"nostyle\" href=\"#/store/placeOrder\"><span>/store<wbr>/order</span></a></span><div class=",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"post ​/user\"]"
+  },
+  "tag": "button",
+  "text": "POST\n/user\nCreate user",
+  "html": "<button aria-label=\"post ​/user\" aria-expanded=\"false\" class=\"opblock-summary-control\"><span class=\"opblock-summary-method\">POST</span><span class=\"opblock-summary-path\" data-path=\"/user\"><a class=\"nostyle\" href=\"#/user/createUser\"><span>/user</span></a></span><div class=\"opblock-summary-description",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"get ​/user​/logout\"]"
+  },
+  "tag": "button",
+  "text": "GET\n/user/logout\nLogs out current logged in user session",
+  "html": "<button aria-label=\"get ​/user​/logout\" aria-expanded=\"false\" class=\"opblock-summary-control\"><span class=\"opblock-summary-method\">GET</span><span class=\"opblock-summary-path\" data-path=\"/user/logout\"><a class=\"nostyle\" href=\"#/user/logoutUser\"><span>/user<wbr>/logout</span></a></span><div class=\"op",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"post ​/user​/createWithArray\"]"
+  },
+  "tag": "button",
+  "text": "POST\n/user/createWithArray\nCreates list of users with given ",
+  "html": "<button aria-label=\"post ​/user​/createWithArray\" aria-expanded=\"false\" class=\"opblock-summary-control\"><span class=\"opblock-summary-method\">POST</span><span class=\"opblock-summary-path\" data-path=\"/user/createWithArray\"><a class=\"nostyle\" href=\"#/user/createUsersWithArrayInput\"><span>/user<wbr>/cre",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"post ​/user​/createWithList\"]"
+  },
+  "tag": "button",
+  "text": "POST\n/user/createWithList\nCreates list of users with given i",
+  "html": "<button aria-label=\"post ​/user​/createWithList\" aria-expanded=\"false\" class=\"opblock-summary-control\"><span class=\"opblock-summary-method\">POST</span><span class=\"opblock-summary-path\" data-path=\"/user/createWithList\"><a class=\"nostyle\" href=\"#/user/createUsersWithListInput\"><span>/user<wbr>/create",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"get ​/user​/{username}\"]"
+  },
+  "tag": "button",
+  "text": "GET\n/user/{username}\nGet user by user name",
+  "html": "<button aria-label=\"get ​/user​/{username}\" aria-expanded=\"false\" class=\"opblock-summary-control\"><span class=\"opblock-summary-method\">GET</span><span class=\"opblock-summary-path\" data-path=\"/user/{username}\"><a class=\"nostyle\" href=\"#/user/getUserByName\"><span>/user<wbr>/{username}</span></a></span",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"put ​/user​/{username}\"]"
+  },
+  "tag": "button",
+  "text": "PUT\n/user/{username}\nUpdated user",
+  "html": "<button aria-label=\"put ​/user​/{username}\" aria-expanded=\"false\" class=\"opblock-summary-control\"><span class=\"opblock-summary-method\">PUT</span><span class=\"opblock-summary-path\" data-path=\"/user/{username}\"><a class=\"nostyle\" href=\"#/user/updateUser\"><span>/user<wbr>/{username}</span></a></span><d",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"delete ​/user​/{username}\"]"
+  },
+  "tag": "button",
+  "text": "DELETE\n/user/{username}\nDelete user",
+  "html": "<button aria-label=\"delete ​/user​/{username}\" aria-expanded=\"false\" class=\"opblock-summary-control\"><span class=\"opblock-summary-method\">DELETE</span><span class=\"opblock-summary-path\" data-path=\"/user/{username}\"><a class=\"nostyle\" href=\"#/user/deleteUser\"><span>/user<wbr>/{username}</span></a></s",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"get ​/user​/login\"]"
+  },
+  "tag": "button",
+  "text": "GET\n/user/login\nLogs user into the system",
+  "html": "<button aria-label=\"get ​/user​/login\" aria-expanded=\"false\" class=\"opblock-summary-control\"><span class=\"opblock-summary-method\">GET</span><span class=\"opblock-summary-path\" data-path=\"/user/login\"><a class=\"nostyle\" href=\"#/user/loginUser\"><span>/user<wbr>/login</span></a></span><div class=\"opbloc",
+  "page": "/",
+  "count_after": 1
+ }
+]

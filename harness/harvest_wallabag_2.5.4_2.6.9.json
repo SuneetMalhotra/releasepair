@@ -1,0 +1,2092 @@
+[
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-add"
+  },
+  "tag": "a",
+  "text": "add",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Add a new entry\" href=\"/new\" id=\"nav-btn-add\" data-tooltip-id=\"9ad427a3-5bcf-59b2-fda5-cb6e66dfc734\">\n                            <i class=\"material-icons\">add</i>\n                        </a>",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-search"
+  },
+  "tag": "a",
+  "text": "search",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Search\" href=\"javascript: void(null);\" id=\"nav-btn-search\" data-tooltip-id=\"637c14b7-138f-2018-e4f7-2f0daf54c55a\">\n                            <i class=\"material-icons\">search</i>\n                        </a>",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "news_menu"
+  },
+  "tag": "a",
+  "text": "account_circle",
+  "html": "<a class=\"wave-effect tooltipped dropdown-button\" data-beloworigin=\"true\" data-constrainwidth=\"false\" data-activates=\"dropdown-account\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"My account\" href=\"#\" id=\"news_menu\" data-tooltip-id=\"97f2ee86-33eb-e029-7490-3bdf880a5a45\">\n                   ",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-add"
+  },
+  "tag": "a",
+  "text": "add",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Add a new entry\" href=\"/new\" id=\"nav-btn-add\" data-tooltip-id=\"160d109f-eea9-a765-4412-68d8ce1a6a60\">\n                            <i class=\"material-icons\">add</i>\n                        </a>",
+  "page": "/unread/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-search"
+  },
+  "tag": "a",
+  "text": "search",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Search\" href=\"javascript: void(null);\" id=\"nav-btn-search\" data-tooltip-id=\"f043e427-0150-46cf-acca-478caba85770\">\n                            <i class=\"material-icons\">search</i>\n                        </a>",
+  "page": "/unread/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "news_menu"
+  },
+  "tag": "a",
+  "text": "account_circle",
+  "html": "<a class=\"wave-effect tooltipped dropdown-button\" data-beloworigin=\"true\" data-constrainwidth=\"false\" data-activates=\"dropdown-account\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"My account\" href=\"#\" id=\"news_menu\" data-tooltip-id=\"efe4cdfd-be8a-1a01-72f0-0ca0d6f118c8\">\n                   ",
+  "page": "/unread/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-add"
+  },
+  "tag": "a",
+  "text": "add",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Add a new entry\" href=\"/new\" id=\"nav-btn-add\" data-tooltip-id=\"157683c9-08ad-6289-0375-182015cfa5c7\">\n                            <i class=\"material-icons\">add</i>\n                        </a>",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-search"
+  },
+  "tag": "a",
+  "text": "search",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Search\" href=\"javascript: void(null);\" id=\"nav-btn-search\" data-tooltip-id=\"1e7bd9b8-71b2-ce9e-5ae9-9de88d8d0529\">\n                            <i class=\"material-icons\">search</i>\n                        </a>",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "news_menu"
+  },
+  "tag": "a",
+  "text": "account_circle",
+  "html": "<a class=\"wave-effect tooltipped dropdown-button\" data-beloworigin=\"true\" data-constrainwidth=\"false\" data-activates=\"dropdown-account\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"My account\" href=\"#\" id=\"news_menu\" data-tooltip-id=\"0286b770-6197-3027-8464-f2ac2192d701\">\n                   ",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_isArchived"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isArchived\" name=\"entry_filter[isArchived]\" value=\"1\">",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[isArchived]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isArchived\" name=\"entry_filter[isArchived]\" value=\"1\">",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_isStarred"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isStarred\" name=\"entry_filter[isStarred]\" value=\"1\" checked=\"checked\">",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[isStarred]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isStarred\" name=\"entry_filter[isStarred]\" value=\"1\" checked=\"checked\">",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_isUnread"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isUnread\" name=\"entry_filter[isUnread]\" value=\"1\">",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[isUnread]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isUnread\" name=\"entry_filter[isUnread]\" value=\"1\">",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_isAnnotated"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isAnnotated\" name=\"entry_filter[isAnnotated]\" value=\"1\">",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[isAnnotated]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isAnnotated\" name=\"entry_filter[isAnnotated]\" value=\"1\">",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_previewPicture"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_previewPicture\" name=\"entry_filter[previewPicture]\" value=\"1\">",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[previewPicture]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_previewPicture\" name=\"entry_filter[previewPicture]\" value=\"1\">",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_isPublic"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isPublic\" name=\"entry_filter[isPublic]\" value=\"1\">",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[isPublic]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isPublic\" name=\"entry_filter[isPublic]\" value=\"1\">",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_httpStatus"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_httpStatus\" name=\"entry_filter[httpStatus]\">",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[httpStatus]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_httpStatus\" name=\"entry_filter[httpStatus]\">",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_readingTime_left_number"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"number\" id=\"entry_filter_readingTime_left_number\" name=\"entry_filter[readingTime][left_number]\" min=\"0\">",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[readingTime][left_number]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"number\" id=\"entry_filter_readingTime_left_number\" name=\"entry_filter[readingTime][left_number]\" min=\"0\">",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_readingTime_right_number"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"number\" id=\"entry_filter_readingTime_right_number\" name=\"entry_filter[readingTime][right_number]\" min=\"0\">",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[readingTime][right_number]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"number\" id=\"entry_filter_readingTime_right_number\" name=\"entry_filter[readingTime][right_number]\" min=\"0\">",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_domainName"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_domainName\" name=\"entry_filter[domainName]\" placeholder=\"website.com\">",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[domainName]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_domainName\" name=\"entry_filter[domainName]\" placeholder=\"website.com\">",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_createdAt_left_date"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_createdAt_left_date\" name=\"entry_filter[createdAt][left_date]\" placeholder=\"yyyy-mm-dd\" class=\"datepicker picker__input\" data-value=\"\" readonly=\"\" tabindex=\"-1\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-readonly=\"false\" aria-owns=\"entry_filter_createdAt_left",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[createdAt][left_date]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_createdAt_left_date\" name=\"entry_filter[createdAt][left_date]\" placeholder=\"yyyy-mm-dd\" class=\"datepicker picker__input\" data-value=\"\" readonly=\"\" tabindex=\"-1\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-readonly=\"false\" aria-owns=\"entry_filter_createdAt_left",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_createdAt_right_date"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_createdAt_right_date\" name=\"entry_filter[createdAt][right_date]\" placeholder=\"yyyy-mm-dd\" class=\"datepicker picker__input\" data-value=\"\" readonly=\"\" tabindex=\"-1\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-readonly=\"false\" aria-owns=\"entry_filter_createdAt_ri",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[createdAt][right_date]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_createdAt_right_date\" name=\"entry_filter[createdAt][right_date]\" placeholder=\"yyyy-mm-dd\" class=\"datepicker picker__input\" data-value=\"\" readonly=\"\" tabindex=\"-1\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-readonly=\"false\" aria-owns=\"entry_filter_createdAt_ri",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "clear_form_filters"
+  },
+  "tag": "a",
+  "text": "CLEAR",
+  "html": "<a href=\"#!\" class=\"center waves-effect waves-green btn-flat\" id=\"clear_form_filters\">Clear</a>",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "submit-filter"
+  },
+  "tag": "button",
+  "text": "FILTER",
+  "html": "<button class=\"btn waves-effect waves-light\" type=\"submit\" id=\"submit-filter\" value=\"filter\">Filter</button>",
+  "page": "/starred/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-add"
+  },
+  "tag": "a",
+  "text": "add",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Add a new entry\" href=\"/new\" id=\"nav-btn-add\" data-tooltip-id=\"94467a2b-be40-b093-938b-164881bfe608\">\n                            <i class=\"material-icons\">add</i>\n                        </a>",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-search"
+  },
+  "tag": "a",
+  "text": "search",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Search\" href=\"javascript: void(null);\" id=\"nav-btn-search\" data-tooltip-id=\"dbca280c-8474-a0b0-03c1-bdd611936db7\">\n                            <i class=\"material-icons\">search</i>\n                        </a>",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "news_menu"
+  },
+  "tag": "a",
+  "text": "account_circle",
+  "html": "<a class=\"wave-effect tooltipped dropdown-button\" data-beloworigin=\"true\" data-constrainwidth=\"false\" data-activates=\"dropdown-account\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"My account\" href=\"#\" id=\"news_menu\" data-tooltip-id=\"470b3910-8cb2-4cd5-fbfe-158c23d92d75\">\n                   ",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_isArchived"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isArchived\" name=\"entry_filter[isArchived]\" value=\"1\" checked=\"checked\">",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[isArchived]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isArchived\" name=\"entry_filter[isArchived]\" value=\"1\" checked=\"checked\">",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_isStarred"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isStarred\" name=\"entry_filter[isStarred]\" value=\"1\">",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[isStarred]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isStarred\" name=\"entry_filter[isStarred]\" value=\"1\">",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_isUnread"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isUnread\" name=\"entry_filter[isUnread]\" value=\"1\">",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[isUnread]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isUnread\" name=\"entry_filter[isUnread]\" value=\"1\">",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_isAnnotated"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isAnnotated\" name=\"entry_filter[isAnnotated]\" value=\"1\">",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[isAnnotated]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isAnnotated\" name=\"entry_filter[isAnnotated]\" value=\"1\">",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_previewPicture"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_previewPicture\" name=\"entry_filter[previewPicture]\" value=\"1\">",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[previewPicture]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_previewPicture\" name=\"entry_filter[previewPicture]\" value=\"1\">",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_isPublic"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isPublic\" name=\"entry_filter[isPublic]\" value=\"1\">",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[isPublic]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isPublic\" name=\"entry_filter[isPublic]\" value=\"1\">",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_httpStatus"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_httpStatus\" name=\"entry_filter[httpStatus]\">",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[httpStatus]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_httpStatus\" name=\"entry_filter[httpStatus]\">",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_readingTime_left_number"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"number\" id=\"entry_filter_readingTime_left_number\" name=\"entry_filter[readingTime][left_number]\" min=\"0\">",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[readingTime][left_number]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"number\" id=\"entry_filter_readingTime_left_number\" name=\"entry_filter[readingTime][left_number]\" min=\"0\">",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_readingTime_right_number"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"number\" id=\"entry_filter_readingTime_right_number\" name=\"entry_filter[readingTime][right_number]\" min=\"0\">",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[readingTime][right_number]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"number\" id=\"entry_filter_readingTime_right_number\" name=\"entry_filter[readingTime][right_number]\" min=\"0\">",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_domainName"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_domainName\" name=\"entry_filter[domainName]\" placeholder=\"website.com\">",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[domainName]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_domainName\" name=\"entry_filter[domainName]\" placeholder=\"website.com\">",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_createdAt_left_date"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_createdAt_left_date\" name=\"entry_filter[createdAt][left_date]\" placeholder=\"yyyy-mm-dd\" class=\"datepicker picker__input\" data-value=\"\" readonly=\"\" tabindex=\"-1\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-readonly=\"false\" aria-owns=\"entry_filter_createdAt_left",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[createdAt][left_date]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_createdAt_left_date\" name=\"entry_filter[createdAt][left_date]\" placeholder=\"yyyy-mm-dd\" class=\"datepicker picker__input\" data-value=\"\" readonly=\"\" tabindex=\"-1\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-readonly=\"false\" aria-owns=\"entry_filter_createdAt_left",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_createdAt_right_date"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_createdAt_right_date\" name=\"entry_filter[createdAt][right_date]\" placeholder=\"yyyy-mm-dd\" class=\"datepicker picker__input\" data-value=\"\" readonly=\"\" tabindex=\"-1\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-readonly=\"false\" aria-owns=\"entry_filter_createdAt_ri",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[createdAt][right_date]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_createdAt_right_date\" name=\"entry_filter[createdAt][right_date]\" placeholder=\"yyyy-mm-dd\" class=\"datepicker picker__input\" data-value=\"\" readonly=\"\" tabindex=\"-1\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-readonly=\"false\" aria-owns=\"entry_filter_createdAt_ri",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "clear_form_filters"
+  },
+  "tag": "a",
+  "text": "CLEAR",
+  "html": "<a href=\"#!\" class=\"center waves-effect waves-green btn-flat\" id=\"clear_form_filters\">Clear</a>",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "submit-filter"
+  },
+  "tag": "button",
+  "text": "FILTER",
+  "html": "<button class=\"btn waves-effect waves-light\" type=\"submit\" id=\"submit-filter\" value=\"filter\">Filter</button>",
+  "page": "/archive/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-add"
+  },
+  "tag": "a",
+  "text": "add",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Add a new entry\" href=\"/new\" id=\"nav-btn-add\" data-tooltip-id=\"a4290861-1158-6d32-3bb9-613b4629315b\">\n                            <i class=\"material-icons\">add</i>\n                        </a>",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-search"
+  },
+  "tag": "a",
+  "text": "search",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Search\" href=\"javascript: void(null);\" id=\"nav-btn-search\" data-tooltip-id=\"8b232820-3b9c-a0f2-1add-11b7dce6a8a9\">\n                            <i class=\"material-icons\">search</i>\n                        </a>",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "news_menu"
+  },
+  "tag": "a",
+  "text": "account_circle",
+  "html": "<a class=\"wave-effect tooltipped dropdown-button\" data-beloworigin=\"true\" data-constrainwidth=\"false\" data-activates=\"dropdown-account\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"My account\" href=\"#\" id=\"news_menu\" data-tooltip-id=\"8047751f-30d9-fe3c-8076-8f8123e79da3\">\n                   ",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_isArchived"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isArchived\" name=\"entry_filter[isArchived]\" value=\"1\">",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[isArchived]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isArchived\" name=\"entry_filter[isArchived]\" value=\"1\">",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_isStarred"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isStarred\" name=\"entry_filter[isStarred]\" value=\"1\">",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[isStarred]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isStarred\" name=\"entry_filter[isStarred]\" value=\"1\">",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_isUnread"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isUnread\" name=\"entry_filter[isUnread]\" value=\"1\">",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[isUnread]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isUnread\" name=\"entry_filter[isUnread]\" value=\"1\">",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_isAnnotated"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isAnnotated\" name=\"entry_filter[isAnnotated]\" value=\"1\">",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[isAnnotated]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isAnnotated\" name=\"entry_filter[isAnnotated]\" value=\"1\">",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_previewPicture"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_previewPicture\" name=\"entry_filter[previewPicture]\" value=\"1\">",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[previewPicture]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_previewPicture\" name=\"entry_filter[previewPicture]\" value=\"1\">",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_isPublic"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isPublic\" name=\"entry_filter[isPublic]\" value=\"1\">",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[isPublic]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isPublic\" name=\"entry_filter[isPublic]\" value=\"1\">",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_httpStatus"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_httpStatus\" name=\"entry_filter[httpStatus]\">",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[httpStatus]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_httpStatus\" name=\"entry_filter[httpStatus]\">",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_readingTime_left_number"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"number\" id=\"entry_filter_readingTime_left_number\" name=\"entry_filter[readingTime][left_number]\" min=\"0\">",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[readingTime][left_number]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"number\" id=\"entry_filter_readingTime_left_number\" name=\"entry_filter[readingTime][left_number]\" min=\"0\">",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_readingTime_right_number"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"number\" id=\"entry_filter_readingTime_right_number\" name=\"entry_filter[readingTime][right_number]\" min=\"0\">",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[readingTime][right_number]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"number\" id=\"entry_filter_readingTime_right_number\" name=\"entry_filter[readingTime][right_number]\" min=\"0\">",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_domainName"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_domainName\" name=\"entry_filter[domainName]\" placeholder=\"website.com\">",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[domainName]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_domainName\" name=\"entry_filter[domainName]\" placeholder=\"website.com\">",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_createdAt_left_date"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_createdAt_left_date\" name=\"entry_filter[createdAt][left_date]\" placeholder=\"yyyy-mm-dd\" class=\"datepicker picker__input\" data-value=\"\" readonly=\"\" tabindex=\"-1\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-readonly=\"false\" aria-owns=\"entry_filter_createdAt_left",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[createdAt][left_date]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_createdAt_left_date\" name=\"entry_filter[createdAt][left_date]\" placeholder=\"yyyy-mm-dd\" class=\"datepicker picker__input\" data-value=\"\" readonly=\"\" tabindex=\"-1\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-readonly=\"false\" aria-owns=\"entry_filter_createdAt_left",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_createdAt_right_date"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_createdAt_right_date\" name=\"entry_filter[createdAt][right_date]\" placeholder=\"yyyy-mm-dd\" class=\"datepicker picker__input\" data-value=\"\" readonly=\"\" tabindex=\"-1\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-readonly=\"false\" aria-owns=\"entry_filter_createdAt_ri",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[createdAt][right_date]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_createdAt_right_date\" name=\"entry_filter[createdAt][right_date]\" placeholder=\"yyyy-mm-dd\" class=\"datepicker picker__input\" data-value=\"\" readonly=\"\" tabindex=\"-1\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-readonly=\"false\" aria-owns=\"entry_filter_createdAt_ri",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "clear_form_filters"
+  },
+  "tag": "a",
+  "text": "CLEAR",
+  "html": "<a href=\"#!\" class=\"center waves-effect waves-green btn-flat\" id=\"clear_form_filters\">Clear</a>",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "submit-filter"
+  },
+  "tag": "button",
+  "text": "FILTER",
+  "html": "<button class=\"btn waves-effect waves-light\" type=\"submit\" id=\"submit-filter\" value=\"filter\">Filter</button>",
+  "page": "/annotated/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-add"
+  },
+  "tag": "a",
+  "text": "add",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Add a new entry\" href=\"/new\" id=\"nav-btn-add\" data-tooltip-id=\"1eaf37f2-51da-0309-97d1-0711b8721fe3\">\n                            <i class=\"material-icons\">add</i>\n                        </a>",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-search"
+  },
+  "tag": "a",
+  "text": "search",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Search\" href=\"javascript: void(null);\" id=\"nav-btn-search\" data-tooltip-id=\"eae4cea6-349e-84c1-dd47-f0a08110a14a\">\n                            <i class=\"material-icons\">search</i>\n                        </a>",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "news_menu"
+  },
+  "tag": "a",
+  "text": "account_circle",
+  "html": "<a class=\"wave-effect tooltipped dropdown-button\" data-beloworigin=\"true\" data-constrainwidth=\"false\" data-activates=\"dropdown-account\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"My account\" href=\"#\" id=\"news_menu\" data-tooltip-id=\"c58758cb-f1a7-14c1-d52a-2f4453fad568\">\n                   ",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_isArchived"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isArchived\" name=\"entry_filter[isArchived]\" value=\"1\">",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[isArchived]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isArchived\" name=\"entry_filter[isArchived]\" value=\"1\">",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_isStarred"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isStarred\" name=\"entry_filter[isStarred]\" value=\"1\">",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[isStarred]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isStarred\" name=\"entry_filter[isStarred]\" value=\"1\">",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_isUnread"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isUnread\" name=\"entry_filter[isUnread]\" value=\"1\">",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[isUnread]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isUnread\" name=\"entry_filter[isUnread]\" value=\"1\">",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_isAnnotated"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isAnnotated\" name=\"entry_filter[isAnnotated]\" value=\"1\">",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[isAnnotated]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isAnnotated\" name=\"entry_filter[isAnnotated]\" value=\"1\">",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_previewPicture"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_previewPicture\" name=\"entry_filter[previewPicture]\" value=\"1\">",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[previewPicture]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_previewPicture\" name=\"entry_filter[previewPicture]\" value=\"1\">",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_isPublic"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isPublic\" name=\"entry_filter[isPublic]\" value=\"1\">",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[isPublic]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" id=\"entry_filter_isPublic\" name=\"entry_filter[isPublic]\" value=\"1\">",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_httpStatus"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_httpStatus\" name=\"entry_filter[httpStatus]\">",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[httpStatus]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_httpStatus\" name=\"entry_filter[httpStatus]\">",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_readingTime_left_number"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"number\" id=\"entry_filter_readingTime_left_number\" name=\"entry_filter[readingTime][left_number]\" min=\"0\">",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[readingTime][left_number]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"number\" id=\"entry_filter_readingTime_left_number\" name=\"entry_filter[readingTime][left_number]\" min=\"0\">",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_readingTime_right_number"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"number\" id=\"entry_filter_readingTime_right_number\" name=\"entry_filter[readingTime][right_number]\" min=\"0\">",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[readingTime][right_number]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"number\" id=\"entry_filter_readingTime_right_number\" name=\"entry_filter[readingTime][right_number]\" min=\"0\">",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_domainName"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_domainName\" name=\"entry_filter[domainName]\" placeholder=\"website.com\">",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[domainName]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_domainName\" name=\"entry_filter[domainName]\" placeholder=\"website.com\">",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_createdAt_left_date"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_createdAt_left_date\" name=\"entry_filter[createdAt][left_date]\" placeholder=\"yyyy-mm-dd\" class=\"datepicker picker__input\" data-value=\"\" readonly=\"\" tabindex=\"-1\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-readonly=\"false\" aria-owns=\"entry_filter_createdAt_left",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[createdAt][left_date]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_createdAt_left_date\" name=\"entry_filter[createdAt][left_date]\" placeholder=\"yyyy-mm-dd\" class=\"datepicker picker__input\" data-value=\"\" readonly=\"\" tabindex=\"-1\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-readonly=\"false\" aria-owns=\"entry_filter_createdAt_left",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "entry_filter_createdAt_right_date"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_createdAt_right_date\" name=\"entry_filter[createdAt][right_date]\" placeholder=\"yyyy-mm-dd\" class=\"datepicker picker__input\" data-value=\"\" readonly=\"\" tabindex=\"-1\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-readonly=\"false\" aria-owns=\"entry_filter_createdAt_ri",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"entry_filter[createdAt][right_date]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"entry_filter_createdAt_right_date\" name=\"entry_filter[createdAt][right_date]\" placeholder=\"yyyy-mm-dd\" class=\"datepicker picker__input\" data-value=\"\" readonly=\"\" tabindex=\"-1\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-readonly=\"false\" aria-owns=\"entry_filter_createdAt_ri",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "clear_form_filters"
+  },
+  "tag": "a",
+  "text": "CLEAR",
+  "html": "<a href=\"#!\" class=\"center waves-effect waves-green btn-flat\" id=\"clear_form_filters\">Clear</a>",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "submit-filter"
+  },
+  "tag": "button",
+  "text": "FILTER",
+  "html": "<button class=\"btn waves-effect waves-light\" type=\"submit\" id=\"submit-filter\" value=\"filter\">Filter</button>",
+  "page": "/all/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-add"
+  },
+  "tag": "a",
+  "text": "add",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Add a new entry\" href=\"/new\" id=\"nav-btn-add\" data-tooltip-id=\"780ad74d-4dc5-10d8-220d-a1515b951e9c\">\n                            <i class=\"material-icons\">add</i>\n                        </a>",
+  "page": "/tag/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-search"
+  },
+  "tag": "a",
+  "text": "search",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Search\" href=\"javascript: void(null);\" id=\"nav-btn-search\" data-tooltip-id=\"8070c6b1-7530-9ea3-f746-dfed4f92c00d\">\n                            <i class=\"material-icons\">search</i>\n                        </a>",
+  "page": "/tag/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "news_menu"
+  },
+  "tag": "a",
+  "text": "account_circle",
+  "html": "<a class=\"wave-effect tooltipped dropdown-button\" data-beloworigin=\"true\" data-constrainwidth=\"false\" data-activates=\"dropdown-account\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"My account\" href=\"#\" id=\"news_menu\" data-tooltip-id=\"4c87cfbb-3ffa-6308-c3b1-2b6e6fd7d0d6\">\n                   ",
+  "page": "/tag/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-add"
+  },
+  "tag": "a",
+  "text": "add",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Add a new entry\" href=\"/new\" id=\"nav-btn-add\" data-tooltip-id=\"90f313b9-b54b-d645-316c-a5129db82dee\">\n                            <i class=\"material-icons\">add</i>\n                        </a>",
+  "page": "/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-search"
+  },
+  "tag": "a",
+  "text": "search",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Search\" href=\"javascript: void(null);\" id=\"nav-btn-search\" data-tooltip-id=\"65f6b606-9403-f5a7-7078-5464932fa7c3\">\n                            <i class=\"material-icons\">search</i>\n                        </a>",
+  "page": "/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "news_menu"
+  },
+  "tag": "a",
+  "text": "account_circle",
+  "html": "<a class=\"wave-effect tooltipped dropdown-button\" data-beloworigin=\"true\" data-constrainwidth=\"false\" data-activates=\"dropdown-account\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"My account\" href=\"#\" id=\"news_menu\" data-tooltip-id=\"b3c19372-6095-304f-2784-5d0d12c1573e\">\n                   ",
+  "page": "/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-add"
+  },
+  "tag": "a",
+  "text": "add",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Add a new entry\" href=\"/new\" id=\"nav-btn-add\" data-tooltip-id=\"31261ff5-5639-00ce-851c-fedb907aa6b4\">\n                            <i class=\"material-icons\">add</i>\n                        </a>",
+  "page": "/quickstart",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-search"
+  },
+  "tag": "a",
+  "text": "search",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Search\" href=\"javascript: void(null);\" id=\"nav-btn-search\" data-tooltip-id=\"bc8bf984-9638-9586-1145-c0a3f8c94e92\">\n                            <i class=\"material-icons\">search</i>\n                        </a>",
+  "page": "/quickstart",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "news_menu"
+  },
+  "tag": "a",
+  "text": "account_circle",
+  "html": "<a class=\"wave-effect tooltipped dropdown-button\" data-beloworigin=\"true\" data-constrainwidth=\"false\" data-activates=\"dropdown-account\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"My account\" href=\"#\" id=\"news_menu\" data-tooltip-id=\"7662bfe2-54bf-3d82-5dce-9799ea636494\">\n                   ",
+  "page": "/quickstart",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-add"
+  },
+  "tag": "a",
+  "text": "add",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Add a new entry\" href=\"/new\" id=\"nav-btn-add\" data-tooltip-id=\"85ab528b-5aee-655b-fa58-bd6aea2fb948\">\n                            <i class=\"material-icons\">add</i>\n                        </a>",
+  "page": "/config",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-search"
+  },
+  "tag": "a",
+  "text": "search",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Search\" href=\"javascript: void(null);\" id=\"nav-btn-search\" data-tooltip-id=\"cfaac106-b45b-12c9-9038-4a6bd0e577b0\">\n                            <i class=\"material-icons\">search</i>\n                        </a>",
+  "page": "/config",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "news_menu"
+  },
+  "tag": "a",
+  "text": "account_circle",
+  "html": "<a class=\"wave-effect tooltipped dropdown-button\" data-beloworigin=\"true\" data-constrainwidth=\"false\" data-activates=\"dropdown-account\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"My account\" href=\"#\" id=\"news_menu\" data-tooltip-id=\"a1765c4e-c85b-5492-36c8-4871f9597962\">\n                   ",
+  "page": "/config",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "config_items_per_page"
+  },
+  "tag": "input",
+  "text": "12",
+  "html": "<input type=\"number\" id=\"config_items_per_page\" name=\"config[items_per_page]\" required=\"required\" value=\"12\">",
+  "page": "/config",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"config[items_per_page]\"]"
+  },
+  "tag": "input",
+  "text": "12",
+  "html": "<input type=\"number\" id=\"config_items_per_page\" name=\"config[items_per_page]\" required=\"required\" value=\"12\">",
+  "page": "/config",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "config_reading_speed"
+  },
+  "tag": "input",
+  "text": "200",
+  "html": "<input type=\"number\" id=\"config_reading_speed\" name=\"config[reading_speed]\" required=\"required\" value=\"200\">",
+  "page": "/config",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"config[reading_speed]\"]"
+  },
+  "tag": "input",
+  "text": "200",
+  "html": "<input type=\"number\" id=\"config_reading_speed\" name=\"config[reading_speed]\" required=\"required\" value=\"200\">",
+  "page": "/config",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "config_pocket_consumer_key"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"config_pocket_consumer_key\" name=\"config[pocket_consumer_key]\">",
+  "page": "/config",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"config[pocket_consumer_key]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"config_pocket_consumer_key\" name=\"config[pocket_consumer_key]\">",
+  "page": "/config",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "config_save"
+  },
+  "tag": "button",
+  "text": "SAVE",
+  "html": "<button type=\"submit\" id=\"config_save\" name=\"config[save]\" class=\"btn waves-effect waves-light\">Save</button>",
+  "page": "/config",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "button[name=\"config[save]\"]"
+  },
+  "tag": "button",
+  "text": "SAVE",
+  "html": "<button type=\"submit\" id=\"config_save\" name=\"config[save]\" class=\"btn waves-effect waves-light\">Save</button>",
+  "page": "/config",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-add"
+  },
+  "tag": "a",
+  "text": "add",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Add a new entry\" href=\"/new\" id=\"nav-btn-add\" data-tooltip-id=\"e416ce96-7490-ed46-89cc-4813f3fc0c7c\">\n                            <i class=\"material-icons\">add</i>\n                        </a>",
+  "page": "/developer",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-search"
+  },
+  "tag": "a",
+  "text": "search",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Search\" href=\"javascript: void(null);\" id=\"nav-btn-search\" data-tooltip-id=\"dd6a0868-0a44-3294-f960-204ecb1c80cf\">\n                            <i class=\"material-icons\">search</i>\n                        </a>",
+  "page": "/developer",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "news_menu"
+  },
+  "tag": "a",
+  "text": "account_circle",
+  "html": "<a class=\"wave-effect tooltipped dropdown-button\" data-beloworigin=\"true\" data-constrainwidth=\"false\" data-activates=\"dropdown-account\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"My account\" href=\"#\" id=\"news_menu\" data-tooltip-id=\"243ee470-1023-1807-d510-3eaad413c2ff\">\n                   ",
+  "page": "/developer",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-add"
+  },
+  "tag": "a",
+  "text": "add",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Add a new entry\" href=\"/new\" id=\"nav-btn-add\" data-tooltip-id=\"b6c08d70-b0fc-2811-7184-1635003defef\">\n                            <i class=\"material-icons\">add</i>\n                        </a>",
+  "page": "/import/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-search"
+  },
+  "tag": "a",
+  "text": "search",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Search\" href=\"javascript: void(null);\" id=\"nav-btn-search\" data-tooltip-id=\"b39cac4e-070e-723a-0ccd-26b31875516e\">\n                            <i class=\"material-icons\">search</i>\n                        </a>",
+  "page": "/import/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "news_menu"
+  },
+  "tag": "a",
+  "text": "account_circle",
+  "html": "<a class=\"wave-effect tooltipped dropdown-button\" data-beloworigin=\"true\" data-constrainwidth=\"false\" data-activates=\"dropdown-account\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"My account\" href=\"#\" id=\"news_menu\" data-tooltip-id=\"d0e397bf-7d6d-e02b-8507-048c1f8ca2fe\">\n                   ",
+  "page": "/import/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-add"
+  },
+  "tag": "a",
+  "text": "add",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Add a new entry\" href=\"/new\" id=\"nav-btn-add\" data-tooltip-id=\"2d0c0349-54a2-706f-e5b6-931120b5b3a6\">\n                            <i class=\"material-icons\">add</i>\n                        </a>",
+  "page": "/users/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-search"
+  },
+  "tag": "a",
+  "text": "search",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Search\" href=\"javascript: void(null);\" id=\"nav-btn-search\" data-tooltip-id=\"8189e33e-872c-2a0a-c538-1a5c2f7234a7\">\n                            <i class=\"material-icons\">search</i>\n                        </a>",
+  "page": "/users/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "news_menu"
+  },
+  "tag": "a",
+  "text": "account_circle",
+  "html": "<a class=\"wave-effect tooltipped dropdown-button\" data-beloworigin=\"true\" data-constrainwidth=\"false\" data-activates=\"dropdown-account\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"My account\" href=\"#\" id=\"news_menu\" data-tooltip-id=\"eed204be-4c87-6d55-5a61-9c13dfa7d261\">\n                   ",
+  "page": "/users/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "search_user_term"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"search_user_term\" name=\"search_user[term]\" required=\"required\" autocomplete=\"off\" placeholder=\"Filter by username or email\">",
+  "page": "/users/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"search_user[term]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"search_user_term\" name=\"search_user[term]\" required=\"required\" autocomplete=\"off\" placeholder=\"Filter by username or email\">",
+  "page": "/users/list",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-add"
+  },
+  "tag": "a",
+  "text": "add",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Add a new entry\" href=\"/new\" id=\"nav-btn-add\" data-tooltip-id=\"eb94a226-a0d1-b5c7-36e4-e9ccf9931d56\">\n                            <i class=\"material-icons\">add</i>\n                        </a>",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-search"
+  },
+  "tag": "a",
+  "text": "search",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Search\" href=\"javascript: void(null);\" id=\"nav-btn-search\" data-tooltip-id=\"9423fafc-b55e-f051-3c2e-34975916345e\">\n                            <i class=\"material-icons\">search</i>\n                        </a>",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "news_menu"
+  },
+  "tag": "a",
+  "text": "account_circle",
+  "html": "<a class=\"wave-effect tooltipped dropdown-button\" data-beloworigin=\"true\" data-constrainwidth=\"false\" data-activates=\"dropdown-account\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"My account\" href=\"#\" id=\"news_menu\" data-tooltip-id=\"c3e9be2b-21de-a8b6-8838-bea90af4b39d\">\n                   ",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "craue_config_modifySettings_settings_23_value"
+  },
+  "tag": "input",
+  "text": "0",
+  "html": "<input type=\"text\" id=\"craue_config_modifySettings_settings_23_value\" name=\"craue_config_modifySettings[settings][23][value]\" maxlength=\"191\" value=\"0\">",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"craue_config_modifySettings[settings][23][value]\"]"
+  },
+  "tag": "input",
+  "text": "0",
+  "html": "<input type=\"text\" id=\"craue_config_modifySettings_settings_23_value\" name=\"craue_config_modifySettings[settings][23][value]\" maxlength=\"191\" value=\"0\">",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "craue_config_modifySettings_settings_24_value"
+  },
+  "tag": "input",
+  "text": "matomo.wallabag.org",
+  "html": "<input type=\"text\" id=\"craue_config_modifySettings_settings_24_value\" name=\"craue_config_modifySettings[settings][24][value]\" maxlength=\"191\" value=\"matomo.wallabag.org\">",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"craue_config_modifySettings[settings][24][value]\"]"
+  },
+  "tag": "input",
+  "text": "matomo.wallabag.org",
+  "html": "<input type=\"text\" id=\"craue_config_modifySettings_settings_24_value\" name=\"craue_config_modifySettings[settings][24][value]\" maxlength=\"191\" value=\"matomo.wallabag.org\">",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "craue_config_modifySettings_settings_25_value"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"text\" id=\"craue_config_modifySettings_settings_25_value\" name=\"craue_config_modifySettings[settings][25][value]\" maxlength=\"191\" value=\"1\">",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"craue_config_modifySettings[settings][25][value]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"text\" id=\"craue_config_modifySettings_settings_25_value\" name=\"craue_config_modifySettings[settings][25][value]\" maxlength=\"191\" value=\"1\">",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "button[name=\"action\"]"
+  },
+  "tag": "button",
+  "text": "APPLY",
+  "html": "<button class=\"btn waves-effect waves-light\" type=\"submit\" name=\"action\">\n                    apply\n                </button>",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-add"
+  },
+  "tag": "a",
+  "text": "add",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Add a new entry\" href=\"/new\" id=\"nav-btn-add\" data-tooltip-id=\"5c3985a2-b4c2-844a-020e-171b246a651b\">\n                            <i class=\"material-icons\">add</i>\n                        </a>",
+  "page": "/ignore-origin-instance-rules/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-search"
+  },
+  "tag": "a",
+  "text": "search",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Search\" href=\"javascript: void(null);\" id=\"nav-btn-search\" data-tooltip-id=\"fd9a0d8c-f15b-8541-6d70-f9dcc619b542\">\n                            <i class=\"material-icons\">search</i>\n                        </a>",
+  "page": "/ignore-origin-instance-rules/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "news_menu"
+  },
+  "tag": "a",
+  "text": "account_circle",
+  "html": "<a class=\"wave-effect tooltipped dropdown-button\" data-beloworigin=\"true\" data-constrainwidth=\"false\" data-activates=\"dropdown-account\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"My account\" href=\"#\" id=\"news_menu\" data-tooltip-id=\"654ae0b9-76f9-f0c9-03d3-b71647f19c00\">\n                   ",
+  "page": "/ignore-origin-instance-rules/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-add"
+  },
+  "tag": "a",
+  "text": "add",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Add a new entry\" href=\"/new\" id=\"nav-btn-add\" data-tooltip-id=\"21e9c51f-e03d-a259-c547-ac50f95723a7\">\n                            <i class=\"material-icons\">add</i>\n                        </a>",
+  "page": "/howto",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-search"
+  },
+  "tag": "a",
+  "text": "search",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Search\" href=\"javascript: void(null);\" id=\"nav-btn-search\" data-tooltip-id=\"193bac8e-5e58-a385-7a72-f0c99ae4107d\">\n                            <i class=\"material-icons\">search</i>\n                        </a>",
+  "page": "/howto",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "news_menu"
+  },
+  "tag": "a",
+  "text": "account_circle",
+  "html": "<a class=\"wave-effect tooltipped dropdown-button\" data-beloworigin=\"true\" data-constrainwidth=\"false\" data-activates=\"dropdown-account\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"My account\" href=\"#\" id=\"news_menu\" data-tooltip-id=\"10be62a8-0631-c1a5-741c-23bf75e6f199\">\n                   ",
+  "page": "/howto",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "bookmarklet"
+  },
+  "tag": "a",
+  "text": "bag it!",
+  "html": "<a id=\"bookmarklet\" ondragend=\"this.click();\" href=\"javascript:(function(){var url=location.href||url;var wllbg=window.open('http://127.0.0.1:3001/bookmarklet?url=' + encodeURIComponent(url),'_blank');})();\">bag it!</a>",
+  "page": "/howto",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-add"
+  },
+  "tag": "a",
+  "text": "add",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Add a new entry\" href=\"/new\" id=\"nav-btn-add\" data-tooltip-id=\"a029147c-0d06-7d8d-24eb-2a69996b0476\">\n                            <i class=\"material-icons\">add</i>\n                        </a>",
+  "page": "/config#set2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-search"
+  },
+  "tag": "a",
+  "text": "search",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Search\" href=\"javascript: void(null);\" id=\"nav-btn-search\" data-tooltip-id=\"a89f14a8-2abb-dd68-6653-ee3fd6b08417\">\n                            <i class=\"material-icons\">search</i>\n                        </a>",
+  "page": "/config#set2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "news_menu"
+  },
+  "tag": "a",
+  "text": "account_circle",
+  "html": "<a class=\"wave-effect tooltipped dropdown-button\" data-beloworigin=\"true\" data-constrainwidth=\"false\" data-activates=\"dropdown-account\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"My account\" href=\"#\" id=\"news_menu\" data-tooltip-id=\"cdba4ede-6c6b-b1b2-0417-ec7b3afed113\">\n                   ",
+  "page": "/config#set2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "feed_config_feed_limit"
+  },
+  "tag": "input",
+  "text": "50",
+  "html": "<input type=\"text\" id=\"feed_config_feed_limit\" name=\"feed_config[feed_limit]\" value=\"50\">",
+  "page": "/config#set2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"feed_config[feed_limit]\"]"
+  },
+  "tag": "input",
+  "text": "50",
+  "html": "<input type=\"text\" id=\"feed_config_feed_limit\" name=\"feed_config[feed_limit]\" value=\"50\">",
+  "page": "/config#set2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "feed_config_save"
+  },
+  "tag": "button",
+  "text": "SAVE",
+  "html": "<button type=\"submit\" id=\"feed_config_save\" name=\"feed_config[save]\" class=\"btn waves-effect waves-light\">Save</button>",
+  "page": "/config#set2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "button[name=\"feed_config[save]\"]"
+  },
+  "tag": "button",
+  "text": "SAVE",
+  "html": "<button type=\"submit\" id=\"feed_config_save\" name=\"feed_config[save]\" class=\"btn waves-effect waves-light\">Save</button>",
+  "page": "/config#set2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-add"
+  },
+  "tag": "a",
+  "text": "add",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Add a new entry\" href=\"/new\" id=\"nav-btn-add\" data-tooltip-id=\"541fd0dc-b411-d5b4-d6ea-59fb33635d39\">\n                            <i class=\"material-icons\">add</i>\n                        </a>",
+  "page": "/config#set5",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-btn-search"
+  },
+  "tag": "a",
+  "text": "search",
+  "html": "<a class=\"waves-effect tooltipped\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"Search\" href=\"javascript: void(null);\" id=\"nav-btn-search\" data-tooltip-id=\"6d415f53-39fb-9e4b-35ad-9200d1a37847\">\n                            <i class=\"material-icons\">search</i>\n                        </a>",
+  "page": "/config#set5",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "news_menu"
+  },
+  "tag": "a",
+  "text": "account_circle",
+  "html": "<a class=\"wave-effect tooltipped dropdown-button\" data-beloworigin=\"true\" data-constrainwidth=\"false\" data-activates=\"dropdown-account\" data-position=\"bottom\" data-delay=\"50\" data-tooltip=\"My account\" href=\"#\" id=\"news_menu\" data-tooltip-id=\"56b82acb-5355-06f7-6553-6e3348d4e920\">\n                   ",
+  "page": "/config#set5",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tagging_rule_rule"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"tagging_rule_rule\" name=\"tagging_rule[rule]\" required=\"required\">",
+  "page": "/config#set5",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"tagging_rule[rule]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"tagging_rule_rule\" name=\"tagging_rule[rule]\" required=\"required\">",
+  "page": "/config#set5",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tagging_rule_tags"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"tagging_rule_tags\" name=\"tagging_rule[tags]\" required=\"required\">",
+  "page": "/config#set5",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"tagging_rule[tags]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"tagging_rule_tags\" name=\"tagging_rule[tags]\" required=\"required\">",
+  "page": "/config#set5",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tagging_rule_save"
+  },
+  "tag": "button",
+  "text": "SAVE",
+  "html": "<button type=\"submit\" id=\"tagging_rule_save\" name=\"tagging_rule[save]\" class=\"btn waves-effect waves-light\">Save</button>",
+  "page": "/config#set5",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "button[name=\"tagging_rule[save]\"]"
+  },
+  "tag": "button",
+  "text": "SAVE",
+  "html": "<button type=\"submit\" id=\"tagging_rule_save\" name=\"tagging_rule[save]\" class=\"btn waves-effect waves-light\">Save</button>",
+  "page": "/config#set5",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "upload_tagging_rule_file_file"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"file\" id=\"upload_tagging_rule_file_file\" name=\"upload_tagging_rule_file[file]\" required=\"required\">",
+  "page": "/config#set5",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"upload_tagging_rule_file[file]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"file\" id=\"upload_tagging_rule_file_file\" name=\"upload_tagging_rule_file[file]\" required=\"required\">",
+  "page": "/config#set5",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "upload_tagging_rule_file_import"
+  },
+  "tag": "button",
+  "text": "IMPORT",
+  "html": "<button type=\"submit\" id=\"upload_tagging_rule_file_import\" name=\"upload_tagging_rule_file[import]\" class=\"btn waves-effect waves-light\">Import</button>",
+  "page": "/config#set5",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "button[name=\"upload_tagging_rule_file[import]\"]"
+  },
+  "tag": "button",
+  "text": "IMPORT",
+  "html": "<button type=\"submit\" id=\"upload_tagging_rule_file_import\" name=\"upload_tagging_rule_file[import]\" class=\"btn waves-effect waves-light\">Import</button>",
+  "page": "/config#set5",
+  "count_after": 1
+ }
+]

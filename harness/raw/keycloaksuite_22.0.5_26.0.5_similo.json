@@ -1,0 +1,2177 @@
+[
+ {
+  "id": "keys2205_001",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "id",
+   "value": "kc-display-name"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "display name",
+   "text": "",
+   "type": "text",
+   "nameAttr": "displayname",
+   "hrefPath": "",
+   "label": "display name",
+   "heading": "master",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "display name"
+   ],
+   "slot": {
+    "index": 1,
+    "count": 4
+   },
+   "peerNames": [
+    "copyable input",
+    "html display name",
+    "frontend url"
+   ],
+   "box": {
+    "x": 0.375,
+    "y": 0.37777777777777777,
+    "w": 0.60625,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "kc-display-name",
+    "classes": [
+     "pf-c-form-control"
+    ],
+    "attrs": {
+     "name": "displayName",
+     "type": "text",
+     "aria-invalid": "false",
+     "data-ouia-component-type": "PF4/TextInput",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-TextInputBase-2",
+     "value": ""
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"kc-display-name\" name=\"displayName\" class=\"pf-c-form-control\" type=\"text\" aria-invalid=\"false\" data-ouia-component-type=\"PF4/TextInput\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-TextInputBase-2\" value=\"\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "display name",
+   "text": "",
+   "type": "text",
+   "nameAttr": "displayname",
+   "hrefPath": "",
+   "label": "display name",
+   "heading": "master",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "display name"
+   ],
+   "slot": {
+    "index": 1,
+    "count": 4
+   },
+   "peerNames": [
+    "copyable input",
+    "html display name",
+    "frontend url"
+   ],
+   "box": {
+    "x": 0.375,
+    "y": 0.37666666666666665,
+    "w": 0.60625,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "displayName",
+    "classes": [],
+    "attrs": {
+     "data-testid": "displayName",
+     "name": "displayName",
+     "label": "Display name",
+     "type": "text",
+     "aria-invalid": "false",
+     "data-ouia-component-type": "PF5/TextInput",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-TextInputBase-2",
+     "value": "Keycloak"
+    },
+    "depth": 12,
+    "siblingIndex": 0,
+    "parentTag": "span"
+   }
+  },
+  "after_html": "<input id=\"displayName\" data-testid=\"displayName\" name=\"displayName\" label=\"Display name\" type=\"text\" aria-invalid=\"false\" data-ouia-component-type=\"PF5/TextInput\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-TextInputBase-2\" value=\"Keycloak\">",
+  "similo_score": 8.707937062937063,
+  "similo_second": 5.112883625808154,
+  "candidates": 258
+ },
+ {
+  "id": "keys2205_002",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "id",
+   "value": "kc-frontend-url"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "frontend url",
+   "text": "",
+   "type": "url",
+   "nameAttr": "attributes.frontendurl",
+   "hrefPath": "",
+   "label": "frontend url",
+   "heading": "master",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "frontend url"
+   ],
+   "slot": {
+    "index": 3,
+    "count": 4
+   },
+   "peerNames": [
+    "copyable input",
+    "display name",
+    "html display name"
+   ],
+   "box": {
+    "x": 0.375,
+    "y": 0.5111111111111111,
+    "w": 0.60625,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "kc-frontend-url",
+    "classes": [
+     "pf-c-form-control"
+    ],
+    "attrs": {
+     "name": "attributes.frontendUrl",
+     "type": "url",
+     "aria-invalid": "false",
+     "data-ouia-component-type": "PF4/TextInput",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-TextInputBase-4",
+     "value": ""
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"kc-frontend-url\" name=\"attributes.frontendUrl\" class=\"pf-c-form-control\" type=\"url\" aria-invalid=\"false\" data-ouia-component-type=\"PF4/TextInput\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-TextInputBase-4\" value=\"\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "frontend url",
+   "text": "",
+   "type": "url",
+   "nameAttr": "attributes.frontendurl",
+   "hrefPath": "",
+   "label": "frontend url",
+   "heading": "master",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "frontend url"
+   ],
+   "slot": {
+    "index": 3,
+    "count": 4
+   },
+   "peerNames": [
+    "copyable input",
+    "display name",
+    "html display name"
+   ],
+   "box": {
+    "x": 0.375,
+    "y": 0.51,
+    "w": 0.60625,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "attributes.frontendUrl",
+    "classes": [],
+    "attrs": {
+     "data-testid": "attributes.frontendUrl",
+     "name": "attributes.frontendUrl",
+     "label": "Frontend URL",
+     "type": "url",
+     "aria-invalid": "false",
+     "data-ouia-component-type": "PF5/TextInput",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-TextInputBase-4",
+     "value": ""
+    },
+    "depth": 12,
+    "siblingIndex": 0,
+    "parentTag": "span"
+   }
+  },
+  "after_html": "<input id=\"attributes.frontendUrl\" data-testid=\"attributes.frontendUrl\" name=\"attributes.frontendUrl\" label=\"Frontend URL\" type=\"url\" aria-invalid=\"false\" data-ouia-component-type=\"PF5/TextInput\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-TextInputBase-4\" value=\"\">",
+  "similo_score": 7.257121212121212,
+  "similo_second": 4.83486013986014,
+  "candidates": 258
+ },
+ {
+  "id": "keys2205_003",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "by": "id",
+   "value": "kc-require-ssl"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "external requests",
+   "text": "external requests",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "require ssl",
+   "heading": "master",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "options menu",
+    "require ssl",
+    "external requests"
+   ],
+   "slot": {
+    "index": 3,
+    "count": 10
+   },
+   "peerNames": [
+    "copy to clipboard",
+    "realm-settings:frontendurl",
+    "realm-settings:requiressl",
+    "clients:acrtoloamapping",
+    "add an attribute",
+    "realm-settings:usermanagedaccess",
+    "realm-settings:endpoints",
+    "save",
+    "revert"
+   ],
+   "box": {
+    "x": 0.375,
+    "y": 0.5777777777777777,
+    "w": 0.60625,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "kc-require-ssl",
+    "classes": [
+     "pf-c-select__toggle"
+    ],
+    "attrs": {
+     "aria-labelledby": " kc-require-ssl",
+     "aria-expanded": "false",
+     "aria-haspopup": "listbox",
+     "type": "button",
+     "aria-label": "Options menu"
+    },
+    "depth": 12,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button id=\"kc-require-ssl\" aria-labelledby=\" kc-require-ssl\" aria-expanded=\"false\" aria-haspopup=\"listbox\" type=\"button\" class=\"pf-c-select__toggle\" aria-label=\"Options menu\"><div class=\"pf-c-select__toggle-wrapper\"><span class=\"pf-c-select__toggle-text\">External requests</span></div><span class=\"pf-c-select__toggle-arrow\"><svg fill=\"currentColor\" height=\"1em\" width=\"1em\" viewBox=\"0 0 320 512\" aria-hidden=\"true\" role=\"img\" style=\"vertical-align: -0.125em;\"><path d=\"M31.3 192h257.3c17.8 0 26.7 21.5 14.1 34.1L174.1 354.8c-7.8 7.8-20.5 7.8-28.3 0L17.2 226.1C4.6 213.5 13.5 192 31.3 192z\"></path></svg></span></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "toggle",
+   "text": "external requests",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "require ssl",
+   "heading": "master",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 2,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "toggle",
+    "require ssl",
+    "external requests"
+   ],
+   "slot": {
+    "index": 3,
+    "count": 13
+   },
+   "peerNames": [
+    "copy to clipboard",
+    "attributes.frontendurl",
+    "sslrequired",
+    "acrtoloamapping",
+    "add acr to loa mapping",
+    "usermanagedaccessallowed",
+    "organizationsenabled",
+    "unmanagedattributepolicy",
+    "toggle",
+    "endpoints",
+    "save",
+    "revert"
+   ],
+   "box": {
+    "x": 0.375,
+    "y": 0.5766666666666667,
+    "w": 0.60625,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "sslRequired",
+    "classes": [
+     "pf-v5-c-menu-toggle",
+     "pf-m-full-width"
+    ],
+    "attrs": {
+     "type": "button",
+     "aria-label": "toggle",
+     "aria-expanded": "false",
+     "data-ouia-component-type": "PF5/MenuToggle",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-MenuToggle-4"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"pf-v5-c-menu-toggle pf-m-full-width\" type=\"button\" aria-label=\"toggle\" aria-expanded=\"false\" id=\"sslRequired\" data-ouia-component-type=\"PF5/MenuToggle\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-MenuToggle-4\"><span class=\"pf-v5-c-menu-toggle__text\">External requests</span><span class=\"pf-v5-c-menu-toggle__controls\"><span class=\"pf-v5-c-menu-toggle__toggle-icon\"><svg class=\"pf-v5-svg\" viewBox=\"0 0 320 512\" fill=\"currentColor\" aria-hidden=\"true\" role=\"img\" width=\"1em\" height=\"1em\"><path d=\"M31.3 192h257.3c17.8 0 26.7 21.5 14.1 34.1L174.1 354.8c-7.8 7.8-20.5 7.8-28.3 0L17.2 226.1C4.6 213.5 13.5 192 31.3 192z\"></path></svg></span></span></button>",
+  "similo_score": 7.441493506493507,
+  "similo_second": 5.128281533281533,
+  "candidates": 258
+ },
+ {
+  "id": "keys2205_004",
+  "page": "/admin/master/console/#/master/clients/add-client",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"cancel\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "cancel",
+   "text": "cancel",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "create client",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "cancel"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "general settings",
+    "capability config",
+    "login settings",
+    "clients:clienttype",
+    "openid connect",
+    "clientid",
+    "name",
+    "description",
+    "alwaysdisplayinconsole",
+    "next",
+    "back"
+   ],
+   "box": {
+    "x": 0.58829345703125,
+    "y": 0.9066666666666666,
+    "w": 0.0634765625,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "pf-c-button",
+     "pf-m-link"
+    ],
+    "attrs": {
+     "data-testid": "cancel",
+     "aria-disabled": "false",
+     "type": "button",
+     "data-ouia-component-type": "PF4/Button",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-Button-link-1"
+    },
+    "depth": 9,
+    "siblingIndex": 2,
+    "parentTag": "footer"
+   }
+  },
+  "before_html": "<button data-testid=\"cancel\" aria-disabled=\"false\" class=\"pf-c-button pf-m-link\" type=\"button\" data-ouia-component-type=\"PF4/Button\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-Button-link-1\">Cancel</button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "cancel",
+   "text": "cancel",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "create client",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "cancel"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "back",
+    "next"
+   ],
+   "box": {
+    "x": 0.6133056640625,
+    "y": 0.9388888888888889,
+    "w": 0.0634765625,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "pf-v5-c-button",
+     "pf-m-link"
+    ],
+    "attrs": {
+     "aria-disabled": "false",
+     "type": "button",
+     "data-ouia-component-type": "PF5/Button",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-Button-link-1"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button aria-disabled=\"false\" class=\"pf-v5-c-button pf-m-link\" type=\"button\" data-ouia-component-type=\"PF5/Button\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-Button-link-1\">Cancel</button>",
+  "similo_score": 6.87850312251786,
+  "similo_second": 5.267209410091169,
+  "candidates": 154
+ },
+ {
+  "id": "keys2205_005",
+  "page": "/admin/master/console/#/master/clients/add-client",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"next\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "next",
+   "text": "next",
+   "type": "submit",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "create client",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "next"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "general settings",
+    "capability config",
+    "login settings",
+    "clients:clienttype",
+    "openid connect",
+    "clientid",
+    "name",
+    "description",
+    "alwaysdisplayinconsole",
+    "back",
+    "cancel"
+   ],
+   "box": {
+    "x": 0.459375,
+    "y": 0.9066666666666666,
+    "w": 0.05150146484375,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "pf-c-button",
+     "pf-m-primary"
+    ],
+    "attrs": {
+     "data-testid": "next",
+     "aria-disabled": "false",
+     "type": "submit",
+     "data-ouia-component-type": "PF4/Button",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-Button-primary-1"
+    },
+    "depth": 9,
+    "siblingIndex": 0,
+    "parentTag": "footer"
+   }
+  },
+  "before_html": "<button data-testid=\"next\" aria-disabled=\"false\" class=\"pf-c-button pf-m-primary\" type=\"submit\" data-ouia-component-type=\"PF4/Button\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-Button-primary-1\">Next</button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "next",
+   "text": "next",
+   "type": "submit",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "create client",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "next"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "general settings",
+    "capability config",
+    "login settings",
+    "protocol",
+    "toggle",
+    "clientid",
+    "name",
+    "description",
+    "alwaysdisplayinconsole",
+    "back",
+    "cancel"
+   ],
+   "box": {
+    "x": 0.5242919921875,
+    "y": 0.9388888888888889,
+    "w": 0.051513671875,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "pf-v5-c-button",
+     "pf-m-primary"
+    ],
+    "attrs": {
+     "aria-disabled": "false",
+     "type": "submit",
+     "data-ouia-component-type": "PF5/Button",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-Button-primary-1"
+    },
+    "depth": 9,
+    "siblingIndex": 1,
+    "parentTag": "footer"
+   }
+  },
+  "after_html": "<button aria-disabled=\"false\" class=\"pf-v5-c-button pf-m-primary\" type=\"submit\" data-ouia-component-type=\"PF5/Button\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-Button-primary-1\">Next</button>",
+  "similo_score": 6.986300694730645,
+  "similo_second": 6.064067811197781,
+  "candidates": 154
+ },
+ {
+  "id": "keys2205_006",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "id",
+   "value": "kc-consent-screen-text"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "textarea",
+   "role": "textbox",
+   "name": "consent screen text",
+   "text": "",
+   "type": "",
+   "nameAttr": "attributes.consent🍺screen🍺text",
+   "hrefPath": "",
+   "label": "consent screen text",
+   "heading": "create client scope",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "consent screen text"
+   ],
+   "slot": {
+    "index": 2,
+    "count": 4
+   },
+   "peerNames": [
+    "name *",
+    "description",
+    "display order"
+   ],
+   "box": {
+    "x": 0.375,
+    "y": 0.5824305555555556,
+    "w": 0.60625,
+    "h": 0.06666666666666667
+   },
+   "dom": {
+    "id": "kc-consent-screen-text",
+    "classes": [
+     "pf-c-form-control"
+    ],
+    "attrs": {
+     "aria-invalid": "false",
+     "name": "attributes.consent🍺screen🍺text"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<textarea class=\"pf-c-form-control\" aria-invalid=\"false\" id=\"kc-consent-screen-text\" name=\"attributes.consent🍺screen🍺text\"></textarea>",
+  "healed": true,
+  "after_fp": {
+   "tag": "textarea",
+   "role": "textbox",
+   "name": "consent screen text",
+   "text": "",
+   "type": "",
+   "nameAttr": "attributes.consent🍺screen🍺text",
+   "hrefPath": "",
+   "label": "consent screen text",
+   "heading": "create client scope",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "consent screen text"
+   ],
+   "slot": {
+    "index": 2,
+    "count": 4
+   },
+   "peerNames": [
+    "name *",
+    "description",
+    "display order"
+   ],
+   "box": {
+    "x": 0.375,
+    "y": 0.6346527777777777,
+    "w": 0.60625,
+    "h": 0.06666666666666667
+   },
+   "dom": {
+    "id": "attributes.consent🍺screen🍺text",
+    "classes": [],
+    "attrs": {
+     "aria-invalid": "false",
+     "data-testid": "attributes.consent🍺screen🍺text",
+     "name": "attributes.consent🍺screen🍺text"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "span"
+   }
+  },
+  "after_html": "<textarea aria-invalid=\"false\" id=\"attributes.consent🍺screen🍺text\" data-testid=\"attributes.consent🍺screen🍺text\" name=\"attributes.consent🍺screen🍺text\"></textarea>",
+  "similo_score": 6.896463748290013,
+  "similo_second": 4.013607055115191,
+  "candidates": 180
+ },
+ {
+  "id": "keys2205_007",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "id",
+   "value": "kc-description"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "description",
+   "text": "",
+   "type": "text",
+   "nameAttr": "description",
+   "hrefPath": "",
+   "label": "description",
+   "heading": "create client scope",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "description"
+   ],
+   "slot": {
+    "index": 1,
+    "count": 4
+   },
+   "peerNames": [
+    "name *",
+    "consent screen text",
+    "display order"
+   ],
+   "box": {
+    "x": 0.375,
+    "y": 0.30243055555555554,
+    "w": 0.60625,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "kc-description",
+    "classes": [
+     "pf-c-form-control"
+    ],
+    "attrs": {
+     "name": "description",
+     "type": "text",
+     "aria-invalid": "false",
+     "data-ouia-component-type": "PF4/TextInput",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-TextInputBase-2",
+     "value": ""
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"kc-description\" name=\"description\" class=\"pf-c-form-control\" type=\"text\" aria-invalid=\"false\" data-ouia-component-type=\"PF4/TextInput\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-TextInputBase-2\" value=\"\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "textarea",
+   "role": "textbox",
+   "name": "description",
+   "text": "",
+   "type": "",
+   "nameAttr": "description",
+   "hrefPath": "",
+   "label": "description",
+   "heading": "create client scope",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "description"
+   ],
+   "slot": {
+    "index": 1,
+    "count": 4
+   },
+   "peerNames": [
+    "name *",
+    "consent screen text",
+    "display order"
+   ],
+   "box": {
+    "x": 0.375,
+    "y": 0.3279861111111111,
+    "w": 0.60625,
+    "h": 0.06666666666666667
+   },
+   "dom": {
+    "id": "description",
+    "classes": [],
+    "attrs": {
+     "aria-invalid": "false",
+     "data-testid": "description",
+     "name": "description"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "span"
+   }
+  },
+  "after_html": "<textarea aria-invalid=\"false\" id=\"description\" data-testid=\"description\" name=\"description\"></textarea>",
+  "similo_score": 5.351470588235293,
+  "similo_second": 4.7544949494949496,
+  "candidates": 180
+ },
+ {
+  "id": "keys2205_008",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "id",
+   "value": "kc-gui-order"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "display order",
+   "text": "",
+   "type": "number",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "display order",
+   "heading": "create client scope",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "display order"
+   ],
+   "slot": {
+    "index": 3,
+    "count": 4
+   },
+   "peerNames": [
+    "name *",
+    "description",
+    "consent screen text"
+   ],
+   "box": {
+    "x": 0.375,
+    "y": 0.7557638888888889,
+    "w": 0.60625,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "kc-gui-order",
+    "classes": [
+     "pf-c-form-control"
+    ],
+    "attrs": {
+     "min": "0",
+     "type": "number",
+     "aria-invalid": "false",
+     "data-ouia-component-type": "PF4/TextInput",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-TextInputBase-3",
+     "value": ""
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"kc-gui-order\" min=\"0\" class=\"pf-c-form-control\" type=\"number\" aria-invalid=\"false\" data-ouia-component-type=\"PF4/TextInput\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-TextInputBase-3\" value=\"\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "display order",
+   "text": "",
+   "type": "number",
+   "nameAttr": "attributes.gui🍺order",
+   "hrefPath": "",
+   "label": "display order",
+   "heading": "create client scope",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "display order"
+   ],
+   "slot": {
+    "index": 3,
+    "count": 4
+   },
+   "peerNames": [
+    "name *",
+    "description",
+    "consent screen text"
+   ],
+   "box": {
+    "x": 0.375,
+    "y": 0.8079861111111111,
+    "w": 0.60625,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "attributes.gui🍺order",
+    "classes": [],
+    "attrs": {
+     "data-testid": "attributes.gui🍺order",
+     "name": "attributes.gui🍺order",
+     "label": "Display Order",
+     "min": "0",
+     "type": "number",
+     "aria-invalid": "false",
+     "data-ouia-component-type": "PF5/TextInput",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-TextInputBase-2",
+     "value": ""
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "span"
+   }
+  },
+  "after_html": "<input id=\"attributes.gui🍺order\" data-testid=\"attributes.gui🍺order\" name=\"attributes.gui🍺order\" label=\"Display Order\" min=\"0\" type=\"number\" aria-invalid=\"false\" data-ouia-component-type=\"PF5/TextInput\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-TextInputBase-2\" value=\"\">",
+  "similo_score": 5.349753787878787,
+  "similo_second": 4.098011343495214,
+  "candidates": 180
+ },
+ {
+  "id": "keys2205_009",
+  "page": "/admin/master/console/#/master/client-scopes/new",
+  "locator": {
+   "by": "id",
+   "value": "kc-name"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "name *",
+   "text": "",
+   "type": "text",
+   "nameAttr": "name",
+   "hrefPath": "",
+   "label": "name *",
+   "heading": "create client scope",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "name *"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 4
+   },
+   "peerNames": [
+    "description",
+    "consent screen text",
+    "display order"
+   ],
+   "box": {
+    "x": 0.375,
+    "y": 0.23576388888888888,
+    "w": 0.60625,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "kc-name",
+    "classes": [
+     "pf-c-form-control"
+    ],
+    "attrs": {
+     "name": "name",
+     "type": "text",
+     "aria-invalid": "false",
+     "required": "",
+     "data-ouia-component-type": "PF4/TextInput",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-TextInputBase-1",
+     "value": ""
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"kc-name\" name=\"name\" class=\"pf-c-form-control\" type=\"text\" aria-invalid=\"false\" required=\"\" data-ouia-component-type=\"PF4/TextInput\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-TextInputBase-1\" value=\"\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "name *",
+   "text": "",
+   "type": "text",
+   "nameAttr": "name",
+   "hrefPath": "",
+   "label": "name *",
+   "heading": "create client scope",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "name *"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 4
+   },
+   "peerNames": [
+    "description",
+    "consent screen text",
+    "display order"
+   ],
+   "box": {
+    "x": 0.375,
+    "y": 0.26131944444444444,
+    "w": 0.60625,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "name",
+    "classes": [],
+    "attrs": {
+     "data-testid": "name",
+     "name": "name",
+     "label": "Name",
+     "rules": "[object Object]",
+     "type": "text",
+     "aria-invalid": "false",
+     "required": "",
+     "data-ouia-component-type": "PF5/TextInput",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-TextInputBase-1",
+     "value": ""
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "span"
+   }
+  },
+  "after_html": "<input id=\"name\" data-testid=\"name\" name=\"name\" label=\"Name\" rules=\"[object Object]\" type=\"text\" aria-invalid=\"false\" required=\"\" data-ouia-component-type=\"PF5/TextInput\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-TextInputBase-1\" value=\"\">",
+  "similo_score": 7.256212121212121,
+  "similo_second": 4.373925321989838,
+  "candidates": 180
+ },
+ {
+  "id": "keys2205_010",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"from-display-name\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "from display name",
+   "text": "",
+   "type": "text",
+   "nameAttr": "smtpserver.fromdisplayname",
+   "hrefPath": "",
+   "label": "from display name",
+   "heading": "template",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "from display name",
+    "display name for sender email address"
+   ],
+   "slot": {
+    "index": 1,
+    "count": 5
+   },
+   "peerNames": [
+    "sender email address",
+    "reply to",
+    "reply to display name",
+    "envelope from"
+   ],
+   "box": {
+    "x": 0.375,
+    "y": 0.43777777777777777,
+    "w": 0.5875,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "kc-from-display-name",
+    "classes": [
+     "pf-c-form-control"
+    ],
+    "attrs": {
+     "data-testid": "from-display-name",
+     "placeholder": "Display name for Sender email address",
+     "name": "smtpServer.fromDisplayName",
+     "type": "text",
+     "aria-invalid": "false",
+     "data-ouia-component-type": "PF4/TextInput",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-TextInputBase-2",
+     "value": ""
+    },
+    "depth": 13,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"kc-from-display-name\" data-testid=\"from-display-name\" placeholder=\"Display name for Sender email address\" name=\"smtpServer.fromDisplayName\" class=\"pf-c-form-control\" type=\"text\" aria-invalid=\"false\" data-ouia-component-type=\"PF4/TextInput\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-TextInputBase-2\" value=\"\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "from display name",
+   "text": "",
+   "type": "text",
+   "nameAttr": "smtpserver.fromdisplayname",
+   "hrefPath": "",
+   "label": "from display name",
+   "heading": "template",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "from display name",
+    "display name for sender email address"
+   ],
+   "slot": {
+    "index": 1,
+    "count": 5
+   },
+   "peerNames": [
+    "from *",
+    "reply to",
+    "reply to display name",
+    "envelope from"
+   ],
+   "box": {
+    "x": 0.375,
+    "y": 0.4633333333333333,
+    "w": 0.5875,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "smtpServer.fromDisplayName",
+    "classes": [],
+    "attrs": {
+     "data-testid": "smtpServer.fromDisplayName",
+     "name": "smtpServer.fromDisplayName",
+     "label": "From display name",
+     "type": "text",
+     "aria-invalid": "false",
+     "placeholder": "Display name for Sender email address",
+     "data-ouia-component-type": "PF5/TextInput",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-TextInputBase-2",
+     "value": ""
+    },
+    "depth": 14,
+    "siblingIndex": 0,
+    "parentTag": "span"
+   }
+  },
+  "after_html": "<input id=\"smtpServer.fromDisplayName\" data-testid=\"smtpServer.fromDisplayName\" name=\"smtpServer.fromDisplayName\" label=\"From display name\" type=\"text\" aria-invalid=\"false\" placeholder=\"Display name for Sender email address\" data-ouia-component-type=\"PF5/TextInput\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-TextInputBase-2\" value=\"\">",
+  "similo_score": 8.621813426329556,
+  "similo_second": 5.981215578284815,
+  "candidates": 245
+ },
+ {
+  "id": "keys2205_011",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"sender-email-address\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "sender email address",
+   "text": "",
+   "type": "email",
+   "nameAttr": "smtpserver.from",
+   "hrefPath": "",
+   "label": "",
+   "heading": "template",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "sender email address"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 5
+   },
+   "peerNames": [
+    "from display name",
+    "reply to",
+    "reply to display name",
+    "envelope from"
+   ],
+   "box": {
+    "x": 0.375,
+    "y": 0.3711111111111111,
+    "w": 0.5875,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "kc-sender-email-address",
+    "classes": [
+     "pf-c-form-control"
+    ],
+    "attrs": {
+     "data-testid": "sender-email-address",
+     "placeholder": "Sender email address",
+     "name": "smtpServer.from",
+     "type": "email",
+     "aria-invalid": "false",
+     "data-ouia-component-type": "PF4/TextInput",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-TextInputBase-1",
+     "value": ""
+    },
+    "depth": 13,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"kc-sender-email-address\" data-testid=\"sender-email-address\" placeholder=\"Sender email address\" name=\"smtpServer.from\" class=\"pf-c-form-control\" type=\"email\" aria-invalid=\"false\" data-ouia-component-type=\"PF4/TextInput\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-TextInputBase-1\" value=\"\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "from *",
+   "text": "",
+   "type": "email",
+   "nameAttr": "smtpserver.from",
+   "hrefPath": "",
+   "label": "from *",
+   "heading": "template",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "from *",
+    "sender email address"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 5
+   },
+   "peerNames": [
+    "from display name",
+    "reply to",
+    "reply to display name",
+    "envelope from"
+   ],
+   "box": {
+    "x": 0.375,
+    "y": 0.39666666666666667,
+    "w": 0.5875,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "smtpServer.from",
+    "classes": [],
+    "attrs": {
+     "data-testid": "smtpServer.from",
+     "name": "smtpServer.from",
+     "label": "From",
+     "rules": "[object Object]",
+     "type": "email",
+     "aria-invalid": "false",
+     "required": "",
+     "placeholder": "Sender email address",
+     "data-ouia-component-type": "PF5/TextInput",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-TextInputBase-1",
+     "value": ""
+    },
+    "depth": 14,
+    "siblingIndex": 0,
+    "parentTag": "span"
+   }
+  },
+  "after_html": "<input id=\"smtpServer.from\" data-testid=\"smtpServer.from\" name=\"smtpServer.from\" label=\"From\" rules=\"[object Object]\" type=\"email\" aria-invalid=\"false\" required=\"\" placeholder=\"Sender email address\" data-ouia-component-type=\"PF5/TextInput\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-TextInputBase-1\" value=\"\">",
+  "similo_score": 8.545104364326376,
+  "similo_second": 5.747510897994769,
+  "candidates": 245
+ },
+ {
+  "id": "keys2205_012",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "id",
+   "value": "kc-authentication-switch"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "authentication",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "enableddisabled",
+   "heading": "connection & authentication",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "authentication",
+    "enableddisabled"
+   ],
+   "slot": {
+    "index": 2,
+    "count": 3
+   },
+   "peerNames": [
+    "enable ssl",
+    "enable starttls"
+   ],
+   "box": {
+    "x": 0.375,
+    "y": 1.1730729166666667,
+    "w": 0.015625,
+    "h": 0.022222222222222223
+   },
+   "dom": {
+    "id": "kc-authentication-switch",
+    "classes": [
+     "pf-c-switch__input"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "data-testid": "email-authentication-switch",
+     "aria-label": "Authentication"
+    },
+    "depth": 14,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "before_html": "<input id=\"kc-authentication-switch\" class=\"pf-c-switch__input\" type=\"checkbox\" data-testid=\"email-authentication-switch\" aria-label=\"Authentication\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "disabled",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "smtpserver.auth",
+   "hrefPath": "",
+   "label": "authentication",
+   "heading": "connection & authentication",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "authentication",
+    "disabled"
+   ],
+   "slot": {
+    "index": 2,
+    "count": 3
+   },
+   "peerNames": [
+    "enable ssl",
+    "enable starttls"
+   ],
+   "box": {
+    "x": 0.39375,
+    "y": 1.2199826388888888,
+    "w": 0.015625,
+    "h": 0.022222222222222223
+   },
+   "dom": {
+    "id": "smtpServer.auth",
+    "classes": [
+     "pf-v5-c-switch__input"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "aria-labelledby": "smtpServer.auth-off",
+     "name": "smtpServer.auth",
+     "data-testid": "smtpServer.auth",
+     "aria-label": ""
+    },
+    "depth": 14,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input id=\"smtpServer.auth\" class=\"pf-v5-c-switch__input\" type=\"checkbox\" aria-labelledby=\"smtpServer.auth-off\" name=\"smtpServer.auth\" data-testid=\"smtpServer.auth\" aria-label=\"\">",
+  "similo_score": 7.358621665877358,
+  "similo_second": 6.741143012961252,
+  "candidates": 245
+ },
+ {
+  "id": "keys2205_013",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "id",
+   "value": "kc-host"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "host *",
+   "text": "",
+   "type": "text",
+   "nameAttr": "smtpserver.host",
+   "hrefPath": "",
+   "label": "host *",
+   "heading": "connection & authentication",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "host *",
+    "smtp host"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "port"
+   ],
+   "box": {
+    "x": 0.375,
+    "y": 0.9621006944444445,
+    "w": 0.60625,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "kc-host",
+    "classes": [
+     "pf-c-form-control"
+    ],
+    "attrs": {
+     "placeholder": "SMTP host",
+     "name": "smtpServer.host",
+     "type": "text",
+     "aria-invalid": "false",
+     "data-ouia-component-type": "PF4/TextInput",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-TextInputBase-6",
+     "value": ""
+    },
+    "depth": 13,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"kc-host\" placeholder=\"SMTP host\" name=\"smtpServer.host\" class=\"pf-c-form-control\" type=\"text\" aria-invalid=\"false\" data-ouia-component-type=\"PF4/TextInput\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-TextInputBase-6\" value=\"\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "host *",
+   "text": "",
+   "type": "text",
+   "nameAttr": "smtpserver.host",
+   "hrefPath": "",
+   "label": "host *",
+   "heading": "connection & authentication",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "host *"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 2
+   },
+   "peerNames": [
+    "port"
+   ],
+   "box": {
+    "x": 0.39375,
+    "y": 1.0054340277777778,
+    "w": 0.56875,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "smtpServer.host",
+    "classes": [],
+    "attrs": {
+     "data-testid": "smtpServer.host",
+     "name": "smtpServer.host",
+     "label": "Host",
+     "rules": "[object Object]",
+     "type": "text",
+     "aria-invalid": "false",
+     "required": "",
+     "data-ouia-component-type": "PF5/TextInput",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-TextInputBase-6",
+     "value": ""
+    },
+    "depth": 14,
+    "siblingIndex": 0,
+    "parentTag": "span"
+   }
+  },
+  "after_html": "<input id=\"smtpServer.host\" data-testid=\"smtpServer.host\" name=\"smtpServer.host\" label=\"Host\" rules=\"[object Object]\" type=\"text\" aria-invalid=\"false\" required=\"\" data-ouia-component-type=\"PF5/TextInput\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-TextInputBase-6\" value=\"\">",
+  "similo_score": 6.937156934553598,
+  "similo_second": 4.960166662403111,
+  "candidates": 245
+ },
+ {
+  "id": "keys2205_014",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "id",
+   "value": "kc-port"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "port",
+   "text": "",
+   "type": "text",
+   "nameAttr": "smtpserver.port",
+   "hrefPath": "",
+   "label": "port",
+   "heading": "connection & authentication",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "port",
+    "smtp port (defaults to 25)"
+   ],
+   "slot": {
+    "index": 1,
+    "count": 2
+   },
+   "peerNames": [
+    "host *"
+   ],
+   "box": {
+    "x": 0.375,
+    "y": 1.028767361111111,
+    "w": 0.60625,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "kc-port",
+    "classes": [
+     "pf-c-form-control"
+    ],
+    "attrs": {
+     "placeholder": "SMTP port (defaults to 25)",
+     "name": "smtpServer.port",
+     "type": "text",
+     "aria-invalid": "false",
+     "data-ouia-component-type": "PF4/TextInput",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-TextInputBase-7",
+     "value": ""
+    },
+    "depth": 13,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"kc-port\" placeholder=\"SMTP port (defaults to 25)\" name=\"smtpServer.port\" class=\"pf-c-form-control\" type=\"text\" aria-invalid=\"false\" data-ouia-component-type=\"PF4/TextInput\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-TextInputBase-7\" value=\"\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "port",
+   "text": "",
+   "type": "text",
+   "nameAttr": "smtpserver.port",
+   "hrefPath": "",
+   "label": "port",
+   "heading": "connection & authentication",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "port",
+    "smtp port (defaults to 25)"
+   ],
+   "slot": {
+    "index": 1,
+    "count": 2
+   },
+   "peerNames": [
+    "host *"
+   ],
+   "box": {
+    "x": 0.39375,
+    "y": 1.0721006944444444,
+    "w": 0.56875,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "smtpServer.port",
+    "classes": [],
+    "attrs": {
+     "data-testid": "smtpServer.port",
+     "name": "smtpServer.port",
+     "label": "Port",
+     "type": "text",
+     "aria-invalid": "false",
+     "placeholder": "SMTP port (defaults to 25)",
+     "data-ouia-component-type": "PF5/TextInput",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-TextInputBase-7",
+     "value": ""
+    },
+    "depth": 14,
+    "siblingIndex": 0,
+    "parentTag": "span"
+   }
+  },
+  "after_html": "<input id=\"smtpServer.port\" data-testid=\"smtpServer.port\" name=\"smtpServer.port\" label=\"Port\" type=\"text\" aria-invalid=\"false\" placeholder=\"SMTP port (defaults to 25)\" data-ouia-component-type=\"PF5/TextInput\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-TextInputBase-7\" value=\"\">",
+  "similo_score": 8.437156934553597,
+  "similo_second": 4.858406782904399,
+  "candidates": 245
+ },
+ {
+  "id": "keys2205_015",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "by": "id",
+   "value": "kc-reply-to"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "reply to",
+   "text": "",
+   "type": "email",
+   "nameAttr": "smtpserver.replyto",
+   "hrefPath": "",
+   "label": "reply to",
+   "heading": "template",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "reply to",
+    "reply to email address"
+   ],
+   "slot": {
+    "index": 2,
+    "count": 5
+   },
+   "peerNames": [
+    "sender email address",
+    "from display name",
+    "reply to display name",
+    "envelope from"
+   ],
+   "box": {
+    "x": 0.375,
+    "y": 0.5044444444444445,
+    "w": 0.5875,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "kc-reply-to",
+    "classes": [
+     "pf-c-form-control"
+    ],
+    "attrs": {
+     "placeholder": "Reply to email address",
+     "name": "smtpServer.replyTo",
+     "type": "email",
+     "aria-invalid": "false",
+     "data-ouia-component-type": "PF4/TextInput",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-TextInputBase-3",
+     "value": ""
+    },
+    "depth": 13,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"kc-reply-to\" placeholder=\"Reply to email address\" name=\"smtpServer.replyTo\" class=\"pf-c-form-control\" type=\"email\" aria-invalid=\"false\" data-ouia-component-type=\"PF4/TextInput\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-TextInputBase-3\" value=\"\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "reply to",
+   "text": "",
+   "type": "email",
+   "nameAttr": "smtpserver.replyto",
+   "hrefPath": "",
+   "label": "reply to",
+   "heading": "template",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "reply to",
+    "reply to email address"
+   ],
+   "slot": {
+    "index": 2,
+    "count": 5
+   },
+   "peerNames": [
+    "from *",
+    "from display name",
+    "reply to display name",
+    "envelope from"
+   ],
+   "box": {
+    "x": 0.375,
+    "y": 0.53,
+    "w": 0.5875,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "smtpServer.replyTo",
+    "classes": [],
+    "attrs": {
+     "data-testid": "smtpServer.replyTo",
+     "name": "smtpServer.replyTo",
+     "label": "Reply to",
+     "rules": "[object Object]",
+     "type": "email",
+     "aria-invalid": "false",
+     "placeholder": "Reply to email address",
+     "data-ouia-component-type": "PF5/TextInput",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-TextInputBase-3",
+     "value": ""
+    },
+    "depth": 14,
+    "siblingIndex": 0,
+    "parentTag": "span"
+   }
+  },
+  "after_html": "<input id=\"smtpServer.replyTo\" data-testid=\"smtpServer.replyTo\" name=\"smtpServer.replyTo\" label=\"Reply to\" rules=\"[object Object]\" type=\"email\" aria-invalid=\"false\" placeholder=\"Reply to email address\" data-ouia-component-type=\"PF5/TextInput\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-TextInputBase-3\" value=\"\">",
+  "similo_score": 8.600378197997774,
+  "similo_second": 5.964243084726957,
+  "candidates": 245
+ },
+ {
+  "id": "keys2205_016",
+  "page": "/admin/master/console/#/master/realm-settings/localization",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"add-bundle-button\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "add message bundle",
+   "text": "add message bundle",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "edit message bundles",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "add message bundle"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "english",
+    "search",
+    "items per page",
+    "go to previous page",
+    "go to next page"
+   ],
+   "box": {
+    "x": 0.64140625,
+    "y": 0.6993229166666667,
+    "w": 0.14134521484375,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "pf-c-button",
+     "pf-m-primary"
+    ],
+    "attrs": {
+     "data-testid": "add-bundle-button",
+     "aria-disabled": "false",
+     "type": "button",
+     "data-ouia-component-type": "PF4/Button",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-Button-primary-2"
+    },
+    "depth": 14,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button data-testid=\"add-bundle-button\" aria-disabled=\"false\" class=\"pf-c-button pf-m-primary\" type=\"button\" data-ouia-component-type=\"PF4/Button\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-Button-primary-2\">Add message bundle</button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "tab",
+   "name": "effective message bundles",
+   "text": "effective message bundles",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "master",
+   "container": "li:",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "effective message bundles"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.40858154296875,
+    "y": 0.2833333333333333,
+    "w": 0.17508544921875,
+    "h": 0.044444444444444446
+   },
+   "dom": {
+    "id": "pf-tab-2-effective-message-bundles",
+    "classes": [
+     "pf-v5-c-tabs__link"
+    ],
+    "attrs": {
+     "type": "button",
+     "data-ouia-component-type": "PF5/TabButton",
+     "data-ouia-safe": "true",
+     "aria-controls": "pf-tab-section-2-effective-message-bundles",
+     "role": "tab",
+     "aria-selected": "false",
+     "data-testid": "rs-localization-effective-message-bundles-tab"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "li"
+   }
+  },
+  "after_html": "<button type=\"button\" data-ouia-component-type=\"PF5/TabButton\" data-ouia-safe=\"true\" class=\"pf-v5-c-tabs__link\" id=\"pf-tab-2-effective-message-bundles\" aria-controls=\"pf-tab-section-2-effective-message-bundles\" role=\"tab\" aria-selected=\"false\" data-testid=\"rs-localization-effective-message-bundles-tab\"><span class=\"pf-v5-c-tabs__item-text\">Effective message bundles</span></button>",
+  "similo_score": 4.554816309194182,
+  "similo_second": 3.91997976396261,
+  "candidates": 158
+ },
+ {
+  "id": "keys2205_017",
+  "page": "/admin/master/console/#/master/realm-settings/localization",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"internationalization-disabled\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "internationalization",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "enableddisabled",
+   "heading": "master",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "internationalization",
+    "enableddisabled"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.375,
+    "y": 0.31232638888888886,
+    "w": 0.015625,
+    "h": 0.022222222222222223
+   },
+   "dom": {
+    "id": "kc-l-internationalization",
+    "classes": [
+     "pf-c-switch__input"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "data-testid": "internationalization-disabled",
+     "aria-label": "Internationalization"
+    },
+    "depth": 12,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "before_html": "<input id=\"kc-l-internationalization\" class=\"pf-c-switch__input\" type=\"checkbox\" data-testid=\"internationalization-disabled\" aria-label=\"Internationalization\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "internationalization",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "internationalizationenabled",
+   "hrefPath": "",
+   "label": "internationalization",
+   "heading": "master",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "internationalization"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.36875,
+    "y": 0.3556597222222222,
+    "w": 0.015625,
+    "h": 0.022222222222222223
+   },
+   "dom": {
+    "id": "internationalizationEnabled",
+    "classes": [
+     "pf-v5-c-switch__input"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "name": "internationalizationEnabled",
+     "aria-label": "Internationalization",
+     "data-testid": "internationalizationEnabled"
+    },
+    "depth": 12,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input id=\"internationalizationEnabled\" class=\"pf-v5-c-switch__input\" type=\"checkbox\" name=\"internationalizationEnabled\" aria-label=\"Internationalization\" data-testid=\"internationalizationEnabled\">",
+  "similo_score": 6.567111894850875,
+  "similo_second": 5.797190047190048,
+  "candidates": 158
+ },
+ {
+  "id": "keys2205_018",
+  "page": "/admin/master/console/#/master/realm-settings/security-defenses",
+  "locator": {
+   "by": "id",
+   "value": "xFrameOptions"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "x-frame-options",
+   "text": "",
+   "type": "text",
+   "nameAttr": "browsersecurityheaders.xframeoptions",
+   "hrefPath": "",
+   "label": "x-frame-options",
+   "heading": "master",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "x-frame-options"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 8
+   },
+   "peerNames": [
+    "content-security-policy",
+    "content-security-policy-report-only",
+    "x-content-type-options",
+    "x-robots-tag",
+    "x-xss-protection",
+    "http strict transport security (hsts)",
+    "referrer policy"
+   ],
+   "box": {
+    "x": 0.4078125,
+    "y": 0.3288888888888889,
+    "w": 0.5734375,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "xFrameOptions",
+    "classes": [
+     "pf-c-form-control"
+    ],
+    "attrs": {
+     "name": "browserSecurityHeaders.xFrameOptions",
+     "type": "text",
+     "aria-invalid": "false",
+     "data-ouia-component-type": "PF4/TextInput",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-TextInputBase-1",
+     "value": ""
+    },
+    "depth": 12,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input id=\"xFrameOptions\" name=\"browserSecurityHeaders.xFrameOptions\" class=\"pf-c-form-control\" type=\"text\" aria-invalid=\"false\" data-ouia-component-type=\"PF4/TextInput\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-TextInputBase-1\" value=\"\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "x-frame-options",
+   "text": "",
+   "type": "text",
+   "nameAttr": "browsersecurityheaders.xframeoptions",
+   "hrefPath": "",
+   "label": "x-frame-options",
+   "heading": "master",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "x-frame-options"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 8
+   },
+   "peerNames": [
+    "content-security-policy",
+    "content-security-policy-report-only",
+    "x-content-type-options",
+    "x-robots-tag",
+    "x-xss-protection",
+    "http strict transport security (hsts)",
+    "referrer policy"
+   ],
+   "box": {
+    "x": 0.375,
+    "y": 0.35444444444444445,
+    "w": 0.60625,
+    "h": 0.04
+   },
+   "dom": {
+    "id": "browserSecurityHeaders.xFrameOptions",
+    "classes": [],
+    "attrs": {
+     "data-testid": "browserSecurityHeaders.xFrameOptions",
+     "name": "browserSecurityHeaders.xFrameOptions",
+     "label": "X-Frame-Options",
+     "type": "text",
+     "aria-invalid": "false",
+     "data-ouia-component-type": "PF5/TextInput",
+     "data-ouia-safe": "true",
+     "data-ouia-component-id": "OUIA-Generated-TextInputBase-1",
+     "value": "SAMEORIGIN"
+    },
+    "depth": 13,
+    "siblingIndex": 0,
+    "parentTag": "span"
+   }
+  },
+  "after_html": "<input id=\"browserSecurityHeaders.xFrameOptions\" data-testid=\"browserSecurityHeaders.xFrameOptions\" name=\"browserSecurityHeaders.xFrameOptions\" label=\"X-Frame-Options\" type=\"text\" aria-invalid=\"false\" data-ouia-component-type=\"PF5/TextInput\" data-ouia-safe=\"true\" data-ouia-component-id=\"OUIA-Generated-TextInputBase-1\" value=\"SAMEORIGIN\">",
+  "similo_score": 8.424578957075079,
+  "similo_second": 4.593991914703357,
+  "candidates": 230
+ }
+]

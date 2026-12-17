@@ -1,0 +1,281 @@
+[ {
+  "id" : "booversi_001",
+  "page" : "/create-shelf",
+  "locator" : {
+    "by" : "id",
+    "value" : "description"
+  },
+  "before_fp" : {
+    "tag" : "textarea",
+    "role" : "textbox",
+    "name" : "description",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "description",
+    "hrefPath" : "",
+    "label" : "description",
+    "heading" : "create new shelf",
+    "container" : "form",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "description",
+    "altNames" : [ "description" ],
+    "slot" : {
+      "index" : 2,
+      "count" : 11
+    },
+    "peerNames" : [ "name", "search", "select image", "tag name", "tag value (optional)" ],
+    "box" : {
+      "x" : 0.209375,
+      "y" : 0.37060763888888887,
+      "w" : 0.58125,
+      "h" : 0.12333333333333334
+    },
+    "dom" : {
+      "id" : "description",
+      "classes" : [ ],
+      "attrs" : {
+        "name" : "description",
+        "rows" : "5"
+      },
+      "depth" : 10,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<textarea id=\"description\" name=\"description\" rows=\"5\"></textarea>",
+  "before_xpath" : "/html[1]/body[1]/div[4]/div[1]/div[1]/div[1]/div[1]/main[1]/form[1]/div[2]/textarea[1]",
+  "similo_target" : {
+    "tag" : "textarea",
+    "class" : null,
+    "name" : "description",
+    "id" : "description",
+    "href" : null,
+    "alt" : null,
+    "xpath" : "/html[1]/body[1]/div[4]/div[1]/div[1]/div[1]/div[1]/main[1]/form[1]/div[2]/textarea[1]",
+    "idxpath" : "//*[@id='description']",
+    "is_button" : "no",
+    "location" : null,
+    "area" : "82584",
+    "shape" : "670",
+    "visible_text" : null,
+    "neighbor_text" : null,
+    "x" : "268",
+    "y" : "333",
+    "width" : "744",
+    "height" : "111"
+  },
+  "candidates" : 100,
+  "locator_still_matches_on_B" : false,
+  "status" : "ok",
+  "healed" : true,
+  "after_fp" : {
+    "tag" : "div",
+    "role" : "",
+    "name" : "books on this shelf drag books below to add them to this shelf add books to this shelf",
+    "text" : "books on this shelf drag books below to add them to this shelf add books to this shelf",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "create new shelf",
+    "container" : "form",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "more books",
+    "nearLabel" : "",
+    "altNames" : [ "books on this shelf drag books below to add them to this shelf add books to this shelf" ],
+    "slot" : {
+      "index" : 31,
+      "count" : 96
+    },
+    "peerNames" : [ "name", "description", "rich text area", "books on this shelf drag books below to add them to this shelf", "books on this shelf", "drag books below to add them to this shelf", "add books to this shelf", "cover image", "this image should be approximately 440x250px although it will be flexibly scaled & cropped to fit the user interface in different scenarios as required, so actual dimensions for display will differ. s", "this image should be approximately 440x250px although it will be flexibly scaled & cropped to fit the user interface in different scenarios as required, so actual dimensions for display will differ.", "select image reset", "image preview", "select image", "shelf tags", "add some tags to better categorise your content. you can assign a value to a tag for more in-depth organisation. view existing tags. add another tag", "add some tags to better categorise your content. you can assign a value to a tag for more in-depth organisation. view existing tags.", "cancel save shelf", "entity select select", "entity select", "select" ],
+    "box" : {
+      "x" : 0.209375,
+      "y" : 0.5894965277777777,
+      "w" : 0.58125,
+      "h" : 0.10883680555555555
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "grid", "half", "gap-xl" ],
+      "attrs" : {
+        "component" : "shelf-sort"
+      },
+      "depth" : 9,
+      "siblingIndex" : 2,
+      "parentTag" : "form"
+    }
+  },
+  "after_html" : "<div component=\"shelf-sort\" class=\"grid half gap-xl\">\n    <div class=\"form-group\">\n        <label for=\"books\" id=\"shelf-sort-books-label\">Books on this shelf</label>\n        <input refs=\"shelf-sort@input\" type=\"hidden\" name=\"books\" value=\"\">\n        <div class=\"scroll-box-header-item flex-container-row items-center py-xs\">\n            <span class=\"px-m py-xs\">Drag books below to add them to this shelf</span>\n            <div class=\"dropdown-container ml-auto\" component=\"dropdown\">\n                <button refs=\"dropdown@toggle\" type=\"button\" title=\"More\" class=\"icon-button px-xs py-xxs mx-xs text-bigger\" aria-haspopup=\"true\" aria-expanded=\"false\">\n                    <svg class=\"svg-icon\" data-icon=\"more\" role=\"presentation\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path fill=\"none\" d=\"M0 0h24v24H0z\"></path><path d=\"M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2m0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2m0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2\"></path></svg>                </button>\n                <div refs=\"dropdown@menu shelf-sort@sort-button-container\" class=\"dropdown-menu\" role=\"menu\">\n                    <button type=\"button\" class=\"text-item\" data-sort=\"name\">Sort by Name</button>\n                    <button type=\"button\" class=\"text-item\" data-sort=\"created\">Sort by Created Date</button>\n                    <button type=\"button\" class=\"text-item\" data-sort=\"updated\">Sort by Updated Date</button>\n                </div>\n            </div>\n     ",
+  "after_tag" : "div",
+  "after_text" : "Books on this shelf\nDrag books below to add them to this shelf\nAdd books to this shelf",
+  "after_xpath" : "/html[1]/body[1]/div[4]/div[1]/div[1]/div[1]/div[1]/main[1]/form[1]/div[3]",
+  "same_as_locator_on_B" : false,
+  "similo_score" : 2.07,
+  "similo_second" : 1.9500000000000002,
+  "similo_best_unpruned" : 2.07,
+  "similo_second_unpruned" : 1.9500000000000002,
+  "similo_ties_at_best" : 1,
+  "similo_best" : {
+    "tag" : "div",
+    "class" : "grid half gap-xl",
+    "name" : null,
+    "id" : null,
+    "href" : null,
+    "alt" : null,
+    "xpath" : "/html[1]/body[1]/div[4]/div[1]/div[1]/div[1]/div[1]/main[1]/form[1]/div[3]",
+    "idxpath" : "//*[@id='main-content']/div[1]/main[1]/form[1]/div[3]",
+    "is_button" : "no",
+    "location" : null,
+    "area" : "72168",
+    "shape" : "767",
+    "visible_text" : null,
+    "neighbor_text" : null,
+    "x" : "268",
+    "y" : "530",
+    "width" : "744",
+    "height" : "97"
+  }
+}, {
+  "id" : "booversi_002",
+  "page" : "/create-shelf",
+  "locator" : {
+    "by" : "css",
+    "value" : "textarea[name=\"description\"]"
+  },
+  "before_fp" : {
+    "tag" : "textarea",
+    "role" : "textbox",
+    "name" : "description",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "description",
+    "hrefPath" : "",
+    "label" : "description",
+    "heading" : "create new shelf",
+    "container" : "form",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "description",
+    "altNames" : [ "description" ],
+    "slot" : {
+      "index" : 2,
+      "count" : 11
+    },
+    "peerNames" : [ "name", "search", "select image", "tag name", "tag value (optional)" ],
+    "box" : {
+      "x" : 0.209375,
+      "y" : 0.37060763888888887,
+      "w" : 0.58125,
+      "h" : 0.12333333333333334
+    },
+    "dom" : {
+      "id" : "description",
+      "classes" : [ ],
+      "attrs" : {
+        "name" : "description",
+        "rows" : "5"
+      },
+      "depth" : 10,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<textarea id=\"description\" name=\"description\" rows=\"5\"></textarea>",
+  "before_xpath" : "/html[1]/body[1]/div[4]/div[1]/div[1]/div[1]/div[1]/main[1]/form[1]/div[2]/textarea[1]",
+  "similo_target" : {
+    "tag" : "textarea",
+    "class" : null,
+    "name" : "description",
+    "id" : "description",
+    "href" : null,
+    "alt" : null,
+    "xpath" : "/html[1]/body[1]/div[4]/div[1]/div[1]/div[1]/div[1]/main[1]/form[1]/div[2]/textarea[1]",
+    "idxpath" : "//*[@id='description']",
+    "is_button" : "no",
+    "location" : null,
+    "area" : "82584",
+    "shape" : "670",
+    "visible_text" : null,
+    "neighbor_text" : null,
+    "x" : "268",
+    "y" : "333",
+    "width" : "744",
+    "height" : "111"
+  },
+  "candidates" : 100,
+  "locator_still_matches_on_B" : false,
+  "status" : "ok",
+  "healed" : true,
+  "after_fp" : {
+    "tag" : "div",
+    "role" : "",
+    "name" : "books on this shelf drag books below to add them to this shelf add books to this shelf",
+    "text" : "books on this shelf drag books below to add them to this shelf add books to this shelf",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "create new shelf",
+    "container" : "form",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "more books",
+    "nearLabel" : "",
+    "altNames" : [ "books on this shelf drag books below to add them to this shelf add books to this shelf" ],
+    "slot" : {
+      "index" : 31,
+      "count" : 96
+    },
+    "peerNames" : [ "name", "description", "rich text area", "books on this shelf drag books below to add them to this shelf", "books on this shelf", "drag books below to add them to this shelf", "add books to this shelf", "cover image", "this image should be approximately 440x250px although it will be flexibly scaled & cropped to fit the user interface in different scenarios as required, so actual dimensions for display will differ. s", "this image should be approximately 440x250px although it will be flexibly scaled & cropped to fit the user interface in different scenarios as required, so actual dimensions for display will differ.", "select image reset", "image preview", "select image", "shelf tags", "add some tags to better categorise your content. you can assign a value to a tag for more in-depth organisation. view existing tags. add another tag", "add some tags to better categorise your content. you can assign a value to a tag for more in-depth organisation. view existing tags.", "cancel save shelf", "entity select select", "entity select", "select" ],
+    "box" : {
+      "x" : 0.209375,
+      "y" : 0.5894965277777777,
+      "w" : 0.58125,
+      "h" : 0.10883680555555555
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "grid", "half", "gap-xl" ],
+      "attrs" : {
+        "component" : "shelf-sort"
+      },
+      "depth" : 9,
+      "siblingIndex" : 2,
+      "parentTag" : "form"
+    }
+  },
+  "after_html" : "<div component=\"shelf-sort\" class=\"grid half gap-xl\">\n    <div class=\"form-group\">\n        <label for=\"books\" id=\"shelf-sort-books-label\">Books on this shelf</label>\n        <input refs=\"shelf-sort@input\" type=\"hidden\" name=\"books\" value=\"\">\n        <div class=\"scroll-box-header-item flex-container-row items-center py-xs\">\n            <span class=\"px-m py-xs\">Drag books below to add them to this shelf</span>\n            <div class=\"dropdown-container ml-auto\" component=\"dropdown\">\n                <button refs=\"dropdown@toggle\" type=\"button\" title=\"More\" class=\"icon-button px-xs py-xxs mx-xs text-bigger\" aria-haspopup=\"true\" aria-expanded=\"false\">\n                    <svg class=\"svg-icon\" data-icon=\"more\" role=\"presentation\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path fill=\"none\" d=\"M0 0h24v24H0z\"></path><path d=\"M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2m0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2m0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2\"></path></svg>                </button>\n                <div refs=\"dropdown@menu shelf-sort@sort-button-container\" class=\"dropdown-menu\" role=\"menu\">\n                    <button type=\"button\" class=\"text-item\" data-sort=\"name\">Sort by Name</button>\n                    <button type=\"button\" class=\"text-item\" data-sort=\"created\">Sort by Created Date</button>\n                    <button type=\"button\" class=\"text-item\" data-sort=\"updated\">Sort by Updated Date</button>\n                </div>\n            </div>\n     ",
+  "after_tag" : "div",
+  "after_text" : "Books on this shelf\nDrag books below to add them to this shelf\nAdd books to this shelf",
+  "after_xpath" : "/html[1]/body[1]/div[4]/div[1]/div[1]/div[1]/div[1]/main[1]/form[1]/div[3]",
+  "same_as_locator_on_B" : false,
+  "similo_score" : 2.07,
+  "similo_second" : 1.9500000000000002,
+  "similo_best_unpruned" : 2.07,
+  "similo_second_unpruned" : 1.9500000000000002,
+  "similo_ties_at_best" : 1,
+  "similo_best" : {
+    "tag" : "div",
+    "class" : "grid half gap-xl",
+    "name" : null,
+    "id" : null,
+    "href" : null,
+    "alt" : null,
+    "xpath" : "/html[1]/body[1]/div[4]/div[1]/div[1]/div[1]/div[1]/main[1]/form[1]/div[3]",
+    "idxpath" : "//*[@id='main-content']/div[1]/main[1]/form[1]/div[3]",
+    "is_button" : "no",
+    "location" : null,
+    "area" : "72168",
+    "shape" : "767",
+    "visible_text" : null,
+    "neighbor_text" : null,
+    "x" : "268",
+    "y" : "530",
+    "width" : "744",
+    "height" : "97"
+  }
+} ]

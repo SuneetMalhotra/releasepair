@@ -1,0 +1,166 @@
+grafana_9.5.21_11.3.0 {'breaks': 54, 'hlm': {'correct': 25, 'wrong': 29}, 'sim': {'correct': 25, 'wrong': 29}}
+grafana_10.4.10_11.3.0 {'breaks': 20, 'hlm': {'wrong': 6, 'correct': 14}, 'sim': {'wrong': 8, 'correct': 12}}
+grafana_11.2.0_11.3.0 {'breaks': 6, 'hlm': {'wrong': 3, 'correct': 3}, 'sim': {'wrong': 3, 'correct': 3}}
+prometheus_2.53.0_3.0.0 {'breaks': 13, 'hlm': {'wrong': 12, 'declined': 1}, 'sim': {'wrong': 13}}
+phpmyadmin_5.1.3_5.2.1 {'breaks': 4, 'hlm': {'correct': 2, 'wrong': 2}, 'sim': {'correct': 3, 'wrong': 1}}
+giteaauth_1.20.6_1.22.3 {'breaks': 8, 'hlm': {'wrong': 3, 'correct': 3, 'declined': 2}, 'sim': {'wrong': 5, 'correct': 3}}
+giteaauth_1.19.4_1.22.3 {'breaks': 31, 'hlm': {'wrong': 28, 'correct': 1, 'declined': 2}, 'sim': {'wrong': 28, 'correct': 3}}
+wordpress_6.2_6.6 {'breaks': 22, 'hlm': {'correct': 9, 'declined': 1, 'wrong': 12}, 'sim': {'correct': 12, 'wrong': 10}}
+nextcloud_27-apache_29-apache {'breaks': 40, 'hlm': {'wrong': 17, 'correct': 23}, 'sim': {'wrong': 26, 'correct': 14}}
+bookstack_version-v23.10.4_version-v24.10 {'breaks': 2, 'hlm': {'wrong': 2}, 'sim': {'wrong': 2}}
+ghost_5.59.0_5.105.0 {'breaks': 3, 'hlm': {'wrong': 2, 'correct': 1}, 'sim': {'wrong': 1, 'correct': 2}}
+keycloak_22.0.5_26.0.5 {'breaks': 196, 'hlm': {'correct': 151, 'wrong': 45}, 'sim': {'correct': 155, 'wrong': 41}}
+metabase_v0.47.0_v0.51.1 {'breaks': 8, 'hlm': {'wrong': 8}, 'sim': {'wrong': 8}}
+TOTAL 407 HLM Counter({'correct': 232, 'wrong': 169, 'declined': 6}) SIM Counter({'correct': 232, 'wrong': 175})
+SIMILO2 (authors code) rows 407 Counter({'correct': 238, 'wrong': 163, 'declined': 6}) same element as Healenium 239 as Similo-style 76 status Counter({'ok': 401, 'target_not_extracted_by_similo': 4, 'not_found_on_A': 2})
+ app grafana 80 HLM {'correct': 42, 'wrong': 38} SIM {'correct': 40, 'wrong': 40}
+ app prometheus 13 HLM {'wrong': 12, 'declined': 1} SIM {'wrong': 13}
+ app phpmyadmin 4 HLM {'correct': 2, 'wrong': 2} SIM {'correct': 3, 'wrong': 1}
+ app giteaauth 39 HLM {'wrong': 31, 'correct': 4, 'declined': 4} SIM {'wrong': 33, 'correct': 6}
+ app wordpress 22 HLM {'correct': 9, 'declined': 1, 'wrong': 12} SIM {'correct': 12, 'wrong': 10}
+ app nextcloud 40 HLM {'wrong': 17, 'correct': 23} SIM {'wrong': 26, 'correct': 14}
+ app bookstack 2 HLM {'wrong': 2} SIM {'wrong': 2}
+ app ghost 3 HLM {'wrong': 2, 'correct': 1} SIM {'wrong': 1, 'correct': 2}
+ app keycloak 196 HLM {'correct': 151, 'wrong': 45} SIM {'correct': 155, 'wrong': 41}
+ app metabase 8 HLM {'wrong': 8} SIM {'wrong': 8}
+distinct app+locator 385 HLM Counter({'correct': 223, 'wrong': 158, 'declined': 4}) SIM Counter({'correct': 223, 'wrong': 162}) inconsistent 1
+HLM AUC 0.847 correct 0.65 0.95 1.0 wrong 0.63 0.77 0.99
+  cap 0.7 wrong kept 149 of 169 correct lost 6 of 232
+  cap 0.8 wrong kept 76 of 169 correct lost 34 of 232
+  cap 0.9 wrong kept 23 of 169 correct lost 60 of 232
+SIM AUC 0.903 correct 3.17 5.88 9.88 wrong 2.12 4.71 7.9
+  thr 4 wrong kept 133 of 175 correct lost 1 of 232
+  thr 5 wrong kept 61 of 175 correct lost 18 of 232
+  thr 6 wrong kept 7 of 175 correct lost 126 of 232
+HLM healguard {('correct', 'same'): 75, ('wrong', 'different'): 164, ('correct', 'uncertain'): 49, ('correct', 'different'): 108, ('wrong', 'uncertain'): 4, ('wrong', 'same'): 1}
+   prec 0.603 rec 0.97
+SIM healguard {('correct', 'same'): 77, ('correct', 'different'): 117, ('wrong', 'different'): 171, ('correct', 'uncertain'): 38, ('wrong', 'uncertain'): 3, ('wrong', 'same'): 1}
+   prec 0.594 rec 0.977
+cross {('correct', 'correct'): 201, ('wrong', 'correct'): 31, ('wrong', 'wrong'): 138, ('correct', 'wrong'): 31, ('declined', 'wrong'): 6}
+same pick 213 both wrong 138 either correct 263
+  harvest bookstack_version-v23.10.4_version-v24.10 104 2 2
+  harvest ghost_5.59.0_5.105.0 17 3 18
+  harvest giteaauth_1.19.4_1.22.3 147 31 21
+  harvest giteaauth_1.20.6_1.22.3 159 8 5
+  harvest gotify_2.2.0_2.5.0 8 0 0
+  harvest grafana_10.4.10_11.3.0 104 20 19
+  harvest grafana_11.2.0_11.3.0 103 6 6
+  harvest grafana_9.5.21_11.3.0 105 55 52
+  harvest jaeger_1.50_1.62.0 4 0 0
+  harvest jenkins_2.387.3-lts_2.462.3-lts 16 0 0
+  harvest kanboard_v1.2.30_v1.2.40 11 0 0
+  harvest keycloak_22.0.5_26.0.5 456 196 43
+  harvest linkding_1.22.0_1.36.0 55 0 0
+  harvest mailpit_1.12.0_1.21.0 1 0 0
+  harvest metabase_v0.47.0_v0.51.1 42 10 24
+  harvest nextcloud_27-apache_29-apache 115 40 35
+  harvest nodered_3.1.0_4.0.5 12 0 0
+  harvest phpmyadmin_5.1.3_5.2.1 165 4 2
+  harvest prometheus_2.53.0_3.0.0 13 13 100
+  harvest rabbitmq_3.11-management_3.13-management 24 0 0
+  harvest redmine_5.0.5_6.0.1 200 0 0
+  harvest swaggerui_4.15.5_5.17.14 20 0 0
+  harvest wallabag_2.5.4_2.6.9 61 0 0
+  harvest wordpress_6.2_6.6 260 24 9
+harvest total 2202 412
+--- derived figures (derived.py)
+ALL hlm (169, 401, 42.1) sim (175, 407, 43.0)
+outcomes 808 blind rows 595
+ LOO without grafana hlm (131, 321, 40.8) sim (135, 327, 41.3)
+ LOO without prometheus hlm (157, 389, 40.4) sim (162, 394, 41.1)
+ LOO without phpmyadmin hlm (167, 397, 42.1) sim (174, 403, 43.2)
+ LOO without giteaauth hlm (138, 366, 37.7) sim (142, 368, 38.6)
+ LOO without wordpress hlm (157, 380, 41.3) sim (165, 385, 42.9)
+ LOO without nextcloud hlm (152, 361, 42.1) sim (149, 367, 40.6)
+ LOO without bookstack hlm (167, 399, 41.9) sim (173, 405, 42.7)
+ LOO without ghost hlm (167, 398, 42.0) sim (174, 404, 43.1)
+ LOO without keycloak hlm (124, 205, 60.5) sim (134, 211, 63.5)
+ LOO without metabase hlm (161, 393, 41.0) sim (167, 399, 41.9)
+distinct 385
+ app grafana ALLROWS hlm (38, 80, 47.5) DISTINCT hlm (31, 65, 47.7)
+ app prometheus ALLROWS hlm (12, 12, 100.0) DISTINCT hlm (12, 12, 100.0)
+ app phpmyadmin ALLROWS hlm (2, 4, 50.0) DISTINCT hlm (2, 4, 50.0)
+ app giteaauth ALLROWS hlm (31, 35, 88.6) DISTINCT hlm (27, 30, 90.0)
+ app wordpress ALLROWS hlm (12, 21, 57.1) DISTINCT hlm (12, 21, 57.1)
+ app nextcloud ALLROWS hlm (17, 40, 42.5) DISTINCT hlm (17, 40, 42.5)
+ app bookstack ALLROWS hlm (2, 2, 100.0) DISTINCT hlm (2, 2, 100.0)
+ app ghost ALLROWS hlm (2, 3, 66.7) DISTINCT hlm (2, 3, 66.7)
+ app keycloak ALLROWS hlm (45, 196, 23.0) DISTINCT hlm (45, 196, 23.0)
+ app metabase ALLROWS hlm (8, 8, 100.0) DISTINCT hlm (8, 8, 100.0)
+clusters tab 16 Counter({'wrong': 16}) pro 12 editor 20 Counter({'wrong': 20})
+rest 359 HLM Counter({'correct': 232, 'wrong': 121, 'declined': 6}) SIM Counter({'correct': 230, 'wrong': 129})
+ AUC grafana 0.808 0.911
+ AUC prometheus None None
+ AUC phpmyadmin 1.0 0.667
+ AUC giteaauth 0.492 0.929
+ AUC wordpress 0.806 0.617
+ AUC nextcloud 0.877 0.728
+ AUC bookstack None None
+ AUC ghost 1.0 0.5
+ AUC keycloak 0.92 0.927
+ AUC metabase None None
+type totals {'id': 778, 'css': 1424} broken {'id': 88, 'css': 324} {'id': 11.3, 'css': 22.8}
+healed rows by type {'aria-label': {'correct': 116, 'wrong': 98, 'declined': 1}, '?': {'correct': 31, 'wrong': 63, 'declined': 5}, 'data-testid': {'correct': 85, 'wrong': 8}}
+e2e-selectors subset 9.5.21 strict locators/broken [16, 8] loose [16, 8]
+e2e-selectors subset 10.4.10 strict locators/broken [12, 0] loose [14, 0]
+e2e-selectors subset 11.2.0 strict locators/broken [13, 0] loose [16, 1]
+S2 all (163, 401, 40.6) Counter({'correct': 238, 'wrong': 163, 'declined': 6})
+ S2 app grafana 80 {'correct': 39, 'wrong': 39, 'declined': 2} | LOO without it (124, 323, 38.4)
+ S2 app prometheus 13 {'wrong': 13} | LOO without it (150, 388, 38.7)
+ S2 app phpmyadmin 4 {'correct': 2, 'wrong': 2} | LOO without it (161, 397, 40.6)
+ S2 app giteaauth 39 {'wrong': 35, 'correct': 4} | LOO without it (128, 362, 35.4)
+ S2 app wordpress 22 {'correct': 13, 'wrong': 9} | LOO without it (154, 379, 40.6)
+ S2 app nextcloud 40 {'wrong': 13, 'declined': 2, 'correct': 25} | LOO without it (150, 363, 41.3)
+ S2 app bookstack 2 {'wrong': 2} | LOO without it (161, 399, 40.4)
+ S2 app ghost 3 {'wrong': 2, 'correct': 1} | LOO without it (161, 398, 40.5)
+ S2 app keycloak 196 {'correct': 154, 'wrong': 40, 'declined': 2} | LOO without it (123, 207, 59.4)
+ S2 app metabase 8 {'wrong': 8} | LOO without it (155, 393, 39.4)
+S2 AUC 0.864 correct 2.8 5.79 9.43 wrong 2.07 4.68 50.69
+ S2 AUC grafana 0.925
+ S2 AUC prometheus None
+ S2 AUC phpmyadmin 1.0
+ S2 AUC giteaauth 0.993
+ S2 AUC wordpress 0.65
+ S2 AUC nextcloud 0.529
+ S2 AUC bookstack None
+ S2 AUC ghost 1.0
+ S2 AUC keycloak 0.872
+ S2 AUC metabase None
+rest (outside three clusters) S2 Counter({'correct': 236, 'wrong': 117, 'declined': 6})
+S2 same element as: Healenium 239 Similo-style only 76 neither 86
+S2 vs Similo-style labels {('correct', 'correct'): 220, ('wrong', 'wrong'): 153, ('wrong', 'correct'): 18, ('correct', 'wrong'): 10, ('wrong', 'declined'): 4, ('correct', 'declined'): 2}
+all three wrong 136 at least one correct 263
+new pairs only (added 2026-12-16): {'hlm_label': {'wrong': 57, 'correct': 152}, 'sim_label': {'wrong': 52, 'correct': 157}, 's2_label': {'wrong': 52, 'correct': 155, 'declined': 2}}
+suite grafanasuite_10.4.10_11.3.0 selectors in list 356 matched one visible element on a visited page 23 broken 0
+suite grafanasuite_11.2.0_11.3.0 selectors in list 446 matched one visible element on a visited page 24 broken 0
+suite grafanasuite_9.5.21_11.3.0 selectors in list 250 matched one visible element on a visited page 24 broken 10
+suite keycloaksuite_22.0.5_26.0.5 selectors in list 329 matched one visible element on a visited page 93 broken 18
+ suite breaks healed grafanasuite 10 {'hlm:correct': 6, 'hlm:not in harvested set or different element': 3, 'hlm:wrong': 1, 's2:correct': 6, 's2:wrong': 1, 'sim:correct': 7, 'sim:wrong': 1}
+ suite breaks healed keycloaksuite 18 {'hlm:correct': 14, 'hlm:wrong': 4, 's2:correct': 16, 's2:wrong': 2, 'sim:correct': 17, 'sim:wrong': 1}
+TABLE heals per pair: breaks | HLM S D U N | SIM S D U | S2 S D U not-run
+  grafana_9.5.21_11.3.0 54 | 25 29 0 0 | 25 29 0 | 23 30 0 1
+  grafana_10.4.10_11.3.0 20 | 14 6 0 0 | 12 8 0 | 13 6 0 1
+  grafana_11.2.0_11.3.0 6 | 3 3 0 0 | 3 3 0 | 3 3 0 0
+  prometheus_2.53.0_3.0.0 13 | 0 12 0 1 | 0 13 0 | 0 13 0 0
+  phpmyadmin_5.1.3_5.2.1 4 | 2 2 0 0 | 3 1 0 | 2 2 0 0
+  giteaauth_1.20.6_1.22.3 8 | 3 3 0 2 | 3 5 0 | 2 6 0 0
+  giteaauth_1.19.4_1.22.3 31 | 1 28 0 2 | 3 28 0 | 2 29 0 0
+  wordpress_6.2_6.6 22 | 9 12 0 1 | 12 10 0 | 13 9 0 0
+  nextcloud_27-apache_29-apache 40 | 23 17 0 0 | 14 26 0 | 25 13 0 2
+  bookstack_version-v23.10.4_version-v24.10 2 | 0 2 0 0 | 0 2 0 | 0 2 0 0
+  ghost_5.59.0_5.105.0 3 | 1 2 0 0 | 2 1 0 | 1 2 0 0
+  keycloak_22.0.5_26.0.5 196 | 151 45 0 0 | 155 41 0 | 154 40 0 2
+  metabase_v0.47.0_v0.51.1 8 | 0 8 0 0 | 0 8 0 | 0 8 0 0
+TABLE type id locators 778 broken 88 11 | HLM {'correct': 30, 'wrong': 56, 'declined': 1}
+TABLE type name locators 496 broken 12 2 | HLM {'wrong': 7, 'declined': 4, 'correct': 1}
+TABLE type aria-label locators 643 broken 219 34 | HLM {'correct': 116, 'wrong': 98, 'declined': 1}
+TABLE type data-testid locators 285 broken 93 33 | HLM {'correct': 85, 'wrong': 8}
+  S2 thr 4 wrong kept 110 of 163 correct lost 2 of 238
+  S2 thr 5 wrong kept 59 of 163 correct lost 29 of 238
+  S2 thr 6 wrong kept 6 of 163 correct lost 158 of 238
+S2 scores above the theoretical maximum of 11.5: [('key2205_053', 50.69, 'wrong')]
+three healers: identical element from all three 198 | Healenium and authors Similo identical 239 | the two Similo versions identical 274
+correct only by: Healenium 19 authors Similo 25 | both wrong (HLM, S2) 142
+clusters under S2: tab Counter({'wrong': 14, 'correct': 2}) prometheus Counter({'wrong': 12}) editor Counter({'wrong': 20})
+pairs 24 applications 21 pairs with no break 11
+lowest Healenium score 0.627

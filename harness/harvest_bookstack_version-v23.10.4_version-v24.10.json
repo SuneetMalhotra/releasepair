@@ -1,0 +1,3005 @@
+[
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"search\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"search\" value=\"\">",
+  "page": "/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"filters[viewed_by_me]\"]"
+  },
+  "tag": "input",
+  "text": "true",
+  "html": "<input type=\"checkbox\" name=\"filters[viewed_by_me]\" value=\"true\">",
+  "page": "/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"filters[not_viewed_by_me]\"]"
+  },
+  "tag": "input",
+  "text": "true",
+  "html": "<input type=\"checkbox\" name=\"filters[not_viewed_by_me]\" value=\"true\">",
+  "page": "/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"filters[is_restricted]\"]"
+  },
+  "tag": "input",
+  "text": "true",
+  "html": "<input type=\"checkbox\" name=\"filters[is_restricted]\" value=\"true\">",
+  "page": "/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"filters[created_by]\"]"
+  },
+  "tag": "input",
+  "text": "me",
+  "html": "<input type=\"checkbox\" name=\"filters[created_by]\" value=\"me\">",
+  "page": "/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"filters[updated_by]\"]"
+  },
+  "tag": "input",
+  "text": "me",
+  "html": "<input type=\"checkbox\" name=\"filters[updated_by]\" value=\"me\">",
+  "page": "/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"filters[owned_by]\"]"
+  },
+  "tag": "input",
+  "text": "me",
+  "html": "<input type=\"checkbox\" name=\"filters[owned_by]\" value=\"me\">",
+  "page": "/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/shelves",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/shelves",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/shelves",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "button[name=\"view\"]"
+  },
+  "tag": "button",
+  "text": "List View",
+  "html": "<button type=\"submit\" name=\"view\" value=\"list\" class=\"icon-list-item text-link\">\n                <span><svg class=\"svg-icon\" data-icon=\"list\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M4 14h4v-4H4v4zm0 5h4v-4H4v4zM4 9h4V5H4v4zm5 5h12v-4H9v4zm0 5h12v-4H9",
+  "page": "/shelves",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Sort Direction Toggle - Sort Ascending\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"list-sort-dir\" type=\"button\" data-sort-dir=\"\" aria-label=\"Sort Direction Toggle - Sort Ascending\" tabindex=\"0\">\n                <svg class=\"svg-icon\" data-icon=\"sort-down\" role=\"presentation\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 21.034l6.57-6.554h-4.927V",
+  "page": "/shelves",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/books",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/books",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/books",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "button[name=\"view\"]"
+  },
+  "tag": "button",
+  "text": "List View",
+  "html": "<button type=\"submit\" name=\"view\" value=\"list\" class=\"icon-list-item text-link\">\n                <span><svg class=\"svg-icon\" data-icon=\"list\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M4 14h4v-4H4v4zm0 5h4v-4H4v4zM4 9h4V5H4v4zm5 5h12v-4H9v4zm0 5h12v-4H9",
+  "page": "/books",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Sort Direction Toggle - Sort Ascending\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"list-sort-dir\" type=\"button\" data-sort-dir=\"\" aria-label=\"Sort Direction Toggle - Sort Ascending\" tabindex=\"0\">\n                <svg class=\"svg-icon\" data-icon=\"sort-down\" role=\"presentation\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 21.034l6.57-6.554h-4.927V",
+  "page": "/books",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/favourites",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/favourites",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/favourites",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/user/admin",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/user/admin",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/user/admin",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/my-account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/my-account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/my-account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "name"
+  },
+  "tag": "input",
+  "text": "Admin",
+  "html": "<input type=\"text\" id=\"name\" name=\"name\" value=\"Admin\">",
+  "page": "/my-account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"name\"]"
+  },
+  "tag": "input",
+  "text": "Admin",
+  "html": "<input type=\"text\" id=\"name\" name=\"name\" value=\"Admin\">",
+  "page": "/my-account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "email"
+  },
+  "tag": "input",
+  "text": "admin@admin.com",
+  "html": "<input type=\"text\" id=\"email\" name=\"email\" value=\"admin@admin.com\">",
+  "page": "/my-account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"email\"]"
+  },
+  "tag": "input",
+  "text": "admin@admin.com",
+  "html": "<input type=\"text\" id=\"email\" name=\"email\" value=\"admin@admin.com\">",
+  "page": "/my-account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "profile_image"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input refs=\"image-picker@image-input\" type=\"file\" class=\"custom-file-input\" accept=\"image/*\" name=\"profile_image\" id=\"profile_image\">",
+  "page": "/my-account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"profile_image\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input refs=\"image-picker@image-input\" type=\"file\" class=\"custom-file-input\" accept=\"image/*\" name=\"profile_image\" id=\"profile_image\">",
+  "page": "/my-account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "user-language"
+  },
+  "tag": "select",
+  "text": "English\nالعربية\nBǎlgarski\nBosanski\nCatalà\nČesky\nDansk\nDeutsc",
+  "html": "<select name=\"language\" id=\"user-language\">\n                            <option selected=\"\" value=\"en\">English</option>\n                            <option value=\"ar\">العربية</option>\n                            <option value=\"bg\">Bǎlgarski</option>\n                            <option value=\"bs\">Bos",
+  "page": "/my-account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"language\"]"
+  },
+  "tag": "select",
+  "text": "English\nالعربية\nBǎlgarski\nBosanski\nCatalà\nČesky\nDansk\nDeutsc",
+  "html": "<select name=\"language\" id=\"user-language\">\n                            <option selected=\"\" value=\"en\">English</option>\n                            <option value=\"ar\">العربية</option>\n                            <option value=\"bg\">Bǎlgarski</option>\n                            <option value=\"bs\">Bos",
+  "page": "/my-account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/search#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/search#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"search\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"search\" value=\"\">",
+  "page": "/search#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"filters[viewed_by_me]\"]"
+  },
+  "tag": "input",
+  "text": "true",
+  "html": "<input type=\"checkbox\" name=\"filters[viewed_by_me]\" value=\"true\">",
+  "page": "/search#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"filters[not_viewed_by_me]\"]"
+  },
+  "tag": "input",
+  "text": "true",
+  "html": "<input type=\"checkbox\" name=\"filters[not_viewed_by_me]\" value=\"true\">",
+  "page": "/search#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"filters[is_restricted]\"]"
+  },
+  "tag": "input",
+  "text": "true",
+  "html": "<input type=\"checkbox\" name=\"filters[is_restricted]\" value=\"true\">",
+  "page": "/search#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"filters[created_by]\"]"
+  },
+  "tag": "input",
+  "text": "me",
+  "html": "<input type=\"checkbox\" name=\"filters[created_by]\" value=\"me\">",
+  "page": "/search#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"filters[updated_by]\"]"
+  },
+  "tag": "input",
+  "text": "me",
+  "html": "<input type=\"checkbox\" name=\"filters[updated_by]\" value=\"me\">",
+  "page": "/search#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"filters[owned_by]\"]"
+  },
+  "tag": "input",
+  "text": "me",
+  "html": "<input type=\"checkbox\" name=\"filters[owned_by]\" value=\"me\">",
+  "page": "/search#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/shelves#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/shelves#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/shelves#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "button[name=\"view\"]"
+  },
+  "tag": "button",
+  "text": "List View",
+  "html": "<button type=\"submit\" name=\"view\" value=\"list\" class=\"icon-list-item text-link\">\n                <span><svg class=\"svg-icon\" data-icon=\"list\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M4 14h4v-4H4v4zm0 5h4v-4H4v4zM4 9h4V5H4v4zm5 5h12v-4H9v4zm0 5h12v-4H9",
+  "page": "/shelves#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Sort Direction Toggle - Sort Ascending\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"list-sort-dir\" type=\"button\" data-sort-dir=\"\" aria-label=\"Sort Direction Toggle - Sort Ascending\" tabindex=\"0\">\n                <svg class=\"svg-icon\" data-icon=\"sort-down\" role=\"presentation\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 21.034l6.57-6.554h-4.927V",
+  "page": "/shelves#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/create-shelf",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/create-shelf",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/create-shelf",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "name"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"name\" name=\"name\" autofocus=\"\">",
+  "page": "/create-shelf",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"name\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"name\" name=\"name\" autofocus=\"\">",
+  "page": "/create-shelf",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "description"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea id=\"description\" name=\"description\" rows=\"5\"></textarea>",
+  "page": "/create-shelf",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"description\"]"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea id=\"description\" name=\"description\" rows=\"5\"></textarea>",
+  "page": "/create-shelf",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/tags",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/tags",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/tags",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"search\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"search\" placeholder=\"Search\" value=\"\">",
+  "page": "/tags",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Sort Direction Toggle - Sort Ascending\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"list-sort-dir\" type=\"button\" data-sort-dir=\"\" aria-label=\"Sort Direction Toggle - Sort Ascending\" tabindex=\"0\">\n                <svg class=\"svg-icon\" data-icon=\"sort-down\" role=\"presentation\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 21.034l6.57-6.554h-4.927V",
+  "page": "/tags",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/books#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/books#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/books#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "button[name=\"view\"]"
+  },
+  "tag": "button",
+  "text": "List View",
+  "html": "<button type=\"submit\" name=\"view\" value=\"list\" class=\"icon-list-item text-link\">\n                <span><svg class=\"svg-icon\" data-icon=\"list\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M4 14h4v-4H4v4zm0 5h4v-4H4v4zM4 9h4V5H4v4zm5 5h12v-4H9v4zm0 5h12v-4H9",
+  "page": "/books#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Sort Direction Toggle - Sort Ascending\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"list-sort-dir\" type=\"button\" data-sort-dir=\"\" aria-label=\"Sort Direction Toggle - Sort Ascending\" tabindex=\"0\">\n                <svg class=\"svg-icon\" data-icon=\"sort-down\" role=\"presentation\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 21.034l6.57-6.554h-4.927V",
+  "page": "/books#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/create-book",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/create-book",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/create-book",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "name"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"name\" name=\"name\" autofocus=\"\">",
+  "page": "/create-book",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"name\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"name\" name=\"name\" autofocus=\"\">",
+  "page": "/create-book",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "description"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea id=\"description\" name=\"description\" rows=\"5\"></textarea>",
+  "page": "/create-book",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"description\"]"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea id=\"description\" name=\"description\" rows=\"5\"></textarea>",
+  "page": "/create-book",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/settings/features#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/settings/features#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/settings/features#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/settings/maintenance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/settings/maintenance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/settings/maintenance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"ignore_revisions\"]"
+  },
+  "tag": "input",
+  "text": "true",
+  "html": "<input type=\"checkbox\" name=\"ignore_revisions\" value=\"true\">",
+  "page": "/settings/maintenance",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/settings/audit",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/settings/audit",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/settings/audit",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "audit_filter_date_from"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"audit_filter_date_from\" component=\"submit-on-change\" type=\"date\" name=\"date_from\" value=\"\">",
+  "page": "/settings/audit",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"date_from\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"audit_filter_date_from\" component=\"submit-on-change\" type=\"date\" name=\"date_from\" value=\"\">",
+  "page": "/settings/audit",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "audit_filter_date_to"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"audit_filter_date_to\" component=\"submit-on-change\" type=\"date\" name=\"date_to\" value=\"\">",
+  "page": "/settings/audit",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"date_to\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"audit_filter_date_to\" component=\"submit-on-change\" type=\"date\" name=\"date_to\" value=\"\">",
+  "page": "/settings/audit",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "ip"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"ip\" name=\"ip\" value=\"\">",
+  "page": "/settings/audit",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"ip\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"ip\" name=\"ip\" value=\"\">",
+  "page": "/settings/audit",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Sort Direction Toggle - Sort Descending\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"list-sort-dir\" type=\"button\" data-sort-dir=\"\" aria-label=\"Sort Direction Toggle - Sort Descending\" tabindex=\"0\">\n                <svg class=\"svg-icon\" data-icon=\"sort-up\" role=\"presentation\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 2.966L5.43 9.52h4.927v11.5",
+  "page": "/settings/audit",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/settings/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/settings/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/settings/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"search\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"search\" placeholder=\"Search Users\" value=\"\">",
+  "page": "/settings/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Sort Direction Toggle - Sort Ascending\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"list-sort-dir\" type=\"button\" data-sort-dir=\"\" aria-label=\"Sort Direction Toggle - Sort Ascending\" tabindex=\"0\">\n                <svg class=\"svg-icon\" data-icon=\"sort-down\" role=\"presentation\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 21.034l6.57-6.554h-4.927V",
+  "page": "/settings/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/settings/roles",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/settings/roles",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/settings/roles",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"search\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"search\" placeholder=\"Search\" value=\"\">",
+  "page": "/settings/roles",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Sort Direction Toggle - Sort Ascending\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"list-sort-dir\" type=\"button\" data-sort-dir=\"\" aria-label=\"Sort Direction Toggle - Sort Ascending\" tabindex=\"0\">\n                <svg class=\"svg-icon\" data-icon=\"sort-down\" role=\"presentation\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 21.034l6.57-6.554h-4.927V",
+  "page": "/settings/roles",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/settings/webhooks",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/settings/webhooks",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/settings/webhooks",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"search\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"search\" placeholder=\"Search\" value=\"\">",
+  "page": "/settings/webhooks",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Sort Direction Toggle - Sort Ascending\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"list-sort-dir\" type=\"button\" data-sort-dir=\"\" aria-label=\"Sort Direction Toggle - Sort Ascending\" tabindex=\"0\">\n                <svg class=\"svg-icon\" data-icon=\"sort-down\" role=\"presentation\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M12 21.034l6.57-6.554h-4.927V",
+  "page": "/settings/webhooks",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/settings/features",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/settings/features",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/settings/features",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "setting-app-name"
+  },
+  "tag": "input",
+  "text": "BookStack",
+  "html": "<input type=\"text\" value=\"BookStack\" name=\"setting-app-name\" id=\"setting-app-name\">",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"setting-app-name\"]"
+  },
+  "tag": "input",
+  "text": "BookStack",
+  "html": "<input type=\"text\" value=\"BookStack\" name=\"setting-app-name\" id=\"setting-app-name\">",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "setting-app-editor"
+  },
+  "tag": "select",
+  "text": "WYSIWYG\nMarkdown",
+  "html": "<select name=\"setting-app-editor\" id=\"setting-app-editor\">\n                        <option selected=\"\" value=\"wysiwyg\">WYSIWYG</option>\n                        <option value=\"markdown\">Markdown</option>\n                    </select>",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"setting-app-editor\"]"
+  },
+  "tag": "select",
+  "text": "WYSIWYG\nMarkdown",
+  "html": "<select name=\"setting-app-editor\" id=\"setting-app-editor\">\n                        <option selected=\"\" value=\"wysiwyg\">WYSIWYG</option>\n                        <option value=\"markdown\">Markdown</option>\n                    </select>",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "app_logo"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input refs=\"image-picker@image-input\" type=\"file\" class=\"custom-file-input\" accept=\"image/*\" name=\"app_logo\" id=\"app_logo\">",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"app_logo\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input refs=\"image-picker@image-input\" type=\"file\" class=\"custom-file-input\" accept=\"image/*\" name=\"app_logo\" id=\"app_logo\">",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "app_icon"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input refs=\"image-picker@image-input\" type=\"file\" class=\"custom-file-input\" accept=\"image/*\" name=\"app_icon\" id=\"app_icon\">",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"app_icon\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input refs=\"image-picker@image-input\" type=\"file\" class=\"custom-file-input\" accept=\"image/*\" name=\"app_icon\" id=\"app_icon\">",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "color-scheme-tab-light"
+  },
+  "tag": "button",
+  "text": "Light Mode",
+  "html": "<button type=\"button\" role=\"tab\" id=\"color-scheme-tab-light\" aria-selected=\"true\" aria-controls=\"color-scheme-panel-light\"><svg class=\"svg-icon\" data-icon=\"light-mode\" role=\"presentation\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M20 15.31L23.31 12 20 8.69V4h-4.69L12 .69 8.69 4",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "color-scheme-tab-dark"
+  },
+  "tag": "button",
+  "text": "Dark Mode",
+  "html": "<button type=\"button\" role=\"tab\" id=\"color-scheme-tab-dark\" aria-selected=\"false\" aria-controls=\"color-scheme-panel-dark\"><svg class=\"svg-icon\" data-icon=\"dark-mode\" role=\"presentation\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M10 2c-1.82 0-3.53.5-5 1.35C7.99 5.08 10 8.3 10 12",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "setting-app-color"
+  },
+  "tag": "input",
+  "text": "#206ea7",
+  "html": "<input type=\"color\" refs=\"setting-color-picker@input\" value=\"#206ea7\" name=\"setting-app-color\" id=\"setting-app-color\" placeholder=\"#206ea7\" class=\"small\">",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"setting-app-color\"]"
+  },
+  "tag": "input",
+  "text": "#206ea7",
+  "html": "<input type=\"color\" refs=\"setting-color-picker@input\" value=\"#206ea7\" name=\"setting-app-color\" id=\"setting-app-color\" placeholder=\"#206ea7\" class=\"small\">",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "setting-link-color"
+  },
+  "tag": "input",
+  "text": "#206ea7",
+  "html": "<input type=\"color\" refs=\"setting-color-picker@input\" value=\"#206ea7\" name=\"setting-link-color\" id=\"setting-link-color\" placeholder=\"#206ea7\" class=\"small\">",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"setting-link-color\"]"
+  },
+  "tag": "input",
+  "text": "#206ea7",
+  "html": "<input type=\"color\" refs=\"setting-color-picker@input\" value=\"#206ea7\" name=\"setting-link-color\" id=\"setting-link-color\" placeholder=\"#206ea7\" class=\"small\">",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "setting-bookshelf-color"
+  },
+  "tag": "input",
+  "text": "#a94747",
+  "html": "<input type=\"color\" refs=\"setting-color-picker@input\" value=\"#a94747\" name=\"setting-bookshelf-color\" id=\"setting-bookshelf-color\" placeholder=\"#a94747\" class=\"small\">",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"setting-bookshelf-color\"]"
+  },
+  "tag": "input",
+  "text": "#a94747",
+  "html": "<input type=\"color\" refs=\"setting-color-picker@input\" value=\"#a94747\" name=\"setting-bookshelf-color\" id=\"setting-bookshelf-color\" placeholder=\"#a94747\" class=\"small\">",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "setting-book-color"
+  },
+  "tag": "input",
+  "text": "#077b70",
+  "html": "<input type=\"color\" refs=\"setting-color-picker@input\" value=\"#077b70\" name=\"setting-book-color\" id=\"setting-book-color\" placeholder=\"#077b70\" class=\"small\">",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"setting-book-color\"]"
+  },
+  "tag": "input",
+  "text": "#077b70",
+  "html": "<input type=\"color\" refs=\"setting-color-picker@input\" value=\"#077b70\" name=\"setting-book-color\" id=\"setting-book-color\" placeholder=\"#077b70\" class=\"small\">",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "setting-chapter-color"
+  },
+  "tag": "input",
+  "text": "#af4d0d",
+  "html": "<input type=\"color\" refs=\"setting-color-picker@input\" value=\"#af4d0d\" name=\"setting-chapter-color\" id=\"setting-chapter-color\" placeholder=\"#af4d0d\" class=\"small\">",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"setting-chapter-color\"]"
+  },
+  "tag": "input",
+  "text": "#af4d0d",
+  "html": "<input type=\"color\" refs=\"setting-color-picker@input\" value=\"#af4d0d\" name=\"setting-chapter-color\" id=\"setting-chapter-color\" placeholder=\"#af4d0d\" class=\"small\">",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "setting-page-color"
+  },
+  "tag": "input",
+  "text": "#206ea7",
+  "html": "<input type=\"color\" refs=\"setting-color-picker@input\" value=\"#206ea7\" name=\"setting-page-color\" id=\"setting-page-color\" placeholder=\"#206ea7\" class=\"small\">",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"setting-page-color\"]"
+  },
+  "tag": "input",
+  "text": "#206ea7",
+  "html": "<input type=\"color\" refs=\"setting-color-picker@input\" value=\"#206ea7\" name=\"setting-page-color\" id=\"setting-page-color\" placeholder=\"#206ea7\" class=\"small\">",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "setting-page-draft-color"
+  },
+  "tag": "input",
+  "text": "#7e50b1",
+  "html": "<input type=\"color\" refs=\"setting-color-picker@input\" value=\"#7e50b1\" name=\"setting-page-draft-color\" id=\"setting-page-draft-color\" placeholder=\"#7e50b1\" class=\"small\">",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"setting-page-draft-color\"]"
+  },
+  "tag": "input",
+  "text": "#7e50b1",
+  "html": "<input type=\"color\" refs=\"setting-color-picker@input\" value=\"#7e50b1\" name=\"setting-page-draft-color\" id=\"setting-page-draft-color\" placeholder=\"#7e50b1\" class=\"small\">",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "setting-app-homepage-type"
+  },
+  "tag": "select",
+  "text": "Default\nBooks\nShelves\nSpecific Page",
+  "html": "<select refs=\"setting-homepage-control@type-control\" name=\"setting-app-homepage-type\" id=\"setting-app-homepage-type\">\n                        <option value=\"default\">Default</option>\n                        <option value=\"books\">Books</option>\n                        <option value=\"bookshelves\">Shel",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"setting-app-homepage-type\"]"
+  },
+  "tag": "select",
+  "text": "Default\nBooks\nShelves\nSpecific Page",
+  "html": "<select refs=\"setting-homepage-control@type-control\" name=\"setting-app-homepage-type\" id=\"setting-app-homepage-type\">\n                        <option value=\"default\">Default</option>\n                        <option value=\"books\">Books</option>\n                        <option value=\"bookshelves\">Shel",
+  "page": "/settings/customization",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/settings/registration",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/settings/registration",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/settings/registration",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "setting-registration-role"
+  },
+  "tag": "select",
+  "text": "-- None --\nAdmin\nEditor\nViewer\nPublic",
+  "html": "<select id=\"setting-registration-role\" name=\"setting-registration-role\">\n                        <option value=\"0\" selected=\"\">\n                            -- None --\n                        </option>\n                                                    <option value=\"1\" data-system-role-name=\"admin\"",
+  "page": "/settings/registration",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"setting-registration-role\"]"
+  },
+  "tag": "select",
+  "text": "-- None --\nAdmin\nEditor\nViewer\nPublic",
+  "html": "<select id=\"setting-registration-role\" name=\"setting-registration-role\">\n                        <option value=\"0\" selected=\"\">\n                            -- None --\n                        </option>\n                                                    <option value=\"1\" data-system-role-name=\"admin\"",
+  "page": "/settings/registration",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "setting-registration-restrict"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"setting-registration-restrict\" name=\"setting-registration-restrict\" placeholder=\"No restriction set\" value=\"\">",
+  "page": "/settings/registration",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"setting-registration-restrict\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" id=\"setting-registration-restrict\" name=\"setting-registration-restrict\" placeholder=\"No restriction set\" value=\"\">",
+  "page": "/settings/registration",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/settings/users/2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/settings/users/2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/settings/users/2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "name"
+  },
+  "tag": "input",
+  "text": "Guest",
+  "html": "<input type=\"text\" id=\"name\" name=\"name\" value=\"Guest\">",
+  "page": "/settings/users/2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"name\"]"
+  },
+  "tag": "input",
+  "text": "Guest",
+  "html": "<input type=\"text\" id=\"name\" name=\"name\" value=\"Guest\">",
+  "page": "/settings/users/2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "email"
+  },
+  "tag": "input",
+  "text": "guest@example.com",
+  "html": "<input type=\"text\" id=\"email\" name=\"email\" value=\"guest@example.com\">",
+  "page": "/settings/users/2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"email\"]"
+  },
+  "tag": "input",
+  "text": "guest@example.com",
+  "html": "<input type=\"text\" id=\"email\" name=\"email\" value=\"guest@example.com\">",
+  "page": "/settings/users/2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "profile_image"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input refs=\"image-picker@image-input\" type=\"file\" class=\"custom-file-input\" accept=\"image/*\" name=\"profile_image\" id=\"profile_image\">",
+  "page": "/settings/users/2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"profile_image\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input refs=\"image-picker@image-input\" type=\"file\" class=\"custom-file-input\" accept=\"image/*\" name=\"profile_image\" id=\"profile_image\">",
+  "page": "/settings/users/2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "user-language"
+  },
+  "tag": "select",
+  "text": "English\nالعربية\nBǎlgarski\nBosanski\nCatalà\nČesky\nDansk\nDeutsc",
+  "html": "<select name=\"language\" id=\"user-language\">\n                            <option selected=\"\" value=\"en\">English</option>\n                            <option value=\"ar\">العربية</option>\n                            <option value=\"bg\">Bǎlgarski</option>\n                            <option value=\"bs\">Bos",
+  "page": "/settings/users/2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"language\"]"
+  },
+  "tag": "select",
+  "text": "English\nالعربية\nBǎlgarski\nBosanski\nCatalà\nČesky\nDansk\nDeutsc",
+  "html": "<select name=\"language\" id=\"user-language\">\n                            <option selected=\"\" value=\"en\">English</option>\n                            <option value=\"ar\">العربية</option>\n                            <option value=\"bg\">Bǎlgarski</option>\n                            <option value=\"bs\">Bos",
+  "page": "/settings/users/2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/favourites#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/favourites#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/favourites#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/user/admin#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/user/admin#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/user/admin#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/user/admin#recent-pages",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/user/admin#recent-pages",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/user/admin#recent-pages",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/user/admin#recent-chapters",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/user/admin#recent-chapters",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/user/admin#recent-chapters",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/user/admin#recent-books",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/user/admin#recent-books",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/user/admin#recent-books",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/user/admin#recent-shelves",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/user/admin#recent-shelves",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/user/admin#recent-shelves",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/my-account/profile#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/my-account/profile#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/my-account/profile#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "name"
+  },
+  "tag": "input",
+  "text": "Admin",
+  "html": "<input type=\"text\" id=\"name\" name=\"name\" value=\"Admin\">",
+  "page": "/my-account/profile#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"name\"]"
+  },
+  "tag": "input",
+  "text": "Admin",
+  "html": "<input type=\"text\" id=\"name\" name=\"name\" value=\"Admin\">",
+  "page": "/my-account/profile#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "email"
+  },
+  "tag": "input",
+  "text": "admin@admin.com",
+  "html": "<input type=\"text\" id=\"email\" name=\"email\" value=\"admin@admin.com\">",
+  "page": "/my-account/profile#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"email\"]"
+  },
+  "tag": "input",
+  "text": "admin@admin.com",
+  "html": "<input type=\"text\" id=\"email\" name=\"email\" value=\"admin@admin.com\">",
+  "page": "/my-account/profile#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "profile_image"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input refs=\"image-picker@image-input\" type=\"file\" class=\"custom-file-input\" accept=\"image/*\" name=\"profile_image\" id=\"profile_image\">",
+  "page": "/my-account/profile#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"profile_image\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input refs=\"image-picker@image-input\" type=\"file\" class=\"custom-file-input\" accept=\"image/*\" name=\"profile_image\" id=\"profile_image\">",
+  "page": "/my-account/profile#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "user-language"
+  },
+  "tag": "select",
+  "text": "English\nالعربية\nBǎlgarski\nBosanski\nCatalà\nČesky\nDansk\nDeutsc",
+  "html": "<select name=\"language\" id=\"user-language\">\n                            <option selected=\"\" value=\"en\">English</option>\n                            <option value=\"ar\">العربية</option>\n                            <option value=\"bg\">Bǎlgarski</option>\n                            <option value=\"bs\">Bos",
+  "page": "/my-account/profile#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"language\"]"
+  },
+  "tag": "select",
+  "text": "English\nالعربية\nBǎlgarski\nBosanski\nCatalà\nČesky\nDansk\nDeutsc",
+  "html": "<select name=\"language\" id=\"user-language\">\n                            <option selected=\"\" value=\"en\">English</option>\n                            <option value=\"ar\">العربية</option>\n                            <option value=\"bg\">Bǎlgarski</option>\n                            <option value=\"bs\">Bos",
+  "page": "/my-account/profile#main-content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/my-account/profile",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/my-account/profile",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/my-account/profile",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "name"
+  },
+  "tag": "input",
+  "text": "Admin",
+  "html": "<input type=\"text\" id=\"name\" name=\"name\" value=\"Admin\">",
+  "page": "/my-account/profile",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"name\"]"
+  },
+  "tag": "input",
+  "text": "Admin",
+  "html": "<input type=\"text\" id=\"name\" name=\"name\" value=\"Admin\">",
+  "page": "/my-account/profile",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "email"
+  },
+  "tag": "input",
+  "text": "admin@admin.com",
+  "html": "<input type=\"text\" id=\"email\" name=\"email\" value=\"admin@admin.com\">",
+  "page": "/my-account/profile",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"email\"]"
+  },
+  "tag": "input",
+  "text": "admin@admin.com",
+  "html": "<input type=\"text\" id=\"email\" name=\"email\" value=\"admin@admin.com\">",
+  "page": "/my-account/profile",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "profile_image"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input refs=\"image-picker@image-input\" type=\"file\" class=\"custom-file-input\" accept=\"image/*\" name=\"profile_image\" id=\"profile_image\">",
+  "page": "/my-account/profile",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"profile_image\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input refs=\"image-picker@image-input\" type=\"file\" class=\"custom-file-input\" accept=\"image/*\" name=\"profile_image\" id=\"profile_image\">",
+  "page": "/my-account/profile",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "user-language"
+  },
+  "tag": "select",
+  "text": "English\nالعربية\nBǎlgarski\nBosanski\nCatalà\nČesky\nDansk\nDeutsc",
+  "html": "<select name=\"language\" id=\"user-language\">\n                            <option selected=\"\" value=\"en\">English</option>\n                            <option value=\"ar\">العربية</option>\n                            <option value=\"bg\">Bǎlgarski</option>\n                            <option value=\"bs\">Bos",
+  "page": "/my-account/profile",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"language\"]"
+  },
+  "tag": "select",
+  "text": "English\nالعربية\nBǎlgarski\nBosanski\nCatalà\nČesky\nDansk\nDeutsc",
+  "html": "<select name=\"language\" id=\"user-language\">\n                            <option selected=\"\" value=\"en\">English</option>\n                            <option value=\"ar\">العربية</option>\n                            <option value=\"bg\">Bǎlgarski</option>\n                            <option value=\"bs\">Bos",
+  "page": "/my-account/profile",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/my-account/auth",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/my-account/auth",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/my-account/auth",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "password"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"password\" id=\"password\" name=\"password\" autocomplete=\"new-password\">",
+  "page": "/my-account/auth",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"password\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"password\" id=\"password\" name=\"password\" autocomplete=\"new-password\">",
+  "page": "/my-account/auth",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "password-confirm"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"password\" id=\"password-confirm\" name=\"password-confirm\">",
+  "page": "/my-account/auth",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"password-confirm\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"password\" id=\"password-confirm\" name=\"password-confirm\">",
+  "page": "/my-account/auth",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "shortcut-home_view"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-home_view\" name=\"shortcut[home_view]\" readonly=\"\" value=\"1\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"shortcut[home_view]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-home_view\" name=\"shortcut[home_view]\" readonly=\"\" value=\"1\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "shortcut-shelves_view"
+  },
+  "tag": "input",
+  "text": "2",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-shelves_view\" name=\"shortcut[shelves_view]\" readonly=\"\" value=\"2\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"shortcut[shelves_view]\"]"
+  },
+  "tag": "input",
+  "text": "2",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-shelves_view\" name=\"shortcut[shelves_view]\" readonly=\"\" value=\"2\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "shortcut-books_view"
+  },
+  "tag": "input",
+  "text": "3",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-books_view\" name=\"shortcut[books_view]\" readonly=\"\" value=\"3\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"shortcut[books_view]\"]"
+  },
+  "tag": "input",
+  "text": "3",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-books_view\" name=\"shortcut[books_view]\" readonly=\"\" value=\"3\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "shortcut-settings_view"
+  },
+  "tag": "input",
+  "text": "4",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-settings_view\" name=\"shortcut[settings_view]\" readonly=\"\" value=\"4\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"shortcut[settings_view]\"]"
+  },
+  "tag": "input",
+  "text": "4",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-settings_view\" name=\"shortcut[settings_view]\" readonly=\"\" value=\"4\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "shortcut-favourites_view"
+  },
+  "tag": "input",
+  "text": "5",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-favourites_view\" name=\"shortcut[favourites_view]\" readonly=\"\" value=\"5\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"shortcut[favourites_view]\"]"
+  },
+  "tag": "input",
+  "text": "5",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-favourites_view\" name=\"shortcut[favourites_view]\" readonly=\"\" value=\"5\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "shortcut-profile_view"
+  },
+  "tag": "input",
+  "text": "6",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-profile_view\" name=\"shortcut[profile_view]\" readonly=\"\" value=\"6\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"shortcut[profile_view]\"]"
+  },
+  "tag": "input",
+  "text": "6",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-profile_view\" name=\"shortcut[profile_view]\" readonly=\"\" value=\"6\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "shortcut-logout"
+  },
+  "tag": "input",
+  "text": "0",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-logout\" name=\"shortcut[logout]\" readonly=\"\" value=\"0\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"shortcut[logout]\"]"
+  },
+  "tag": "input",
+  "text": "0",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-logout\" name=\"shortcut[logout]\" readonly=\"\" value=\"0\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "shortcut-global_search"
+  },
+  "tag": "input",
+  "text": "/",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-global_search\" name=\"shortcut[global_search]\" readonly=\"\" value=\"/\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"shortcut[global_search]\"]"
+  },
+  "tag": "input",
+  "text": "/",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-global_search\" name=\"shortcut[global_search]\" readonly=\"\" value=\"/\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "shortcut-next"
+  },
+  "tag": "input",
+  "text": "ArrowRight",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-next\" name=\"shortcut[next]\" readonly=\"\" value=\"ArrowRight\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"shortcut[next]\"]"
+  },
+  "tag": "input",
+  "text": "ArrowRight",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-next\" name=\"shortcut[next]\" readonly=\"\" value=\"ArrowRight\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "shortcut-previous"
+  },
+  "tag": "input",
+  "text": "ArrowLeft",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-previous\" name=\"shortcut[previous]\" readonly=\"\" value=\"ArrowLeft\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"shortcut[previous]\"]"
+  },
+  "tag": "input",
+  "text": "ArrowLeft",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-previous\" name=\"shortcut[previous]\" readonly=\"\" value=\"ArrowLeft\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "shortcut-new"
+  },
+  "tag": "input",
+  "text": "n",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-new\" name=\"shortcut[new]\" readonly=\"\" value=\"n\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"shortcut[new]\"]"
+  },
+  "tag": "input",
+  "text": "n",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-new\" name=\"shortcut[new]\" readonly=\"\" value=\"n\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "shortcut-edit"
+  },
+  "tag": "input",
+  "text": "e",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-edit\" name=\"shortcut[edit]\" readonly=\"\" value=\"e\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"shortcut[edit]\"]"
+  },
+  "tag": "input",
+  "text": "e",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-edit\" name=\"shortcut[edit]\" readonly=\"\" value=\"e\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "shortcut-copy"
+  },
+  "tag": "input",
+  "text": "c",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-copy\" name=\"shortcut[copy]\" readonly=\"\" value=\"c\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"shortcut[copy]\"]"
+  },
+  "tag": "input",
+  "text": "c",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-copy\" name=\"shortcut[copy]\" readonly=\"\" value=\"c\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "shortcut-delete"
+  },
+  "tag": "input",
+  "text": "d",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-delete\" name=\"shortcut[delete]\" readonly=\"\" value=\"d\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"shortcut[delete]\"]"
+  },
+  "tag": "input",
+  "text": "d",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-delete\" name=\"shortcut[delete]\" readonly=\"\" value=\"d\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "shortcut-favourite"
+  },
+  "tag": "input",
+  "text": "f",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-favourite\" name=\"shortcut[favourite]\" readonly=\"\" value=\"f\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"shortcut[favourite]\"]"
+  },
+  "tag": "input",
+  "text": "f",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-favourite\" name=\"shortcut[favourite]\" readonly=\"\" value=\"f\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "shortcut-export"
+  },
+  "tag": "input",
+  "text": "x",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-export\" name=\"shortcut[export]\" readonly=\"\" value=\"x\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"shortcut[export]\"]"
+  },
+  "tag": "input",
+  "text": "x",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-export\" name=\"shortcut[export]\" readonly=\"\" value=\"x\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "shortcut-sort"
+  },
+  "tag": "input",
+  "text": "s",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-sort\" name=\"shortcut[sort]\" readonly=\"\" value=\"s\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"shortcut[sort]\"]"
+  },
+  "tag": "input",
+  "text": "s",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-sort\" name=\"shortcut[sort]\" readonly=\"\" value=\"s\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "shortcut-permissions"
+  },
+  "tag": "input",
+  "text": "p",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-permissions\" name=\"shortcut[permissions]\" readonly=\"\" value=\"p\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"shortcut[permissions]\"]"
+  },
+  "tag": "input",
+  "text": "p",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-permissions\" name=\"shortcut[permissions]\" readonly=\"\" value=\"p\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "shortcut-move"
+  },
+  "tag": "input",
+  "text": "m",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-move\" name=\"shortcut[move]\" readonly=\"\" value=\"m\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"shortcut[move]\"]"
+  },
+  "tag": "input",
+  "text": "m",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-move\" name=\"shortcut[move]\" readonly=\"\" value=\"m\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "shortcut-revisions"
+  },
+  "tag": "input",
+  "text": "r",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-revisions\" name=\"shortcut[revisions]\" readonly=\"\" value=\"r\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"shortcut[revisions]\"]"
+  },
+  "tag": "input",
+  "text": "r",
+  "html": "<input type=\"text\" component=\"shortcut-input\" class=\"small flex-none shortcut-input px-s py-xs\" id=\"shortcut-revisions\" name=\"shortcut[revisions]\" readonly=\"\" value=\"r\">",
+  "page": "/my-account/shortcuts",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/my-account/notifications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/my-account/notifications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/my-account/notifications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-button"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button id=\"header-search-box-button\" refs=\"global-search@button\" type=\"submit\" aria-label=\"Search\" tabindex=\"-1\"><svg class=\"svg-icon\" data-icon=\"search\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.",
+  "page": "/settings/users/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "header-search-box-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/settings/users/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"term\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"header-search-box-input\" refs=\"global-search@input\" type=\"text\" name=\"term\" data-shortcut=\"global_search\" autocomplete=\"off\" aria-label=\"Search\" placeholder=\"Search\" value=\"\">",
+  "page": "/settings/users/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "name"
+  },
+  "tag": "input",
+  "text": "Admin",
+  "html": "<input type=\"text\" id=\"name\" name=\"name\" value=\"Admin\">",
+  "page": "/settings/users/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"name\"]"
+  },
+  "tag": "input",
+  "text": "Admin",
+  "html": "<input type=\"text\" id=\"name\" name=\"name\" value=\"Admin\">",
+  "page": "/settings/users/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "email"
+  },
+  "tag": "input",
+  "text": "admin@admin.com",
+  "html": "<input type=\"text\" id=\"email\" name=\"email\" value=\"admin@admin.com\">",
+  "page": "/settings/users/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"email\"]"
+  },
+  "tag": "input",
+  "text": "admin@admin.com",
+  "html": "<input type=\"text\" id=\"email\" name=\"email\" value=\"admin@admin.com\">",
+  "page": "/settings/users/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "password"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"password\" id=\"password\" name=\"password\" autocomplete=\"new-password\">",
+  "page": "/settings/users/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"password\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"password\" id=\"password\" name=\"password\" autocomplete=\"new-password\">",
+  "page": "/settings/users/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "password-confirm"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"password\" id=\"password-confirm\" name=\"password-confirm\">",
+  "page": "/settings/users/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"password-confirm\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"password\" id=\"password-confirm\" name=\"password-confirm\">",
+  "page": "/settings/users/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "profile_image"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input refs=\"image-picker@image-input\" type=\"file\" class=\"custom-file-input\" accept=\"image/*\" name=\"profile_image\" id=\"profile_image\">",
+  "page": "/settings/users/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"profile_image\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input refs=\"image-picker@image-input\" type=\"file\" class=\"custom-file-input\" accept=\"image/*\" name=\"profile_image\" id=\"profile_image\">",
+  "page": "/settings/users/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "user-language"
+  },
+  "tag": "select",
+  "text": "English\nالعربية\nBǎlgarski\nBosanski\nCatalà\nČesky\nDansk\nDeutsc",
+  "html": "<select name=\"language\" id=\"user-language\">\n                            <option selected=\"\" value=\"en\">English</option>\n                            <option value=\"ar\">العربية</option>\n                            <option value=\"bg\">Bǎlgarski</option>\n                            <option value=\"bs\">Bos",
+  "page": "/settings/users/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"language\"]"
+  },
+  "tag": "select",
+  "text": "English\nالعربية\nBǎlgarski\nBosanski\nCatalà\nČesky\nDansk\nDeutsc",
+  "html": "<select name=\"language\" id=\"user-language\">\n                            <option selected=\"\" value=\"en\">English</option>\n                            <option value=\"ar\">العربية</option>\n                            <option value=\"bg\">Bǎlgarski</option>\n                            <option value=\"bs\">Bos",
+  "page": "/settings/users/1",
+  "count_after": 1
+ }
+]

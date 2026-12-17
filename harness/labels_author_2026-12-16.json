@@ -1,0 +1,684 @@
+{
+ "_about": "Labels given by the author (human) on 2026-12-16 for the 79 sheet rows on which the first-pass AI label and the three AI raters did not all agree, or where the first pass was unclear. The sheet was blind to all AI labels. Source: ReleasePair_disputed_rows_author_labels_2026-12-16.xlsx. One human rater; no second human rater.",
+ "labels": {
+  "nex27apa_018": {
+   "sim": {
+    "label": "correct",
+    "row": "r281",
+    "note": "reworded Close modal -> Close",
+    "first_pass": "same",
+    "ai_majority": "unclear"
+   }
+  },
+  "gra10410_011": {
+   "sim": {
+    "label": "wrong",
+    "row": "r001",
+    "note": "returned a11y live-region span, not combobox",
+    "first_pass": "different",
+    "ai_majority": "different"
+   }
+  },
+  "nex27apa_047": {
+   "hlm": {
+    "label": "correct",
+    "row": "r309",
+    "note": "same shipped image (nasa-waxing-crescent-moon.jpg)",
+    "first_pass": "unclear",
+    "ai_majority": "same"
+   }
+  },
+  "g026": {
+   "hlm": {
+    "label": "correct",
+    "row": "r213",
+    "note": "same Add query button; aria-label updated",
+    "first_pass": "same",
+    "ai_majority": "same"
+   }
+  },
+  "pro2530_001": {
+   "s2": {
+    "label": "wrong",
+    "row": "n130",
+    "note": "returned search icon span, not checkbox",
+    "first_pass": "different",
+    "ai_majority": "different"
+   }
+  },
+  "key2205_113": {
+   "hlm": {
+    "label": "correct",
+    "row": "n187",
+    "note": "same smtpServer.auth switch; label shows off state",
+    "first_pass": "same",
+    "ai_majority": "same"
+   }
+  },
+  "wor62_024": {
+   "hlm": {
+    "label": "correct",
+    "row": "r194",
+    "note": "same template dropdown toggle, reworded",
+    "first_pass": "unclear",
+    "ai_majority": "same"
+   },
+   "sim": {
+    "label": "wrong",
+    "row": "r302",
+    "note": "template dropdown vs Page document tab",
+    "first_pass": "different",
+    "ai_majority": "different"
+   }
+  },
+  "pro2530_004": {
+   "s2": {
+    "label": "wrong",
+    "row": "n080",
+    "note": "returned search icon span, not checkbox",
+    "first_pass": "different",
+    "ai_majority": "different"
+   }
+  },
+  "nex27apa_033": {
+   "hlm": {
+    "label": "correct",
+    "row": "r102",
+    "note": "same shipped image (hannah-maclean-soft-floral.jpg)",
+    "first_pass": "unclear",
+    "ai_majority": "same"
+   }
+  },
+  "nex27apa_055": {
+   "s2": {
+    "label": "correct",
+    "row": "n050",
+    "note": "same vue-select combobox; gained descriptive label",
+    "first_pass": "unclear",
+    "ai_majority": "same"
+   },
+   "sim": {
+    "label": "correct",
+    "row": "r295",
+    "note": "same vue-select combobox; gained descriptive label",
+    "first_pass": "different",
+    "ai_majority": "unclear"
+   },
+   "hlm": {
+    "label": "correct",
+    "row": "r018",
+    "note": "same vue-select combobox; gained descriptive label",
+    "first_pass": "different",
+    "ai_majority": "unclear"
+   }
+  },
+  "nex27apa_041": {
+   "sim": {
+    "label": "wrong",
+    "row": "r170",
+    "note": "different image: Barents bloom vs New zealand fern",
+    "first_pass": "unclear",
+    "ai_majority": "different"
+   },
+   "hlm": {
+    "label": "correct",
+    "row": "r232",
+    "note": "same shipped image (european-space-agency-barents-bloom.jpg)",
+    "first_pass": "unclear",
+    "ai_majority": "same"
+   }
+  },
+  "pro2530_002": {
+   "s2": {
+    "label": "wrong",
+    "row": "n156",
+    "note": "returned bell icon span, not checkbox",
+    "first_pass": "different",
+    "ai_majority": "different"
+   }
+  },
+  "nex27apa_042": {
+   "hlm": {
+    "label": "correct",
+    "row": "r217",
+    "note": "same shipped image (hannes-fritz-flippity-floppity.jpg)",
+    "first_pass": "unclear",
+    "ai_majority": "same"
+   },
+   "sim": {
+    "label": "wrong",
+    "row": "r120",
+    "note": "different image: Flippity floppity vs Pink tapioca bubbles",
+    "first_pass": "unclear",
+    "ai_majority": "different"
+   }
+  },
+  "nex27apa_037": {
+   "hlm": {
+    "label": "correct",
+    "row": "r198",
+    "note": "same shipped image (anatoly-mikhaltsov-butterfly-wing-scale.jpg)",
+    "first_pass": "unclear",
+    "ai_majority": "same"
+   },
+   "sim": {
+    "label": "wrong",
+    "row": "r021",
+    "note": "different image: Butterfly wing scale vs Barents bloom",
+    "first_pass": "unclear",
+    "ai_majority": "different"
+   }
+  },
+  "booversi_001": {
+   "hlm": {
+    "label": "wrong",
+    "row": "n230",
+    "note": "returned hidden wysiwyg backing textarea (display:none)",
+    "first_pass": "unclear",
+    "ai_majority": "same"
+   },
+   "sim": {
+    "label": "wrong",
+    "row": "n180",
+    "note": "returned hidden tinymce wrapper div, not textbox",
+    "first_pass": "unclear",
+    "ai_majority": "different"
+   }
+  },
+  "nex27apa_039": {
+   "hlm": {
+    "label": "correct",
+    "row": "r266",
+    "note": "same shipped image (dejan-krsmanovic-ribbed-red-metal.jpg)",
+    "first_pass": "unclear",
+    "ai_majority": "same"
+   },
+   "sim": {
+    "label": "wrong",
+    "row": "r313",
+    "note": "different image: Ribbed red metal vs Roulette",
+    "first_pass": "unclear",
+    "ai_majority": "different"
+   }
+  },
+  "g024": {
+   "sim": {
+    "label": "wrong",
+    "row": "r121",
+    "note": "disables query vs hides response",
+    "first_pass": "different",
+    "ai_majority": "different"
+   }
+  },
+  "key2205_035": {
+   "hlm": {
+    "label": "correct",
+    "row": "n034",
+    "note": "same User-managed access help icon; key renamed",
+    "first_pass": "same",
+    "ai_majority": "same"
+   }
+  },
+  "nex27apa_044": {
+   "sim": {
+    "label": "wrong",
+    "row": "r056",
+    "note": "different image: Sea spray vs Cityscape",
+    "first_pass": "unclear",
+    "ai_majority": "different"
+   },
+   "hlm": {
+    "label": "correct",
+    "row": "r048",
+    "note": "same shipped image (hannes-fritz-sea-spray.jpg)",
+    "first_pass": "unclear",
+    "ai_majority": "same"
+   }
+  },
+  "nex27apa_046": {
+   "sim": {
+    "label": "wrong",
+    "row": "r065",
+    "note": "different image: Pink tapioca bubbles vs Lion rock hill",
+    "first_pass": "unclear",
+    "ai_majority": "different"
+   },
+   "hlm": {
+    "label": "correct",
+    "row": "r164",
+    "note": "same shipped image (rawpixel-pink-tapioca-bubbles.jpg)",
+    "first_pass": "unclear",
+    "ai_majority": "same"
+   }
+  },
+  "nex27apa_019": {
+   "hlm": {
+    "label": "wrong",
+    "row": "r195",
+    "note": "Actions menu vs Add menu",
+    "first_pass": "different",
+    "ai_majority": "same"
+   },
+   "s2": {
+    "label": "wrong",
+    "row": "n096",
+    "note": "Actions menu vs Add menu",
+    "first_pass": "different",
+    "ai_majority": "same"
+   },
+   "sim": {
+    "label": "wrong",
+    "row": "r191",
+    "note": "Actions menu vs Add menu",
+    "first_pass": "different",
+    "ai_majority": "same"
+   }
+  },
+  "php513_004": {
+   "sim": {
+    "label": "correct",
+    "row": "r155",
+    "note": "returned inner span inside the Print link",
+    "first_pass": "same",
+    "ai_majority": "same"
+   }
+  },
+  "key2205_098": {
+   "sim": {
+    "label": "correct",
+    "row": "n199",
+    "note": "same smtpServer.from email input; label shortened",
+    "first_pass": "same",
+    "ai_majority": "same"
+   }
+  },
+  "nex27apa_036": {
+   "hlm": {
+    "label": "correct",
+    "row": "r226",
+    "note": "same shipped image (zoltan-voros-rhythm-and-blues.jpg)",
+    "first_pass": "unclear",
+    "ai_majority": "same"
+   }
+  },
+  "nex27apa_020": {
+   "hlm": {
+    "label": "wrong",
+    "row": "r009",
+    "note": "different media item: intro.mp4 vs community.jpg",
+    "first_pass": "same",
+    "ai_majority": "different"
+   }
+  },
+  "pro2530_005": {
+   "s2": {
+    "label": "wrong",
+    "row": "n346",
+    "note": "returned theme sun icon span, not checkbox",
+    "first_pass": "unclear",
+    "ai_majority": "different"
+   }
+  },
+  "key2205_080": {
+   "sim": {
+    "label": "correct",
+    "row": "n004",
+    "note": "same typeahead filter input in PF5 upgrade",
+    "first_pass": "unclear",
+    "ai_majority": "same"
+   },
+   "hlm": {
+    "label": "correct",
+    "row": "n251",
+    "note": "same event-type filter input in PF5 upgrade",
+    "first_pass": "different",
+    "ai_majority": "different"
+   }
+  },
+  "gra10410_008": {
+   "hlm": {
+    "label": "wrong",
+    "row": "r105",
+    "note": "disables query vs hides response",
+    "first_pass": "different",
+    "ai_majority": "different"
+   }
+  },
+  "pro2530_003": {
+   "s2": {
+    "label": "wrong",
+    "row": "n260",
+    "note": "returned search icon span, not checkbox",
+    "first_pass": "different",
+    "ai_majority": "different"
+   }
+  },
+  "nex27apa_034": {
+   "hlm": {
+    "label": "correct",
+    "row": "r169",
+    "note": "same shipped image (ted-moravec-morning-fog.jpg)",
+    "first_pass": "unclear",
+    "ai_majority": "same"
+   }
+  },
+  "gho5590_004": {
+   "hlm": {
+    "label": "correct",
+    "row": "n261",
+    "note": "same history search input; placeholder simplified",
+    "first_pass": "different",
+    "ai_majority": "different"
+   }
+  },
+  "key2205_081": {
+   "hlm": {
+    "label": "wrong",
+    "row": "n321",
+    "note": "clears all selected items vs clears text input value",
+    "first_pass": "unclear",
+    "ai_majority": "same"
+   },
+   "s2": {
+    "label": "wrong",
+    "row": "n109",
+    "note": "clears all selected items vs clears text input value",
+    "first_pass": "unclear",
+    "ai_majority": "same"
+   }
+  },
+  "key2205_115": {
+   "hlm": {
+    "label": "correct",
+    "row": "n226",
+    "note": "same smtpServer.auth switch; label shows off state",
+    "first_pass": "same",
+    "ai_majority": "same"
+   }
+  },
+  "gta1206_009": {
+   "s2": {
+    "label": "wrong",
+    "row": "n329",
+    "note": "returned X icon svg, not checkbox",
+    "first_pass": "different",
+    "ai_majority": "different"
+   }
+  },
+  "key2205_114": {
+   "hlm": {
+    "label": "correct",
+    "row": "n081",
+    "note": "same smtpServer.auth switch; label shows off state",
+    "first_pass": "same",
+    "ai_majority": "same"
+   }
+  },
+  "key2205_048": {
+   "sim": {
+    "label": "correct",
+    "row": "n219",
+    "note": "same client type / protocol help icon; key renamed",
+    "first_pass": "unclear",
+    "ai_majority": "same"
+   }
+  },
+  "key2205_049": {
+   "sim": {
+    "label": "correct",
+    "row": "n287",
+    "note": "same client type / protocol help icon; key renamed",
+    "first_pass": "unclear",
+    "ai_majority": "same"
+   }
+  },
+  "gra10410_005": {
+   "hlm": {
+    "label": "correct",
+    "row": "r186",
+    "note": "same share/copy link dropdown menu, reworded",
+    "first_pass": "same",
+    "ai_majority": "same"
+   }
+  },
+  "g028": {
+   "sim": {
+    "label": "correct",
+    "row": "r117",
+    "note": "both navigate to /alerting",
+    "first_pass": "same",
+    "ai_majority": "same"
+   }
+  },
+  "booversi_002": {
+   "sim": {
+    "label": "wrong",
+    "row": "n203",
+    "note": "returned hidden tinymce wrapper div, not textbox",
+    "first_pass": "unclear",
+    "ai_majority": "different"
+   },
+   "hlm": {
+    "label": "wrong",
+    "row": "n327",
+    "note": "returned hidden wysiwyg backing textarea (display:none)",
+    "first_pass": "unclear",
+    "ai_majority": "same"
+   }
+  },
+  "gra10410_007": {
+   "hlm": {
+    "label": "wrong",
+    "row": "r017",
+    "note": "disables query vs hides response",
+    "first_pass": "different",
+    "ai_majority": "different"
+   }
+  },
+  "key2205_126": {
+   "hlm": {
+    "label": "correct",
+    "row": "n119",
+    "note": "same internationalization help icon; key renamed",
+    "first_pass": "same",
+    "ai_majority": "same"
+   }
+  },
+  "nex27apa_049": {
+   "hlm": {
+    "label": "correct",
+    "row": "r173",
+    "note": "same shipped image (tommy-chau-lion-rock-hill.jpg)",
+    "first_pass": "unclear",
+    "ai_majority": "same"
+   }
+  },
+  "key2205_105": {
+   "hlm": {
+    "label": "correct",
+    "row": "n126",
+    "note": "same replyToDisplayName help icon; key renamed",
+    "first_pass": "same",
+    "ai_majority": "same"
+   }
+  },
+  "metv0470_008": {
+   "hlm": {
+    "label": "wrong",
+    "row": "n133",
+    "note": "different column/field: Country vs City",
+    "first_pass": "different",
+    "ai_majority": "different"
+   }
+  },
+  "g010": {
+   "hlm": {
+    "label": "correct",
+    "row": "r252",
+    "note": "same Add visualization / create panel button",
+    "first_pass": "same",
+    "ai_majority": "same"
+   }
+  },
+  "nex27apa_040": {
+   "hlm": {
+    "label": "correct",
+    "row": "r074",
+    "note": "same shipped image (eduardo-neves-pedra-azul.jpg)",
+    "first_pass": "same",
+    "ai_majority": "same"
+   }
+  },
+  "gho5590_003": {
+   "sim": {
+    "label": "correct",
+    "row": "n257",
+    "note": "same newsletter enabled toggle; checkbox to switch",
+    "first_pass": "unclear",
+    "ai_majority": "unclear"
+   }
+  },
+  "gra10410_015": {
+   "hlm": {
+    "label": "correct",
+    "row": "r250",
+    "note": "same More actions button with more specific aria-label",
+    "first_pass": "same",
+    "ai_majority": "same"
+   }
+  },
+  "key2205_127": {
+   "hlm": {
+    "label": "correct",
+    "row": "n263",
+    "note": "same internationalization help icon; key renamed",
+    "first_pass": "same",
+    "ai_majority": "same"
+   }
+  },
+  "g017": {
+   "sim": {
+    "label": "wrong",
+    "row": "r238",
+    "note": "different radio option: list view vs folders view",
+    "first_pass": "different",
+    "ai_majority": "different"
+   }
+  },
+  "nex27apa_043": {
+   "hlm": {
+    "label": "correct",
+    "row": "r024",
+    "note": "same shipped image (hannes-fritz-roulette.jpg)",
+    "first_pass": "unclear",
+    "ai_majority": "same"
+   },
+   "sim": {
+    "label": "wrong",
+    "row": "r040",
+    "note": "different image: Roulette vs Waxing crescent moon",
+    "first_pass": "unclear",
+    "ai_majority": "different"
+   }
+  },
+  "nex27apa_045": {
+   "hlm": {
+    "label": "correct",
+    "row": "r077",
+    "note": "same shipped image (bernard-spragg-new-zealand-fern.jpg)",
+    "first_pass": "unclear",
+    "ai_majority": "same"
+   }
+  },
+  "key2205_106": {
+   "hlm": {
+    "label": "correct",
+    "row": "n115",
+    "note": "same replyToDisplayName help icon; key renamed",
+    "first_pass": "same",
+    "ai_majority": "same"
+   }
+  },
+  "key2205_130": {
+   "hlm": {
+    "label": "correct",
+    "row": "n125",
+    "note": "same primary button to add a translation/message bundle",
+    "first_pass": "unclear",
+    "ai_majority": "same"
+   }
+  },
+  "gra1120_006": {
+   "hlm": {
+    "label": "correct",
+    "row": "r057",
+    "note": "same More actions button with more specific aria-label",
+    "first_pass": "same",
+    "ai_majority": "same"
+   }
+  },
+  "key2205_099": {
+   "sim": {
+    "label": "correct",
+    "row": "n210",
+    "note": "same smtpServer.from email input; label shortened",
+    "first_pass": "same",
+    "ai_majority": "same"
+   }
+  },
+  "metv0470_002": {
+   "sim": {
+    "label": "wrong",
+    "row": "n035",
+    "note": "filter/column button vs zoom-in fields heading",
+    "first_pass": "different",
+    "ai_majority": "different"
+   }
+  },
+  "wor62_012": {
+   "sim": {
+    "label": "correct",
+    "row": "r061",
+    "note": "same template dropdown toggle, reworded",
+    "first_pass": "unclear",
+    "ai_majority": "same"
+   }
+  },
+  "key2205_034": {
+   "hlm": {
+    "label": "correct",
+    "row": "n231",
+    "note": "same User-managed access help icon; key renamed",
+    "first_pass": "same",
+    "ai_majority": "same"
+   }
+  },
+  "pro2530_013": {
+   "sim": {
+    "label": "wrong",
+    "row": "r053",
+    "note": "anchor to #pool-prometheus vs home link /",
+    "first_pass": "unclear",
+    "ai_majority": "different"
+   }
+  },
+  "g006": {
+   "hlm": {
+    "label": "correct",
+    "row": "r027",
+    "note": "same Add dropdown/panel button on new dashboard",
+    "first_pass": "same",
+    "ai_majority": "same"
+   }
+  },
+  "key2205_016": {
+   "hlm": {
+    "label": "correct",
+    "row": "n084",
+    "note": "same pagination items-per-page dropdown toggle",
+    "first_pass": "same",
+    "ai_majority": "same"
+   }
+  }
+ }
+}

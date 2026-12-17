@@ -1,0 +1,145 @@
+[
+ {
+  "locator": {
+   "by": "id",
+   "value": "use-local-time-checkbox"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input id=\"use-local-time-checkbox\" type=\"checkbox\" class=\"custom-control-input form-check-input\">",
+  "page": "/graph",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "query-history-checkbox"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input id=\"query-history-checkbox\" type=\"checkbox\" class=\"custom-control-input form-check-input\">",
+  "page": "/graph",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "autocomplete-checkbox"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input id=\"autocomplete-checkbox\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "page": "/graph",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "highlighting-checkbox"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input id=\"highlighting-checkbox\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "page": "/graph",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "linter-checkbox"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input id=\"linter-checkbox\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "page": "/graph",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "inactive-toggler"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input id=\"inactive-toggler\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "page": "/alerts",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pending-toggler"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input id=\"pending-toggler\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "page": "/alerts",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "firing-toggler"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input id=\"firing-toggler\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "page": "/alerts",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show-annotations-toggler"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input id=\"show-annotations-toggler\" type=\"checkbox\" class=\"custom-control-input form-check-input\">",
+  "page": "/alerts",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "healthy-toggler"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input id=\"healthy-toggler\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "page": "/targets",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "unhealthy-toggler"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input id=\"unhealthy-toggler\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "page": "/targets",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "unknown-toggler"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input id=\"unknown-toggler\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "page": "/targets",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pool-prometheus"
+  },
+  "tag": "a",
+  "text": "prometheus (1/1 up)",
+  "html": "<a class=\"ScrapePoolPanel_normal__yajQX ScrapePoolPanel_title__SgTOh\" href=\"#pool-prometheus\" id=\"pool-prometheus\">prometheus (1/1 up)</a>",
+  "page": "/targets",
+  "count_after": 0
+ }
+]

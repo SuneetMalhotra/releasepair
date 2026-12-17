@@ -1,0 +1,210 @@
+{
+ "g009": {
+  "s2": "wrong",
+  "note": "Search-bar toggle, not dashboard refresh."
+ },
+ "g020": {
+  "s2": "wrong",
+  "note": "Help button, not copy shortened link."
+ },
+ "g021": {
+  "s2": "wrong",
+  "note": "Generic Add menu trigger; may contain the action but is not it."
+ },
+ "g022": {
+  "s2": "wrong",
+  "note": "Duplicate query, not collapse/expand toggle."
+ },
+ "g025": {
+  "s2": "wrong",
+  "note": "Duplicate query, not remove query."
+ },
+ "g030": {
+  "s2": "wrong",
+  "note": "New recording rule link, not Contact points tab."
+ },
+ "g031": {
+  "s2": "wrong",
+  "note": "New alert rule link, not Notification policies tab."
+ },
+ "g033": {
+  "s2": "wrong",
+  "note": "New alert rule link, not Groups tab."
+ },
+ "g034": {
+  "s2": "wrong",
+  "note": "Sign in link, not Admin tab."
+ },
+ "g042": {
+  "s2": "wrong",
+  "note": "Help button, not delete user."
+ },
+ "gra10410_003": {
+  "s2": "wrong",
+  "note": "Search-bar toggle, not dashboard refresh."
+ },
+ "gra10410_006": {
+  "s2": "wrong",
+  "note": "Graph button, not add to dashboard."
+ },
+ "pro2530_001": {
+  "s2": "wrong",
+  "note": "Left-section icon span of some button; not a checkbox."
+ },
+ "pro2530_002": {
+  "s2": "wrong",
+  "note": "Left-section icon span of some button; not a checkbox."
+ },
+ "pro2530_003": {
+  "s2": "wrong",
+  "note": "Left-section icon span of some button; not a checkbox."
+ },
+ "pro2530_004": {
+  "s2": "wrong",
+  "note": "Left-section icon span of some button; not a checkbox."
+ },
+ "pro2530_005": {
+  "s2": "unclear",
+  "note": "Bare span with icon, no attributes; cannot identify the control."
+ },
+ "pro2530_006": {
+  "s2": "wrong",
+  "note": "State filter text input; related filter but different control and interaction."
+ },
+ "pro2530_007": {
+  "s2": "wrong",
+  "note": "Hidden input of state filter combobox; not the pending toggle."
+ },
+ "pro2530_008": {
+  "s2": "wrong",
+  "note": "Hidden input of state filter combobox; not the firing toggle."
+ },
+ "pro2530_009": {
+  "s2": "wrong",
+  "note": "Rule state filter, not show annotations toggle."
+ },
+ "pro2530_010": {
+  "s2": "wrong",
+  "note": "Scrape pool selector, not health filter."
+ },
+ "pro2530_011": {
+  "s2": "wrong",
+  "note": "Scrape pool selector, not health filter."
+ },
+ "pro2530_012": {
+  "s2": "wrong",
+  "note": "Scrape pool selector, not health filter."
+ },
+ "pro2530_013": {
+  "s2": "wrong",
+  "note": "Alerts navigation link, not prometheus pool anchor."
+ },
+ "gta1206_005": {
+  "s2": "wrong",
+  "note": "Search button, not More Operations menu."
+ },
+ "gta1206_008": {
+  "s2": "wrong",
+  "note": "Explore nav link, not gravatar checkbox."
+ },
+ "gta1206_009": {
+  "s2": "wrong",
+  "note": "Bare svg icon; cannot be the native checkbox input."
+ },
+ "gta1194_030": {
+  "s2": "wrong",
+  "note": "Token name field, not redirect URI field."
+ },
+ "gta1194_031": {
+  "s2": "wrong",
+  "note": "Token name field, not redirect URI field."
+ },
+ "gta1194_057": {
+  "s2": "wrong",
+  "note": "Explore nav link, not gravatar checkbox."
+ },
+ "gta1194_058": {
+  "s2": "wrong",
+  "note": "Span with icons, not the checkbox input."
+ },
+ "wor62_007": {
+  "s2": "wrong",
+  "note": "Static descriptive paragraph, not the add-block button."
+ },
+ "wor62_029": {
+  "s2": "wrong",
+  "note": "Activates Twenty Twenty-Two, a different theme."
+ },
+ "wor62_035": {
+  "s2": "correct",
+  "note": "Same activate-akismet link; label differs only in case."
+ },
+ "wor62_036": {
+  "s2": "correct",
+  "note": "Same delete-akismet link; label differs only in case."
+ },
+ "wor62_038": {
+  "s2": "correct",
+  "note": "Same Akismet upgrade link; label differs only in case."
+ },
+ "nex27apa_001": {
+  "s2": "wrong",
+  "note": "Files app nav link, not search."
+ },
+ "nex27apa_002": {
+  "s2": "wrong",
+  "note": "Files app nav link, not settings menu."
+ },
+ "nex27apa_003": {
+  "s2": "wrong",
+  "note": "Select-all checkbox, not grid view toggle."
+ },
+ "nex27apa_004": {
+  "s2": "wrong",
+  "note": "Select-all checkbox, not grid view toggle."
+ },
+ "nex27apa_008": {
+  "s2": "correct",
+  "note": "Select-all files checkbox, reworded label."
+ },
+ "nex27apa_019": {
+  "s2": "wrong",
+  "note": "Menu button named Add, not the Actions menu."
+ },
+ "nex27apa_021": {
+  "s2": "wrong",
+  "note": "Opens Toucan.jpg, not Nextcloud.png."
+ },
+ "nex27apa_022": {
+  "s2": "wrong",
+  "note": "Opens Library.jpg, not Birdie.jpg."
+ },
+ "nex27apa_023": {
+  "s2": "wrong",
+  "note": "Opens Toucan.jpg, not Gorilla.jpg."
+ },
+ "nex27apa_024": {
+  "s2": "wrong",
+  "note": "Opens Library.jpg, not Frog.jpg."
+ },
+ "nex27apa_032": {
+  "s2": "correct",
+  "note": "Same disable keyboard shortcuts checkbox; name attribute dropped."
+ },
+ "nex27apa_054": {
+  "s2": "correct",
+  "note": "Same Twitter scope button, relabelled X (formerly twitter)."
+ },
+ "nex27apa_055": {
+  "s2": "unclear",
+  "note": "Original combobox has generic label; cannot confirm it is the update-notify groups select."
+ },
+ "booversi_001": {
+  "s2": "wrong",
+  "note": "Shelf book-sort container, not description field."
+ },
+ "booversi_002": {
+  "s2": "wrong",
+  "note": "Shelf book-sort container, not description field."
+ }
+}

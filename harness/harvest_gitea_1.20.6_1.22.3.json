@@ -1,0 +1,255 @@
+[
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Home\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Home\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/user/login",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "user_name"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"user_name\" type=\"text\" name=\"user_name\" value=\"\" autofocus=\"\" required=\"\">",
+  "page": "/user/login",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"user_name\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"user_name\" type=\"text\" name=\"user_name\" value=\"\" autofocus=\"\" required=\"\">",
+  "page": "/user/login",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "password"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"password\" name=\"password\" type=\"password\" value=\"\" autocomplete=\"current-password\" required=\"\">",
+  "page": "/user/login",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"password\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"password\" name=\"password\" type=\"password\" value=\"\" autocomplete=\"current-password\" required=\"\">",
+  "page": "/user/login",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_28"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"remember\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_28\">",
+  "page": "/user/login",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"remember\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input name=\"remember\" type=\"checkbox\" tabindex=\"0\" class=\"hidden\" id=\"_aria_auto_id_28\">",
+  "page": "/user/login",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Home\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Home\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/user/sign_up",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "user_name"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"user_name\" type=\"text\" name=\"user_name\" value=\"\" autofocus=\"\" required=\"\">",
+  "page": "/user/sign_up",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"user_name\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"user_name\" type=\"text\" name=\"user_name\" value=\"\" autofocus=\"\" required=\"\">",
+  "page": "/user/sign_up",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "email"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"email\" name=\"email\" type=\"email\" value=\"\" required=\"\">",
+  "page": "/user/sign_up",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"email\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"email\" name=\"email\" type=\"email\" value=\"\" required=\"\">",
+  "page": "/user/sign_up",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "password"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"password\" name=\"password\" type=\"password\" value=\"\" autocomplete=\"new-password\" required=\"\">",
+  "page": "/user/sign_up",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"password\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"password\" name=\"password\" type=\"password\" value=\"\" autocomplete=\"new-password\" required=\"\">",
+  "page": "/user/sign_up",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "retype"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"retype\" name=\"retype\" type=\"password\" value=\"\" autocomplete=\"new-password\" required=\"\">",
+  "page": "/user/sign_up",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"retype\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"retype\" name=\"retype\" type=\"password\" value=\"\" autocomplete=\"new-password\" required=\"\">",
+  "page": "/user/sign_up",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Home\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Home\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/explore/repos",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"q\" value=\"\" placeholder=\"Search…\" autofocus=\"\">",
+  "page": "/explore/repos",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Home\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Home\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/explore/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"q\" value=\"\" placeholder=\"Search…\" autofocus=\"\">",
+  "page": "/explore/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Home\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Home\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/explore/organizations",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"q\" value=\"\" placeholder=\"Search…\" autofocus=\"\">",
+  "page": "/explore/organizations",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Home\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"/\" aria-label=\"Home\">\n\t\t\t<img width=\"30\" height=\"30\" src=\"/assets/img/logo.svg\" alt=\"Logo\" aria-hidden=\"true\">\n\t\t</a>",
+  "page": "/user/forgot_password",
+  "count_after": 1
+ }
+]

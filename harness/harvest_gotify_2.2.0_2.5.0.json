@@ -1,0 +1,530 @@
+[
+ {
+  "locator": {
+   "by": "id",
+   "value": "navigate-users"
+  },
+  "tag": "a",
+  "text": "USERS",
+  "html": "<a class=\"jss26\" id=\"navigate-users\" href=\"#/users\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"fals",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navigate-apps"
+  },
+  "tag": "a",
+  "text": "APPS",
+  "html": "<a class=\"jss26\" id=\"navigate-apps\" href=\"#/applications\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navigate-clients"
+  },
+  "tag": "a",
+  "text": "CLIENTS",
+  "html": "<a class=\"jss26\" id=\"navigate-clients\" href=\"#/clients\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navigate-plugins"
+  },
+  "tag": "a",
+  "text": "PLUGINS",
+  "html": "<a class=\"jss26\" id=\"navigate-plugins\" href=\"#/plugins\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "changepw"
+  },
+  "tag": "button",
+  "text": "ADMIN",
+  "html": "<button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\" id=\"changepw\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"false\" viewBox=\"0 0 24 24\" aria-hidden=\"tr",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "logout"
+  },
+  "tag": "button",
+  "text": "LOGOUT",
+  "html": "<button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\" id=\"logout\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"false\" viewBox=\"0 0 24 24\" aria-hidden=\"true",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "refresh-all"
+  },
+  "tag": "button",
+  "text": "REFRESH",
+  "html": "<button class=\"MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary Mui-disabled Mui-disabled\" tabindex=\"-1\" type=\"button\" disabled=\"\" id=\"refresh-all\" style=\"margin-right: 5px;\"><span class=\"MuiButton-label\">Refresh</span></button>",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "delete-all"
+  },
+  "tag": "button",
+  "text": "DELETE ALL",
+  "html": "<button class=\"MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary Mui-disabled Mui-disabled\" tabindex=\"-1\" type=\"button\" disabled=\"\" id=\"delete-all\"><span class=\"MuiButton-label\">Delete All</span></button>",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navigate-users"
+  },
+  "tag": "a",
+  "text": "USERS",
+  "html": "<a class=\"jss26\" id=\"navigate-users\" href=\"#/users\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"fals",
+  "page": "/#/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navigate-apps"
+  },
+  "tag": "a",
+  "text": "APPS",
+  "html": "<a class=\"jss26\" id=\"navigate-apps\" href=\"#/applications\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable",
+  "page": "/#/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navigate-clients"
+  },
+  "tag": "a",
+  "text": "CLIENTS",
+  "html": "<a class=\"jss26\" id=\"navigate-clients\" href=\"#/clients\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"",
+  "page": "/#/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navigate-plugins"
+  },
+  "tag": "a",
+  "text": "PLUGINS",
+  "html": "<a class=\"jss26\" id=\"navigate-plugins\" href=\"#/plugins\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"",
+  "page": "/#/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "changepw"
+  },
+  "tag": "button",
+  "text": "ADMIN",
+  "html": "<button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\" id=\"changepw\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"false\" viewBox=\"0 0 24 24\" aria-hidden=\"tr",
+  "page": "/#/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "logout"
+  },
+  "tag": "button",
+  "text": "LOGOUT",
+  "html": "<button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\" id=\"logout\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"false\" viewBox=\"0 0 24 24\" aria-hidden=\"true",
+  "page": "/#/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "refresh-all"
+  },
+  "tag": "button",
+  "text": "REFRESH",
+  "html": "<button class=\"MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary Mui-disabled Mui-disabled\" tabindex=\"-1\" type=\"button\" disabled=\"\" id=\"refresh-all\" style=\"margin-right: 5px;\"><span class=\"MuiButton-label\">Refresh</span></button>",
+  "page": "/#/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "delete-all"
+  },
+  "tag": "button",
+  "text": "DELETE ALL",
+  "html": "<button class=\"MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary Mui-disabled Mui-disabled\" tabindex=\"-1\" type=\"button\" disabled=\"\" id=\"delete-all\"><span class=\"MuiButton-label\">Delete All</span></button>",
+  "page": "/#/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navigate-users"
+  },
+  "tag": "a",
+  "text": "USERS",
+  "html": "<a class=\"jss26\" id=\"navigate-users\" href=\"#/users\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"fals",
+  "page": "/#/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navigate-apps"
+  },
+  "tag": "a",
+  "text": "APPS",
+  "html": "<a class=\"jss26\" id=\"navigate-apps\" href=\"#/applications\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable",
+  "page": "/#/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navigate-clients"
+  },
+  "tag": "a",
+  "text": "CLIENTS",
+  "html": "<a class=\"jss26\" id=\"navigate-clients\" href=\"#/clients\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"",
+  "page": "/#/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navigate-plugins"
+  },
+  "tag": "a",
+  "text": "PLUGINS",
+  "html": "<a class=\"jss26\" id=\"navigate-plugins\" href=\"#/plugins\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"",
+  "page": "/#/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "changepw"
+  },
+  "tag": "button",
+  "text": "ADMIN",
+  "html": "<button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\" id=\"changepw\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"false\" viewBox=\"0 0 24 24\" aria-hidden=\"tr",
+  "page": "/#/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "logout"
+  },
+  "tag": "button",
+  "text": "LOGOUT",
+  "html": "<button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\" id=\"logout\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"false\" viewBox=\"0 0 24 24\" aria-hidden=\"true",
+  "page": "/#/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "refresh-all"
+  },
+  "tag": "button",
+  "text": "REFRESH",
+  "html": "<button class=\"MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary Mui-disabled Mui-disabled\" tabindex=\"-1\" type=\"button\" disabled=\"\" id=\"refresh-all\" style=\"margin-right: 5px;\"><span class=\"MuiButton-label\">Refresh</span></button>",
+  "page": "/#/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "delete-all"
+  },
+  "tag": "button",
+  "text": "DELETE ALL",
+  "html": "<button class=\"MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary Mui-disabled Mui-disabled\" tabindex=\"-1\" type=\"button\" disabled=\"\" id=\"delete-all\"><span class=\"MuiButton-label\">Delete All</span></button>",
+  "page": "/#/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navigate-users"
+  },
+  "tag": "a",
+  "text": "USERS",
+  "html": "<a class=\"jss26\" id=\"navigate-users\" href=\"#/users\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"fals",
+  "page": "/#/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navigate-apps"
+  },
+  "tag": "a",
+  "text": "APPS",
+  "html": "<a class=\"jss26\" id=\"navigate-apps\" href=\"#/applications\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable",
+  "page": "/#/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navigate-clients"
+  },
+  "tag": "a",
+  "text": "CLIENTS",
+  "html": "<a class=\"jss26\" id=\"navigate-clients\" href=\"#/clients\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"",
+  "page": "/#/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navigate-plugins"
+  },
+  "tag": "a",
+  "text": "PLUGINS",
+  "html": "<a class=\"jss26\" id=\"navigate-plugins\" href=\"#/plugins\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"",
+  "page": "/#/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "changepw"
+  },
+  "tag": "button",
+  "text": "ADMIN",
+  "html": "<button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\" id=\"changepw\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"false\" viewBox=\"0 0 24 24\" aria-hidden=\"tr",
+  "page": "/#/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "logout"
+  },
+  "tag": "button",
+  "text": "LOGOUT",
+  "html": "<button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\" id=\"logout\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"false\" viewBox=\"0 0 24 24\" aria-hidden=\"true",
+  "page": "/#/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "refresh-all"
+  },
+  "tag": "button",
+  "text": "REFRESH",
+  "html": "<button class=\"MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary Mui-disabled Mui-disabled\" tabindex=\"-1\" type=\"button\" disabled=\"\" id=\"refresh-all\" style=\"margin-right: 5px;\"><span class=\"MuiButton-label\">Refresh</span></button>",
+  "page": "/#/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "delete-all"
+  },
+  "tag": "button",
+  "text": "DELETE ALL",
+  "html": "<button class=\"MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary Mui-disabled Mui-disabled\" tabindex=\"-1\" type=\"button\" disabled=\"\" id=\"delete-all\"><span class=\"MuiButton-label\">Delete All</span></button>",
+  "page": "/#/applications",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navigate-users"
+  },
+  "tag": "a",
+  "text": "USERS",
+  "html": "<a class=\"jss26\" id=\"navigate-users\" href=\"#/users\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"fals",
+  "page": "/#/clients",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navigate-apps"
+  },
+  "tag": "a",
+  "text": "APPS",
+  "html": "<a class=\"jss26\" id=\"navigate-apps\" href=\"#/applications\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable",
+  "page": "/#/clients",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navigate-clients"
+  },
+  "tag": "a",
+  "text": "CLIENTS",
+  "html": "<a class=\"jss26\" id=\"navigate-clients\" href=\"#/clients\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"",
+  "page": "/#/clients",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navigate-plugins"
+  },
+  "tag": "a",
+  "text": "PLUGINS",
+  "html": "<a class=\"jss26\" id=\"navigate-plugins\" href=\"#/plugins\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"",
+  "page": "/#/clients",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "changepw"
+  },
+  "tag": "button",
+  "text": "ADMIN",
+  "html": "<button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\" id=\"changepw\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"false\" viewBox=\"0 0 24 24\" aria-hidden=\"tr",
+  "page": "/#/clients",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "logout"
+  },
+  "tag": "button",
+  "text": "LOGOUT",
+  "html": "<button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\" id=\"logout\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"false\" viewBox=\"0 0 24 24\" aria-hidden=\"true",
+  "page": "/#/clients",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "refresh-all"
+  },
+  "tag": "button",
+  "text": "REFRESH",
+  "html": "<button class=\"MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary Mui-disabled Mui-disabled\" tabindex=\"-1\" type=\"button\" disabled=\"\" id=\"refresh-all\" style=\"margin-right: 5px;\"><span class=\"MuiButton-label\">Refresh</span></button>",
+  "page": "/#/clients",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "delete-all"
+  },
+  "tag": "button",
+  "text": "DELETE ALL",
+  "html": "<button class=\"MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary Mui-disabled Mui-disabled\" tabindex=\"-1\" type=\"button\" disabled=\"\" id=\"delete-all\"><span class=\"MuiButton-label\">Delete All</span></button>",
+  "page": "/#/clients",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navigate-users"
+  },
+  "tag": "a",
+  "text": "USERS",
+  "html": "<a class=\"jss26\" id=\"navigate-users\" href=\"#/users\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"fals",
+  "page": "/#/plugins",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navigate-apps"
+  },
+  "tag": "a",
+  "text": "APPS",
+  "html": "<a class=\"jss26\" id=\"navigate-apps\" href=\"#/applications\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable",
+  "page": "/#/plugins",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navigate-clients"
+  },
+  "tag": "a",
+  "text": "CLIENTS",
+  "html": "<a class=\"jss26\" id=\"navigate-clients\" href=\"#/clients\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"",
+  "page": "/#/plugins",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "navigate-plugins"
+  },
+  "tag": "a",
+  "text": "PLUGINS",
+  "html": "<a class=\"jss26\" id=\"navigate-plugins\" href=\"#/plugins\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"",
+  "page": "/#/plugins",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "changepw"
+  },
+  "tag": "button",
+  "text": "ADMIN",
+  "html": "<button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\" id=\"changepw\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"false\" viewBox=\"0 0 24 24\" aria-hidden=\"tr",
+  "page": "/#/plugins",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "logout"
+  },
+  "tag": "button",
+  "text": "LOGOUT",
+  "html": "<button class=\"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-colorInherit\" tabindex=\"0\" type=\"button\" id=\"logout\"><span class=\"MuiButton-label\"><span class=\"MuiButton-startIcon MuiButton-iconSizeMedium\"><svg class=\"MuiSvgIcon-root\" focusable=\"false\" viewBox=\"0 0 24 24\" aria-hidden=\"true",
+  "page": "/#/plugins",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "refresh-all"
+  },
+  "tag": "button",
+  "text": "REFRESH",
+  "html": "<button class=\"MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary Mui-disabled Mui-disabled\" tabindex=\"-1\" type=\"button\" disabled=\"\" id=\"refresh-all\" style=\"margin-right: 5px;\"><span class=\"MuiButton-label\">Refresh</span></button>",
+  "page": "/#/plugins",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "delete-all"
+  },
+  "tag": "button",
+  "text": "DELETE ALL",
+  "html": "<button class=\"MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary Mui-disabled Mui-disabled\" tabindex=\"-1\" type=\"button\" disabled=\"\" id=\"delete-all\"><span class=\"MuiButton-label\">Delete All</span></button>",
+  "page": "/#/plugins",
+  "count_after": 1
+ }
+]

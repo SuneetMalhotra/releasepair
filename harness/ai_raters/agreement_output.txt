@@ -1,0 +1,20 @@
+chatgpt {'unclear': 1, 'same': 88, 'different': 225}
+gemini {'different': 215, 'same': 96, 'unclear': 3}
+claude {'different': 211, 'same': 102, 'unclear': 1}
+first_pass {'different': 209, 'same': 82, 'unclear': 23}
+chatgpt vs gemini: agreement 0.933 kappa 0.842
+chatgpt vs claude: agreement 0.927 kappa 0.829
+chatgpt vs first_pass: agreement 0.889 kappa 0.752
+gemini vs claude: agreement 0.981 kappa 0.957
+gemini vs first_pass: agreement 0.904 kappa 0.794
+claude vs first_pass: agreement 0.898 kappa 0.782
+all three AI raters agree 290 of 314
+ai_majority vs first_pass: agreement 0.908 kappa 0.801 {('different', 'different'): 205, ('same', 'same'): 80, ('same', 'different'): 1, ('different', 'unclear'): 2, ('unclear', 'different'): 8, ('unclear', 'same'): 15, ('different', 'same'): 2, ('same', 'unclear'): 1}
+ app grafana 111 agreement 1.000 kappa 1.0
+ app wordpress 36 agreement 0.944 kappa 0.893
+ app giteaauth 71 agreement 1.000 kappa 1.0
+ app nextcloud 65 agreement 0.600 kappa 0.368
+ app prometheus 25 agreement 0.960 kappa 0.0
+ app phpmyadmin 6 agreement 1.000 kappa 1.0
+Healenium under AI majority {'same': 80, 'different': 111, 'unclear': 1} different share of judged 58.1
+Similo-style under AI majority {'same': 74, 'different': 122, 'unclear': 2} different share of judged 62.2

@@ -1,0 +1,134 @@
+[
+ {
+  "locator": {
+   "by": "id",
+   "value": "red-ui-header-button-deploy"
+  },
+  "tag": "a",
+  "text": "Deploy",
+  "html": "<a id=\"red-ui-header-button-deploy\" class=\"red-ui-deploy-button disabled\" href=\"#\"><span class=\"red-ui-deploy-button-content\"><img id=\"red-ui-header-button-deploy-icon\" src=\"red/images/deploy-full-o.svg\"> <span>Deploy</span></span><span class=\"red-ui-deploy-button-spinner hide\"><img src=\"red/images/",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "red-ui-header-button-deploy-options"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"red-ui-header-button-deploy-options\" class=\"red-ui-deploy-button\" href=\"#\"><i class=\"fa fa-caret-down\"></i></a>",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "red-ui-header-button-sidemenu"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"red-ui-header-button-sidemenu\" class=\"button\" href=\"#\"><i class=\"fa fa-bars\"></i></a>",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "red-ui-view-searchtools-search"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"red-ui-footer-button\" id=\"red-ui-view-searchtools-search\"><i class=\"fa fa-search\"></i></button>",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "red-ui-view-navigate"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"red-ui-footer-button-toggle single\" id=\"red-ui-view-navigate\"><i class=\"fa fa-map-o\"></i></button>",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "red-ui-view-zoom-out"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"red-ui-footer-button\" id=\"red-ui-view-zoom-out\"><i class=\"fa fa-minus\"></i></button>",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "red-ui-view-zoom-zero"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"red-ui-footer-button\" id=\"red-ui-view-zoom-zero\"><i class=\"fa fa-circle-o\"></i></button>",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "red-ui-view-zoom-in"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"red-ui-footer-button\" id=\"red-ui-view-zoom-in\"><i class=\"fa fa-plus\"></i></button>",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "red-ui-tab-info-link-button"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#info\" class=\"red-ui-tab-link-button red-ui-tab-link-button-pinned ui-draggable ui-draggable-handle active selected\" id=\"red-ui-tab-info-link-button\" style=\"position: relative;\"><i class=\"fa fa-info\"></i></a>",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "red-ui-tab-help-link-button"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#help\" class=\"red-ui-tab-link-button red-ui-tab-link-button-pinned ui-draggable ui-draggable-handle\" id=\"red-ui-tab-help-link-button\" style=\"position: relative;\"><i class=\"fa fa-book\"></i></a>",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "red-ui-tab-debug-link-button"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#debug\" class=\"red-ui-tab-link-button red-ui-tab-link-button-pinned ui-draggable ui-draggable-handle\" id=\"red-ui-tab-debug-link-button\" style=\"position: relative;\"><i class=\"fa fa-bug\"></i></a>",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "red-ui-tab-config-link-button"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#config\" class=\"red-ui-tab-link-button ui-draggable ui-draggable-handle\" id=\"red-ui-tab-config-link-button\" style=\"position: relative;\"><i class=\"fa fa-cog\"></i></a>",
+  "page": "/",
+  "count_after": 1
+ }
+]

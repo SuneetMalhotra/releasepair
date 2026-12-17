@@ -1,0 +1,1246 @@
+[ {
+  "id" : "pro2530_001",
+  "page" : "/graph",
+  "locator" : {
+    "by" : "id",
+    "value" : "use-local-time-checkbox"
+  },
+  "before_fp" : {
+    "tag" : "input",
+    "role" : "checkbox",
+    "name" : "use local time",
+    "text" : "",
+    "type" : "checkbox",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "use local time",
+    "heading" : "",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "use local time" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "enable query history", "enable autocomplete" ],
+    "box" : {
+      "x" : -0.00390625,
+      "y" : 0.09880696829590489,
+      "w" : 0.0125,
+      "h" : 0.026420079260237782
+    },
+    "dom" : {
+      "id" : "use-local-time-checkbox",
+      "classes" : [ "custom-control-input", "form-check-input" ],
+      "attrs" : {
+        "type" : "checkbox"
+      },
+      "depth" : 7,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<input id=\"use-local-time-checkbox\" type=\"checkbox\" class=\"custom-control-input form-check-input\">",
+  "url_after" : "http://127.0.0.1:3002/query?",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<input class=\"m_1714d588 mantine-SegmentedControl-input\" type=\"radio\" name=\"mantine-6369ov0l4\" id=\"mantine-6369ov0l4-light\" data-focus-ring=\"auto\" value=\"light\">",
+  "after_fp" : {
+    "tag" : "input",
+    "role" : "radio",
+    "name" : "",
+    "text" : "",
+    "type" : "radio",
+    "nameAttr" : "mantine-6369ov0l4",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "nav",
+    "dupIndex" : 3,
+    "dupCount" : 6,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ ],
+    "slot" : {
+      "index" : 0,
+      "count" : 3
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0,
+      "y" : 0,
+      "w" : 0,
+      "h" : 0
+    },
+    "dom" : {
+      "id" : "mantine-6369ov0l4-light",
+      "classes" : [ "m_1714d588", "mantine-SegmentedControl-input" ],
+      "attrs" : {
+        "type" : "radio",
+        "name" : "mantine-6369ov0l4",
+        "data-focus-ring" : "auto",
+        "value" : "light",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 8,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.6826785714285715,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"input#mantine-6369ov0l4-light\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "pro2530_002",
+  "page" : "/graph",
+  "locator" : {
+    "by" : "id",
+    "value" : "query-history-checkbox"
+  },
+  "before_fp" : {
+    "tag" : "input",
+    "role" : "checkbox",
+    "name" : "enable query history",
+    "text" : "",
+    "type" : "checkbox",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "enable query history",
+    "heading" : "",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "enable query history" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "use local time", "enable autocomplete" ],
+    "box" : {
+      "x" : 0.11387939453125,
+      "y" : 0.09880696829590489,
+      "w" : 0.0125,
+      "h" : 0.026420079260237782
+    },
+    "dom" : {
+      "id" : "query-history-checkbox",
+      "classes" : [ "custom-control-input", "form-check-input" ],
+      "attrs" : {
+        "type" : "checkbox"
+      },
+      "depth" : 7,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<input id=\"query-history-checkbox\" type=\"checkbox\" class=\"custom-control-input form-check-input\">",
+  "url_after" : "http://127.0.0.1:3002/query?",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<input class=\"m_1714d588 mantine-SegmentedControl-input\" type=\"radio\" name=\"mantine-ugadkge1j\" id=\"mantine-ugadkge1j-light\" data-focus-ring=\"auto\" value=\"light\">",
+  "after_fp" : {
+    "tag" : "input",
+    "role" : "radio",
+    "name" : "",
+    "text" : "",
+    "type" : "radio",
+    "nameAttr" : "mantine-ugadkge1j",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "nav",
+    "dupIndex" : 3,
+    "dupCount" : 6,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ ],
+    "slot" : {
+      "index" : 0,
+      "count" : 3
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0,
+      "y" : 0,
+      "w" : 0,
+      "h" : 0
+    },
+    "dom" : {
+      "id" : "mantine-ugadkge1j-light",
+      "classes" : [ "m_1714d588", "mantine-SegmentedControl-input" ],
+      "attrs" : {
+        "type" : "radio",
+        "name" : "mantine-ugadkge1j",
+        "data-focus-ring" : "auto",
+        "value" : "light",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 8,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.6826785714285715,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"input#mantine-ugadkge1j-light\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "pro2530_003",
+  "page" : "/graph",
+  "locator" : {
+    "by" : "id",
+    "value" : "autocomplete-checkbox"
+  },
+  "before_fp" : {
+    "tag" : "input",
+    "role" : "checkbox",
+    "name" : "enable autocomplete",
+    "text" : "",
+    "type" : "checkbox",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "enable autocomplete",
+    "heading" : "",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "enable autocomplete" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "use local time", "enable query history" ],
+    "box" : {
+      "x" : 0.26983642578125,
+      "y" : 0.09880696829590489,
+      "w" : 0.0125,
+      "h" : 0.026420079260237782
+    },
+    "dom" : {
+      "id" : "autocomplete-checkbox",
+      "classes" : [ "custom-control-input", "form-check-input" ],
+      "attrs" : {
+        "type" : "checkbox",
+        "checked" : ""
+      },
+      "depth" : 7,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<input id=\"autocomplete-checkbox\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "url_after" : "http://127.0.0.1:3002/query?",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<input class=\"m_1714d588 mantine-SegmentedControl-input\" type=\"radio\" name=\"mantine-uhl2wus2b\" id=\"mantine-uhl2wus2b-auto\" data-focus-ring=\"auto\" value=\"auto\" checked=\"\">",
+  "after_fp" : {
+    "tag" : "input",
+    "role" : "radio",
+    "name" : "",
+    "text" : "",
+    "type" : "radio",
+    "nameAttr" : "mantine-uhl2wus2b",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "nav",
+    "dupIndex" : 5,
+    "dupCount" : 6,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ ],
+    "slot" : {
+      "index" : 2,
+      "count" : 3
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0,
+      "y" : 0,
+      "w" : 0,
+      "h" : 0
+    },
+    "dom" : {
+      "id" : "mantine-uhl2wus2b-auto",
+      "classes" : [ "m_1714d588", "mantine-SegmentedControl-input" ],
+      "attrs" : {
+        "type" : "radio",
+        "name" : "mantine-uhl2wus2b",
+        "data-focus-ring" : "auto",
+        "value" : "auto",
+        "checked" : "",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 8,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.6992857142857143,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"input#mantine-uhl2wus2b-auto\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "pro2530_004",
+  "page" : "/graph",
+  "locator" : {
+    "by" : "id",
+    "value" : "highlighting-checkbox"
+  },
+  "before_fp" : {
+    "tag" : "input",
+    "role" : "checkbox",
+    "name" : "enable highlighting",
+    "text" : "",
+    "type" : "checkbox",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "enable highlighting",
+    "heading" : "",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "enable highlighting" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "use local time", "enable query history", "enable autocomplete", "enable linter" ],
+    "box" : {
+      "x" : 0.4282958984375,
+      "y" : 0.09880696829590489,
+      "w" : 0.0125,
+      "h" : 0.026420079260237782
+    },
+    "dom" : {
+      "id" : "highlighting-checkbox",
+      "classes" : [ "custom-control-input", "form-check-input" ],
+      "attrs" : {
+        "type" : "checkbox",
+        "checked" : ""
+      },
+      "depth" : 6,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<input id=\"highlighting-checkbox\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "url_after" : "http://127.0.0.1:3002/query?",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<input class=\"m_1714d588 mantine-SegmentedControl-input\" type=\"radio\" name=\"mantine-3l1whd15t\" id=\"mantine-3l1whd15t-auto\" data-focus-ring=\"auto\" value=\"auto\" checked=\"\">",
+  "after_fp" : {
+    "tag" : "input",
+    "role" : "radio",
+    "name" : "",
+    "text" : "",
+    "type" : "radio",
+    "nameAttr" : "mantine-3l1whd15t",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "nav",
+    "dupIndex" : 5,
+    "dupCount" : 6,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ ],
+    "slot" : {
+      "index" : 2,
+      "count" : 3
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0,
+      "y" : 0,
+      "w" : 0,
+      "h" : 0
+    },
+    "dom" : {
+      "id" : "mantine-3l1whd15t-auto",
+      "classes" : [ "m_1714d588", "mantine-SegmentedControl-input" ],
+      "attrs" : {
+        "type" : "radio",
+        "name" : "mantine-3l1whd15t",
+        "data-focus-ring" : "auto",
+        "value" : "auto",
+        "checked" : "",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 8,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.6992857142857143,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"input#mantine-3l1whd15t-auto\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "pro2530_005",
+  "page" : "/graph",
+  "locator" : {
+    "by" : "id",
+    "value" : "linter-checkbox"
+  },
+  "before_fp" : {
+    "tag" : "input",
+    "role" : "checkbox",
+    "name" : "enable linter",
+    "text" : "",
+    "type" : "checkbox",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "enable linter",
+    "heading" : "",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "enable linter" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "use local time", "enable query history", "enable autocomplete", "enable highlighting" ],
+    "box" : {
+      "x" : 0.5748291015625,
+      "y" : 0.09880696829590489,
+      "w" : 0.0125,
+      "h" : 0.026420079260237782
+    },
+    "dom" : {
+      "id" : "linter-checkbox",
+      "classes" : [ "custom-control-input", "form-check-input" ],
+      "attrs" : {
+        "type" : "checkbox",
+        "checked" : ""
+      },
+      "depth" : 6,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<input id=\"linter-checkbox\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "url_after" : "http://127.0.0.1:3002/query?",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<input class=\"m_1714d588 mantine-SegmentedControl-input\" type=\"radio\" name=\"mantine-zl2j7v7nk\" id=\"mantine-zl2j7v7nk-auto\" data-focus-ring=\"auto\" value=\"auto\" checked=\"\">",
+  "after_fp" : {
+    "tag" : "input",
+    "role" : "radio",
+    "name" : "",
+    "text" : "",
+    "type" : "radio",
+    "nameAttr" : "mantine-zl2j7v7nk",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "nav",
+    "dupIndex" : 5,
+    "dupCount" : 6,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ ],
+    "slot" : {
+      "index" : 2,
+      "count" : 3
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0,
+      "y" : 0,
+      "w" : 0,
+      "h" : 0
+    },
+    "dom" : {
+      "id" : "mantine-zl2j7v7nk-auto",
+      "classes" : [ "m_1714d588", "mantine-SegmentedControl-input" ],
+      "attrs" : {
+        "type" : "radio",
+        "name" : "mantine-zl2j7v7nk",
+        "data-focus-ring" : "auto",
+        "value" : "auto",
+        "checked" : "",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 8,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.6992857142857143,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"input#mantine-zl2j7v7nk-auto\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "pro2530_006",
+  "page" : "/alerts",
+  "locator" : {
+    "by" : "id",
+    "value" : "inactive-toggler"
+  },
+  "before_fp" : {
+    "tag" : "input",
+    "role" : "checkbox",
+    "name" : "inactive (0)",
+    "text" : "",
+    "type" : "checkbox",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "inactive (0)",
+    "heading" : "",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "inactive" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "pending (0)", "firing (0)" ],
+    "box" : {
+      "x" : -0.00390625,
+      "y" : 0.1010155217965654,
+      "w" : 0.0125,
+      "h" : 0.026420079260237782
+    },
+    "dom" : {
+      "id" : "inactive-toggler",
+      "classes" : [ "custom-control-input", "form-check-input" ],
+      "attrs" : {
+        "type" : "checkbox",
+        "checked" : ""
+      },
+      "depth" : 7,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<input id=\"inactive-toggler\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "url_after" : "http://127.0.0.1:3002/alerts",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<input class=\"m_1714d588 mantine-SegmentedControl-input\" type=\"radio\" name=\"mantine-ma9bkexje\" id=\"mantine-ma9bkexje-auto\" data-focus-ring=\"auto\" value=\"auto\" checked=\"\">",
+  "after_fp" : {
+    "tag" : "input",
+    "role" : "radio",
+    "name" : "",
+    "text" : "",
+    "type" : "radio",
+    "nameAttr" : "mantine-ma9bkexje",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "nav",
+    "dupIndex" : 5,
+    "dupCount" : 6,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ ],
+    "slot" : {
+      "index" : 2,
+      "count" : 3
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0,
+      "y" : 0,
+      "w" : 0,
+      "h" : 0
+    },
+    "dom" : {
+      "id" : "mantine-ma9bkexje-auto",
+      "classes" : [ "m_1714d588", "mantine-SegmentedControl-input" ],
+      "attrs" : {
+        "type" : "radio",
+        "name" : "mantine-ma9bkexje",
+        "data-focus-ring" : "auto",
+        "value" : "auto",
+        "checked" : "",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 8,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.6992857142857143,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"input#mantine-ma9bkexje-auto\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "pro2530_007",
+  "page" : "/alerts",
+  "locator" : {
+    "by" : "id",
+    "value" : "pending-toggler"
+  },
+  "before_fp" : {
+    "tag" : "input",
+    "role" : "checkbox",
+    "name" : "pending (0)",
+    "text" : "",
+    "type" : "checkbox",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "pending (0)",
+    "heading" : "",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "pending" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "inactive (0)", "firing (0)" ],
+    "box" : {
+      "x" : 0.07440185546875,
+      "y" : 0.1010155217965654,
+      "w" : 0.0125,
+      "h" : 0.026420079260237782
+    },
+    "dom" : {
+      "id" : "pending-toggler",
+      "classes" : [ "custom-control-input", "form-check-input" ],
+      "attrs" : {
+        "type" : "checkbox",
+        "checked" : ""
+      },
+      "depth" : 7,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<input id=\"pending-toggler\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "url_after" : "http://127.0.0.1:3002/alerts",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<input class=\"m_1714d588 mantine-SegmentedControl-input\" type=\"radio\" name=\"mantine-ijdv1t04p\" id=\"mantine-ijdv1t04p-auto\" data-focus-ring=\"auto\" value=\"auto\" checked=\"\">",
+  "after_fp" : {
+    "tag" : "input",
+    "role" : "radio",
+    "name" : "",
+    "text" : "",
+    "type" : "radio",
+    "nameAttr" : "mantine-ijdv1t04p",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "nav",
+    "dupIndex" : 5,
+    "dupCount" : 6,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ ],
+    "slot" : {
+      "index" : 2,
+      "count" : 3
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0,
+      "y" : 0,
+      "w" : 0,
+      "h" : 0
+    },
+    "dom" : {
+      "id" : "mantine-ijdv1t04p-auto",
+      "classes" : [ "m_1714d588", "mantine-SegmentedControl-input" ],
+      "attrs" : {
+        "type" : "radio",
+        "name" : "mantine-ijdv1t04p",
+        "data-focus-ring" : "auto",
+        "value" : "auto",
+        "checked" : "",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 8,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.6992857142857143,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"input#mantine-ijdv1t04p-auto\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "pro2530_008",
+  "page" : "/alerts",
+  "locator" : {
+    "by" : "id",
+    "value" : "firing-toggler"
+  },
+  "before_fp" : {
+    "tag" : "input",
+    "role" : "checkbox",
+    "name" : "firing (0)",
+    "text" : "",
+    "type" : "checkbox",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "firing (0)",
+    "heading" : "",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "firing" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "inactive (0)", "pending (0)" ],
+    "box" : {
+      "x" : 0.15390625,
+      "y" : 0.1010155217965654,
+      "w" : 0.0125,
+      "h" : 0.026420079260237782
+    },
+    "dom" : {
+      "id" : "firing-toggler",
+      "classes" : [ "custom-control-input", "form-check-input" ],
+      "attrs" : {
+        "type" : "checkbox",
+        "checked" : ""
+      },
+      "depth" : 7,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<input id=\"firing-toggler\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "url_after" : "http://127.0.0.1:3002/alerts",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<input class=\"m_1714d588 mantine-SegmentedControl-input\" type=\"radio\" name=\"mantine-qf5kl52c6\" id=\"mantine-qf5kl52c6-auto\" data-focus-ring=\"auto\" value=\"auto\" checked=\"\">",
+  "after_fp" : {
+    "tag" : "input",
+    "role" : "radio",
+    "name" : "",
+    "text" : "",
+    "type" : "radio",
+    "nameAttr" : "mantine-qf5kl52c6",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "nav",
+    "dupIndex" : 5,
+    "dupCount" : 6,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ ],
+    "slot" : {
+      "index" : 2,
+      "count" : 3
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0,
+      "y" : 0,
+      "w" : 0,
+      "h" : 0
+    },
+    "dom" : {
+      "id" : "mantine-qf5kl52c6-auto",
+      "classes" : [ "m_1714d588", "mantine-SegmentedControl-input" ],
+      "attrs" : {
+        "type" : "radio",
+        "name" : "mantine-qf5kl52c6",
+        "data-focus-ring" : "auto",
+        "value" : "auto",
+        "checked" : "",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 8,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.6992857142857143,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"input#mantine-qf5kl52c6-auto\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "pro2530_009",
+  "page" : "/alerts",
+  "locator" : {
+    "by" : "id",
+    "value" : "show-annotations-toggler"
+  },
+  "before_fp" : {
+    "tag" : "input",
+    "role" : "checkbox",
+    "name" : "show annotations",
+    "text" : "",
+    "type" : "checkbox",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "show annotations",
+    "heading" : "",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "show annotations" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.85902099609375,
+      "y" : 0.09880696829590489,
+      "w" : 0.0125,
+      "h" : 0.026420079260237782
+    },
+    "dom" : {
+      "id" : "show-annotations-toggler",
+      "classes" : [ "custom-control-input", "form-check-input" ],
+      "attrs" : {
+        "type" : "checkbox"
+      },
+      "depth" : 7,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<input id=\"show-annotations-toggler\" type=\"checkbox\" class=\"custom-control-input form-check-input\">",
+  "url_after" : "http://127.0.0.1:3002/alerts",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<input class=\"m_8fb7ebe7 mantine-Input-input mantine-TextInput-input\" data-variant=\"default\" placeholder=\"Filter by rule name or labels\" aria-invalid=\"false\" id=\"mantine-r0950pxj8\" value=\"\">",
+  "after_fp" : {
+    "tag" : "input",
+    "role" : "textbox",
+    "name" : "filter by rule name or labels",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "filter by rule name or labels" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.25,
+      "y" : 0.10857001321003963,
+      "w" : 0.7375,
+      "h" : 0.047556142668428
+    },
+    "dom" : {
+      "id" : "mantine-r0950pxj8",
+      "classes" : [ "m_8fb7ebe7", "mantine-Input-input", "mantine-TextInput-input" ],
+      "attrs" : {
+        "data-variant" : "default",
+        "placeholder" : "Filter by rule name or labels",
+        "aria-invalid" : "false",
+        "value" : "",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 9,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.6850299662198975,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"input#mantine-r0950pxj8\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "pro2530_010",
+  "page" : "/targets",
+  "locator" : {
+    "by" : "id",
+    "value" : "healthy-toggler"
+  },
+  "before_fp" : {
+    "tag" : "input",
+    "role" : "checkbox",
+    "name" : "healthy",
+    "text" : "",
+    "type" : "checkbox",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "healthy",
+    "heading" : "",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "healthy" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "unhealthy", "unknown" ],
+    "box" : {
+      "x" : 0.91082763671875,
+      "y" : 0.17462021136063408,
+      "w" : 0.0125,
+      "h" : 0.026420079260237782
+    },
+    "dom" : {
+      "id" : "healthy-toggler",
+      "classes" : [ "custom-control-input", "form-check-input" ],
+      "attrs" : {
+        "type" : "checkbox",
+        "checked" : ""
+      },
+      "depth" : 8,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<input id=\"healthy-toggler\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "url_after" : "http://127.0.0.1:3002/targets",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<input class=\"m_1714d588 mantine-SegmentedControl-input\" type=\"radio\" name=\"mantine-mbm08d2ey\" id=\"mantine-mbm08d2ey-auto\" data-focus-ring=\"auto\" value=\"auto\" checked=\"\">",
+  "after_fp" : {
+    "tag" : "input",
+    "role" : "radio",
+    "name" : "",
+    "text" : "",
+    "type" : "radio",
+    "nameAttr" : "mantine-mbm08d2ey",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "",
+    "dupIndex" : 2,
+    "dupCount" : 6,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.8984375,
+      "y" : 0.023117569352708058,
+      "w" : 0,
+      "h" : 0
+    },
+    "dom" : {
+      "id" : "mantine-mbm08d2ey-auto",
+      "classes" : [ "m_1714d588", "mantine-SegmentedControl-input" ],
+      "attrs" : {
+        "type" : "radio",
+        "name" : "mantine-mbm08d2ey",
+        "data-focus-ring" : "auto",
+        "value" : "auto",
+        "checked" : "",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 10,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.6992857142857143,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"input#mantine-mbm08d2ey-auto\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "pro2530_011",
+  "page" : "/targets",
+  "locator" : {
+    "by" : "id",
+    "value" : "unhealthy-toggler"
+  },
+  "before_fp" : {
+    "tag" : "input",
+    "role" : "checkbox",
+    "name" : "unhealthy",
+    "text" : "",
+    "type" : "checkbox",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "unhealthy",
+    "heading" : "",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "unhealthy" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "healthy", "unknown" ],
+    "box" : {
+      "x" : 0.83746337890625,
+      "y" : 0.17462021136063408,
+      "w" : 0.0125,
+      "h" : 0.026420079260237782
+    },
+    "dom" : {
+      "id" : "unhealthy-toggler",
+      "classes" : [ "custom-control-input", "form-check-input" ],
+      "attrs" : {
+        "type" : "checkbox",
+        "checked" : ""
+      },
+      "depth" : 8,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<input id=\"unhealthy-toggler\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "url_after" : "http://127.0.0.1:3002/targets",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<input class=\"m_1714d588 mantine-SegmentedControl-input\" type=\"radio\" name=\"mantine-aev5hth0g\" id=\"mantine-aev5hth0g-auto\" data-focus-ring=\"auto\" value=\"auto\" checked=\"\">",
+  "after_fp" : {
+    "tag" : "input",
+    "role" : "radio",
+    "name" : "",
+    "text" : "",
+    "type" : "radio",
+    "nameAttr" : "mantine-aev5hth0g",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "",
+    "dupIndex" : 2,
+    "dupCount" : 6,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.8984375,
+      "y" : 0.023117569352708058,
+      "w" : 0,
+      "h" : 0
+    },
+    "dom" : {
+      "id" : "mantine-aev5hth0g-auto",
+      "classes" : [ "m_1714d588", "mantine-SegmentedControl-input" ],
+      "attrs" : {
+        "type" : "radio",
+        "name" : "mantine-aev5hth0g",
+        "data-focus-ring" : "auto",
+        "value" : "auto",
+        "checked" : "",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 10,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.6992857142857143,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"input#mantine-aev5hth0g-auto\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "pro2530_012",
+  "page" : "/targets",
+  "locator" : {
+    "by" : "id",
+    "value" : "unknown-toggler"
+  },
+  "before_fp" : {
+    "tag" : "input",
+    "role" : "checkbox",
+    "name" : "unknown",
+    "text" : "",
+    "type" : "checkbox",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "unknown",
+    "heading" : "",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "unknown" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "healthy", "unhealthy" ],
+    "box" : {
+      "x" : 0.76781005859375,
+      "y" : 0.17462021136063408,
+      "w" : 0.0125,
+      "h" : 0.026420079260237782
+    },
+    "dom" : {
+      "id" : "unknown-toggler",
+      "classes" : [ "custom-control-input", "form-check-input" ],
+      "attrs" : {
+        "type" : "checkbox",
+        "checked" : ""
+      },
+      "depth" : 8,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<input id=\"unknown-toggler\" type=\"checkbox\" class=\"custom-control-input form-check-input\" checked=\"\">",
+  "url_after" : "http://127.0.0.1:3002/targets",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<input class=\"m_1714d588 mantine-SegmentedControl-input\" type=\"radio\" name=\"mantine-gg2voup0c\" id=\"mantine-gg2voup0c-auto\" data-focus-ring=\"auto\" value=\"auto\" checked=\"\">",
+  "after_fp" : {
+    "tag" : "input",
+    "role" : "radio",
+    "name" : "",
+    "text" : "",
+    "type" : "radio",
+    "nameAttr" : "mantine-gg2voup0c",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "",
+    "dupIndex" : 2,
+    "dupCount" : 6,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.8984375,
+      "y" : 0.023117569352708058,
+      "w" : 0,
+      "h" : 0
+    },
+    "dom" : {
+      "id" : "mantine-gg2voup0c-auto",
+      "classes" : [ "m_1714d588", "mantine-SegmentedControl-input" ],
+      "attrs" : {
+        "type" : "radio",
+        "name" : "mantine-gg2voup0c",
+        "data-focus-ring" : "auto",
+        "value" : "auto",
+        "checked" : "",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 10,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.6992857142857143,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"input#mantine-gg2voup0c-auto\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "pro2530_013",
+  "page" : "/targets",
+  "locator" : {
+    "by" : "id",
+    "value" : "pool-prometheus"
+  },
+  "before_fp" : {
+    "tag" : "a",
+    "role" : "link",
+    "name" : "prometheus (1/1 up)",
+    "text" : "prometheus (1/1 up)",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "#/pool-prometheus",
+    "label" : "",
+    "heading" : "prometheus (1/1 up)show less",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "prometheus (1/1 up)" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "http://localhost:9090/metrics" ],
+    "box" : {
+      "x" : 0.01171875,
+      "y" : 0.22376568692206075,
+      "w" : 0.15035400390625,
+      "h" : 0.031704095112285335
+    },
+    "dom" : {
+      "id" : "pool-prometheus",
+      "classes" : [ "ScrapePoolPanel_normal__yajQX", "ScrapePoolPanel_title__SgTOh" ],
+      "attrs" : {
+        "href" : "#pool-prometheus"
+      },
+      "depth" : 6,
+      "siblingIndex" : 0,
+      "parentTag" : "h3"
+    }
+  },
+  "before_html" : "<a class=\"ScrapePoolPanel_normal__yajQX ScrapePoolPanel_title__SgTOh\" href=\"#pool-prometheus\" id=\"pool-prometheus\">prometheus (1/1 up)</a>",
+  "url_after" : "http://127.0.0.1:3002/targets",
+  "locator_still_matches_without_healing" : false,
+  "healed" : false,
+  "hlm_healing_result" : null,
+  "status" : "ok"
+} ]

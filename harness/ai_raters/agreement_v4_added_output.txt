@@ -1,0 +1,21 @@
+chatgpt {'different': 187, 'same': 173, 'unclear': 7}
+gemini {'different': 183, 'same': 181, 'unclear': 3}
+claude {'different': 179, 'same': 187, 'unclear': 1}
+first_pass {'different': 179, 'same': 175, 'unclear': 13}
+chatgpt vs gemini: agreement 0.916 kappa 0.835
+chatgpt vs claude: agreement 0.921 kappa 0.845
+chatgpt vs first_pass: agreement 0.910 kappa 0.829
+gemini vs claude: agreement 0.984 kappa 0.968
+gemini vs first_pass: agreement 0.970 kappa 0.943
+claude vs first_pass: agreement 0.965 kappa 0.932
+all three AI raters agree 334 of 367
+ai_majority vs first_pass: agreement 0.965 kappa 0.932 {('different', 'different'): 178, ('same', 'same'): 175, ('unclear', 'same'): 9, ('different', 'same'): 1, ('unclear', 'different'): 3, ('unclear', 'unclear'): 1}
+ app ghost 5 agreement 1.000 kappa 1.0
+ app metabase 23 agreement 1.000 kappa None
+ app keycloak 283 agreement 0.979 kappa 0.956
+ app giteaauth 7 agreement 1.000 kappa None
+ app nextcloud 13 agreement 0.846 kappa 0.683
+ app grafana 12 agreement 1.000 kappa None
+ app prometheus 13 agreement 0.923 kappa 0.0
+ app wordpress 5 agreement 1.000 kappa 1.0
+ app bookstack 6 agreement 0.333 kappa 0.143

@@ -1,0 +1,387 @@
+[
+ {
+  "locator": {
+   "by": "id",
+   "value": "form-search"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"search\" id=\"form-search\" class=\"input-addon-field\" placeholder=\"Search\" aria-label=\"Search\">",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Search\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"search\" id=\"form-search\" class=\"input-addon-field\" placeholder=\"Search\" aria-label=\"Search\">",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"search\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"search\" id=\"form-search\" class=\"input-addon-field\" placeholder=\"Search\" aria-label=\"Search\">",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Default filters\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" class=\"dropdown-menu dropdown-menu-link-icon\" title=\"Default filters\" aria-label=\"Default filters\"><i class=\"fa fa-filter fa-fw\"></i><i class=\"fa fa-caret-down\"></i></a>",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "form-search"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"search\" id=\"form-search\" class=\"input-addon-field\" placeholder=\"Search\" aria-label=\"Search\">",
+  "page": "/dashboard",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Search\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"search\" id=\"form-search\" class=\"input-addon-field\" placeholder=\"Search\" aria-label=\"Search\">",
+  "page": "/dashboard",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"search\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"search\" id=\"form-search\" class=\"input-addon-field\" placeholder=\"Search\" aria-label=\"Search\">",
+  "page": "/dashboard",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Default filters\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" class=\"dropdown-menu dropdown-menu-link-icon\" title=\"Default filters\" aria-label=\"Default filters\"><i class=\"fa fa-filter fa-fw\"></i><i class=\"fa fa-caret-down\"></i></a>",
+  "page": "/dashboard",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "form-name"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"name\" id=\"form-name\" class=\"\" autofocus=\"\" required=\"\">",
+  "page": "/project/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"name\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"name\" id=\"form-name\" class=\"\" autofocus=\"\" required=\"\">",
+  "page": "/project/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "form-identifier"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"identifier\" id=\"form-identifier\" class=\"\" autofocus=\"\">",
+  "page": "/project/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"identifier\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"identifier\" id=\"form-identifier\" class=\"\" autofocus=\"\">",
+  "page": "/project/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"per_swimlane_task_limits\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"per_swimlane_task_limits\" class=\"\" value=\"1\">",
+  "page": "/project/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "form-task_limit"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"number\" name=\"task_limit\" id=\"form-task_limit\" class=\"\" min=\"0\">",
+  "page": "/project/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"task_limit\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"number\" name=\"task_limit\" id=\"form-task_limit\" class=\"\" min=\"0\">",
+  "page": "/project/create",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "form-name"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"name\" id=\"form-name\" class=\"\" autofocus=\"\" required=\"\">",
+  "page": "/project/create/personal",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"name\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"name\" id=\"form-name\" class=\"\" autofocus=\"\" required=\"\">",
+  "page": "/project/create/personal",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "form-identifier"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"identifier\" id=\"form-identifier\" class=\"\" autofocus=\"\">",
+  "page": "/project/create/personal",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"identifier\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"identifier\" id=\"form-identifier\" class=\"\" autofocus=\"\">",
+  "page": "/project/create/personal",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"per_swimlane_task_limits\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"per_swimlane_task_limits\" class=\"\" value=\"1\">",
+  "page": "/project/create/personal",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "form-task_limit"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"number\" name=\"task_limit\" id=\"form-task_limit\" class=\"\" min=\"0\">",
+  "page": "/project/create/personal",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"task_limit\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"number\" name=\"task_limit\" id=\"form-task_limit\" class=\"\" min=\"0\">",
+  "page": "/project/create/personal",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "form-search"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"search\" id=\"form-search\" class=\"input-addon-field\" placeholder=\"Search\" aria-label=\"Search\">",
+  "page": "/dashboard/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Search\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"search\" id=\"form-search\" class=\"input-addon-field\" placeholder=\"Search\" aria-label=\"Search\">",
+  "page": "/dashboard/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"search\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"search\" id=\"form-search\" class=\"input-addon-field\" placeholder=\"Search\" aria-label=\"Search\">",
+  "page": "/dashboard/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Default filters\"]"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a href=\"#\" class=\"dropdown-menu dropdown-menu-link-icon\" title=\"Default filters\" aria-label=\"Default filters\"><i class=\"fa fa-filter fa-fw\"></i><i class=\"fa fa-caret-down\"></i></a>",
+  "page": "/dashboard/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "form-search"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"search\" id=\"form-search\" value=\"\" class=\"\" placeholder=\"Search\" aria-label=\"Search\">",
+  "page": "/projects",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Search\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"search\" id=\"form-search\" value=\"\" class=\"\" placeholder=\"Search\" aria-label=\"Search\">",
+  "page": "/projects",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"search\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"search\" id=\"form-search\" value=\"\" class=\"\" placeholder=\"Search\" aria-label=\"Search\">",
+  "page": "/projects",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "form-search"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"search\" id=\"form-search\" class=\"\" placeholder=\"Search\" aria-label=\"Search\">",
+  "page": "/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Search\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"search\" id=\"form-search\" class=\"\" placeholder=\"Search\" aria-label=\"Search\">",
+  "page": "/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"search\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"search\" id=\"form-search\" class=\"\" placeholder=\"Search\" aria-label=\"Search\">",
+  "page": "/users",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "form-search"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"search\" id=\"form-search\" value=\"\" class=\"\" placeholder=\"Search\" aria-label=\"Search\">",
+  "page": "/groups",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Search\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"search\" id=\"form-search\" value=\"\" class=\"\" placeholder=\"Search\" aria-label=\"Search\">",
+  "page": "/groups",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"search\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"search\" id=\"form-search\" value=\"\" class=\"\" placeholder=\"Search\" aria-label=\"Search\">",
+  "page": "/groups",
+  "count_after": 1
+ }
+]

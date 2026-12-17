@@ -1,0 +1,948 @@
+[
+ {
+  "locator": {
+   "by": "id",
+   "value": "jenkins-home-link"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"jenkins-home-link\" href=\"/\"><img src=\"/static/e955b083/images/svgs/logo.svg\" alt=\"[Jenkins]\" id=\"jenkins-head-icon\"><img src=\"/static/e955b083/images/title.svg\" alt=\"Jenkins\" width=\"139\" id=\"jenkins-name-icon\" height=\"34\"></a>",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "search-box"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input role=\"searchbox\" name=\"q\" placeholder=\"Search (CTRL+K)\" id=\"search-box\" class=\"main-search__input yui-ac-input\" autocomplete=\"off\" style=\"width: calc(300px);\">",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input role=\"searchbox\" name=\"q\" placeholder=\"Search (CTRL+K)\" id=\"search-box\" class=\"main-search__input yui-ac-input\" autocomplete=\"off\" style=\"width: calc(300px);\">",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "visible-am-button"
+  },
+  "tag": "a",
+  "text": "1",
+  "html": "<a id=\"visible-am-button\" href=\"#\" title=\"There are 1 active administrative monitors.\" class=\"am-button\" data-href=\"/administrativeMonitorsApi/nonSecurityPopupContent\"><svg class=\"icon-md\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><title></title><path d=\"M427.68 351",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "visible-sec-am-button"
+  },
+  "tag": "a",
+  "text": "2",
+  "html": "<a id=\"visible-sec-am-button\" href=\"#\" title=\"There are 2 active security administrative monitors.\" class=\"am-button security-am\" data-href=\"/administrativeMonitorsApi/securityPopupContent\"><svg class=\"icon-md\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><title></titl",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "description-link"
+  },
+  "tag": "a",
+  "text": "Add description",
+  "html": "<a id=\"description-link\" href=\"editDescription\" class=\"jenkins-button jenkins-button--tertiary\"><span class=\"leading-icon\"><!--?xml version=\"1.0\" encoding=\"UTF-8\"?-->\n<svg aria-hidden=\"true\" width=\"512px\" height=\"512px\" viewBox=\"0 0 512 512\" version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xli",
+  "page": "/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "jenkins-home-link"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"jenkins-home-link\" href=\"/\"><img src=\"/static/e955b083/images/svgs/logo.svg\" alt=\"[Jenkins]\" id=\"jenkins-head-icon\"><img src=\"/static/e955b083/images/title.svg\" alt=\"Jenkins\" width=\"139\" id=\"jenkins-name-icon\" height=\"34\"></a>",
+  "page": "/#skip2content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "search-box"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input role=\"searchbox\" name=\"q\" placeholder=\"Search (CTRL+K)\" id=\"search-box\" class=\"main-search__input yui-ac-input\" autocomplete=\"off\" style=\"width: calc(300px);\">",
+  "page": "/#skip2content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input role=\"searchbox\" name=\"q\" placeholder=\"Search (CTRL+K)\" id=\"search-box\" class=\"main-search__input yui-ac-input\" autocomplete=\"off\" style=\"width: calc(300px);\">",
+  "page": "/#skip2content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "visible-am-button"
+  },
+  "tag": "a",
+  "text": "1",
+  "html": "<a id=\"visible-am-button\" href=\"#\" title=\"There are 1 active administrative monitors.\" class=\"am-button\" data-href=\"/administrativeMonitorsApi/nonSecurityPopupContent\"><svg class=\"icon-md\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><title></title><path d=\"M427.68 351",
+  "page": "/#skip2content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "visible-sec-am-button"
+  },
+  "tag": "a",
+  "text": "2",
+  "html": "<a id=\"visible-sec-am-button\" href=\"#\" title=\"There are 2 active security administrative monitors.\" class=\"am-button security-am\" data-href=\"/administrativeMonitorsApi/securityPopupContent\"><svg class=\"icon-md\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><title></titl",
+  "page": "/#skip2content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "description-link"
+  },
+  "tag": "a",
+  "text": "Add description",
+  "html": "<a id=\"description-link\" href=\"editDescription\" class=\"jenkins-button jenkins-button--tertiary\"><span class=\"leading-icon\"><!--?xml version=\"1.0\" encoding=\"UTF-8\"?-->\n<svg aria-hidden=\"true\" width=\"512px\" height=\"512px\" viewBox=\"0 0 512 512\" version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xli",
+  "page": "/#skip2content",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "jenkins-home-link"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"jenkins-home-link\" href=\"/\"><img src=\"/static/e955b083/images/svgs/logo.svg\" alt=\"[Jenkins]\" id=\"jenkins-head-icon\"><img src=\"/static/e955b083/images/title.svg\" alt=\"Jenkins\" width=\"139\" id=\"jenkins-name-icon\" height=\"34\"></a>",
+  "page": "/view/all/newJob",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "search-box"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input role=\"searchbox\" name=\"q\" placeholder=\"Search (CTRL+K)\" id=\"search-box\" class=\"main-search__input yui-ac-input\" autocomplete=\"off\" style=\"width: calc(300px);\">",
+  "page": "/view/all/newJob",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input role=\"searchbox\" name=\"q\" placeholder=\"Search (CTRL+K)\" id=\"search-box\" class=\"main-search__input yui-ac-input\" autocomplete=\"off\" style=\"width: calc(300px);\">",
+  "page": "/view/all/newJob",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "visible-am-button"
+  },
+  "tag": "a",
+  "text": "1",
+  "html": "<a id=\"visible-am-button\" href=\"#\" title=\"There are 1 active administrative monitors.\" class=\"am-button\" data-href=\"/administrativeMonitorsApi/nonSecurityPopupContent\"><svg class=\"icon-md\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><title></title><path d=\"M427.68 351",
+  "page": "/view/all/newJob",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "visible-sec-am-button"
+  },
+  "tag": "a",
+  "text": "2",
+  "html": "<a id=\"visible-sec-am-button\" href=\"#\" title=\"There are 2 active security administrative monitors.\" class=\"am-button security-am\" data-href=\"/administrativeMonitorsApi/securityPopupContent\"><svg class=\"icon-md\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><title></titl",
+  "page": "/view/all/newJob",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "name"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"name\" class=\"jenkins-input\" id=\"name\" data-valid=\"false\" type=\"text\" tabindex=\"0\">",
+  "page": "/view/all/newJob",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"name\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"name\" class=\"jenkins-input\" id=\"name\" data-valid=\"false\" type=\"text\" tabindex=\"0\">",
+  "page": "/view/all/newJob",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "ok-button"
+  },
+  "tag": "button",
+  "text": "OK",
+  "html": "<button class=\"jenkins-button jenkins-button--primary jenkins-buttons-row--equal-width disabled\" type=\"submit\" id=\"ok-button\" disabled=\"\">OK</button>",
+  "page": "/view/all/newJob",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "jenkins-home-link"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"jenkins-home-link\" href=\"/\"><img src=\"/static/e955b083/images/svgs/logo.svg\" alt=\"[Jenkins]\" id=\"jenkins-head-icon\"><img src=\"/static/e955b083/images/title.svg\" alt=\"Jenkins\" width=\"139\" id=\"jenkins-name-icon\" height=\"34\"></a>",
+  "page": "/view/all/builds",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "search-box"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input role=\"searchbox\" name=\"q\" placeholder=\"Search (CTRL+K)\" id=\"search-box\" class=\"main-search__input yui-ac-input\" autocomplete=\"off\" style=\"width: calc(300px);\">",
+  "page": "/view/all/builds",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input role=\"searchbox\" name=\"q\" placeholder=\"Search (CTRL+K)\" id=\"search-box\" class=\"main-search__input yui-ac-input\" autocomplete=\"off\" style=\"width: calc(300px);\">",
+  "page": "/view/all/builds",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "visible-am-button"
+  },
+  "tag": "a",
+  "text": "1",
+  "html": "<a id=\"visible-am-button\" href=\"#\" title=\"There are 1 active administrative monitors.\" class=\"am-button\" data-href=\"/administrativeMonitorsApi/nonSecurityPopupContent\"><svg class=\"icon-md\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><title></title><path d=\"M427.68 351",
+  "page": "/view/all/builds",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "visible-sec-am-button"
+  },
+  "tag": "a",
+  "text": "2",
+  "html": "<a id=\"visible-sec-am-button\" href=\"#\" title=\"There are 2 active security administrative monitors.\" class=\"am-button security-am\" data-href=\"/administrativeMonitorsApi/securityPopupContent\"><svg class=\"icon-md\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><title></titl",
+  "page": "/view/all/builds",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "jenkins-home-link"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"jenkins-home-link\" href=\"/\"><img src=\"/static/e955b083/images/svgs/logo.svg\" alt=\"[Jenkins]\" id=\"jenkins-head-icon\"><img src=\"/static/e955b083/images/title.svg\" alt=\"Jenkins\" width=\"139\" id=\"jenkins-name-icon\" height=\"34\"></a>",
+  "page": "/manage",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "search-box"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input role=\"searchbox\" name=\"q\" placeholder=\"Search (CTRL+K)\" id=\"search-box\" class=\"main-search__input yui-ac-input\" autocomplete=\"off\" style=\"width: calc(300px);\">",
+  "page": "/manage",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input role=\"searchbox\" name=\"q\" placeholder=\"Search (CTRL+K)\" id=\"search-box\" class=\"main-search__input yui-ac-input\" autocomplete=\"off\" style=\"width: calc(300px);\">",
+  "page": "/manage",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "visible-am-button"
+  },
+  "tag": "a",
+  "text": "1",
+  "html": "<a id=\"visible-am-button\" href=\"#\" title=\"There are 1 active administrative monitors.\" class=\"am-button\" data-href=\"/administrativeMonitorsApi/nonSecurityPopupContent\"><svg class=\"icon-md\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><title></title><path d=\"M427.68 351",
+  "page": "/manage",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "visible-sec-am-button"
+  },
+  "tag": "a",
+  "text": "2",
+  "html": "<a id=\"visible-sec-am-button\" href=\"#\" title=\"There are 2 active security administrative monitors.\" class=\"am-button security-am\" data-href=\"/administrativeMonitorsApi/securityPopupContent\"><svg class=\"icon-md\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><title></titl",
+  "page": "/manage",
+  "count_after": 0
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "settings-search-bar"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input autocorrect=\"off\" autocomplete=\"off\" spellcheck=\"false\" id=\"settings-search-bar\" placeholder=\"Search settings\" type=\"search\" class=\"jenkins-search__input\" autocapitalize=\"off\">",
+  "page": "/manage",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "button[name=\"agent\"]"
+  },
+  "tag": "button",
+  "text": "Set up agent",
+  "html": "<button formnovalidate=\"formNoValidate\" name=\"agent\" class=\"jenkins-button jenkins-button--primary \">Set up agent</button>",
+  "page": "/manage",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "button[name=\"cloud\"]"
+  },
+  "tag": "button",
+  "text": "Set up cloud",
+  "html": "<button formnovalidate=\"formNoValidate\" name=\"cloud\" class=\"jenkins-button jenkins-button--primary \">Set up cloud</button>",
+  "page": "/manage",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "button[name=\"Submit\"]"
+  },
+  "tag": "button",
+  "text": "Dismiss",
+  "html": "<button formnovalidate=\"formNoValidate\" name=\"Submit\" class=\"jenkins-button jenkins-button--primary \">Dismiss</button>",
+  "page": "/manage",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "jenkins-home-link"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"jenkins-home-link\" href=\"/\"><img src=\"/static/e955b083/images/svgs/logo.svg\" alt=\"[Jenkins]\" id=\"jenkins-head-icon\"><img src=\"/static/e955b083/images/title.svg\" alt=\"Jenkins\" width=\"139\" id=\"jenkins-name-icon\" height=\"34\"></a>",
+  "page": "/toggleCollapse?paneId=buildQueue",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "search-box"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input role=\"searchbox\" name=\"q\" placeholder=\"Search (CTRL+K)\" id=\"search-box\" class=\"main-search__input yui-ac-input\" autocomplete=\"off\" style=\"width: calc(300px);\">",
+  "page": "/toggleCollapse?paneId=buildQueue",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input role=\"searchbox\" name=\"q\" placeholder=\"Search (CTRL+K)\" id=\"search-box\" class=\"main-search__input yui-ac-input\" autocomplete=\"off\" style=\"width: calc(300px);\">",
+  "page": "/toggleCollapse?paneId=buildQueue",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "visible-am-button"
+  },
+  "tag": "a",
+  "text": "1",
+  "html": "<a id=\"visible-am-button\" href=\"#\" title=\"There are 1 active administrative monitors.\" class=\"am-button\" data-href=\"/administrativeMonitorsApi/nonSecurityPopupContent\"><svg class=\"icon-md\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><title></title><path d=\"M427.68 351",
+  "page": "/toggleCollapse?paneId=buildQueue",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "visible-sec-am-button"
+  },
+  "tag": "a",
+  "text": "2",
+  "html": "<a id=\"visible-sec-am-button\" href=\"#\" title=\"There are 2 active security administrative monitors.\" class=\"am-button security-am\" data-href=\"/administrativeMonitorsApi/securityPopupContent\"><svg class=\"icon-md\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><title></titl",
+  "page": "/toggleCollapse?paneId=buildQueue",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "description-link"
+  },
+  "tag": "a",
+  "text": "Add description",
+  "html": "<a id=\"description-link\" href=\"editDescription\" class=\"jenkins-button jenkins-button--tertiary\"><span class=\"leading-icon\"><!--?xml version=\"1.0\" encoding=\"UTF-8\"?-->\n<svg aria-hidden=\"true\" width=\"512px\" height=\"512px\" viewBox=\"0 0 512 512\" version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xli",
+  "page": "/toggleCollapse?paneId=buildQueue",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "jenkins-home-link"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"jenkins-home-link\" href=\"/\"><img src=\"/static/e955b083/images/svgs/logo.svg\" alt=\"[Jenkins]\" id=\"jenkins-head-icon\"><img src=\"/static/e955b083/images/title.svg\" alt=\"Jenkins\" width=\"139\" id=\"jenkins-name-icon\" height=\"34\"></a>",
+  "page": "/computer/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "search-box"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input role=\"searchbox\" name=\"q\" placeholder=\"Search (CTRL+K)\" id=\"search-box\" class=\"main-search__input yui-ac-input\" autocomplete=\"off\" style=\"width: calc(300px);\">",
+  "page": "/computer/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input role=\"searchbox\" name=\"q\" placeholder=\"Search (CTRL+K)\" id=\"search-box\" class=\"main-search__input yui-ac-input\" autocomplete=\"off\" style=\"width: calc(300px);\">",
+  "page": "/computer/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "visible-am-button"
+  },
+  "tag": "a",
+  "text": "1",
+  "html": "<a id=\"visible-am-button\" href=\"#\" title=\"There are 1 active administrative monitors.\" class=\"am-button\" data-href=\"/administrativeMonitorsApi/nonSecurityPopupContent\"><svg class=\"icon-md\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><title></title><path d=\"M427.68 351",
+  "page": "/computer/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "visible-sec-am-button"
+  },
+  "tag": "a",
+  "text": "2",
+  "html": "<a id=\"visible-sec-am-button\" href=\"#\" title=\"There are 2 active security administrative monitors.\" class=\"am-button security-am\" data-href=\"/administrativeMonitorsApi/securityPopupContent\"><svg class=\"icon-md\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><title></titl",
+  "page": "/computer/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "jenkins-home-link"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"jenkins-home-link\" href=\"/\"><img src=\"/static/e955b083/images/svgs/logo.svg\" alt=\"[Jenkins]\" id=\"jenkins-head-icon\"><img src=\"/static/e955b083/images/title.svg\" alt=\"Jenkins\" width=\"139\" id=\"jenkins-name-icon\" height=\"34\"></a>",
+  "page": "/toggleCollapse?paneId=executors",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "search-box"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input role=\"searchbox\" name=\"q\" placeholder=\"Search (CTRL+K)\" id=\"search-box\" class=\"main-search__input yui-ac-input\" autocomplete=\"off\" style=\"width: calc(300px);\">",
+  "page": "/toggleCollapse?paneId=executors",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input role=\"searchbox\" name=\"q\" placeholder=\"Search (CTRL+K)\" id=\"search-box\" class=\"main-search__input yui-ac-input\" autocomplete=\"off\" style=\"width: calc(300px);\">",
+  "page": "/toggleCollapse?paneId=executors",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "visible-am-button"
+  },
+  "tag": "a",
+  "text": "1",
+  "html": "<a id=\"visible-am-button\" href=\"#\" title=\"There are 1 active administrative monitors.\" class=\"am-button\" data-href=\"/administrativeMonitorsApi/nonSecurityPopupContent\"><svg class=\"icon-md\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><title></title><path d=\"M427.68 351",
+  "page": "/toggleCollapse?paneId=executors",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "visible-sec-am-button"
+  },
+  "tag": "a",
+  "text": "2",
+  "html": "<a id=\"visible-sec-am-button\" href=\"#\" title=\"There are 2 active security administrative monitors.\" class=\"am-button security-am\" data-href=\"/administrativeMonitorsApi/securityPopupContent\"><svg class=\"icon-md\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><title></titl",
+  "page": "/toggleCollapse?paneId=executors",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "description-link"
+  },
+  "tag": "a",
+  "text": "Add description",
+  "html": "<a id=\"description-link\" href=\"editDescription\" class=\"jenkins-button jenkins-button--tertiary\"><span class=\"leading-icon\"><!--?xml version=\"1.0\" encoding=\"UTF-8\"?-->\n<svg aria-hidden=\"true\" width=\"512px\" height=\"512px\" viewBox=\"0 0 512 512\" version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xli",
+  "page": "/toggleCollapse?paneId=executors",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "jenkins-home-link"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"jenkins-home-link\" href=\"/\"><img src=\"/static/e955b083/images/svgs/logo.svg\" alt=\"[Jenkins]\" id=\"jenkins-head-icon\"><img src=\"/static/e955b083/images/title.svg\" alt=\"Jenkins\" width=\"139\" id=\"jenkins-name-icon\" height=\"34\"></a>",
+  "page": "/editDescription",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "search-box"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input role=\"searchbox\" name=\"q\" placeholder=\"Search (CTRL+K)\" id=\"search-box\" class=\"main-search__input yui-ac-input\" autocomplete=\"off\" style=\"width: calc(300px);\">",
+  "page": "/editDescription",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input role=\"searchbox\" name=\"q\" placeholder=\"Search (CTRL+K)\" id=\"search-box\" class=\"main-search__input yui-ac-input\" autocomplete=\"off\" style=\"width: calc(300px);\">",
+  "page": "/editDescription",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "visible-am-button"
+  },
+  "tag": "a",
+  "text": "1",
+  "html": "<a id=\"visible-am-button\" href=\"#\" title=\"There are 1 active administrative monitors.\" class=\"am-button\" data-href=\"/administrativeMonitorsApi/nonSecurityPopupContent\"><svg class=\"icon-md\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><title></title><path d=\"M427.68 351",
+  "page": "/editDescription",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "visible-sec-am-button"
+  },
+  "tag": "a",
+  "text": "2",
+  "html": "<a id=\"visible-sec-am-button\" href=\"#\" title=\"There are 2 active security administrative monitors.\" class=\"am-button security-am\" data-href=\"/administrativeMonitorsApi/securityPopupContent\"><svg class=\"icon-md\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><title></titl",
+  "page": "/editDescription",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"description\"]"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea name=\"description\" rows=\"5\" class=\"jenkins-input   \"></textarea>",
+  "page": "/editDescription",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "button[name=\"Submit\"]"
+  },
+  "tag": "button",
+  "text": "Save",
+  "html": "<button formnovalidate=\"formNoValidate\" name=\"Submit\" class=\"jenkins-button jenkins-button--primary \">Save</button>",
+  "page": "/editDescription",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "jenkins-home-link"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"jenkins-home-link\" href=\"/\"><img src=\"/static/e955b083/images/svgs/logo.svg\" alt=\"[Jenkins]\" id=\"jenkins-head-icon\"><img src=\"/static/e955b083/images/title.svg\" alt=\"Jenkins\" width=\"139\" id=\"jenkins-name-icon\" height=\"34\"></a>",
+  "page": "/newJob",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "search-box"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input role=\"searchbox\" name=\"q\" placeholder=\"Search (CTRL+K)\" id=\"search-box\" class=\"main-search__input yui-ac-input\" autocomplete=\"off\" style=\"width: calc(300px);\">",
+  "page": "/newJob",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input role=\"searchbox\" name=\"q\" placeholder=\"Search (CTRL+K)\" id=\"search-box\" class=\"main-search__input yui-ac-input\" autocomplete=\"off\" style=\"width: calc(300px);\">",
+  "page": "/newJob",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "visible-am-button"
+  },
+  "tag": "a",
+  "text": "1",
+  "html": "<a id=\"visible-am-button\" href=\"#\" title=\"There are 1 active administrative monitors.\" class=\"am-button\" data-href=\"/administrativeMonitorsApi/nonSecurityPopupContent\"><svg class=\"icon-md\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><title></title><path d=\"M427.68 351",
+  "page": "/newJob",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "visible-sec-am-button"
+  },
+  "tag": "a",
+  "text": "2",
+  "html": "<a id=\"visible-sec-am-button\" href=\"#\" title=\"There are 2 active security administrative monitors.\" class=\"am-button security-am\" data-href=\"/administrativeMonitorsApi/securityPopupContent\"><svg class=\"icon-md\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><title></titl",
+  "page": "/newJob",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "name"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"name\" class=\"jenkins-input\" id=\"name\" data-valid=\"false\" type=\"text\" tabindex=\"0\">",
+  "page": "/newJob",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"name\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"name\" class=\"jenkins-input\" id=\"name\" data-valid=\"false\" type=\"text\" tabindex=\"0\">",
+  "page": "/newJob",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "ok-button"
+  },
+  "tag": "button",
+  "text": "OK",
+  "html": "<button class=\"jenkins-button jenkins-button--primary jenkins-buttons-row--equal-width disabled\" type=\"submit\" id=\"ok-button\" disabled=\"\">OK</button>",
+  "page": "/newJob",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "jenkins-home-link"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"jenkins-home-link\" href=\"/\"><img src=\"/static/e955b083/images/svgs/logo.svg\" alt=\"[Jenkins]\" id=\"jenkins-head-icon\"><img src=\"/static/e955b083/images/title.svg\" alt=\"Jenkins\" width=\"139\" id=\"jenkins-name-icon\" height=\"34\"></a>",
+  "page": "/computer/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "search-box"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input role=\"searchbox\" name=\"q\" placeholder=\"Search (CTRL+K)\" id=\"search-box\" class=\"main-search__input yui-ac-input\" autocomplete=\"off\" style=\"width: calc(300px);\">",
+  "page": "/computer/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input role=\"searchbox\" name=\"q\" placeholder=\"Search (CTRL+K)\" id=\"search-box\" class=\"main-search__input yui-ac-input\" autocomplete=\"off\" style=\"width: calc(300px);\">",
+  "page": "/computer/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "visible-am-button"
+  },
+  "tag": "a",
+  "text": "1",
+  "html": "<a id=\"visible-am-button\" href=\"#\" title=\"There are 1 active administrative monitors.\" class=\"am-button\" data-href=\"/administrativeMonitorsApi/nonSecurityPopupContent\"><svg class=\"icon-md\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><title></title><path d=\"M427.68 351",
+  "page": "/computer/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "visible-sec-am-button"
+  },
+  "tag": "a",
+  "text": "2",
+  "html": "<a id=\"visible-sec-am-button\" href=\"#\" title=\"There are 2 active security administrative monitors.\" class=\"am-button security-am\" data-href=\"/administrativeMonitorsApi/securityPopupContent\"><svg class=\"icon-md\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><title></titl",
+  "page": "/computer/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "name"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input checkdependson=\"\" id=\"name\" checkurl=\"checkName\" name=\"name\" placeholder=\"\" type=\"text\" class=\"jenkins-input validated  \" value=\"\">",
+  "page": "/computer/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"name\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input checkdependson=\"\" id=\"name\" checkurl=\"checkName\" name=\"name\" placeholder=\"\" type=\"text\" class=\"jenkins-input validated  \" value=\"\">",
+  "page": "/computer/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "hudson.slaves.DumbSlave"
+  },
+  "tag": "input",
+  "text": "hudson.slaves.DumbSlave",
+  "html": "<input name=\"mode\" id=\"hudson.slaves.DumbSlave\" type=\"radio\" class=\"jenkins-radio__input mode-selection\" value=\"hudson.slaves.DumbSlave\">",
+  "page": "/computer/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "ok"
+  },
+  "tag": "button",
+  "text": "Create",
+  "html": "<button formnovalidate=\"formNoValidate\" name=\"Submit\" id=\"ok\" class=\"jenkins-button jenkins-button--primary \" disabled=\"\">Create</button>",
+  "page": "/computer/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "button[name=\"Submit\"]"
+  },
+  "tag": "button",
+  "text": "Create",
+  "html": "<button formnovalidate=\"formNoValidate\" name=\"Submit\" id=\"ok\" class=\"jenkins-button jenkins-button--primary \" disabled=\"\">Create</button>",
+  "page": "/computer/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "jenkins-home-link"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"jenkins-home-link\" href=\"/\"><img src=\"/static/e955b083/images/svgs/logo.svg\" alt=\"[Jenkins]\" id=\"jenkins-head-icon\"><img src=\"/static/e955b083/images/title.svg\" alt=\"Jenkins\" width=\"139\" id=\"jenkins-name-icon\" height=\"34\"></a>",
+  "page": "/configureClouds",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "search-box"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input role=\"searchbox\" name=\"q\" placeholder=\"Search (CTRL+K)\" id=\"search-box\" class=\"main-search__input yui-ac-input\" autocomplete=\"off\" style=\"width: calc(300px);\">",
+  "page": "/configureClouds",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input role=\"searchbox\" name=\"q\" placeholder=\"Search (CTRL+K)\" id=\"search-box\" class=\"main-search__input yui-ac-input\" autocomplete=\"off\" style=\"width: calc(300px);\">",
+  "page": "/configureClouds",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "visible-am-button"
+  },
+  "tag": "a",
+  "text": "1",
+  "html": "<a id=\"visible-am-button\" href=\"#\" title=\"There are 1 active administrative monitors.\" class=\"am-button\" data-href=\"/administrativeMonitorsApi/nonSecurityPopupContent\"><svg class=\"icon-md\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><title></title><path d=\"M427.68 351",
+  "page": "/configureClouds",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "visible-sec-am-button"
+  },
+  "tag": "a",
+  "text": "2",
+  "html": "<a id=\"visible-sec-am-button\" href=\"#\" title=\"There are 2 active security administrative monitors.\" class=\"am-button security-am\" data-href=\"/administrativeMonitorsApi/securityPopupContent\"><svg class=\"icon-md\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><title></titl",
+  "page": "/configureClouds",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "jenkins-home-link"
+  },
+  "tag": "a",
+  "text": "",
+  "html": "<a id=\"jenkins-home-link\" href=\"/\"><img src=\"/static/e955b083/images/svgs/logo.svg\" alt=\"[Jenkins]\" id=\"jenkins-head-icon\"><img src=\"/static/e955b083/images/title.svg\" alt=\"Jenkins\" width=\"139\" id=\"jenkins-name-icon\" height=\"34\"></a>",
+  "page": "/api/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "search-box"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input role=\"searchbox\" name=\"q\" placeholder=\"Search (CTRL+K)\" id=\"search-box\" class=\"main-search__input yui-ac-input\" autocomplete=\"off\" style=\"width: calc(300px);\">",
+  "page": "/api/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input role=\"searchbox\" name=\"q\" placeholder=\"Search (CTRL+K)\" id=\"search-box\" class=\"main-search__input yui-ac-input\" autocomplete=\"off\" style=\"width: calc(300px);\">",
+  "page": "/api/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "visible-am-button"
+  },
+  "tag": "a",
+  "text": "1",
+  "html": "<a id=\"visible-am-button\" href=\"#\" title=\"There are 1 active administrative monitors.\" class=\"am-button\" data-href=\"/administrativeMonitorsApi/nonSecurityPopupContent\"><svg class=\"icon-md\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><title></title><path d=\"M427.68 351",
+  "page": "/api/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "visible-sec-am-button"
+  },
+  "tag": "a",
+  "text": "2",
+  "html": "<a id=\"visible-sec-am-button\" href=\"#\" title=\"There are 2 active security administrative monitors.\" class=\"am-button security-am\" data-href=\"/administrativeMonitorsApi/securityPopupContent\"><svg class=\"icon-md\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><title></titl",
+  "page": "/api/",
+  "count_after": 1
+ }
+]

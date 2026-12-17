@@ -1,0 +1,102 @@
+[
+ {
+  "id": "metv0470_001",
+  "page": "/auto/dashboard/table/7",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Created At\"]"
+  },
+  "before_text": "Created At",
+  "tag": "div"
+ },
+ {
+  "id": "metv0470_002",
+  "page": "/auto/dashboard/table/7",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Active Subscription\"]"
+  },
+  "before_text": "Active Subscription",
+  "tag": "div"
+ },
+ {
+  "id": "metv0470_003",
+  "page": "/auto/dashboard/table/7",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Zoom in\"]"
+  },
+  "before_text": "+",
+  "tag": "a"
+ },
+ {
+  "id": "metv0470_004",
+  "page": "/auto/dashboard/table/7",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Zoom out\"]"
+  },
+  "before_text": "\u2212",
+  "tag": "a"
+ },
+ {
+  "id": "metv0470_005",
+  "page": "/auto/dashboard/table/5",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"City\"]"
+  },
+  "before_text": "City",
+  "tag": "div"
+ },
+ {
+  "id": "metv0470_006",
+  "page": "/auto/dashboard/table/2",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Category\"]"
+  },
+  "before_text": "Category",
+  "tag": "div"
+ },
+ {
+  "id": "metv0470_007",
+  "page": "/auto/dashboard/table/3",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Button Label\"]"
+  },
+  "before_text": "Button Label",
+  "tag": "div"
+ },
+ {
+  "id": "metv0470_008",
+  "page": "/auto/dashboard/table/3",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Country\"]"
+  },
+  "before_text": "Country",
+  "tag": "div"
+ },
+ {
+  "id": "metv0470_009",
+  "page": "/auto/dashboard/table/4",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Rating Mapped\"]"
+  },
+  "before_text": "Rating Mapped",
+  "tag": "div"
+ },
+ {
+  "id": "metv0470_010",
+  "page": "/auto/dashboard/field/54",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Legacy Plan\"]"
+  },
+  "before_text": "Legacy Plan",
+  "tag": "div"
+ }
+]

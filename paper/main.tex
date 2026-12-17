@@ -1,0 +1,307 @@
+\documentclass[pdflatex,sn-apa]{sn-jnl}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{xcolor}
+\usepackage{textcomp}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{manyfoot}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\newcommand{\code}[1]{\texttt{#1}}
+\newif\iffinal \finalfalse
+\ifdefined\FINALBUILD \finaltrue \fi
+\newcommand{\todo}[1]{\iffinal\else\textcolor{red}{[TODO: #1]}\fi}
+\newcommand{\tool}{\textsc{ReleasePair}}
+\setlist{nosep,leftmargin=*}
+\raggedbottom
+\newcommand{\rhead}[1]{\par\smallskip\noindent\textbf{#1}\hspace{0.4em}}
+\begin{document}
+
+\title[What Self-Healing Locators Return Across Real Releases]{Healed, but on What? An Empirical Study of Self-Healing Web Locators Across Released Versions of Twenty-One Applications}
+
+\author*[1]{\fnm{Suneet} \sur{Malhotra}}\email{suneetmalhotra2002@gmail.com}
+\affil*[1]{\orgname{Independent Researcher}, \orgaddress{\city{Los Angeles}, \country{USA}}. ORCID 0009-0003-8707-9590}
+
+\abstract{\textbf{Context.} Self-healing libraries keep a web test running when a locator stops matching, by returning the most similar element on the new page. Evaluations mostly use hand-made page mutations and count a heal as a success when the test step passes. \textbf{Objective.} We ask what healers return on the changes that projects actually ship between releases, and whether the element returned still does what the original did. \textbf{Method.} We built \tool{}, a harness that runs two released versions of an application side by side, harvests the locators a tester would write on the older release, finds those that match nothing on the newer one, and runs a healer on each. We applied it to 24 release pairs of 21 open-source applications with two healers: the Healenium library as shipped, and the Similo weighted-attribute score, run from its authors' code. Each returned element was labelled as having the same or a different function from the original. Four AI labelling passes agreed on 602 of the 681 labelled rows; the author labelled the other 79 from a blind sheet. \textbf{Results.} Of 2,202 locators, 412 (19\%) broke, from none to all locators of a pair; 11 pairs had no break. Healenium returned an element for 401 of 407 breaks and declined six times; 169 of the returned elements have a different function and 232 the same. Similo returned an element for all 401 breaks it could be run on, and 163 have a different function. The outcome depends strongly on the application. In Keycloak, which supplies 196 breaks, most breaks are renamed test hooks and about three heals in four are right. In the other nine applications with breaks, 124 of 205 Healenium heals have a different function. Three interface changes (a removed tab bar, a rewritten settings panel and a replaced text editor) account for 48 different-function heals. The healers' scores discriminate imperfectly (AUC 0.85 for Healenium and 0.86 for Similo, and between 0.49 and 0.99 within single applications), and none of the cut-offs we examined removes the wrong heals without discarding correct ones. \textbf{Conclusions.} In this dataset a healer that always answers is mostly right when a release renames attributes and mostly wrong when it removes or replaces a control, and its own score is an imperfect warning. We suggest treating a heal as a proposal to verify, which this study does not itself evaluate. The harness, per-heal records and labels are public.}
+
+\keywords{web testing, self-healing tests, locators, test repair, software evolution, empirical study}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+End-to-end web tests find the elements they act on through locators, and when the application changes, locators are the part of a test that breaks first~\citep{hammoudi2016}. Self-healing libraries respond at run time. When a locator matches nothing, the library looks on the new page for the element most similar to the one it saw on an earlier run, returns it, and the test continues~\citep{healenium}. The test report shows a pass.
+
+\rhead{Where the question comes from.} I have worked in software quality engineering for about 18 years, in ticketing, consumer smart-home devices, a dating app and now public-safety technology, and for much of that time I approved release readiness on the strength of an end-to-end suite. Self-healing is attractive in that position because most red builds come from tests the application has moved away from. The risk is the heal that nobody looks at: a step that was written to press \emph{Save} and now presses whatever sits where \emph{Save} used to be. Earlier work measured this on controlled page mutations and called it a \emph{false heal}~\citep{malhotra2027}. A reviewer of that work, and several practitioners since, asked the obvious next question: mutations are chosen by the experimenter, so what happens on the changes that real projects release?
+
+That question has three parts, and a green test run answers none of them.
+
+\begin{description}
+\item[RQ1] How many of the locators a tester would write on one release stop matching on a later release of the same application?
+\item[RQ2] When a healer is asked to resolve such a locator, how often does it return an element with the same function as the original, an element with a different function, or nothing?
+\item[RQ3] Does the healer's own similarity score tell the two kinds of heal apart?
+\end{description}
+
+To answer them one needs both releases running, a set of locators that worked on the older one, and, for every heal, a record of what was returned that a person can judge. \tool{} automates this for applications that publish container images. We ran it on 24 release pairs of 21 applications with two healers and labelled every returned element by function.
+
+\rhead{Contributions.}
+\begin{itemize}
+\item An empirical account of locator breakage and healing on real release pairs: 2,202 locators, 412 breaks, and the elements that two healers returned for 407 of them, each labelled by function.
+\item Evidence that the outcome follows the kind of change: renamed attributes are mostly healed correctly, and structural change (a control removed, a panel rewritten), which attribute-level mutation benchmarks do not produce, is mostly healed wrongly.
+\item \tool{}, an open harness with a healer adapter interface and a blind labelling workflow, and the full per-heal dataset.
+\end{itemize}
+
+\section{Background and Related Work}\label{sec:related}
+
+\rhead{Why web tests break.} \citet{hammoudi2016} classified breakages of record-and-replay tests across releases of web applications and found locators to be the main cause. Robust-locator generation reduces the number of breaks~\citep{leotta2016}.
+
+\rhead{Repair and relocation.} WATER compares a test's behaviour on two versions of the application and suggests repairs~\citep{choudhary2011}; later work matches visually~\citep{stocco2018} or iteratively~\citep{lin2023}. Similo scores every candidate element on the new page against fourteen stored properties of the target with fixed weights and returns the highest-scoring one~\citep{nass2022similo}. Language models have been added to rank candidates~\citep{nass2024} and to check explanations~\citep{xu2025}, and the same ideas are applied to mobile scripts~\citep{fulcini2026,cao2026}. Healenium is an open-source library that wraps a Selenium driver, stores the DOM path of each element it finds, and on failure returns the closest node by a tree-comparison score above a configurable cap~\citep{healenium}.
+
+\rhead{How repairs are judged.} Most of these studies report how often a repair succeeds under their own criterion. \citet{zhang2025} ran legacy tests on current versions of real applications and counted fixes that passed the failed step; a passing step does not say which element was used. \citet{kluge2026} replicate two relocators on evolving applications and count false positives explicitly, and find that a newer similarity-based relocator returns more of them than its predecessor. That study is the closest to ours. We differ in three ways: we run a healing library end to end as practitioners deploy it; we build the locator set from the released application, not from an existing benchmark; and we publish each heal with both elements so that others can relabel it. The author's earlier benchmark used controlled mutations on two applications~\citep{malhotra2027}. The underlying issue is an instance of the oracle problem~\citep{barr2015}: the step passing is taken as evidence that the right element was used.
+
+\section{Method}\label{sec:method}
+
+\subsection{The \tool{} harness}
+
+\tool{} runs five steps. Each writes a JSON file, so a step can be repeated or replaced.
+
+\rhead{1. Start both releases.} A pair is two image tags of one application with the settings needed to reach its pages without manual setup. Release $A$ and release $B$ run side by side with the same seed data.
+
+\rhead{2. Harvest locators on $A$.} For each configured page a Playwright script collects every visible interactive element (buttons, links, form controls, and elements with an interactive ARIA role) and writes the locators a tester would normally choose: \code{id}, \code{data-testid}, \code{aria-label} and \code{name}. A locator is kept only if it matches exactly one element. Ids produced by a framework at run time (for example \code{react-select-3-input} or \code{pf-select-toggle-id-8}), derived from a database key (for example \code{select-files-17}) or holding a generated key are excluded, because they differ between installations and no tester would rely on them.
+
+\rhead{3. Find the breaks.} Each locator is evaluated on the same page of $B$. One that matches nothing is a break.
+
+\rhead{4. Heal.} For each break, the healer is shown the element on $A$ and then asked for the same locator on $B$. The harness records whether an element was returned, its HTML, the healer's score, and a fingerprint of the element on $A$ and $B$ (role, accessible name, field name, link target, nearest heading and label).
+
+\rhead{5. Label.} The harness writes one row per distinct returned element, with the original and the returned element side by side, in random order and without scores or tool names.
+
+\subsection{Subjects}
+
+We chose open-source applications that publish versioned container images and can be brought to a usable state by script (Table~\ref{tab:pairs}). They cover monitoring (Grafana, Prometheus, Jaeger), software development (Gitea, Jenkins, Swagger~UI), content, publishing and collaboration (WordPress, Nextcloud, Kanboard, Ghost, BookStack, Wallabag, Linkding), project management (Redmine), identity management (Keycloak), business intelligence (Metabase), database and messaging administration (phpMyAdmin, RabbitMQ) and smaller utilities (Node-RED, Gotify, Mailpit). All applications except Prometheus, Jaeger, Swagger~UI, Node-RED and Mailpit were run with administrator access, signed in by script or configured for automatic access, on a fresh installation; Gitea was seeded with a repository and an issue, Redmine with a project and an issue, and Metabase has its bundled sample data. For Grafana, Gitea, Prometheus, phpMyAdmin, Swagger~UI, Node-RED, Jaeger and Mailpit the pages were listed by hand. For six applications they are the same-origin links found on the start page of release $A$ after sign-in, at most 18. For the seven applications added last (Keycloak, Metabase, Ghost, BookStack, Redmine, Wallabag, Linkding) the crawl also follows the links on those pages, up to 40 pages, and skips links that carry a per-installation record identifier. A page that release $B$ answers with an error status is dropped, so that a removed page is not counted as broken locators. For Grafana and Gitea we took more than one older release against the same newer release, to see how breakage changes with distance. Eleven applications had no break. Two further applications (pgAdmin and Traefik) exposed no locator of the harvested kinds on the pages reached and are omitted. MinIO was dropped because its images could not be pulled, and Mattermost because our sign-in step did not get past its landing page.
+
+\begin{table}[t]
+\caption{Release pairs, harvested locators and breaks}\label{tab:pairs}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Application & Release $A \rightarrow B$ & Locators & Broken & \% \\
+\midrule
+Keycloak & 22.0.5 $\rightarrow$ 26.0.5 & 456 & 196 & 43 \\
+Grafana & 9.5.21 $\rightarrow$ 11.3.0 & 105 & 55 & 52 \\
+Grafana & 10.4.10 $\rightarrow$ 11.3.0 & 104 & 20 & 19 \\
+Grafana & 11.2.0 $\rightarrow$ 11.3.0 & 103 & 6 & 6 \\
+Gitea & 1.19.4 $\rightarrow$ 1.22.3 & 147 & 31 & 21 \\
+Gitea & 1.20.6 $\rightarrow$ 1.22.3 & 159 & 8 & 5 \\
+Nextcloud & 27 $\rightarrow$ 29 & 115 & 40 & 35 \\
+WordPress & 6.2 $\rightarrow$ 6.6 & 260 & 24 & 9 \\
+Prometheus & 2.53.0 $\rightarrow$ 3.0.0 & 13 & 13 & 100 \\
+Metabase & 0.47.0 $\rightarrow$ 0.51.1 & 42 & 10 & 24 \\
+phpMyAdmin & 5.1.3 $\rightarrow$ 5.2.1 & 165 & 4 & 2 \\
+Ghost & 5.59.0 $\rightarrow$ 5.105.0 & 17 & 3 & 18 \\
+BookStack & 23.10.4 $\rightarrow$ 24.10 & 104 & 2 & 2 \\
+Redmine & 5.0.5 $\rightarrow$ 6.0.1 & 200 & 0 & 0 \\
+Wallabag & 2.5.4 $\rightarrow$ 2.6.9 & 61 & 0 & 0 \\
+Linkding & 1.22.0 $\rightarrow$ 1.36.0 & 55 & 0 & 0 \\
+RabbitMQ & 3.11 $\rightarrow$ 3.13 & 24 & 0 & 0 \\
+Swagger UI & 4.15.5 $\rightarrow$ 5.17.14 & 20 & 0 & 0 \\
+Jenkins & 2.387.3 $\rightarrow$ 2.462.3 & 16 & 0 & 0 \\
+Node-RED & 3.1.0 $\rightarrow$ 4.0.5 & 12 & 0 & 0 \\
+Kanboard & 1.2.30 $\rightarrow$ 1.2.40 & 11 & 0 & 0 \\
+Gotify & 2.2.0 $\rightarrow$ 2.5.0 & 8 & 0 & 0 \\
+Jaeger & 1.50 $\rightarrow$ 1.62.0 & 4 & 0 & 0 \\
+Mailpit & 1.12.0 $\rightarrow$ 1.21.0 & 1 & 0 & 0 \\
+\midrule
+Total & & 2,202 & 412 & 19 \\
+\botrule
+\end{tabular}
+\end{table}
+
+\subsection{Healers}
+
+\rhead{Healenium.} We used healenium-web 3.7.0 from Maven Central with hlm-backend 4.0.0 and its selector imitator from the project's published images, at the settings in its documentation (score cap 0.6, one recovery try). A Selenium driver wrapped by Healenium loads the page on $A$ and finds the element, so that Healenium stores its reference; the driver then loads the page on $B$ and requests the same locator. Healenium's score is read from its own database. Its stored state is emptied before every locator, because it keys a stored reference by locator and calling method and not by page.
+
+\rhead{Similo.} As a second, independently designed healer we ran the Similo score from its authors' replication code~\citep{nass2022similo} (repository \code{michelnass/Similo2}, commit \code{743dded}). Similo stores fourteen properties of the target, with weight 1.5 for tag, id, name, visible text and neighbour texts and 0.5 for the others, scores every candidate element on the new page, and returns the highest-scoring one, with no minimum score. The authors' program is an experiment driver for archived web pages, so we wrote a small runner that calls their unmodified extraction and scoring code on our pages. The runner chooses pages and targets from our scenario files, uses a current Selenium and Chrome, and extracts each page once; none of this changes the scoring code. Two properties of that code matter for reading the results. The location term has a weight, but no location value is ever stored, so it always contributes zero and the highest reachable score is 11.5. Link targets are compared as absolute URLs, so the same link scores slightly below 1 when $A$ and $B$ run on different ports. A target outside Similo's list of candidate tags cannot be processed.
+
+\rhead{Similo-style re-implementation.} Before the authors' code was running in the harness we had re-implemented the score from the published description. That version fixes four details the description leaves open (area and shape similarity as the smaller value divided by the larger; location similarity falling linearly to zero at 100 pixels; neighbour texts as the words of visible elements within 50 pixels, compared by overlap; candidates as all visible elements with the tags Similo lists). We call it \emph{Similo-style} and keep it only as a sensitivity check (Section~\ref{sec:sens}).
+
+\subsection{Labels}
+
+A label judges the function of the returned element against the original: \emph{same} if a test step that acted on the original would do the same thing on the returned element, \emph{different} if it would do something else, and \emph{unclear} if the recorded HTML does not allow a decision. A reworded label with the same action is \emph{same}. A menu that contains the original action is \emph{different}, because the step would open a menu and not perform the action. The label does not say whether the original element still exists elsewhere on $B$.
+
+\rhead{How the labels were made.} The 407 breaks and three healers give 681 distinct returned elements, one sheet row each. Every row was labelled four times by AI models: a first pass by the AI assistant that ran the experiments, which saw the tool names, and then three independent passes by ChatGPT, Gemini and a separate Claude session, from the guideline above and a blind sheet. On 602 rows all four labels are the same (368 \emph{different}, 234 \emph{same}), and that label is the label of record. The other 79 rows, on which the four did not all agree or which the first pass left \emph{unclear}, were labelled by the author from a sheet that showed both elements and no AI label, score or tool name. His label is the label of record for those rows: 47 \emph{same} and 32 \emph{different}; he used \emph{unclear} for none. A label carries over to another healer only when that healer returned the identical element. So the labels of record are agreed AI labels for 88\% of the rows and one person's judgement for the 12\% the AI passes disputed. No second person labelled any row, and no person checked the 602 agreed rows; Section~\ref{sec:threats} returns to this.
+
+\rhead{Agreement.} On the 314 rows of the first sheet, the three blind AI raters gave the same label on 290, and their majority label agrees with the first pass on 285 (91\%, Cohen's kappa~\citep{cohen1960} 0.80). Agreement is complete for Grafana, Gitea and phpMyAdmin and lowest for Nextcloud (60\%). On the 367 rows added later, all three gave the same label on 334, and their majority agrees with the first pass on 354 (96\%, kappa 0.93). The first pass and one of the three raters come from the same model family, so these figures show consistency between AI systems. On the 79 disputed rows, the author's label equals the AI raters' majority on 66 of the 75 rows where they had one, and equals the first-pass label on 38 of the 43 rows where the first pass was not \emph{unclear}. These rows were selected because the AI labels conflicted, so the figures do not estimate agreement between the author and the AI labels on the other rows.
+
+\subsection{Analysis}
+
+Counts are reported per pair and per application, and pooled only as a description of this dataset. Because several pairs share release $B$, we also count each application and locator once. For RQ3 we report the area under the ROC curve of each healer's score as a predictor of a same-function heal, and the effect of score cut-offs. A script in the replication package regenerates every number from the raw records.
+
+\section{Results}\label{sec:results}
+
+\subsection{RQ1: How many locators break}
+
+Of 2,202 locators, 412 (19\%) matched nothing on the newer release (Table~\ref{tab:pairs}). The proportion ranges from 0 to 100\% and follows what the project did to its interface more than how far apart the releases are. Prometheus~3 replaced its user interface, and all 13 harvested locators broke. Keycloak rewrote the test hooks of its administration console between 22 and 26, and 196 of 456 locators broke. WordPress kept 236 of 260 across four releases, phpMyAdmin 161 of 165, and Redmine all 200 across a major release. For Grafana the proportion falls from 52\% to 19\% to 6\% as the older release approaches 11.3, and for Gitea from 21\% to 5\%. Eleven of the 24 pairs had no break at all. The seven applications added with the deeper crawl split the same way: the server-rendered ones (Redmine, Wallabag, Linkding, BookStack) lost at most two locators, and the single-page applications (Keycloak, Metabase, Ghost) lost 18\% to 43\%.
+
+Much of the Grafana breakage is a migration of test hooks from \code{aria-label} to \code{data-testid}: the element is still there with the same wording in another attribute. Keycloak shows the same kind of change on a larger scale: most of its breaks are help buttons and form fields whose test id or id lost or gained a prefix.
+
+Some breaks come from content that a release ships, not from its code. WordPress 6.6 bundles different default themes from 6.2, and Nextcloud~29 ships different sample photos and renamed background images, so locators that name such an item match nothing. Metabase generates the filters of its automatic dashboards, and a newer release generates different ones.
+
+\rhead{Locators from the projects' own tests.} Harvested locators are not a test suite, so for two applications we also took locators from the project's own end-to-end tests at release $A$ and ran them through the same steps. For Grafana these are the strings of its published selector package (250, 356 and 446 locators for the three older releases); for Keycloak they are the test ids and ids used in the Cypress tests of the administration console (329 locators). We kept a locator when it matched exactly one visible element on a visited page. Without interaction, only a small part of each suite is reachable: 24, 23 and 24 locators for the three Grafana pairs, of which 10, 0 and 0 broke, and 93 for Keycloak, of which 18 broke. Twenty-six of the 28 broken suite locators are also in the harvested set. We report their heals separately in Section~\ref{sec:sens}.
+
+\rhead{Answer to RQ1.} About one harvested locator in five broke in these pairs, but the rate for a given upgrade was anywhere between none and all.
+
+\subsection{RQ2: What the healers return}
+
+Three breaks could not be re-found on $A$ by the drivers, and two matched again on $B$ by the time the healer ran (a map control in Metabase that loads late). These five are excluded, leaving 407. Table~\ref{tab:heals} gives the outcomes.
+
+\begin{table}[t]
+\caption{Heal outcomes per pair. S = same function, D = different function, N = nothing returned (Healenium declined; Similo could not be run)}\label{tab:heals}
+\begin{tabular}{@{}lr rrr rrr@{}}
+\toprule
+ & & \multicolumn{3}{c}{Healenium} & \multicolumn{3}{c}{Similo} \\
+Pair & Breaks & S & D & N & S & D & N \\
+\midrule
+Keycloak 22 $\rightarrow$ 26 & 196 & 151 & 45 & 0 & 154 & 40 & 2 \\
+Grafana 9.5 $\rightarrow$ 11.3 & 54 & 25 & 29 & 0 & 23 & 30 & 1 \\
+Grafana 10.4 $\rightarrow$ 11.3 & 20 & 14 & 6 & 0 & 13 & 6 & 1 \\
+Grafana 11.2 $\rightarrow$ 11.3 & 6 & 3 & 3 & 0 & 3 & 3 & 0 \\
+Gitea 1.19 $\rightarrow$ 1.22 & 31 & 1 & 28 & 2 & 2 & 29 & 0 \\
+Gitea 1.20 $\rightarrow$ 1.22 & 8 & 3 & 3 & 2 & 2 & 6 & 0 \\
+Nextcloud 27 $\rightarrow$ 29 & 40 & 23 & 17 & 0 & 25 & 13 & 2 \\
+WordPress 6.2 $\rightarrow$ 6.6 & 22 & 9 & 12 & 1 & 13 & 9 & 0 \\
+Prometheus 2.53 $\rightarrow$ 3.0 & 13 & 0 & 12 & 1 & 0 & 13 & 0 \\
+Metabase 0.47 $\rightarrow$ 0.51 & 8 & 0 & 8 & 0 & 0 & 8 & 0 \\
+phpMyAdmin 5.1 $\rightarrow$ 5.2 & 4 & 2 & 2 & 0 & 2 & 2 & 0 \\
+Ghost 5.59 $\rightarrow$ 5.105 & 3 & 1 & 2 & 0 & 1 & 2 & 0 \\
+BookStack 23.10 $\rightarrow$ 24.10 & 2 & 0 & 2 & 0 & 0 & 2 & 0 \\
+\midrule
+Total & 407 & 232 & 169 & 6 & 238 & 163 & 6 \\
+\botrule
+\end{tabular}
+\end{table}
+
+\rhead{Healenium.} It returned an element for 401 of the 407 breaks and declined six times. Of the returned elements, 232 have the same function as the original and 169 a different one (42\%). Healenium returns only candidates that score at least the cap of 0.6; the lowest score among the heals was 0.63.
+
+\rhead{Similo.} The authors' code could not be run on six breaks: four targets have a tag outside its candidate list, and two were not found again on $A$. It returned an element for the other 401, as designed. Of these, 238 have the same function and 163 a different one (41\%).
+
+\rhead{Agreement between the healers.} The two healers returned the identical element for 239 breaks. For 142 breaks both returned a different-function element. Twenty-five breaks were healed correctly only by Similo and 19 only by Healenium, so neither dominates the other.
+
+\rhead{The pooled share hides two groups.} Keycloak supplies 196 of the 407 breaks, and 151 of its 196 Healenium heals are right, because the element is still on the page under a renamed hook. In the other nine applications with breaks, 124 of 205 Healenium heals (60\%) and 123 of 207 Similo heals (59\%) have a different function. A single pooled percentage is therefore a property of which applications were sampled.
+
+\rhead{Rows the first pass could not decide.} The first pass left 36 rows \emph{unclear}, 21 of them in Nextcloud. Most of those are background images whose accessible names changed from titles (\emph{Morning fog}) to descriptions (\emph{Background picture of a forest}). The author decided these from the image file name in the recorded HTML: the same file is \emph{same}, another file is \emph{different}.
+
+\rhead{What the wrong heals look like.} Three structural changes account for 48 of Healenium's 169 different-function heals. Similo's heals for the same 48 breaks are different-function in 46 cases.
+
+\emph{A control was removed.} Grafana~11 dropped the in-page tab bar that 9.5 used for section navigation. Sixteen tab locators heal to an unrelated link on the page, such as \emph{Invite} or \emph{New alert rule}.
+
+\emph{A panel was rewritten.} On Prometheus~3 twelve checkbox locators (\emph{Use local time}, \emph{Enable autocomplete} and others) heal to radio inputs of the new theme switch under Healenium, and to text filters or an icon under Similo.
+
+\emph{A component was replaced.} Gitea~1.22 has a different Markdown editor from 1.19. Twenty toolbar locators (\emph{Bold}, \emph{Insert table} and others) all heal to one button of the new toolbar: \emph{Use the legacy editor instead} under Healenium; Similo returns that button for ten of them and an unlabelled toolbar button for the other ten.
+
+A fourth pattern is smaller but recurs in two applications. \emph{A list item was replaced by a sibling.} When a release ships different content, the healers return the neighbouring item: \emph{Activate Twenty Twenty-One} heals to \emph{Activate Twenty Twenty-Two} in WordPress, and a link that opens one sample photo heals to a link that opens another in Nextcloud. The returned element has the right kind and the wrong identity, with scores up to 0.99. The Metabase breaks are of this kind too: the filter for one field of an automatically generated dashboard heals to the filter for another field. In Keycloak, the pagination controls of the tables changed their ids, and all twenty of those locators heal to an unrelated control such as the search box or the next-page button; on its security settings page Healenium returns the same text field for seven different header fields.
+
+The rest are scattered. In all three Grafana pairs the locators for \emph{Save dashboard} and \emph{Dashboard settings} heal to \emph{Zoom out time range} under Healenium (scores 0.90 to 0.94) and to \emph{Help} under Similo. In the WordPress editor \emph{Add block} heals to \emph{Template options} and \emph{Select visibility} to \emph{Change discussion options}. In Gitea a text field for an avatar e-mail address heals to a file-upload input, and the theme selector heals to the language selector. In Nextcloud the \emph{Search} and \emph{Open settings menu} links both heal to the user-profile link.
+
+The same-function heals are mostly attribute migrations (\code{aria-label="Login button"} becoming a \code{data-testid}), renamed ids and test ids (Keycloak's \code{help-label-realm-settings:verifyEmail} becoming \code{help-label-verifyEmail}), and reworded labels on the same control.
+
+\rhead{Per application.} Counting each application and locator once leaves 385 distinct breaks. Healenium's different-function share of returned elements is 45 of 196 for Keycloak, 31 of 65 for Grafana, 27 of 30 for Gitea, 17 of 40 for Nextcloud, 12 of 21 for WordPress, 12 of 12 for Prometheus, 8 of 8 for Metabase, 2 of 3 for Ghost, 2 of 4 for phpMyAdmin and 2 of 2 for BookStack. The pooled figure depends on which applications are included, and we do not offer it as a rate for the field.
+
+\rhead{Answer to RQ2.} Both healers almost always return something. In this dataset the returned element has a different function in 169 of 401 cases for Healenium and 163 of 401 for Similo. The share is about one in four where the release renamed hooks on controls that stayed (Keycloak) and about three in five in the other applications. Where the release reorganised or replaced part of the interface, nearly every heal is of that kind.
+
+\subsection{RQ3: Does the score tell them apart}
+
+\begin{table}[t]
+\caption{Effect of a minimum score on the heals each healer would keep}\label{tab:score}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Healer & Minimum score & Different-function kept & Same-function lost \\
+\midrule
+Healenium & 0.7 & 149 of 169 & 6 of 232 \\
+ & 0.8 & 76 of 169 & 34 of 232 \\
+ & 0.9 & 23 of 169 & 60 of 232 \\
+Similo & 4 & 110 of 163 & 2 of 238 \\
+ & 5 & 59 of 163 & 29 of 238 \\
+ & 6 & 6 of 163 & 158 of 238 \\
+\botrule
+\end{tabular}
+\end{table}
+
+Healenium's scores for different-function heals range from 0.63 to 0.99 (median 0.77) and for same-function heals from 0.65 to 1.00 (median 0.95). The area under the ROC curve is 0.85. Similo's scores separate about as well, with an area of 0.86 (different-function median 4.7, same-function 2.8 to 9.4, median 5.8). One Similo score, 50.7 for a different-function heal in Keycloak, is above the 11.5 that the weights allow; the returned element is a code editor layer a million pixels wide, and we report the score as the authors' code produced it. Table~\ref{tab:score} shows what a cut-off would do. For Healenium, a cap of 0.9 still accepts 23 wrong heals and gives up 60 of the 232 correct ones. A Similo cut-off of 6 would remove all but six wrong heals at the cost of 158 of 238 correct ones. The published Similo has no cut-off, and these values are fitted to this dataset after the fact.
+
+\rhead{Answer to RQ3.} The scores carry information, but at no cut-off does either healer keep the correct heals and drop the wrong ones. The sibling-item heals are the clearest failure: they receive some of the highest scores in the dataset.
+
+\subsection{Sensitivity analyses}\label{sec:sens}
+
+\rhead{Leaving one application out.} Healenium's different-function share of returned elements is 42\% overall. Leaving out one application at a time gives 60\% without Keycloak, 38\% without Gitea, and between 40\% and 42\% without any one of the others. For Similo the overall share is 41\%, and the range is 35\% (without Gitea) to 59\% (without Keycloak). The pooled share moves by about eighteen points with one application, so we do not report it as a rate.
+
+\rhead{Without the three structural clusters.} Removing the 48 breaks of the tab bar, the settings panel and the editor leaves 359. On these Healenium returns 232 same-function and 121 different-function elements and declines 6 times; Similo returns 236 and 117, and could not be run on 6.
+
+\rhead{Similo-style re-implementation.} Our earlier re-implementation of the Similo score returned an element for all 407 breaks: 232 same-function and 175 different-function (43\%), with an area under the ROC curve of 0.90. It returned the same element as the authors' code for 274 breaks. The two differ in the details listed in Section~\ref{sec:method} and in the replication package, and the totals are close: on this dataset the conclusions do not depend on which of the two is used.
+
+\rhead{Locators from the projects' own tests.} Of the 28 broken suite locators (10 in Grafana 9.5 $\rightarrow$ 11.3 and 18 in Keycloak), 26 are also harvested locators. For Keycloak, Healenium's heals are same-function for 14 and different-function for 4; Similo's are same-function for 16 and different-function for 2. For Grafana, Healenium's heals are same-function for 6 and different-function for 1, and three returned elements were not labelled, because the locator is not in the harvested set or the element differs from the one labelled there; Similo's are same-function for 6 and different-function for 1 among those labelled. These counts are small, and they come from pages reachable without interaction.
+
+\rhead{By locator type.} Table~\ref{tab:type} splits the locators by the attribute they use. Locators on \code{aria-label} and \code{data-testid} broke most often (34\% and 33\%) and those on \code{name} least (2\%). Broken \code{data-testid} locators were healed correctly 85 times in 93, because the element usually survives with a renamed test id. Broken \code{aria-label} locators were healed correctly a little over half the time, and broken \code{id} and \code{name} locators mostly to a different-function element. Type is confounded with application: the \code{data-testid} locators come from Grafana, Keycloak and Metabase.
+
+\begin{table}[t]
+\caption{Breakage and Healenium outcomes by locator type}\label{tab:type}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Locator type & Locators & Broken & \% & Same & Different & Nothing \\
+\midrule
+\code{id} & 778 & 88 & 11 & 30 & 56 & 1 \\
+\code{aria-label} & 643 & 219 & 34 & 116 & 98 & 1 \\
+\code{name} & 496 & 12 & 2 & 1 & 7 & 4 \\
+\code{data-testid} & 285 & 93 & 33 & 85 & 8 & 0 \\
+\botrule
+\end{tabular}
+\end{table}
+
+\rhead{Scores per application.} The area under the ROC curve varies widely between applications: for Healenium 0.92 in Keycloak, 0.81 in Grafana, 0.49 in Gitea, 0.81 in WordPress and 0.88 in Nextcloud; for Similo 0.87, 0.93, 0.99, 0.65 and 0.53. Each healer's score is close to uninformative on at least one application, and it is a different application for each. The other applications have fewer than ten scored heals, or heals of one kind only.
+
+\subsection{An example of use: evaluating a heal checker}
+
+The per-heal records allow any automatic checker to be scored against the labels. As an illustration we applied the fingerprint comparison of the open-source \code{healguard} library, which uses no model and returns \emph{same}, \emph{uncertain} or \emph{different}. On Healenium's heals it marks 164 of the 169 different-function heals \emph{different}, and of the 232 same-function heals it marks 75 \emph{same}, 49 \emph{uncertain} and 108 \emph{different}. Most of the 108 are Keycloak help buttons whose accessible name changed with the test id. The author wrote that library, the labelling sheets show some of the attributes the fingerprint uses, and the sample is clustered, so we present these figures as an illustration of the dataset's use and not as an evaluation.
+
+\section{Discussion}\label{sec:discussion}
+
+\rhead{A healer that always answers needs a reason to stay silent.} For 48 breaks the control the test addressed is gone from the page, or was replaced by a different design. The useful outcome there is a failing test and a message. Healenium declined six times in 407; Similo never declines. Both will keep a suite green through exactly the kind of release in which a tester most needs to look.
+
+\rhead{Mutation benchmarks may under-represent the main cause seen here.} Renaming an attribute, reordering siblings or rewording a label are what most benchmarks apply, including the author's own. Those changes are present here, most of all in Keycloak, and are mostly healed correctly. In this dataset the wrong heals come mainly from changes at the level of a component and from content that differs between releases, which a mutation operator on one element does not produce. Whether that holds more widely needs a classification of change types over more applications.
+
+\rhead{For practitioners.} Before enabling self-healing in a pipeline, a team can run the two versions of its own application through the harness and read the list of locators that would be redirected. A heal should be logged with the before and after element and reviewed, or checked automatically, before the step is allowed to count as a pass. A score cap alone is not a sufficient safeguard.
+
+\section{Threats to Validity}\label{sec:threats}
+
+\rhead{Construct.} Harvested locators are not a test suite. Real suites concentrate on a few flows, and breakage on those flows may differ. The locators we took from two projects' own tests cover only the part of each suite that is visible without interaction (at most 93 locators). The label judges function from recorded HTML and a fingerprint, and some cases are judgement calls. The labels of record are AI labels for the 602 rows on which four AI passes agreed, and the author's own for the 79 rows on which they did not. AI models can share an error, two of the four passes come from the same model family, and no person checked the agreed rows. The author is the only human rater, wrote the labelling guideline, and knew the aim of the study, so there is no human inter-rater agreement to report. Every row is published with both elements so that others can relabel it. We did not label whether the original element still exists on $B$, so we cannot separate ``picked the wrong one'' from ``should have declined'' beyond the three structural clusters.
+
+\rhead{Internal.} Healenium was run at one configuration. Similo was run from its authors' code through our runner, with a newer browser driver than the one they used and one page extraction per page; the runner is in the replication package. Pages were loaded without interaction, so elements behind menus and dialogs were not harvested. Some breaks reflect content shipped with a release (bundled themes, sample files, generated dashboards) and would not occur on an installation that keeps its own content across the upgrade. For Metabase we did not verify that a numbered dashboard page shows the same table in both releases. A single-page application can answer a removed route with a normal status, so the rule that drops pages missing on $B$ does not catch it. The first seventeen pairs and the seven added later were run on different machines and browser builds; re-running one pair (phpMyAdmin) on the second machine gave the same four breaks, the same returned elements and the same Healenium scores.
+
+\rhead{External.} Twenty-one applications, eleven of which contribute no break, are not a sample of web applications, and all are self-hosted open-source products. Keycloak supplies 196 of the 407 breaks, and Keycloak, Grafana and Gitea together supply 315. Pairs that share release $B$ are correlated; we report distinct locators for that reason. Automatic page discovery follows links for at most two steps from one start page, so deep pages and pages behind interaction are missed.
+
+\rhead{Conclusion validity.} The clusters mean the effective number of independent observations is far smaller than the number of heals. We report counts and do not test hypotheses.
+
+\section{Conclusion}\label{sec:conclusion}
+
+Across 24 release pairs of 21 applications, about one harvested locator in five stopped matching, and two differently designed healers returned an element for nearly every one of them. Whether that element was the right one depended on what the release had done. Where hooks were renamed on controls that stayed, as in Keycloak, about three heals in four were right. Where the release removed or replaced part of the interface, or shipped different content, most heals did something other than what the test intended, and the healers' scores did not reliably flag them. For these two healers on these applications, self-healing traded a visible failure for an invisible one in the cases where a tester most needs to look. The harness and data are released so that healers, and the checks placed after them, can be measured on what applications actually change.
+
+\backmatter
+
+
+
+\bmhead{Funding} No funding was received for this work.
+
+\bmhead{Competing interests} The author is the author of the open-source \code{healguard} library used in Section~4.4 and has an open contribution to the Healenium project. He has no financial interest in either. The work was done independently, and no employer data, code or systems were used.
+
+% After 6 January 2027 (or at revision): add a `Related manuscripts' statement that cites and distinguishes the author's dataset paper, which shares no data with this article.
+
+\bmhead{Ethics approval} Not applicable. The study involved no human subjects.
+
+\bmhead{Data availability} The harness, pair configurations, raw records for both healers and the re-implementation, the author's labels, the AI labels and the script that regenerates every number are available at \url{https://github.com/SuneetMalhotra/releasepair} \todo{repository is still private; make it public before submission} and archived at \url{https://doi.org/10.5281/zenodo.25314221} \todo{DOI reserved; the Zenodo deposit is a draft until the author publishes it}.
+
+\bmhead{Author contribution} S.M. is the sole author. He designed the study, checked the results against the raw records and is responsible for the content. The use of AI tools is described below.
+
+\bmhead{Use of AI tools} AI coding assistance (Claude, Anthropic), under the author's direction, was used to build the harness, run the experiments, write the analysis scripts, produce the first-pass labelling, and draft and edit the text. Three AI models (ChatGPT, Gemini and Claude) were also used as additional raters. As described in Section~\ref{sec:method}, the labels of record are the AI labels for the 602 rows on which all four AI passes agreed and the author's own labels for the other 79 rows. \todo{The author to confirm that he verified every number against the raw records and reviewed all text before submission.}
+
+\bibliography{refs}
+\end{document}

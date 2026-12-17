@@ -1,0 +1,4534 @@
+[
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/users/1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "user_firstname"
+  },
+  "tag": "input",
+  "text": "Redmine",
+  "html": "<input type=\"text\" value=\"Redmine\" name=\"user[firstname]\" id=\"user_firstname\">",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"user[firstname]\"]"
+  },
+  "tag": "input",
+  "text": "Redmine",
+  "html": "<input type=\"text\" value=\"Redmine\" name=\"user[firstname]\" id=\"user_firstname\">",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "user_lastname"
+  },
+  "tag": "input",
+  "text": "Admin",
+  "html": "<input type=\"text\" value=\"Admin\" name=\"user[lastname]\" id=\"user_lastname\">",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"user[lastname]\"]"
+  },
+  "tag": "input",
+  "text": "Admin",
+  "html": "<input type=\"text\" value=\"Admin\" name=\"user[lastname]\" id=\"user_lastname\">",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "user_mail"
+  },
+  "tag": "input",
+  "text": "admin@example.net",
+  "html": "<input type=\"text\" value=\"admin@example.net\" name=\"user[mail]\" id=\"user_mail\">",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"user[mail]\"]"
+  },
+  "tag": "input",
+  "text": "admin@example.net",
+  "html": "<input type=\"text\" value=\"admin@example.net\" name=\"user[mail]\" id=\"user_mail\">",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "user_language"
+  },
+  "tag": "select",
+  "text": "(auto)\nAlbanian (Shqip)\nArabic (عربي)\nAzerbaijani (Azeri)\nBa",
+  "html": "<select name=\"user[language]\" id=\"user_language\"><option selected=\"selected\" value=\"\">(auto)</option>\n<option value=\"sq\">Albanian (Shqip)</option>\n<option value=\"ar\">Arabic (عربي)</option>\n<option value=\"az\">Azerbaijani (Azeri)</option>\n<option value=\"eu\">Basque (Euskara)</option>\n<option value=\"bs\"",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"user[language]\"]"
+  },
+  "tag": "select",
+  "text": "(auto)\nAlbanian (Shqip)\nArabic (عربي)\nAzerbaijani (Azeri)\nBa",
+  "html": "<select name=\"user[language]\" id=\"user_language\"><option selected=\"selected\" value=\"\">(auto)</option>\n<option value=\"sq\">Albanian (Shqip)</option>\n<option value=\"ar\">Arabic (عربي)</option>\n<option value=\"az\">Azerbaijani (Azeri)</option>\n<option value=\"eu\">Basque (Euskara)</option>\n<option value=\"bs\"",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "user_mail_notification"
+  },
+  "tag": "select",
+  "text": "For any event on all my projects\nOnly for things I watch or ",
+  "html": "<select name=\"user[mail_notification]\" id=\"user_mail_notification\" onchange=\"if (this.value == &quot;selected&quot;) {$(&quot;#notified-projects&quot;).show();} else {$(&quot;#notified-projects&quot;).hide();}\"><option selected=\"selected\" value=\"all\">For any event on all my projects</option>\n<option",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"user[mail_notification]\"]"
+  },
+  "tag": "select",
+  "text": "For any event on all my projects\nOnly for things I watch or ",
+  "html": "<select name=\"user[mail_notification]\" id=\"user_mail_notification\" onchange=\"if (this.value == &quot;selected&quot;) {$(&quot;#notified-projects&quot;).show();} else {$(&quot;#notified-projects&quot;).hide();}\"><option selected=\"selected\" value=\"all\">For any event on all my projects</option>\n<option",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pref_notify_about_high_priority_issues"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" value=\"1\" name=\"pref[notify_about_high_priority_issues]\" id=\"pref_notify_about_high_priority_issues\">",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pref_no_self_notified"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" value=\"1\" checked=\"checked\" name=\"pref[no_self_notified]\" id=\"pref_no_self_notified\">",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pref_auto_watch_on_issue_contributed_to"
+  },
+  "tag": "input",
+  "text": "issue_contributed_to",
+  "html": "<input type=\"checkbox\" value=\"issue_contributed_to\" checked=\"checked\" name=\"pref[auto_watch_on][]\" id=\"pref_auto_watch_on_issue_contributed_to\">",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pref_hide_mail"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" value=\"1\" checked=\"checked\" name=\"pref[hide_mail]\" id=\"pref_hide_mail\">",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pref_time_zone"
+  },
+  "tag": "select",
+  "text": "(GMT-12:00) International Date Line West\n(GMT-11:00) America",
+  "html": "<select name=\"pref[time_zone]\" id=\"pref_time_zone\"><option value=\"\">&nbsp;</option>\n<option value=\"International Date Line West\">(GMT-12:00) International Date Line West</option>\n<option value=\"American Samoa\">(GMT-11:00) American Samoa</option>\n<option value=\"Midway Island\">(GMT-11:00) Midway Islan",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"pref[time_zone]\"]"
+  },
+  "tag": "select",
+  "text": "(GMT-12:00) International Date Line West\n(GMT-11:00) America",
+  "html": "<select name=\"pref[time_zone]\" id=\"pref_time_zone\"><option value=\"\">&nbsp;</option>\n<option value=\"International Date Line West\">(GMT-12:00) International Date Line West</option>\n<option value=\"American Samoa\">(GMT-11:00) American Samoa</option>\n<option value=\"Midway Island\">(GMT-11:00) Midway Islan",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pref_comments_sorting"
+  },
+  "tag": "select",
+  "text": "In chronological order\nIn reverse chronological order",
+  "html": "<select name=\"pref[comments_sorting]\" id=\"pref_comments_sorting\"><option value=\"asc\">In chronological order</option>\n<option value=\"desc\">In reverse chronological order</option></select>",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"pref[comments_sorting]\"]"
+  },
+  "tag": "select",
+  "text": "In chronological order\nIn reverse chronological order",
+  "html": "<select name=\"pref[comments_sorting]\" id=\"pref_comments_sorting\"><option value=\"asc\">In chronological order</option>\n<option value=\"desc\">In reverse chronological order</option></select>",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pref_warn_on_leaving_unsaved"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" value=\"1\" checked=\"checked\" name=\"pref[warn_on_leaving_unsaved]\" id=\"pref_warn_on_leaving_unsaved\">",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pref_textarea_font"
+  },
+  "tag": "select",
+  "text": "Default font\nMonospaced font\nProportional font",
+  "html": "<select name=\"pref[textarea_font]\" id=\"pref_textarea_font\"><option selected=\"selected\" value=\"\">Default font</option>\n<option value=\"monospace\">Monospaced font</option>\n<option value=\"proportional\">Proportional font</option></select>",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"pref[textarea_font]\"]"
+  },
+  "tag": "select",
+  "text": "Default font\nMonospaced font\nProportional font",
+  "html": "<select name=\"pref[textarea_font]\" id=\"pref_textarea_font\"><option selected=\"selected\" value=\"\">Default font</option>\n<option value=\"monospace\">Monospaced font</option>\n<option value=\"proportional\">Proportional font</option></select>",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pref_recently_used_projects"
+  },
+  "tag": "input",
+  "text": "3",
+  "html": "<input size=\"2\" type=\"text\" value=\"3\" name=\"pref[recently_used_projects]\" id=\"pref_recently_used_projects\">",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"pref[recently_used_projects]\"]"
+  },
+  "tag": "input",
+  "text": "3",
+  "html": "<input size=\"2\" type=\"text\" value=\"3\" name=\"pref[recently_used_projects]\" id=\"pref_recently_used_projects\">",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pref_history_default_tab"
+  },
+  "tag": "select",
+  "text": "Notes\nHistory\nProperty changes\nSpent time\nAssociated revisio",
+  "html": "<select name=\"pref[history_default_tab]\" id=\"pref_history_default_tab\"><option value=\"notes\">Notes</option>\n<option value=\"history\">History</option>\n<option value=\"properties\">Property changes</option>\n<option value=\"time_entries\">Spent time</option>\n<option value=\"changesets\">Associated revisions</",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"pref[history_default_tab]\"]"
+  },
+  "tag": "select",
+  "text": "Notes\nHistory\nProperty changes\nSpent time\nAssociated revisio",
+  "html": "<select name=\"pref[history_default_tab]\" id=\"pref_history_default_tab\"><option value=\"notes\">Notes</option>\n<option value=\"history\">History</option>\n<option value=\"properties\">Property changes</option>\n<option value=\"time_entries\">Spent time</option>\n<option value=\"changesets\">Associated revisions</",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pref_toolbar_language_options"
+  },
+  "tag": "textarea",
+  "text": "c,cpp,csharp,css,diff,go,groovy,html,java,javascript,objc,pe",
+  "html": "<textarea rows=\"4\" name=\"pref[toolbar_language_options]\" id=\"pref_toolbar_language_options\">c,cpp,csharp,css,diff,go,groovy,html,java,javascript,objc,perl,php,python,r,ruby,sass,scala,shell,sql,swift,xml,yaml</textarea>",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"pref[toolbar_language_options]\"]"
+  },
+  "tag": "textarea",
+  "text": "c,cpp,csharp,css,diff,go,groovy,html,java,javascript,objc,pe",
+  "html": "<textarea rows=\"4\" name=\"pref[toolbar_language_options]\" id=\"pref_toolbar_language_options\">c,cpp,csharp,css,diff,go,groovy,html,java,javascript,objc,perl,php,python,r,ruby,sass,scala,shell,sql,swift,xml,yaml</textarea>",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pref_default_issue_query"
+  },
+  "tag": "select",
+  "text": "none\nIssues assigned to me\nReported issues\nUpdated issues\nWa",
+  "html": "<select name=\"pref[default_issue_query]\" id=\"pref_default_issue_query\"><option value=\"\">none</option>\n<optgroup label=\"For all users\"><option value=\"1\">Issues assigned to me</option>\n<option value=\"2\">Reported issues</option>\n<option value=\"3\">Updated issues</option>\n<option value=\"4\">Watched issues",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"pref[default_issue_query]\"]"
+  },
+  "tag": "select",
+  "text": "none\nIssues assigned to me\nReported issues\nUpdated issues\nWa",
+  "html": "<select name=\"pref[default_issue_query]\" id=\"pref_default_issue_query\"><option value=\"\">none</option>\n<optgroup label=\"For all users\"><option value=\"1\">Issues assigned to me</option>\n<option value=\"2\">Reported issues</option>\n<option value=\"3\">Updated issues</option>\n<option value=\"4\">Watched issues",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "pref_default_project_query"
+  },
+  "tag": "select",
+  "text": "none\nMy projects\nMy bookmarks",
+  "html": "<select name=\"pref[default_project_query]\" id=\"pref_default_project_query\"><option value=\"\">none</option>\n<optgroup label=\"For all users\"><option value=\"5\">My projects</option>\n<option value=\"6\">My bookmarks</option></optgroup><optgroup label=\"My custom queries\"></optgroup></select>",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"pref[default_project_query]\"]"
+  },
+  "tag": "select",
+  "text": "none\nMy projects\nMy bookmarks",
+  "html": "<select name=\"pref[default_project_query]\" id=\"pref_default_project_query\"><option value=\"\">none</option>\n<optgroup label=\"For all users\"><option value=\"5\">My projects</option>\n<option value=\"6\">My bookmarks</option></optgroup><optgroup label=\"My custom queries\"></optgroup></select>",
+  "page": "/my/account",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/my/page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "block-select"
+  },
+  "tag": "select",
+  "text": "Issues assigned to me\nReported issues\nUpdated issues\nWatched",
+  "html": "<select name=\"block\" id=\"block-select\" onchange=\"$('#block-form').submit();\"><option></option><option disabled=\"disabled\">Issues assigned to me</option><option disabled=\"disabled\">Reported issues</option><option value=\"issuesupdatedbyme\">Updated issues</option><option value=\"issueswatched\">Watched i",
+  "page": "/my/page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"block\"]"
+  },
+  "tag": "select",
+  "text": "Issues assigned to me\nReported issues\nUpdated issues\nWatched",
+  "html": "<select name=\"block\" id=\"block-select\" onchange=\"$('#block-form').submit();\"><option></option><option disabled=\"disabled\">Issues assigned to me</option><option disabled=\"disabled\">Reported issues</option><option value=\"issuesupdatedbyme\">Updated issues</option><option value=\"issueswatched\">Watched i",
+  "page": "/my/page",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb_status"
+  },
+  "tag": "input",
+  "text": "status",
+  "html": "<input checked=\"checked\" id=\"cb_status\" name=\"f[]\" value=\"status\" type=\"checkbox\">",
+  "page": "/projects",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "operators_status"
+  },
+  "tag": "select",
+  "text": "is\nis not",
+  "html": "<select id=\"operators_status\" name=\"op[status]\"><option value=\"=\">is</option><option value=\"!\">is not</option></select>",
+  "page": "/projects",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"op[status]\"]"
+  },
+  "tag": "select",
+  "text": "is\nis not",
+  "html": "<select id=\"operators_status\" name=\"op[status]\"><option value=\"=\">is</option><option value=\"!\">is not</option></select>",
+  "page": "/projects",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "values_status_1"
+  },
+  "tag": "select",
+  "text": "active\nclosed",
+  "html": "<select class=\"value\" id=\"values_status_1\" name=\"v[status][]\"><option value=\"1\">active</option><option value=\"5\">closed</option></select>",
+  "page": "/projects",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"v[status][]\"]"
+  },
+  "tag": "select",
+  "text": "active\nclosed",
+  "html": "<select class=\"value\" id=\"values_status_1\" name=\"v[status][]\"><option value=\"1\">active</option><option value=\"5\">closed</option></select>",
+  "page": "/projects",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "add_filter_select"
+  },
+  "tag": "select",
+  "text": "Status\nProject\nName\nDescription\nSubproject of\nPublic\nCreated",
+  "html": "<select id=\"add_filter_select\"><option value=\"\">&nbsp;</option>\n<option value=\"status\" disabled=\"disabled\">Status</option>\n<option value=\"id\">Project</option>\n<option value=\"name\">Name</option>\n<option value=\"description\">Description</option>\n<option value=\"parent_id\">Subproject of</option>\n<option ",
+  "page": "/projects",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/admin",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" value=\"\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "search-input"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"search-input\" value=\"\" size=\"60\" data-auto-complete=\"true\" data-tribute=\"true\">",
+  "page": "/projects/demo/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "scope"
+  },
+  "tag": "select",
+  "text": "All Projects\nDemo",
+  "html": "<select name=\"scope\" id=\"scope\"><option value=\"all\">All Projects</option>\n<option selected=\"selected\" value=\"\">Demo</option></select>",
+  "page": "/projects/demo/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"scope\"]"
+  },
+  "tag": "select",
+  "text": "All Projects\nDemo",
+  "html": "<select name=\"scope\" id=\"scope\"><option value=\"all\">All Projects</option>\n<option selected=\"selected\" value=\"\">Demo</option></select>",
+  "page": "/projects/demo/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "all_words"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"all_words\" id=\"all_words\" value=\"1\" checked=\"checked\">",
+  "page": "/projects/demo/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "titles_only"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"titles_only\" id=\"titles_only\" value=\"1\">",
+  "page": "/projects/demo/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "issues"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"issues\" id=\"issues\" value=\"1\" checked=\"checked\">",
+  "page": "/projects/demo/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"issues\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"issues\" id=\"issues\" value=\"1\" checked=\"checked\">",
+  "page": "/projects/demo/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "news"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"news\" id=\"news\" value=\"1\" checked=\"checked\">",
+  "page": "/projects/demo/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"news\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"news\" id=\"news\" value=\"1\" checked=\"checked\">",
+  "page": "/projects/demo/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "documents"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"documents\" id=\"documents\" value=\"1\" checked=\"checked\">",
+  "page": "/projects/demo/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"documents\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"documents\" id=\"documents\" value=\"1\" checked=\"checked\">",
+  "page": "/projects/demo/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "changesets"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"changesets\" id=\"changesets\" value=\"1\" checked=\"checked\">",
+  "page": "/projects/demo/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"changesets\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"changesets\" id=\"changesets\" value=\"1\" checked=\"checked\">",
+  "page": "/projects/demo/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "wiki_pages"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"wiki_pages\" id=\"wiki_pages\" value=\"1\" checked=\"checked\">",
+  "page": "/projects/demo/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"wiki_pages\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"wiki_pages\" id=\"wiki_pages\" value=\"1\" checked=\"checked\">",
+  "page": "/projects/demo/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "messages"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"messages\" id=\"messages\" value=\"1\" checked=\"checked\">",
+  "page": "/projects/demo/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"messages\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"messages\" id=\"messages\" value=\"1\" checked=\"checked\">",
+  "page": "/projects/demo/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"commit\"]"
+  },
+  "tag": "input",
+  "text": "Search",
+  "html": "<input type=\"submit\" name=\"commit\" value=\"Search\" data-disable-with=\"Search\">",
+  "page": "/projects/demo/search",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects?jump=overview",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb_status"
+  },
+  "tag": "input",
+  "text": "status",
+  "html": "<input checked=\"checked\" id=\"cb_status\" name=\"f[]\" value=\"status\" type=\"checkbox\">",
+  "page": "/projects?jump=overview",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "operators_status"
+  },
+  "tag": "select",
+  "text": "is\nis not",
+  "html": "<select id=\"operators_status\" name=\"op[status]\"><option value=\"=\">is</option><option value=\"!\">is not</option></select>",
+  "page": "/projects?jump=overview",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"op[status]\"]"
+  },
+  "tag": "select",
+  "text": "is\nis not",
+  "html": "<select id=\"operators_status\" name=\"op[status]\"><option value=\"=\">is</option><option value=\"!\">is not</option></select>",
+  "page": "/projects?jump=overview",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "values_status_1"
+  },
+  "tag": "select",
+  "text": "active\nclosed",
+  "html": "<select class=\"value\" id=\"values_status_1\" name=\"v[status][]\"><option value=\"1\">active</option><option value=\"5\">closed</option></select>",
+  "page": "/projects?jump=overview",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"v[status][]\"]"
+  },
+  "tag": "select",
+  "text": "active\nclosed",
+  "html": "<select class=\"value\" id=\"values_status_1\" name=\"v[status][]\"><option value=\"1\">active</option><option value=\"5\">closed</option></select>",
+  "page": "/projects?jump=overview",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "add_filter_select"
+  },
+  "tag": "select",
+  "text": "Status\nProject\nName\nDescription\nSubproject of\nPublic\nCreated",
+  "html": "<select id=\"add_filter_select\"><option value=\"\">&nbsp;</option>\n<option value=\"status\" disabled=\"disabled\">Status</option>\n<option value=\"id\">Project</option>\n<option value=\"name\">Name</option>\n<option value=\"description\">Description</option>\n<option value=\"parent_id\">Subproject of</option>\n<option ",
+  "page": "/projects?jump=overview",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "issue_is_private"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" value=\"1\" name=\"issue[is_private]\" id=\"issue_is_private\">",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "issue_tracker_id"
+  },
+  "tag": "select",
+  "text": "Bug\nFeature\nSupport",
+  "html": "<select onchange=\"updateIssueFrom('/projects/demo/issues/new.js', this)\" name=\"issue[tracker_id]\" id=\"issue_tracker_id\"><option selected=\"selected\" value=\"1\">Bug</option>\n<option value=\"2\">Feature</option>\n<option value=\"3\">Support</option></select>",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"issue[tracker_id]\"]"
+  },
+  "tag": "select",
+  "text": "Bug\nFeature\nSupport",
+  "html": "<select onchange=\"updateIssueFrom('/projects/demo/issues/new.js', this)\" name=\"issue[tracker_id]\" id=\"issue_tracker_id\"><option selected=\"selected\" value=\"1\">Bug</option>\n<option value=\"2\">Feature</option>\n<option value=\"3\">Support</option></select>",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "issue_subject"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"80\" maxlength=\"255\" type=\"text\" value=\"\" name=\"issue[subject]\" id=\"issue_subject\">",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"issue[subject]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"80\" maxlength=\"255\" type=\"text\" value=\"\" name=\"issue[subject]\" id=\"issue_subject\">",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "issue_description"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea cols=\"60\" accesskey=\"e\" class=\"wiki-edit\" rows=\"10\" data-auto-complete=\"true\" name=\"issue[description]\" id=\"issue_description\"></textarea>",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"issue[description]\"]"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea cols=\"60\" accesskey=\"e\" class=\"wiki-edit\" rows=\"10\" data-auto-complete=\"true\" name=\"issue[description]\" id=\"issue_description\"></textarea>",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "issue_status_id"
+  },
+  "tag": "select",
+  "text": "New",
+  "html": "<select onchange=\"updateIssueFrom('/projects/demo/issues/new.js', this)\" name=\"issue[status_id]\" id=\"issue_status_id\"><option selected=\"selected\" value=\"1\">New</option></select>",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"issue[status_id]\"]"
+  },
+  "tag": "select",
+  "text": "New",
+  "html": "<select onchange=\"updateIssueFrom('/projects/demo/issues/new.js', this)\" name=\"issue[status_id]\" id=\"issue_status_id\"><option selected=\"selected\" value=\"1\">New</option></select>",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "issue_priority_id"
+  },
+  "tag": "select",
+  "text": "Low\nNormal\nHigh\nUrgent\nImmediate",
+  "html": "<select name=\"issue[priority_id]\" id=\"issue_priority_id\"><option value=\"1\">Low</option>\n<option selected=\"selected\" value=\"2\">Normal</option>\n<option value=\"3\">High</option>\n<option value=\"4\">Urgent</option>\n<option value=\"5\">Immediate</option></select>",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"issue[priority_id]\"]"
+  },
+  "tag": "select",
+  "text": "Low\nNormal\nHigh\nUrgent\nImmediate",
+  "html": "<select name=\"issue[priority_id]\" id=\"issue_priority_id\"><option value=\"1\">Low</option>\n<option selected=\"selected\" value=\"2\">Normal</option>\n<option value=\"3\">High</option>\n<option value=\"4\">Urgent</option>\n<option value=\"5\">Immediate</option></select>",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "issue_assigned_to_id"
+  },
+  "tag": "select",
+  "text": "<< me >>\nRedmine Admin",
+  "html": "<select name=\"issue[assigned_to_id]\" id=\"issue_assigned_to_id\"><option value=\"\">&nbsp;</option>\n<option value=\"1\">&lt;&lt; me &gt;&gt;</option><option value=\"1\">Redmine Admin</option></select>",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"issue[assigned_to_id]\"]"
+  },
+  "tag": "select",
+  "text": "<< me >>\nRedmine Admin",
+  "html": "<select name=\"issue[assigned_to_id]\" id=\"issue_assigned_to_id\"><option value=\"\">&nbsp;</option>\n<option value=\"1\">&lt;&lt; me &gt;&gt;</option><option value=\"1\">Redmine Admin</option></select>",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "issue_parent_issue_id"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"10\" onchange=\"updateIssueFrom('/projects/demo/issues/new.js', this)\" type=\"text\" name=\"issue[parent_issue_id]\" id=\"issue_parent_issue_id\" class=\"ui-autocomplete-input autocomplete\" autocomplete=\"off\">",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"issue[parent_issue_id]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"10\" onchange=\"updateIssueFrom('/projects/demo/issues/new.js', this)\" type=\"text\" name=\"issue[parent_issue_id]\" id=\"issue_parent_issue_id\" class=\"ui-autocomplete-input autocomplete\" autocomplete=\"off\">",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "issue_start_date"
+  },
+  "tag": "input",
+  "text": "2026-12-16",
+  "html": "<input size=\"10\" value=\"2026-12-16\" type=\"date\" name=\"issue[start_date]\" id=\"issue_start_date\" class=\"date\">",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"issue[start_date]\"]"
+  },
+  "tag": "input",
+  "text": "2026-12-16",
+  "html": "<input size=\"10\" value=\"2026-12-16\" type=\"date\" name=\"issue[start_date]\" id=\"issue_start_date\" class=\"date\">",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "issue_due_date"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"10\" type=\"date\" name=\"issue[due_date]\" id=\"issue_due_date\" class=\"date\">",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"issue[due_date]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"10\" type=\"date\" name=\"issue[due_date]\" id=\"issue_due_date\" class=\"date\">",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "issue_estimated_hours"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"3\" value=\"\" type=\"text\" name=\"issue[estimated_hours]\" id=\"issue_estimated_hours\">",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"issue[estimated_hours]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"3\" value=\"\" type=\"text\" name=\"issue[estimated_hours]\" id=\"issue_estimated_hours\">",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "issue_done_ratio"
+  },
+  "tag": "select",
+  "text": "0 %\n10 %\n20 %\n30 %\n40 %\n50 %\n60 %\n70 %\n80 %\n90 %\n100 %",
+  "html": "<select name=\"issue[done_ratio]\" id=\"issue_done_ratio\"><option selected=\"selected\" value=\"0\">0 %</option>\n<option value=\"10\">10 %</option>\n<option value=\"20\">20 %</option>\n<option value=\"30\">30 %</option>\n<option value=\"40\">40 %</option>\n<option value=\"50\">50 %</option>\n<option value=\"60\">60 %</opti",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"issue[done_ratio]\"]"
+  },
+  "tag": "select",
+  "text": "0 %\n10 %\n20 %\n30 %\n40 %\n50 %\n60 %\n70 %\n80 %\n90 %\n100 %",
+  "html": "<select name=\"issue[done_ratio]\" id=\"issue_done_ratio\"><option selected=\"selected\" value=\"0\">0 %</option>\n<option value=\"10\">10 %</option>\n<option value=\"20\">20 %</option>\n<option value=\"30\">30 %</option>\n<option value=\"40\">40 %</option>\n<option value=\"50\">50 %</option>\n<option value=\"60\">60 %</opti",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"attachments[dummy][file]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"file\" name=\"attachments[dummy][file]\" class=\"file_selector filedrop\" multiple=\"multiple\" onchange=\"addInputFiles(this);\" data-max-number-of-files-message=\"This file cannot be uploaded because it exceeds the maximum number of files that can be attached simultaneously (10)\" data-max-file-",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"commit\"]"
+  },
+  "tag": "input",
+  "text": "Create",
+  "html": "<input type=\"submit\" name=\"commit\" value=\"Create\" data-disable-with=\"Create\">",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"continue\"]"
+  },
+  "tag": "input",
+  "text": "Create and add another",
+  "html": "<input type=\"submit\" name=\"continue\" value=\"Create and add another\" data-disable-with=\"Create and add another\">",
+  "page": "/projects/demo/issues/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/issue_categories/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/issue_categories/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "issue_category_name"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"60\" type=\"text\" value=\"\" name=\"issue_category[name]\" id=\"issue_category_name\">",
+  "page": "/projects/demo/issue_categories/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"issue_category[name]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"60\" type=\"text\" value=\"\" name=\"issue_category[name]\" id=\"issue_category_name\">",
+  "page": "/projects/demo/issue_categories/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "issue_category_assigned_to_id"
+  },
+  "tag": "select",
+  "text": "",
+  "html": "<select name=\"issue_category[assigned_to_id]\" id=\"issue_category_assigned_to_id\"><option value=\"\">&nbsp;</option>\n</select>",
+  "page": "/projects/demo/issue_categories/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"issue_category[assigned_to_id]\"]"
+  },
+  "tag": "select",
+  "text": "",
+  "html": "<select name=\"issue_category[assigned_to_id]\" id=\"issue_category_assigned_to_id\"><option value=\"\">&nbsp;</option>\n</select>",
+  "page": "/projects/demo/issue_categories/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"commit\"]"
+  },
+  "tag": "input",
+  "text": "Create",
+  "html": "<input type=\"submit\" name=\"commit\" value=\"Create\" data-disable-with=\"Create\">",
+  "page": "/projects/demo/issue_categories/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/versions/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/versions/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "version_name"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input maxlength=\"60\" size=\"60\" type=\"text\" value=\"\" name=\"version[name]\" id=\"version_name\">",
+  "page": "/projects/demo/versions/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"version[name]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input maxlength=\"60\" size=\"60\" type=\"text\" value=\"\" name=\"version[name]\" id=\"version_name\">",
+  "page": "/projects/demo/versions/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "version_description"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"60\" type=\"text\" value=\"\" name=\"version[description]\" id=\"version_description\">",
+  "page": "/projects/demo/versions/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"version[description]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"60\" type=\"text\" value=\"\" name=\"version[description]\" id=\"version_description\">",
+  "page": "/projects/demo/versions/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "version_wiki_page_title"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"60\" type=\"text\" name=\"version[wiki_page_title]\" id=\"version_wiki_page_title\">",
+  "page": "/projects/demo/versions/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"version[wiki_page_title]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"60\" type=\"text\" name=\"version[wiki_page_title]\" id=\"version_wiki_page_title\">",
+  "page": "/projects/demo/versions/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "version_effective_date"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"10\" type=\"date\" name=\"version[effective_date]\" id=\"version_effective_date\" class=\"date\">",
+  "page": "/projects/demo/versions/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"version[effective_date]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"10\" type=\"date\" name=\"version[effective_date]\" id=\"version_effective_date\" class=\"date\">",
+  "page": "/projects/demo/versions/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "version_sharing"
+  },
+  "tag": "select",
+  "text": "Not shared\nWith subprojects\nWith project hierarchy\nWith proj",
+  "html": "<select name=\"version[sharing]\" id=\"version_sharing\"><option selected=\"selected\" value=\"none\">Not shared</option>\n<option value=\"descendants\">With subprojects</option>\n<option value=\"hierarchy\">With project hierarchy</option>\n<option value=\"tree\">With project tree</option>\n<option value=\"system\">Wit",
+  "page": "/projects/demo/versions/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"version[sharing]\"]"
+  },
+  "tag": "select",
+  "text": "Not shared\nWith subprojects\nWith project hierarchy\nWith proj",
+  "html": "<select name=\"version[sharing]\" id=\"version_sharing\"><option selected=\"selected\" value=\"none\">Not shared</option>\n<option value=\"descendants\">With subprojects</option>\n<option value=\"hierarchy\">With project hierarchy</option>\n<option value=\"tree\">With project tree</option>\n<option value=\"system\">Wit",
+  "page": "/projects/demo/versions/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "version_default_project_version"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" value=\"1\" name=\"version[default_project_version]\" id=\"version_default_project_version\">",
+  "page": "/projects/demo/versions/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"commit\"]"
+  },
+  "tag": "input",
+  "text": "Create",
+  "html": "<input type=\"submit\" name=\"commit\" value=\"Create\" data-disable-with=\"Create\">",
+  "page": "/projects/demo/versions/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/time_entries/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/time_entries/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "time_entry_issue_id"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"6\" type=\"text\" name=\"time_entry[issue_id]\" id=\"time_entry_issue_id\" class=\"ui-autocomplete-input autocomplete\" autocomplete=\"off\">",
+  "page": "/projects/demo/time_entries/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"time_entry[issue_id]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"6\" type=\"text\" name=\"time_entry[issue_id]\" id=\"time_entry_issue_id\" class=\"ui-autocomplete-input autocomplete\" autocomplete=\"off\">",
+  "page": "/projects/demo/time_entries/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "time_entry_user_id"
+  },
+  "tag": "select",
+  "text": "<< me >>\nRedmine Admin",
+  "html": "<select name=\"time_entry[user_id]\" id=\"time_entry_user_id\"><option value=\"1\">&lt;&lt; me &gt;&gt;</option><option value=\"1\">Redmine Admin</option></select>",
+  "page": "/projects/demo/time_entries/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"time_entry[user_id]\"]"
+  },
+  "tag": "select",
+  "text": "<< me >>\nRedmine Admin",
+  "html": "<select name=\"time_entry[user_id]\" id=\"time_entry_user_id\"><option value=\"1\">&lt;&lt; me &gt;&gt;</option><option value=\"1\">Redmine Admin</option></select>",
+  "page": "/projects/demo/time_entries/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "time_entry_spent_on"
+  },
+  "tag": "input",
+  "text": "2026-12-16",
+  "html": "<input size=\"10\" value=\"2026-12-16\" type=\"date\" name=\"time_entry[spent_on]\" id=\"time_entry_spent_on\" class=\"date\">",
+  "page": "/projects/demo/time_entries/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"time_entry[spent_on]\"]"
+  },
+  "tag": "input",
+  "text": "2026-12-16",
+  "html": "<input size=\"10\" value=\"2026-12-16\" type=\"date\" name=\"time_entry[spent_on]\" id=\"time_entry_spent_on\" class=\"date\">",
+  "page": "/projects/demo/time_entries/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "time_entry_hours"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"6\" value=\"\" type=\"text\" name=\"time_entry[hours]\" id=\"time_entry_hours\">",
+  "page": "/projects/demo/time_entries/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"time_entry[hours]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"6\" value=\"\" type=\"text\" name=\"time_entry[hours]\" id=\"time_entry_hours\">",
+  "page": "/projects/demo/time_entries/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "time_entry_comments"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"100\" maxlength=\"1024\" type=\"text\" name=\"time_entry[comments]\" id=\"time_entry_comments\">",
+  "page": "/projects/demo/time_entries/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"time_entry[comments]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"100\" maxlength=\"1024\" type=\"text\" name=\"time_entry[comments]\" id=\"time_entry_comments\">",
+  "page": "/projects/demo/time_entries/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "time_entry_activity_id"
+  },
+  "tag": "select",
+  "text": "--- Please select ---\nDesign\nDevelopment",
+  "html": "<select name=\"time_entry[activity_id]\" id=\"time_entry_activity_id\"><option selected=\"selected\" value=\"\">--- Please select ---</option>\n<option value=\"8\">Design</option>\n<option value=\"9\">Development</option></select>",
+  "page": "/projects/demo/time_entries/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"time_entry[activity_id]\"]"
+  },
+  "tag": "select",
+  "text": "--- Please select ---\nDesign\nDevelopment",
+  "html": "<select name=\"time_entry[activity_id]\" id=\"time_entry_activity_id\"><option selected=\"selected\" value=\"\">--- Please select ---</option>\n<option value=\"8\">Design</option>\n<option value=\"9\">Development</option></select>",
+  "page": "/projects/demo/time_entries/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"commit\"]"
+  },
+  "tag": "input",
+  "text": "Create",
+  "html": "<input type=\"submit\" name=\"commit\" value=\"Create\" data-disable-with=\"Create\">",
+  "page": "/projects/demo/time_entries/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"continue\"]"
+  },
+  "tag": "input",
+  "text": "Create and add another",
+  "html": "<input type=\"submit\" name=\"continue\" value=\"Create and add another\" data-disable-with=\"Create and add another\">",
+  "page": "/projects/demo/time_entries/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/news/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/news/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "news_title"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"60\" type=\"text\" value=\"\" name=\"news[title]\" id=\"news_title\">",
+  "page": "/projects/demo/news/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"news[title]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"60\" type=\"text\" value=\"\" name=\"news[title]\" id=\"news_title\">",
+  "page": "/projects/demo/news/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "news_summary"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea cols=\"60\" rows=\"2\" name=\"news[summary]\" id=\"news_summary\"></textarea>",
+  "page": "/projects/demo/news/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"news[summary]\"]"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea cols=\"60\" rows=\"2\" name=\"news[summary]\" id=\"news_summary\"></textarea>",
+  "page": "/projects/demo/news/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "news_description"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea cols=\"60\" rows=\"15\" class=\"wiki-edit\" data-auto-complete=\"true\" name=\"news[description]\" id=\"news_description\"></textarea>",
+  "page": "/projects/demo/news/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"news[description]\"]"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea cols=\"60\" rows=\"15\" class=\"wiki-edit\" data-auto-complete=\"true\" name=\"news[description]\" id=\"news_description\"></textarea>",
+  "page": "/projects/demo/news/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"attachments[dummy][file]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"file\" name=\"attachments[dummy][file]\" class=\"file_selector filedrop\" multiple=\"multiple\" onchange=\"addInputFiles(this);\" data-max-number-of-files-message=\"This file cannot be uploaded because it exceeds the maximum number of files that can be attached simultaneously (10)\" data-max-file-",
+  "page": "/projects/demo/news/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"commit\"]"
+  },
+  "tag": "input",
+  "text": "Create",
+  "html": "<input type=\"submit\" name=\"commit\" value=\"Create\" data-disable-with=\"Create\">",
+  "page": "/projects/demo/news/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/documents/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/documents/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "document_category_id"
+  },
+  "tag": "select",
+  "text": "User documentation\nTechnical documentation",
+  "html": "<select name=\"document[category_id]\" id=\"document_category_id\"><option selected=\"selected\" value=\"6\">User documentation</option>\n<option value=\"7\">Technical documentation</option></select>",
+  "page": "/projects/demo/documents/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"document[category_id]\"]"
+  },
+  "tag": "select",
+  "text": "User documentation\nTechnical documentation",
+  "html": "<select name=\"document[category_id]\" id=\"document_category_id\"><option selected=\"selected\" value=\"6\">User documentation</option>\n<option value=\"7\">Technical documentation</option></select>",
+  "page": "/projects/demo/documents/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "document_title"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"60\" type=\"text\" value=\"\" name=\"document[title]\" id=\"document_title\">",
+  "page": "/projects/demo/documents/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"document[title]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"60\" type=\"text\" value=\"\" name=\"document[title]\" id=\"document_title\">",
+  "page": "/projects/demo/documents/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "document_description"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea cols=\"60\" rows=\"15\" class=\"wiki-edit\" data-auto-complete=\"true\" name=\"document[description]\" id=\"document_description\"></textarea>",
+  "page": "/projects/demo/documents/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"document[description]\"]"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea cols=\"60\" rows=\"15\" class=\"wiki-edit\" data-auto-complete=\"true\" name=\"document[description]\" id=\"document_description\"></textarea>",
+  "page": "/projects/demo/documents/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"attachments[dummy][file]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"file\" name=\"attachments[dummy][file]\" class=\"file_selector filedrop\" multiple=\"multiple\" onchange=\"addInputFiles(this);\" data-max-number-of-files-message=\"This file cannot be uploaded because it exceeds the maximum number of files that can be attached simultaneously (10)\" data-max-file-",
+  "page": "/projects/demo/documents/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"commit\"]"
+  },
+  "tag": "input",
+  "text": "Create",
+  "html": "<input type=\"submit\" name=\"commit\" value=\"Create\" data-disable-with=\"Create\">",
+  "page": "/projects/demo/documents/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/wiki/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/wiki/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "page_title"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"title\" size=\"60\" type=\"text\" id=\"page_title\">",
+  "page": "/projects/demo/wiki/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"title\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input name=\"title\" size=\"60\" type=\"text\" id=\"page_title\">",
+  "page": "/projects/demo/wiki/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"commit\"]"
+  },
+  "tag": "input",
+  "text": "Next",
+  "html": "<input type=\"submit\" name=\"commit\" value=\"Next\" data-disable-with=\"Next\">",
+  "page": "/projects/demo/wiki/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/files/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/files/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"attachments[dummy][file]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"file\" name=\"attachments[dummy][file]\" class=\"file_selector filedrop\" multiple=\"multiple\" onchange=\"addInputFiles(this);\" data-max-number-of-files-message=\"This file cannot be uploaded because it exceeds the maximum number of files that can be attached simultaneously (10)\" data-max-file-",
+  "page": "/projects/demo/files/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"commit\"]"
+  },
+  "tag": "input",
+  "text": "Add",
+  "html": "<input type=\"submit\" name=\"commit\" value=\"Add\" data-disable-with=\"Add\">",
+  "page": "/projects/demo/files/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/activity",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/activity",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "from"
+  },
+  "tag": "input",
+  "text": "2026-12-16",
+  "html": "<input type=\"date\" name=\"from\" id=\"from\" value=\"2026-12-16\" size=\"10\" class=\"date\">",
+  "page": "/projects/demo/activity",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"from\"]"
+  },
+  "tag": "input",
+  "text": "2026-12-16",
+  "html": "<input type=\"date\" name=\"from\" id=\"from\" value=\"2026-12-16\" size=\"10\" class=\"date\">",
+  "page": "/projects/demo/activity",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "user_id"
+  },
+  "tag": "select",
+  "text": "<< me >>",
+  "html": "<select name=\"user_id\" id=\"user_id\"><option value=\"\">&nbsp;</option><option value=\"1\">&lt;&lt; me &gt;&gt;</option></select>",
+  "page": "/projects/demo/activity",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"user_id\"]"
+  },
+  "tag": "select",
+  "text": "<< me >>",
+  "html": "<select name=\"user_id\" id=\"user_id\"><option value=\"\">&nbsp;</option><option value=\"1\">&lt;&lt; me &gt;&gt;</option></select>",
+  "page": "/projects/demo/activity",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show_issues"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"show_issues\" id=\"show_issues\" value=\"1\" checked=\"checked\">",
+  "page": "/projects/demo/activity",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"show_issues\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"show_issues\" id=\"show_issues\" value=\"1\" checked=\"checked\">",
+  "page": "/projects/demo/activity",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show_changesets"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"show_changesets\" id=\"show_changesets\" value=\"1\" checked=\"checked\">",
+  "page": "/projects/demo/activity",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"show_changesets\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"show_changesets\" id=\"show_changesets\" value=\"1\" checked=\"checked\">",
+  "page": "/projects/demo/activity",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show_news"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"show_news\" id=\"show_news\" value=\"1\" checked=\"checked\">",
+  "page": "/projects/demo/activity",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"show_news\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"show_news\" id=\"show_news\" value=\"1\" checked=\"checked\">",
+  "page": "/projects/demo/activity",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show_documents"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"show_documents\" id=\"show_documents\" value=\"1\" checked=\"checked\">",
+  "page": "/projects/demo/activity",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"show_documents\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"show_documents\" id=\"show_documents\" value=\"1\" checked=\"checked\">",
+  "page": "/projects/demo/activity",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show_files"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"show_files\" id=\"show_files\" value=\"1\" checked=\"checked\">",
+  "page": "/projects/demo/activity",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"show_files\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"show_files\" id=\"show_files\" value=\"1\" checked=\"checked\">",
+  "page": "/projects/demo/activity",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show_wiki_edits"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"show_wiki_edits\" id=\"show_wiki_edits\" value=\"1\">",
+  "page": "/projects/demo/activity",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"show_wiki_edits\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"show_wiki_edits\" id=\"show_wiki_edits\" value=\"1\">",
+  "page": "/projects/demo/activity",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show_messages"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"show_messages\" id=\"show_messages\" value=\"1\">",
+  "page": "/projects/demo/activity",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"show_messages\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"show_messages\" id=\"show_messages\" value=\"1\">",
+  "page": "/projects/demo/activity",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "show_time_entries"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"show_time_entries\" id=\"show_time_entries\" value=\"1\">",
+  "page": "/projects/demo/activity",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"show_time_entries\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"show_time_entries\" id=\"show_time_entries\" value=\"1\">",
+  "page": "/projects/demo/activity",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"submit\"]"
+  },
+  "tag": "input",
+  "text": "Apply",
+  "html": "<input type=\"submit\" name=\"submit\" value=\"Apply\" class=\"button-small\" data-disable-with=\"Apply\">",
+  "page": "/projects/demo/activity",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/issues",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/issues",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb_status_id"
+  },
+  "tag": "input",
+  "text": "status_id",
+  "html": "<input checked=\"checked\" id=\"cb_status_id\" name=\"f[]\" value=\"status_id\" type=\"checkbox\">",
+  "page": "/projects/demo/issues",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "operators_status_id"
+  },
+  "tag": "select",
+  "text": "open\nis\nis not\nclosed\nany",
+  "html": "<select id=\"operators_status_id\" name=\"op[status_id]\"><option value=\"o\">open</option><option value=\"=\">is</option><option value=\"!\">is not</option><option value=\"c\">closed</option><option value=\"*\">any</option></select>",
+  "page": "/projects/demo/issues",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"op[status_id]\"]"
+  },
+  "tag": "select",
+  "text": "open\nis\nis not\nclosed\nany",
+  "html": "<select id=\"operators_status_id\" name=\"op[status_id]\"><option value=\"o\">open</option><option value=\"=\">is</option><option value=\"!\">is not</option><option value=\"c\">closed</option><option value=\"*\">any</option></select>",
+  "page": "/projects/demo/issues",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "add_filter_select"
+  },
+  "tag": "select",
+  "text": "Status\nTracker\nPriority\nAuthor\nAssignee\nTarget version\nCateg",
+  "html": "<select id=\"add_filter_select\"><option value=\"\">&nbsp;</option>\n<option value=\"status_id\" disabled=\"disabled\">Status</option>\n<option value=\"tracker_id\">Tracker</option>\n<option value=\"priority_id\">Priority</option>\n<option value=\"author_id\">Author</option>\n<option value=\"assigned_to_id\">Assignee</o",
+  "page": "/projects/demo/issues",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "check_all"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"checkbox\" name=\"check_all\" id=\"check_all\" value=\"\" class=\"toggle-selection\" title=\"Check all/Uncheck all\">",
+  "page": "/projects/demo/issues",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"check_all\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"checkbox\" name=\"check_all\" id=\"check_all\" value=\"\" class=\"toggle-selection\" title=\"Check all/Uncheck all\">",
+  "page": "/projects/demo/issues",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"ids[]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"ids[]\" value=\"1\">",
+  "page": "/projects/demo/issues",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/time_entries",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/time_entries",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb_spent_on"
+  },
+  "tag": "input",
+  "text": "spent_on",
+  "html": "<input checked=\"checked\" id=\"cb_spent_on\" name=\"f[]\" value=\"spent_on\" type=\"checkbox\">",
+  "page": "/projects/demo/time_entries",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "operators_spent_on"
+  },
+  "tag": "select",
+  "text": "is\n>=\n<=\nbetween\nless than days ago\nmore than days ago\nin th",
+  "html": "<select id=\"operators_spent_on\" name=\"op[spent_on]\"><option value=\"=\">is</option><option value=\">=\">&gt;=</option><option value=\"<=\">&lt;=</option><option value=\"><\">between</option><option value=\">t-\">less than days ago</option><option value=\"<t-\">more than days ago</option><option value=\"><t-\">in ",
+  "page": "/projects/demo/time_entries",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"op[spent_on]\"]"
+  },
+  "tag": "select",
+  "text": "is\n>=\n<=\nbetween\nless than days ago\nmore than days ago\nin th",
+  "html": "<select id=\"operators_spent_on\" name=\"op[spent_on]\"><option value=\"=\">is</option><option value=\">=\">&gt;=</option><option value=\"<=\">&lt;=</option><option value=\"><\">between</option><option value=\">t-\">less than days ago</option><option value=\"<t-\">more than days ago</option><option value=\"><t-\">in ",
+  "page": "/projects/demo/time_entries",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "add_filter_select"
+  },
+  "tag": "select",
+  "text": "Issue\nUser\nAuthor\nActivity\nComment\nHours\nDate\nIssue's Tracke",
+  "html": "<select id=\"add_filter_select\"><option value=\"\">&nbsp;</option>\n<option value=\"issue_id\">Issue</option>\n<option value=\"user_id\">User</option>\n<option value=\"author_id\">Author</option>\n<option value=\"activity_id\">Activity</option>\n<option value=\"comments\">Comment</option>\n<option value=\"hours\">Hours<",
+  "page": "/projects/demo/time_entries",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/issues/gantt",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/issues/gantt",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb_status_id"
+  },
+  "tag": "input",
+  "text": "status_id",
+  "html": "<input checked=\"checked\" id=\"cb_status_id\" name=\"f[]\" value=\"status_id\" type=\"checkbox\">",
+  "page": "/projects/demo/issues/gantt",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "operators_status_id"
+  },
+  "tag": "select",
+  "text": "open\nis\nis not\nclosed\nany",
+  "html": "<select id=\"operators_status_id\" name=\"op[status_id]\"><option value=\"o\">open</option><option value=\"=\">is</option><option value=\"!\">is not</option><option value=\"c\">closed</option><option value=\"*\">any</option></select>",
+  "page": "/projects/demo/issues/gantt",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"op[status_id]\"]"
+  },
+  "tag": "select",
+  "text": "open\nis\nis not\nclosed\nany",
+  "html": "<select id=\"operators_status_id\" name=\"op[status_id]\"><option value=\"o\">open</option><option value=\"=\">is</option><option value=\"!\">is not</option><option value=\"c\">closed</option><option value=\"*\">any</option></select>",
+  "page": "/projects/demo/issues/gantt",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "add_filter_select"
+  },
+  "tag": "select",
+  "text": "Status\nTracker\nPriority\nAuthor\nAssignee\nTarget version\nCateg",
+  "html": "<select id=\"add_filter_select\"><option value=\"\">&nbsp;</option>\n<option value=\"status_id\" disabled=\"disabled\">Status</option>\n<option value=\"tracker_id\">Tracker</option>\n<option value=\"priority_id\">Priority</option>\n<option value=\"author_id\">Author</option>\n<option value=\"assigned_to_id\">Assignee</o",
+  "page": "/projects/demo/issues/gantt",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "months"
+  },
+  "tag": "input",
+  "text": "6",
+  "html": "<input type=\"number\" name=\"months\" id=\"months\" value=\"6\" min=\"1\" max=\"24\" autocomplete=\"false\">",
+  "page": "/projects/demo/issues/gantt",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"months\"]"
+  },
+  "tag": "input",
+  "text": "6",
+  "html": "<input type=\"number\" name=\"months\" id=\"months\" value=\"6\" min=\"1\" max=\"24\" autocomplete=\"false\">",
+  "page": "/projects/demo/issues/gantt",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "month"
+  },
+  "tag": "select",
+  "text": "January\nFebruary\nMarch\nApril\nMay\nJune\nJuly\nAugust\nSeptember\n",
+  "html": "<select id=\"month\" name=\"month\">\n<option value=\"1\">January</option>\n<option value=\"2\">February</option>\n<option value=\"3\">March</option>\n<option value=\"4\">April</option>\n<option value=\"5\">May</option>\n<option value=\"6\">June</option>\n<option value=\"7\">July</option>\n<option value=\"8\">August</option>\n<",
+  "page": "/projects/demo/issues/gantt",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"month\"]"
+  },
+  "tag": "select",
+  "text": "January\nFebruary\nMarch\nApril\nMay\nJune\nJuly\nAugust\nSeptember\n",
+  "html": "<select id=\"month\" name=\"month\">\n<option value=\"1\">January</option>\n<option value=\"2\">February</option>\n<option value=\"3\">March</option>\n<option value=\"4\">April</option>\n<option value=\"5\">May</option>\n<option value=\"6\">June</option>\n<option value=\"7\">July</option>\n<option value=\"8\">August</option>\n<",
+  "page": "/projects/demo/issues/gantt",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "year"
+  },
+  "tag": "select",
+  "text": "2021\n2022\n2023\n2024\n2025\n2026\n2027\n2028\n2029\n2030\n2031",
+  "html": "<select id=\"year\" name=\"year\">\n<option value=\"2021\">2021</option>\n<option value=\"2022\">2022</option>\n<option value=\"2023\">2023</option>\n<option value=\"2024\">2024</option>\n<option value=\"2025\">2025</option>\n<option value=\"2026\" selected=\"selected\">2026</option>\n<option value=\"2027\">2027</option>\n<opt",
+  "page": "/projects/demo/issues/gantt",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"year\"]"
+  },
+  "tag": "select",
+  "text": "2021\n2022\n2023\n2024\n2025\n2026\n2027\n2028\n2029\n2030\n2031",
+  "html": "<select id=\"year\" name=\"year\">\n<option value=\"2021\">2021</option>\n<option value=\"2022\">2022</option>\n<option value=\"2023\">2023</option>\n<option value=\"2024\">2024</option>\n<option value=\"2025\">2025</option>\n<option value=\"2026\" selected=\"selected\">2026</option>\n<option value=\"2027\">2027</option>\n<opt",
+  "page": "/projects/demo/issues/gantt",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/issues/calendar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/issues/calendar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb_status_id"
+  },
+  "tag": "input",
+  "text": "status_id",
+  "html": "<input checked=\"checked\" id=\"cb_status_id\" name=\"f[]\" value=\"status_id\" type=\"checkbox\">",
+  "page": "/projects/demo/issues/calendar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "operators_status_id"
+  },
+  "tag": "select",
+  "text": "open\nis\nis not\nclosed\nany",
+  "html": "<select id=\"operators_status_id\" name=\"op[status_id]\"><option value=\"o\">open</option><option value=\"=\">is</option><option value=\"!\">is not</option><option value=\"c\">closed</option><option value=\"*\">any</option></select>",
+  "page": "/projects/demo/issues/calendar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"op[status_id]\"]"
+  },
+  "tag": "select",
+  "text": "open\nis\nis not\nclosed\nany",
+  "html": "<select id=\"operators_status_id\" name=\"op[status_id]\"><option value=\"o\">open</option><option value=\"=\">is</option><option value=\"!\">is not</option><option value=\"c\">closed</option><option value=\"*\">any</option></select>",
+  "page": "/projects/demo/issues/calendar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "add_filter_select"
+  },
+  "tag": "select",
+  "text": "Status\nTracker\nPriority\nAuthor\nAssignee\nTarget version\nCateg",
+  "html": "<select id=\"add_filter_select\"><option value=\"\">&nbsp;</option>\n<option value=\"status_id\" disabled=\"disabled\">Status</option>\n<option value=\"tracker_id\">Tracker</option>\n<option value=\"priority_id\">Priority</option>\n<option value=\"author_id\">Author</option>\n<option value=\"assigned_to_id\">Assignee</o",
+  "page": "/projects/demo/issues/calendar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "month"
+  },
+  "tag": "select",
+  "text": "January\nFebruary\nMarch\nApril\nMay\nJune\nJuly\nAugust\nSeptember\n",
+  "html": "<select id=\"month\" name=\"month\">\n<option value=\"1\">January</option>\n<option value=\"2\">February</option>\n<option value=\"3\">March</option>\n<option value=\"4\">April</option>\n<option value=\"5\">May</option>\n<option value=\"6\">June</option>\n<option value=\"7\">July</option>\n<option value=\"8\">August</option>\n<",
+  "page": "/projects/demo/issues/calendar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"month\"]"
+  },
+  "tag": "select",
+  "text": "January\nFebruary\nMarch\nApril\nMay\nJune\nJuly\nAugust\nSeptember\n",
+  "html": "<select id=\"month\" name=\"month\">\n<option value=\"1\">January</option>\n<option value=\"2\">February</option>\n<option value=\"3\">March</option>\n<option value=\"4\">April</option>\n<option value=\"5\">May</option>\n<option value=\"6\">June</option>\n<option value=\"7\">July</option>\n<option value=\"8\">August</option>\n<",
+  "page": "/projects/demo/issues/calendar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "year"
+  },
+  "tag": "select",
+  "text": "2021\n2022\n2023\n2024\n2025\n2026\n2027\n2028\n2029\n2030\n2031",
+  "html": "<select id=\"year\" name=\"year\">\n<option value=\"2021\">2021</option>\n<option value=\"2022\">2022</option>\n<option value=\"2023\">2023</option>\n<option value=\"2024\">2024</option>\n<option value=\"2025\">2025</option>\n<option value=\"2026\" selected=\"selected\">2026</option>\n<option value=\"2027\">2027</option>\n<opt",
+  "page": "/projects/demo/issues/calendar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"year\"]"
+  },
+  "tag": "select",
+  "text": "2021\n2022\n2023\n2024\n2025\n2026\n2027\n2028\n2029\n2030\n2031",
+  "html": "<select id=\"year\" name=\"year\">\n<option value=\"2021\">2021</option>\n<option value=\"2022\">2022</option>\n<option value=\"2023\">2023</option>\n<option value=\"2024\">2024</option>\n<option value=\"2025\">2025</option>\n<option value=\"2026\" selected=\"selected\">2026</option>\n<option value=\"2027\">2027</option>\n<opt",
+  "page": "/projects/demo/issues/calendar",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/news",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/news",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/documents",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/documents",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/wiki",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/wiki",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "content_text"
+  },
+  "tag": "textarea",
+  "text": "h1. Wiki",
+  "html": "<textarea name=\"content[text]\" id=\"content_text\" cols=\"100\" rows=\"25\" accesskey=\"e\" class=\"wiki-edit\" data-auto-complete=\"true\" data-tribute=\"true\">h1. Wiki</textarea>",
+  "page": "/projects/demo/wiki",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"content[text]\"]"
+  },
+  "tag": "textarea",
+  "text": "h1. Wiki",
+  "html": "<textarea name=\"content[text]\" id=\"content_text\" cols=\"100\" rows=\"25\" accesskey=\"e\" class=\"wiki-edit\" data-auto-complete=\"true\" data-tribute=\"true\">h1. Wiki</textarea>",
+  "page": "/projects/demo/wiki",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "content_comments"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"120\" maxlength=\"1024\" type=\"text\" name=\"content[comments]\" id=\"content_comments\">",
+  "page": "/projects/demo/wiki",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"content[comments]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"120\" maxlength=\"1024\" type=\"text\" name=\"content[comments]\" id=\"content_comments\">",
+  "page": "/projects/demo/wiki",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"attachments[dummy][file]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"file\" name=\"attachments[dummy][file]\" class=\"file_selector filedrop\" multiple=\"multiple\" onchange=\"addInputFiles(this);\" data-max-number-of-files-message=\"This file cannot be uploaded because it exceeds the maximum number of files that can be attached simultaneously (10)\" data-max-file-",
+  "page": "/projects/demo/wiki",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"commit\"]"
+  },
+  "tag": "input",
+  "text": "Save",
+  "html": "<input type=\"submit\" name=\"commit\" value=\"Save\" data-disable-with=\"Save\">",
+  "page": "/projects/demo/wiki",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/files",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/files",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tab-info"
+  },
+  "tag": "a",
+  "text": "Project",
+  "html": "<a id=\"tab-info\" class=\"selected\" onclick=\"showTab('info', this.href); return false;\" href=\"/projects/demo/settings/info\">Project</a>",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tab-members"
+  },
+  "tag": "a",
+  "text": "Members",
+  "html": "<a id=\"tab-members\" onclick=\"showTab('members', this.href); return false;\" href=\"/projects/demo/settings/members\">Members</a>",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tab-issues"
+  },
+  "tag": "a",
+  "text": "Issue tracking",
+  "html": "<a id=\"tab-issues\" onclick=\"showTab('issues', this.href); return false;\" href=\"/projects/demo/settings/issues\">Issue tracking</a>",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tab-versions"
+  },
+  "tag": "a",
+  "text": "Versions",
+  "html": "<a id=\"tab-versions\" onclick=\"showTab('versions', this.href); return false;\" href=\"/projects/demo/settings/versions\">Versions</a>",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tab-categories"
+  },
+  "tag": "a",
+  "text": "Issue categories",
+  "html": "<a id=\"tab-categories\" onclick=\"showTab('categories', this.href); return false;\" href=\"/projects/demo/settings/categories\">Issue categories</a>",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tab-repositories"
+  },
+  "tag": "a",
+  "text": "Repositories",
+  "html": "<a id=\"tab-repositories\" onclick=\"showTab('repositories', this.href); return false;\" href=\"/projects/demo/settings/repositories\">Repositories</a>",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tab-boards"
+  },
+  "tag": "a",
+  "text": "Forums",
+  "html": "<a id=\"tab-boards\" onclick=\"showTab('boards', this.href); return false;\" href=\"/projects/demo/settings/boards\">Forums</a>",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "tab-activities"
+  },
+  "tag": "a",
+  "text": "Time tracking",
+  "html": "<a id=\"tab-activities\" onclick=\"showTab('activities', this.href); return false;\" href=\"/projects/demo/settings/activities\">Time tracking</a>",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_name"
+  },
+  "tag": "input",
+  "text": "Demo",
+  "html": "<input size=\"60\" type=\"text\" value=\"Demo\" name=\"project[name]\" id=\"project_name\">",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"project[name]\"]"
+  },
+  "tag": "input",
+  "text": "Demo",
+  "html": "<input size=\"60\" type=\"text\" value=\"Demo\" name=\"project[name]\" id=\"project_name\">",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_description"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea rows=\"8\" class=\"wiki-edit\" name=\"project[description]\" id=\"project_description\"></textarea>",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"project[description]\"]"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea rows=\"8\" class=\"wiki-edit\" name=\"project[description]\" id=\"project_description\"></textarea>",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_identifier"
+  },
+  "tag": "input",
+  "text": "demo",
+  "html": "<input size=\"60\" disabled=\"disabled\" maxlength=\"100\" type=\"text\" value=\"demo\" name=\"project[identifier]\" id=\"project_identifier\">",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"project[identifier]\"]"
+  },
+  "tag": "input",
+  "text": "demo",
+  "html": "<input size=\"60\" disabled=\"disabled\" maxlength=\"100\" type=\"text\" value=\"demo\" name=\"project[identifier]\" id=\"project_identifier\">",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_homepage"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"60\" type=\"text\" value=\"\" name=\"project[homepage]\" id=\"project_homepage\">",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"project[homepage]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"60\" type=\"text\" value=\"\" name=\"project[homepage]\" id=\"project_homepage\">",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_is_public"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" value=\"1\" checked=\"checked\" name=\"project[is_public]\" id=\"project_is_public\">",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_inherit_members"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" value=\"1\" name=\"project[inherit_members]\" id=\"project_inherit_members\">",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_enabled_module_names_issue_tracking"
+  },
+  "tag": "input",
+  "text": "issue_tracking",
+  "html": "<input type=\"checkbox\" name=\"project[enabled_module_names][]\" id=\"project_enabled_module_names_issue_tracking\" value=\"issue_tracking\" checked=\"checked\">",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_enabled_module_names_time_tracking"
+  },
+  "tag": "input",
+  "text": "time_tracking",
+  "html": "<input type=\"checkbox\" name=\"project[enabled_module_names][]\" id=\"project_enabled_module_names_time_tracking\" value=\"time_tracking\" checked=\"checked\">",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_enabled_module_names_news"
+  },
+  "tag": "input",
+  "text": "news",
+  "html": "<input type=\"checkbox\" name=\"project[enabled_module_names][]\" id=\"project_enabled_module_names_news\" value=\"news\" checked=\"checked\">",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_enabled_module_names_documents"
+  },
+  "tag": "input",
+  "text": "documents",
+  "html": "<input type=\"checkbox\" name=\"project[enabled_module_names][]\" id=\"project_enabled_module_names_documents\" value=\"documents\" checked=\"checked\">",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_enabled_module_names_files"
+  },
+  "tag": "input",
+  "text": "files",
+  "html": "<input type=\"checkbox\" name=\"project[enabled_module_names][]\" id=\"project_enabled_module_names_files\" value=\"files\" checked=\"checked\">",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_enabled_module_names_wiki"
+  },
+  "tag": "input",
+  "text": "wiki",
+  "html": "<input type=\"checkbox\" name=\"project[enabled_module_names][]\" id=\"project_enabled_module_names_wiki\" value=\"wiki\" checked=\"checked\">",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_enabled_module_names_repository"
+  },
+  "tag": "input",
+  "text": "repository",
+  "html": "<input type=\"checkbox\" name=\"project[enabled_module_names][]\" id=\"project_enabled_module_names_repository\" value=\"repository\" checked=\"checked\">",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_enabled_module_names_boards"
+  },
+  "tag": "input",
+  "text": "boards",
+  "html": "<input type=\"checkbox\" name=\"project[enabled_module_names][]\" id=\"project_enabled_module_names_boards\" value=\"boards\" checked=\"checked\">",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_enabled_module_names_calendar"
+  },
+  "tag": "input",
+  "text": "calendar",
+  "html": "<input type=\"checkbox\" name=\"project[enabled_module_names][]\" id=\"project_enabled_module_names_calendar\" value=\"calendar\" checked=\"checked\">",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_enabled_module_names_gantt"
+  },
+  "tag": "input",
+  "text": "gantt",
+  "html": "<input type=\"checkbox\" name=\"project[enabled_module_names][]\" id=\"project_enabled_module_names_gantt\" value=\"gantt\" checked=\"checked\">",
+  "page": "/projects/demo/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/new?parent_id=demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_name"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"60\" type=\"text\" value=\"\" name=\"project[name]\" id=\"project_name\">",
+  "page": "/projects/new?parent_id=demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"project[name]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"60\" type=\"text\" value=\"\" name=\"project[name]\" id=\"project_name\">",
+  "page": "/projects/new?parent_id=demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_description"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea rows=\"8\" class=\"wiki-edit\" name=\"project[description]\" id=\"project_description\"></textarea>",
+  "page": "/projects/new?parent_id=demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"project[description]\"]"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea rows=\"8\" class=\"wiki-edit\" name=\"project[description]\" id=\"project_description\"></textarea>",
+  "page": "/projects/new?parent_id=demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_identifier"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"60\" maxlength=\"100\" type=\"text\" name=\"project[identifier]\" id=\"project_identifier\">",
+  "page": "/projects/new?parent_id=demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"project[identifier]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"60\" maxlength=\"100\" type=\"text\" name=\"project[identifier]\" id=\"project_identifier\">",
+  "page": "/projects/new?parent_id=demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_homepage"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"60\" type=\"text\" value=\"\" name=\"project[homepage]\" id=\"project_homepage\">",
+  "page": "/projects/new?parent_id=demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"project[homepage]\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input size=\"60\" type=\"text\" value=\"\" name=\"project[homepage]\" id=\"project_homepage\">",
+  "page": "/projects/new?parent_id=demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_is_public"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" value=\"1\" checked=\"checked\" name=\"project[is_public]\" id=\"project_is_public\">",
+  "page": "/projects/new?parent_id=demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_parent_id"
+  },
+  "tag": "select",
+  "text": "Demo",
+  "html": "<select name=\"project[parent_id]\" id=\"project_parent_id\"><option value=\"\">&nbsp;</option><option value=\"1\" selected=\"selected\">Demo</option></select>",
+  "page": "/projects/new?parent_id=demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"project[parent_id]\"]"
+  },
+  "tag": "select",
+  "text": "Demo",
+  "html": "<select name=\"project[parent_id]\" id=\"project_parent_id\"><option value=\"\">&nbsp;</option><option value=\"1\" selected=\"selected\">Demo</option></select>",
+  "page": "/projects/new?parent_id=demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_inherit_members"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" value=\"1\" name=\"project[inherit_members]\" id=\"project_inherit_members\">",
+  "page": "/projects/new?parent_id=demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_enabled_module_names_issue_tracking"
+  },
+  "tag": "input",
+  "text": "issue_tracking",
+  "html": "<input type=\"checkbox\" name=\"project[enabled_module_names][]\" id=\"project_enabled_module_names_issue_tracking\" value=\"issue_tracking\" checked=\"checked\">",
+  "page": "/projects/new?parent_id=demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_enabled_module_names_time_tracking"
+  },
+  "tag": "input",
+  "text": "time_tracking",
+  "html": "<input type=\"checkbox\" name=\"project[enabled_module_names][]\" id=\"project_enabled_module_names_time_tracking\" value=\"time_tracking\" checked=\"checked\">",
+  "page": "/projects/new?parent_id=demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_enabled_module_names_news"
+  },
+  "tag": "input",
+  "text": "news",
+  "html": "<input type=\"checkbox\" name=\"project[enabled_module_names][]\" id=\"project_enabled_module_names_news\" value=\"news\" checked=\"checked\">",
+  "page": "/projects/new?parent_id=demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_enabled_module_names_documents"
+  },
+  "tag": "input",
+  "text": "documents",
+  "html": "<input type=\"checkbox\" name=\"project[enabled_module_names][]\" id=\"project_enabled_module_names_documents\" value=\"documents\" checked=\"checked\">",
+  "page": "/projects/new?parent_id=demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_enabled_module_names_files"
+  },
+  "tag": "input",
+  "text": "files",
+  "html": "<input type=\"checkbox\" name=\"project[enabled_module_names][]\" id=\"project_enabled_module_names_files\" value=\"files\" checked=\"checked\">",
+  "page": "/projects/new?parent_id=demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_enabled_module_names_wiki"
+  },
+  "tag": "input",
+  "text": "wiki",
+  "html": "<input type=\"checkbox\" name=\"project[enabled_module_names][]\" id=\"project_enabled_module_names_wiki\" value=\"wiki\" checked=\"checked\">",
+  "page": "/projects/new?parent_id=demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_enabled_module_names_repository"
+  },
+  "tag": "input",
+  "text": "repository",
+  "html": "<input type=\"checkbox\" name=\"project[enabled_module_names][]\" id=\"project_enabled_module_names_repository\" value=\"repository\" checked=\"checked\">",
+  "page": "/projects/new?parent_id=demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_enabled_module_names_boards"
+  },
+  "tag": "input",
+  "text": "boards",
+  "html": "<input type=\"checkbox\" name=\"project[enabled_module_names][]\" id=\"project_enabled_module_names_boards\" value=\"boards\" checked=\"checked\">",
+  "page": "/projects/new?parent_id=demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_enabled_module_names_calendar"
+  },
+  "tag": "input",
+  "text": "calendar",
+  "html": "<input type=\"checkbox\" name=\"project[enabled_module_names][]\" id=\"project_enabled_module_names_calendar\" value=\"calendar\" checked=\"checked\">",
+  "page": "/projects/new?parent_id=demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "project_enabled_module_names_gantt"
+  },
+  "tag": "input",
+  "text": "gantt",
+  "html": "<input type=\"checkbox\" name=\"project[enabled_module_names][]\" id=\"project_enabled_module_names_gantt\" value=\"gantt\" checked=\"checked\">",
+  "page": "/projects/new?parent_id=demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"commit\"]"
+  },
+  "tag": "input",
+  "text": "Create",
+  "html": "<input type=\"submit\" name=\"commit\" value=\"Create\" data-disable-with=\"Create\">",
+  "page": "/projects/new?parent_id=demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"continue\"]"
+  },
+  "tag": "input",
+  "text": "Create and add another",
+  "html": "<input type=\"submit\" name=\"continue\" value=\"Create and add another\" data-disable-with=\"Create and add another\">",
+  "page": "/projects/new?parent_id=demo",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/issues/report/tracker",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/issues/report/tracker",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb_status_id"
+  },
+  "tag": "input",
+  "text": "status_id",
+  "html": "<input checked=\"checked\" id=\"cb_status_id\" name=\"f[]\" value=\"status_id\" type=\"checkbox\">",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "operators_status_id"
+  },
+  "tag": "select",
+  "text": "open\nis\nis not\nclosed\nany",
+  "html": "<select id=\"operators_status_id\" name=\"op[status_id]\"><option value=\"o\">open</option><option value=\"=\">is</option><option value=\"!\">is not</option><option value=\"c\">closed</option><option value=\"*\">any</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"op[status_id]\"]"
+  },
+  "tag": "select",
+  "text": "open\nis\nis not\nclosed\nany",
+  "html": "<select id=\"operators_status_id\" name=\"op[status_id]\"><option value=\"o\">open</option><option value=\"=\">is</option><option value=\"!\">is not</option><option value=\"c\">closed</option><option value=\"*\">any</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb_tracker_id"
+  },
+  "tag": "input",
+  "text": "tracker_id",
+  "html": "<input checked=\"checked\" id=\"cb_tracker_id\" name=\"f[]\" value=\"tracker_id\" type=\"checkbox\">",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "operators_tracker_id"
+  },
+  "tag": "select",
+  "text": "is\nis not",
+  "html": "<select id=\"operators_tracker_id\" name=\"op[tracker_id]\"><option value=\"=\">is</option><option value=\"!\">is not</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"op[tracker_id]\"]"
+  },
+  "tag": "select",
+  "text": "is\nis not",
+  "html": "<select id=\"operators_tracker_id\" name=\"op[tracker_id]\"><option value=\"=\">is</option><option value=\"!\">is not</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "values_tracker_id_1"
+  },
+  "tag": "select",
+  "text": "Bug\nFeature\nSupport",
+  "html": "<select class=\"value\" id=\"values_tracker_id_1\" name=\"v[tracker_id][]\"><option value=\"1\">Bug</option><option value=\"2\">Feature</option><option value=\"3\">Support</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"v[tracker_id][]\"]"
+  },
+  "tag": "select",
+  "text": "Bug\nFeature\nSupport",
+  "html": "<select class=\"value\" id=\"values_tracker_id_1\" name=\"v[tracker_id][]\"><option value=\"1\">Bug</option><option value=\"2\">Feature</option><option value=\"3\">Support</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "add_filter_select"
+  },
+  "tag": "select",
+  "text": "Status\nTracker\nPriority\nAuthor\nAssignee\nTarget version\nCateg",
+  "html": "<select id=\"add_filter_select\"><option value=\"\">&nbsp;</option>\n<option value=\"status_id\" disabled=\"disabled\">Status</option>\n<option value=\"tracker_id\" disabled=\"disabled\">Tracker</option>\n<option value=\"priority_id\">Priority</option>\n<option value=\"author_id\">Author</option>\n<option value=\"assigne",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "check_all"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"checkbox\" name=\"check_all\" id=\"check_all\" value=\"\" class=\"toggle-selection\" title=\"Check all/Uncheck all\">",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"check_all\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"checkbox\" name=\"check_all\" id=\"check_all\" value=\"\" class=\"toggle-selection\" title=\"Check all/Uncheck all\">",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"ids[]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"ids[]\" value=\"1\">",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb_status_id"
+  },
+  "tag": "input",
+  "text": "status_id",
+  "html": "<input checked=\"checked\" id=\"cb_status_id\" name=\"f[]\" value=\"status_id\" type=\"checkbox\">",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "operators_status_id"
+  },
+  "tag": "select",
+  "text": "open\nis\nis not\nclosed\nany",
+  "html": "<select id=\"operators_status_id\" name=\"op[status_id]\"><option value=\"o\">open</option><option value=\"=\">is</option><option value=\"!\">is not</option><option value=\"c\">closed</option><option value=\"*\">any</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"op[status_id]\"]"
+  },
+  "tag": "select",
+  "text": "open\nis\nis not\nclosed\nany",
+  "html": "<select id=\"operators_status_id\" name=\"op[status_id]\"><option value=\"o\">open</option><option value=\"=\">is</option><option value=\"!\">is not</option><option value=\"c\">closed</option><option value=\"*\">any</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb_tracker_id"
+  },
+  "tag": "input",
+  "text": "tracker_id",
+  "html": "<input checked=\"checked\" id=\"cb_tracker_id\" name=\"f[]\" value=\"tracker_id\" type=\"checkbox\">",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "operators_tracker_id"
+  },
+  "tag": "select",
+  "text": "is\nis not",
+  "html": "<select id=\"operators_tracker_id\" name=\"op[tracker_id]\"><option value=\"=\">is</option><option value=\"!\">is not</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"op[tracker_id]\"]"
+  },
+  "tag": "select",
+  "text": "is\nis not",
+  "html": "<select id=\"operators_tracker_id\" name=\"op[tracker_id]\"><option value=\"=\">is</option><option value=\"!\">is not</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "values_tracker_id_1"
+  },
+  "tag": "select",
+  "text": "Bug\nFeature\nSupport",
+  "html": "<select class=\"value\" id=\"values_tracker_id_1\" name=\"v[tracker_id][]\"><option value=\"1\">Bug</option><option value=\"2\">Feature</option><option value=\"3\">Support</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"v[tracker_id][]\"]"
+  },
+  "tag": "select",
+  "text": "Bug\nFeature\nSupport",
+  "html": "<select class=\"value\" id=\"values_tracker_id_1\" name=\"v[tracker_id][]\"><option value=\"1\">Bug</option><option value=\"2\">Feature</option><option value=\"3\">Support</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "add_filter_select"
+  },
+  "tag": "select",
+  "text": "Status\nTracker\nPriority\nAuthor\nAssignee\nTarget version\nCateg",
+  "html": "<select id=\"add_filter_select\"><option value=\"\">&nbsp;</option>\n<option value=\"status_id\" disabled=\"disabled\">Status</option>\n<option value=\"tracker_id\" disabled=\"disabled\">Tracker</option>\n<option value=\"priority_id\">Priority</option>\n<option value=\"author_id\">Author</option>\n<option value=\"assigne",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb_status_id"
+  },
+  "tag": "input",
+  "text": "status_id",
+  "html": "<input checked=\"checked\" id=\"cb_status_id\" name=\"f[]\" value=\"status_id\" type=\"checkbox\">",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "operators_status_id"
+  },
+  "tag": "select",
+  "text": "open\nis\nis not\nclosed\nany",
+  "html": "<select id=\"operators_status_id\" name=\"op[status_id]\"><option value=\"o\">open</option><option value=\"=\">is</option><option value=\"!\">is not</option><option value=\"c\">closed</option><option value=\"*\">any</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"op[status_id]\"]"
+  },
+  "tag": "select",
+  "text": "open\nis\nis not\nclosed\nany",
+  "html": "<select id=\"operators_status_id\" name=\"op[status_id]\"><option value=\"o\">open</option><option value=\"=\">is</option><option value=\"!\">is not</option><option value=\"c\">closed</option><option value=\"*\">any</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb_tracker_id"
+  },
+  "tag": "input",
+  "text": "tracker_id",
+  "html": "<input checked=\"checked\" id=\"cb_tracker_id\" name=\"f[]\" value=\"tracker_id\" type=\"checkbox\">",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "operators_tracker_id"
+  },
+  "tag": "select",
+  "text": "is\nis not",
+  "html": "<select id=\"operators_tracker_id\" name=\"op[tracker_id]\"><option value=\"=\">is</option><option value=\"!\">is not</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"op[tracker_id]\"]"
+  },
+  "tag": "select",
+  "text": "is\nis not",
+  "html": "<select id=\"operators_tracker_id\" name=\"op[tracker_id]\"><option value=\"=\">is</option><option value=\"!\">is not</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "values_tracker_id_1"
+  },
+  "tag": "select",
+  "text": "Bug\nFeature\nSupport",
+  "html": "<select class=\"value\" id=\"values_tracker_id_1\" name=\"v[tracker_id][]\"><option value=\"1\">Bug</option><option value=\"2\">Feature</option><option value=\"3\">Support</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"v[tracker_id][]\"]"
+  },
+  "tag": "select",
+  "text": "Bug\nFeature\nSupport",
+  "html": "<select class=\"value\" id=\"values_tracker_id_1\" name=\"v[tracker_id][]\"><option value=\"1\">Bug</option><option value=\"2\">Feature</option><option value=\"3\">Support</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "add_filter_select"
+  },
+  "tag": "select",
+  "text": "Status\nTracker\nPriority\nAuthor\nAssignee\nTarget version\nCateg",
+  "html": "<select id=\"add_filter_select\"><option value=\"\">&nbsp;</option>\n<option value=\"status_id\" disabled=\"disabled\">Status</option>\n<option value=\"tracker_id\" disabled=\"disabled\">Tracker</option>\n<option value=\"priority_id\">Priority</option>\n<option value=\"author_id\">Author</option>\n<option value=\"assigne",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "check_all"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"checkbox\" name=\"check_all\" id=\"check_all\" value=\"\" class=\"toggle-selection\" title=\"Check all/Uncheck all\">",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"check_all\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"checkbox\" name=\"check_all\" id=\"check_all\" value=\"\" class=\"toggle-selection\" title=\"Check all/Uncheck all\">",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"ids[]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"ids[]\" value=\"1\">",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb_status_id"
+  },
+  "tag": "input",
+  "text": "status_id",
+  "html": "<input checked=\"checked\" id=\"cb_status_id\" name=\"f[]\" value=\"status_id\" type=\"checkbox\">",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "operators_status_id"
+  },
+  "tag": "select",
+  "text": "open\nis\nis not\nclosed\nany",
+  "html": "<select id=\"operators_status_id\" name=\"op[status_id]\"><option value=\"o\">open</option><option value=\"=\">is</option><option value=\"!\">is not</option><option value=\"c\">closed</option><option value=\"*\">any</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"op[status_id]\"]"
+  },
+  "tag": "select",
+  "text": "open\nis\nis not\nclosed\nany",
+  "html": "<select id=\"operators_status_id\" name=\"op[status_id]\"><option value=\"o\">open</option><option value=\"=\">is</option><option value=\"!\">is not</option><option value=\"c\">closed</option><option value=\"*\">any</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb_tracker_id"
+  },
+  "tag": "input",
+  "text": "tracker_id",
+  "html": "<input checked=\"checked\" id=\"cb_tracker_id\" name=\"f[]\" value=\"tracker_id\" type=\"checkbox\">",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "operators_tracker_id"
+  },
+  "tag": "select",
+  "text": "is\nis not",
+  "html": "<select id=\"operators_tracker_id\" name=\"op[tracker_id]\"><option value=\"=\">is</option><option value=\"!\">is not</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"op[tracker_id]\"]"
+  },
+  "tag": "select",
+  "text": "is\nis not",
+  "html": "<select id=\"operators_tracker_id\" name=\"op[tracker_id]\"><option value=\"=\">is</option><option value=\"!\">is not</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "values_tracker_id_1"
+  },
+  "tag": "select",
+  "text": "Bug\nFeature\nSupport",
+  "html": "<select class=\"value\" id=\"values_tracker_id_1\" name=\"v[tracker_id][]\"><option value=\"1\">Bug</option><option value=\"2\">Feature</option><option value=\"3\">Support</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"v[tracker_id][]\"]"
+  },
+  "tag": "select",
+  "text": "Bug\nFeature\nSupport",
+  "html": "<select class=\"value\" id=\"values_tracker_id_1\" name=\"v[tracker_id][]\"><option value=\"1\">Bug</option><option value=\"2\">Feature</option><option value=\"3\">Support</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "add_filter_select"
+  },
+  "tag": "select",
+  "text": "Status\nTracker\nPriority\nAuthor\nAssignee\nTarget version\nCateg",
+  "html": "<select id=\"add_filter_select\"><option value=\"\">&nbsp;</option>\n<option value=\"status_id\" disabled=\"disabled\">Status</option>\n<option value=\"tracker_id\" disabled=\"disabled\">Tracker</option>\n<option value=\"priority_id\">Priority</option>\n<option value=\"author_id\">Author</option>\n<option value=\"assigne",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb_status_id"
+  },
+  "tag": "input",
+  "text": "status_id",
+  "html": "<input checked=\"checked\" id=\"cb_status_id\" name=\"f[]\" value=\"status_id\" type=\"checkbox\">",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "operators_status_id"
+  },
+  "tag": "select",
+  "text": "open\nis\nis not\nclosed\nany",
+  "html": "<select id=\"operators_status_id\" name=\"op[status_id]\"><option value=\"o\">open</option><option value=\"=\">is</option><option value=\"!\">is not</option><option value=\"c\">closed</option><option value=\"*\">any</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"op[status_id]\"]"
+  },
+  "tag": "select",
+  "text": "open\nis\nis not\nclosed\nany",
+  "html": "<select id=\"operators_status_id\" name=\"op[status_id]\"><option value=\"o\">open</option><option value=\"=\">is</option><option value=\"!\">is not</option><option value=\"c\">closed</option><option value=\"*\">any</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb_tracker_id"
+  },
+  "tag": "input",
+  "text": "tracker_id",
+  "html": "<input checked=\"checked\" id=\"cb_tracker_id\" name=\"f[]\" value=\"tracker_id\" type=\"checkbox\">",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "operators_tracker_id"
+  },
+  "tag": "select",
+  "text": "is\nis not",
+  "html": "<select id=\"operators_tracker_id\" name=\"op[tracker_id]\"><option value=\"=\">is</option><option value=\"!\">is not</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"op[tracker_id]\"]"
+  },
+  "tag": "select",
+  "text": "is\nis not",
+  "html": "<select id=\"operators_tracker_id\" name=\"op[tracker_id]\"><option value=\"=\">is</option><option value=\"!\">is not</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "values_tracker_id_1"
+  },
+  "tag": "select",
+  "text": "Bug\nFeature\nSupport",
+  "html": "<select class=\"value\" id=\"values_tracker_id_1\" name=\"v[tracker_id][]\"><option value=\"1\">Bug</option><option value=\"2\">Feature</option><option value=\"3\">Support</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"v[tracker_id][]\"]"
+  },
+  "tag": "select",
+  "text": "Bug\nFeature\nSupport",
+  "html": "<select class=\"value\" id=\"values_tracker_id_1\" name=\"v[tracker_id][]\"><option value=\"1\">Bug</option><option value=\"2\">Feature</option><option value=\"3\">Support</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "add_filter_select"
+  },
+  "tag": "select",
+  "text": "Status\nTracker\nPriority\nAuthor\nAssignee\nTarget version\nCateg",
+  "html": "<select id=\"add_filter_select\"><option value=\"\">&nbsp;</option>\n<option value=\"status_id\" disabled=\"disabled\">Status</option>\n<option value=\"tracker_id\" disabled=\"disabled\">Tracker</option>\n<option value=\"priority_id\">Priority</option>\n<option value=\"author_id\">Author</option>\n<option value=\"assigne",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb_status_id"
+  },
+  "tag": "input",
+  "text": "status_id",
+  "html": "<input checked=\"checked\" id=\"cb_status_id\" name=\"f[]\" value=\"status_id\" type=\"checkbox\">",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "operators_status_id"
+  },
+  "tag": "select",
+  "text": "open\nis\nis not\nclosed\nany",
+  "html": "<select id=\"operators_status_id\" name=\"op[status_id]\"><option value=\"o\">open</option><option value=\"=\">is</option><option value=\"!\">is not</option><option value=\"c\">closed</option><option value=\"*\">any</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"op[status_id]\"]"
+  },
+  "tag": "select",
+  "text": "open\nis\nis not\nclosed\nany",
+  "html": "<select id=\"operators_status_id\" name=\"op[status_id]\"><option value=\"o\">open</option><option value=\"=\">is</option><option value=\"!\">is not</option><option value=\"c\">closed</option><option value=\"*\">any</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb_tracker_id"
+  },
+  "tag": "input",
+  "text": "tracker_id",
+  "html": "<input checked=\"checked\" id=\"cb_tracker_id\" name=\"f[]\" value=\"tracker_id\" type=\"checkbox\">",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "operators_tracker_id"
+  },
+  "tag": "select",
+  "text": "is\nis not",
+  "html": "<select id=\"operators_tracker_id\" name=\"op[tracker_id]\"><option value=\"=\">is</option><option value=\"!\">is not</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"op[tracker_id]\"]"
+  },
+  "tag": "select",
+  "text": "is\nis not",
+  "html": "<select id=\"operators_tracker_id\" name=\"op[tracker_id]\"><option value=\"=\">is</option><option value=\"!\">is not</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "values_tracker_id_1"
+  },
+  "tag": "select",
+  "text": "Bug\nFeature\nSupport",
+  "html": "<select class=\"value\" id=\"values_tracker_id_1\" name=\"v[tracker_id][]\"><option value=\"1\">Bug</option><option value=\"2\">Feature</option><option value=\"3\">Support</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"v[tracker_id][]\"]"
+  },
+  "tag": "select",
+  "text": "Bug\nFeature\nSupport",
+  "html": "<select class=\"value\" id=\"values_tracker_id_1\" name=\"v[tracker_id][]\"><option value=\"1\">Bug</option><option value=\"2\">Feature</option><option value=\"3\">Support</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "add_filter_select"
+  },
+  "tag": "select",
+  "text": "Status\nTracker\nPriority\nAuthor\nAssignee\nTarget version\nCateg",
+  "html": "<select id=\"add_filter_select\"><option value=\"\">&nbsp;</option>\n<option value=\"status_id\" disabled=\"disabled\">Status</option>\n<option value=\"tracker_id\" disabled=\"disabled\">Tracker</option>\n<option value=\"priority_id\">Priority</option>\n<option value=\"author_id\">Author</option>\n<option value=\"assigne",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=2",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb_status_id"
+  },
+  "tag": "input",
+  "text": "status_id",
+  "html": "<input checked=\"checked\" id=\"cb_status_id\" name=\"f[]\" value=\"status_id\" type=\"checkbox\">",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "operators_status_id"
+  },
+  "tag": "select",
+  "text": "open\nis\nis not\nclosed\nany",
+  "html": "<select id=\"operators_status_id\" name=\"op[status_id]\"><option value=\"o\">open</option><option value=\"=\">is</option><option value=\"!\">is not</option><option value=\"c\">closed</option><option value=\"*\">any</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"op[status_id]\"]"
+  },
+  "tag": "select",
+  "text": "open\nis\nis not\nclosed\nany",
+  "html": "<select id=\"operators_status_id\" name=\"op[status_id]\"><option value=\"o\">open</option><option value=\"=\">is</option><option value=\"!\">is not</option><option value=\"c\">closed</option><option value=\"*\">any</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb_tracker_id"
+  },
+  "tag": "input",
+  "text": "tracker_id",
+  "html": "<input checked=\"checked\" id=\"cb_tracker_id\" name=\"f[]\" value=\"tracker_id\" type=\"checkbox\">",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "operators_tracker_id"
+  },
+  "tag": "select",
+  "text": "is\nis not",
+  "html": "<select id=\"operators_tracker_id\" name=\"op[tracker_id]\"><option value=\"=\">is</option><option value=\"!\">is not</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"op[tracker_id]\"]"
+  },
+  "tag": "select",
+  "text": "is\nis not",
+  "html": "<select id=\"operators_tracker_id\" name=\"op[tracker_id]\"><option value=\"=\">is</option><option value=\"!\">is not</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "values_tracker_id_1"
+  },
+  "tag": "select",
+  "text": "Bug\nFeature\nSupport",
+  "html": "<select class=\"value\" id=\"values_tracker_id_1\" name=\"v[tracker_id][]\"><option value=\"1\">Bug</option><option value=\"2\">Feature</option><option value=\"3\">Support</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"v[tracker_id][]\"]"
+  },
+  "tag": "select",
+  "text": "Bug\nFeature\nSupport",
+  "html": "<select class=\"value\" id=\"values_tracker_id_1\" name=\"v[tracker_id][]\"><option value=\"1\">Bug</option><option value=\"2\">Feature</option><option value=\"3\">Support</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "add_filter_select"
+  },
+  "tag": "select",
+  "text": "Status\nTracker\nPriority\nAuthor\nAssignee\nTarget version\nCateg",
+  "html": "<select id=\"add_filter_select\"><option value=\"\">&nbsp;</option>\n<option value=\"status_id\" disabled=\"disabled\">Status</option>\n<option value=\"tracker_id\" disabled=\"disabled\">Tracker</option>\n<option value=\"priority_id\">Priority</option>\n<option value=\"author_id\">Author</option>\n<option value=\"assigne",
+  "page": "/projects/demo/issues?set_filter=1&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb_status_id"
+  },
+  "tag": "input",
+  "text": "status_id",
+  "html": "<input checked=\"checked\" id=\"cb_status_id\" name=\"f[]\" value=\"status_id\" type=\"checkbox\">",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "operators_status_id"
+  },
+  "tag": "select",
+  "text": "open\nis\nis not\nclosed\nany",
+  "html": "<select id=\"operators_status_id\" name=\"op[status_id]\"><option value=\"o\">open</option><option value=\"=\">is</option><option value=\"!\">is not</option><option value=\"c\">closed</option><option value=\"*\">any</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"op[status_id]\"]"
+  },
+  "tag": "select",
+  "text": "open\nis\nis not\nclosed\nany",
+  "html": "<select id=\"operators_status_id\" name=\"op[status_id]\"><option value=\"o\">open</option><option value=\"=\">is</option><option value=\"!\">is not</option><option value=\"c\">closed</option><option value=\"*\">any</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb_tracker_id"
+  },
+  "tag": "input",
+  "text": "tracker_id",
+  "html": "<input checked=\"checked\" id=\"cb_tracker_id\" name=\"f[]\" value=\"tracker_id\" type=\"checkbox\">",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "operators_tracker_id"
+  },
+  "tag": "select",
+  "text": "is\nis not",
+  "html": "<select id=\"operators_tracker_id\" name=\"op[tracker_id]\"><option value=\"=\">is</option><option value=\"!\">is not</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"op[tracker_id]\"]"
+  },
+  "tag": "select",
+  "text": "is\nis not",
+  "html": "<select id=\"operators_tracker_id\" name=\"op[tracker_id]\"><option value=\"=\">is</option><option value=\"!\">is not</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "values_tracker_id_1"
+  },
+  "tag": "select",
+  "text": "Bug\nFeature\nSupport",
+  "html": "<select class=\"value\" id=\"values_tracker_id_1\" name=\"v[tracker_id][]\"><option value=\"1\">Bug</option><option value=\"2\">Feature</option><option value=\"3\">Support</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"v[tracker_id][]\"]"
+  },
+  "tag": "select",
+  "text": "Bug\nFeature\nSupport",
+  "html": "<select class=\"value\" id=\"values_tracker_id_1\" name=\"v[tracker_id][]\"><option value=\"1\">Bug</option><option value=\"2\">Feature</option><option value=\"3\">Support</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "add_filter_select"
+  },
+  "tag": "select",
+  "text": "Status\nTracker\nPriority\nAuthor\nAssignee\nTarget version\nCateg",
+  "html": "<select id=\"add_filter_select\"><option value=\"\">&nbsp;</option>\n<option value=\"status_id\" disabled=\"disabled\">Status</option>\n<option value=\"tracker_id\" disabled=\"disabled\">Tracker</option>\n<option value=\"priority_id\">Priority</option>\n<option value=\"author_id\">Author</option>\n<option value=\"assigne",
+  "page": "/projects/demo/issues?set_filter=1&status_id=c&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb_status_id"
+  },
+  "tag": "input",
+  "text": "status_id",
+  "html": "<input checked=\"checked\" id=\"cb_status_id\" name=\"f[]\" value=\"status_id\" type=\"checkbox\">",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "operators_status_id"
+  },
+  "tag": "select",
+  "text": "open\nis\nis not\nclosed\nany",
+  "html": "<select id=\"operators_status_id\" name=\"op[status_id]\"><option value=\"o\">open</option><option value=\"=\">is</option><option value=\"!\">is not</option><option value=\"c\">closed</option><option value=\"*\">any</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"op[status_id]\"]"
+  },
+  "tag": "select",
+  "text": "open\nis\nis not\nclosed\nany",
+  "html": "<select id=\"operators_status_id\" name=\"op[status_id]\"><option value=\"o\">open</option><option value=\"=\">is</option><option value=\"!\">is not</option><option value=\"c\">closed</option><option value=\"*\">any</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb_tracker_id"
+  },
+  "tag": "input",
+  "text": "tracker_id",
+  "html": "<input checked=\"checked\" id=\"cb_tracker_id\" name=\"f[]\" value=\"tracker_id\" type=\"checkbox\">",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "operators_tracker_id"
+  },
+  "tag": "select",
+  "text": "is\nis not",
+  "html": "<select id=\"operators_tracker_id\" name=\"op[tracker_id]\"><option value=\"=\">is</option><option value=\"!\">is not</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"op[tracker_id]\"]"
+  },
+  "tag": "select",
+  "text": "is\nis not",
+  "html": "<select id=\"operators_tracker_id\" name=\"op[tracker_id]\"><option value=\"=\">is</option><option value=\"!\">is not</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "values_tracker_id_1"
+  },
+  "tag": "select",
+  "text": "Bug\nFeature\nSupport",
+  "html": "<select class=\"value\" id=\"values_tracker_id_1\" name=\"v[tracker_id][]\"><option value=\"1\">Bug</option><option value=\"2\">Feature</option><option value=\"3\">Support</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"v[tracker_id][]\"]"
+  },
+  "tag": "select",
+  "text": "Bug\nFeature\nSupport",
+  "html": "<select class=\"value\" id=\"values_tracker_id_1\" name=\"v[tracker_id][]\"><option value=\"1\">Bug</option><option value=\"2\">Feature</option><option value=\"3\">Support</option></select>",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "add_filter_select"
+  },
+  "tag": "select",
+  "text": "Status\nTracker\nPriority\nAuthor\nAssignee\nTarget version\nCateg",
+  "html": "<select id=\"add_filter_select\"><option value=\"\">&nbsp;</option>\n<option value=\"status_id\" disabled=\"disabled\">Status</option>\n<option value=\"tracker_id\" disabled=\"disabled\">Tracker</option>\n<option value=\"priority_id\">Priority</option>\n<option value=\"author_id\">Author</option>\n<option value=\"assigne",
+  "page": "/projects/demo/issues?set_filter=1&status_id=%2A&tracker_id=3",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "q"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"q\" id=\"q\" size=\"20\" class=\"small\" accesskey=\"f\" data-auto-complete=\"true\">",
+  "page": "/projects/demo/issues?set_filter=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "new-object"
+  },
+  "tag": "a",
+  "text": "+",
+  "html": "<a onclick=\"toggleNewObjectDropdown(); return false;\" id=\"new-object\" class=\"new-object\" href=\"#\"> + </a>",
+  "page": "/projects/demo/issues?set_filter=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "cb_status_id"
+  },
+  "tag": "input",
+  "text": "status_id",
+  "html": "<input checked=\"checked\" id=\"cb_status_id\" name=\"f[]\" value=\"status_id\" type=\"checkbox\">",
+  "page": "/projects/demo/issues?set_filter=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "operators_status_id"
+  },
+  "tag": "select",
+  "text": "open\nis\nis not\nclosed\nany",
+  "html": "<select id=\"operators_status_id\" name=\"op[status_id]\"><option value=\"o\">open</option><option value=\"=\">is</option><option value=\"!\">is not</option><option value=\"c\">closed</option><option value=\"*\">any</option></select>",
+  "page": "/projects/demo/issues?set_filter=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"op[status_id]\"]"
+  },
+  "tag": "select",
+  "text": "open\nis\nis not\nclosed\nany",
+  "html": "<select id=\"operators_status_id\" name=\"op[status_id]\"><option value=\"o\">open</option><option value=\"=\">is</option><option value=\"!\">is not</option><option value=\"c\">closed</option><option value=\"*\">any</option></select>",
+  "page": "/projects/demo/issues?set_filter=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "add_filter_select"
+  },
+  "tag": "select",
+  "text": "Status\nTracker\nPriority\nAuthor\nAssignee\nTarget version\nCateg",
+  "html": "<select id=\"add_filter_select\"><option value=\"\">&nbsp;</option>\n<option value=\"status_id\" disabled=\"disabled\">Status</option>\n<option value=\"tracker_id\">Tracker</option>\n<option value=\"priority_id\">Priority</option>\n<option value=\"author_id\">Author</option>\n<option value=\"assigned_to_id\">Assignee</o",
+  "page": "/projects/demo/issues?set_filter=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "check_all"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"checkbox\" name=\"check_all\" id=\"check_all\" value=\"\" class=\"toggle-selection\" title=\"Check all/Uncheck all\">",
+  "page": "/projects/demo/issues?set_filter=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"check_all\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"checkbox\" name=\"check_all\" id=\"check_all\" value=\"\" class=\"toggle-selection\" title=\"Check all/Uncheck all\">",
+  "page": "/projects/demo/issues?set_filter=1",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"ids[]\"]"
+  },
+  "tag": "input",
+  "text": "1",
+  "html": "<input type=\"checkbox\" name=\"ids[]\" value=\"1\">",
+  "page": "/projects/demo/issues?set_filter=1",
+  "count_after": 1
+ }
+]

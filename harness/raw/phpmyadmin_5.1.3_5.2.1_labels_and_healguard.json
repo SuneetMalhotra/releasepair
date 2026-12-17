@@ -1,0 +1,53 @@
+{
+ "healguard_version": "0.2.0",
+ "rows": [
+  {
+   "id": "php513_001",
+   "locator": "select_collation_connection",
+   "score": 0.7999034947834223,
+   "original": "combobox \"server connection collation:\"",
+   "picked": "combobox \"server connection collation:\"",
+   "provisional_label": "correct",
+   "healguard": "uncertain",
+   "reasons": [
+    "same role and name, but page context (heading/container/label) changed"
+   ]
+  },
+  {
+   "id": "php513_002",
+   "locator": "sel-lang",
+   "score": 0.7852534745955799,
+   "original": "combobox \"language\"",
+   "picked": "combobox \"language\"",
+   "provisional_label": "correct",
+   "healguard": "uncertain",
+   "reasons": [
+    "same role and name, but page context (heading/container/label) changed"
+   ]
+  },
+  {
+   "id": "php513_003",
+   "locator": "dbStatsForm_checkall",
+   "score": 0.7504761904761905,
+   "original": "checkbox \"check all\"",
+   "picked": "checkbox \"information_schema\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "accessible name changed: \"check all\" -> \"information_schema\""
+   ]
+  },
+  {
+   "id": "php513_004",
+   "locator": "printView",
+   "score": 0.6857142857142857,
+   "original": "link \"print\"",
+   "picked": "link \"data dictionary\"",
+   "provisional_label": "wrong",
+   "healguard": "uncertain",
+   "reasons": [
+    "visible label changed: \"print\" -> \"data dictionary\", but the field name / link target is unchanged"
+   ]
+  }
+ ]
+}

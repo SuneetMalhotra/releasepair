@@ -1,0 +1,981 @@
+[ {
+  "id" : "gras9521_001",
+  "page" : "/admin/users",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Toggle menu\"]"
+  },
+  "before_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "toggle menu",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "toggle menu" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "toggle top search bar" ],
+    "box" : {
+      "x" : 0.0125,
+      "y" : 0.06340819022457067,
+      "w" : 0.01875,
+      "h" : 0.031704095112285335
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-w7mcn5" ],
+      "attrs" : {
+        "aria-label" : "Toggle menu",
+        "tabindex" : "0"
+      },
+      "depth" : 8,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<button aria-label=\"Toggle menu\" class=\"css-w7mcn5\" tabindex=\"0\"><div class=\"css-wf08df-Icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" class=\"css-hj6vlq\"><path d=\"M3,8H21a1,1,0,0,0,0-2H3A1,1,0,0,0,3,8Zm18,8H3a1,1,0,0,0,0,2H21a1,1,0,0,0,0-2Zm0-5H3a1,1,0,0,0,0,2H21a1,1,0,0,0,0-2Z\"></path></svg></div></button>",
+  "url_after" : "http://127.0.0.1:3002/admin/users",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<button class=\"css-y0lyzx-button\" type=\"button\" aria-label=\"Delete user \" aria-disabled=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"14\" height=\"14\" class=\"css-qm66x3-Icon\"><path d=\"M13.41,12l4.3-4.29a1,1,0,1,0-1.42-1.42L12,10.59,7.71,6.29A1,1,0,0,0,6.29,7.71L10.59,12l-4.3,4.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0L12,13.41l4.29,4.3a1,1,0,0,0,1.42,0,1,1,0,0,0,0-1.42Z\"></path></svg></button>",
+  "after_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "delete user",
+    "text" : "",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "users",
+    "container" : "tr: | admin | admin@localhost | | never | admin | | |",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "delete user" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.9214111328125,
+      "y" : 0.38715736459709377,
+      "w" : 0.0203125,
+      "h" : 0.031704095112285335
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-y0lyzx-button" ],
+      "attrs" : {
+        "type" : "button",
+        "aria-label" : "Delete user ",
+        "aria-disabled" : "false",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 18,
+      "siblingIndex" : 0,
+      "parentTag" : "td"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.8322478991596639,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"button.css-y0lyzx-button\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "gras9521_002",
+  "page" : "/dashboard/new",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Add new panel\"]"
+  },
+  "before_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "add new panel",
+    "text" : "add visualization",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "start your new dashboard by adding a visualization",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "add new panel", "add visualization" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "add new row", "add new panel from panel library" ],
+    "box" : {
+      "x" : 0.4108642578125,
+      "y" : 0.4663143989431968,
+      "w" : 0.178271484375,
+      "h" : 0.06340819022457067
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-ilwy33-button" ],
+      "attrs" : {
+        "type" : "button",
+        "aria-label" : "Add new panel"
+      },
+      "depth" : 16,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<button class=\"css-ilwy33-button\" type=\"button\" aria-label=\"Add new panel\"><div class=\"css-wf08df-Icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" class=\"css-ln3h1p\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"></path></svg></div><span class=\"css-1mhnkuh\">Add visualization</span></button>",
+  "url_after" : "http://127.0.0.1:3002/dashboard/new?from=now-6h&to=now&timezone=browser",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<button class=\"css-12jyywo-button\" type=\"button\" data-testid=\"data-testid Create new panel button\" aria-disabled=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-9rf7kl-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"></path></svg><span class=\"css-1riaxdn\">Add visualization</span></button>",
+  "after_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "add visualization",
+    "text" : "add visualization",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "start your new dashboard by adding a visualization",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "add visualization" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.4092529296875,
+      "y" : 0.5297225891677675,
+      "w" : 0.18148193359375,
+      "h" : 0.06340819022457067
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-12jyywo-button" ],
+      "attrs" : {
+        "type" : "button",
+        "data-testid" : "data-testid Create new panel button",
+        "aria-disabled" : "false",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 17,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.8976190476190476,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"button.css-12jyywo-button\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "gras9521_003",
+  "page" : "/dashboard/new",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Add new row\"]"
+  },
+  "before_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "add new row",
+    "text" : "add row",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "add a row",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "add new row", "add row" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "add new panel from panel library" ],
+    "box" : {
+      "x" : 0.26483154296875,
+      "y" : 0.7516512549537648,
+      "w" : 0.088134765625,
+      "h" : 0.04227212681638045
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-8ebk77-button" ],
+      "attrs" : {
+        "type" : "button",
+        "aria-label" : "Add new row"
+      },
+      "depth" : 17,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<button class=\"css-8ebk77-button\" type=\"button\" aria-label=\"Add new row\"><div class=\"css-wf08df-Icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" class=\"css-1gebccs\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"></path></svg></div><span class=\"css-1mhnkuh\">Add row</span></button>",
+  "url_after" : "http://127.0.0.1:3002/dashboard/new?from=now-6h&to=now&timezone=browser",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<button class=\"css-1djpn7e-button\" type=\"button\" data-testid=\"data-testid Add a panel from the panel library button\" aria-disabled=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16\" class=\"css-74awvt-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"></path></svg><span class=\"css-1riaxdn\">Add library panel</span></button>",
+  "after_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "add library panel",
+    "text" : "add library panel",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "import panel",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "add library panel" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.25086669921875,
+      "y" : 0.8441215323645971,
+      "w" : 0.13809814453125,
+      "h" : 0.04227212681638045
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-1djpn7e-button" ],
+      "attrs" : {
+        "type" : "button",
+        "data-testid" : "data-testid Add a panel from the panel library button",
+        "aria-disabled" : "false",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 18,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.8119047619047619,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"div.css-titis8 > button.css-1djpn7e-button[aria-disabled='false'][type='button'][data-testid='data-testid Add a panel from the panel library button']\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "gras9521_004",
+  "page" : "/dashboard/new",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Add new panel from panel library\"]"
+  },
+  "before_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "add new panel from panel library",
+    "text" : "import library panel",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "import panel",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "add new panel from panel library", "import library panel" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "add new row" ],
+    "box" : {
+      "x" : 0.59337158203125,
+      "y" : 0.7516512549537648,
+      "w" : 0.14837646484375,
+      "h" : 0.04227212681638045
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-8ebk77-button" ],
+      "attrs" : {
+        "type" : "button",
+        "aria-label" : "Add new panel from panel library"
+      },
+      "depth" : 17,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<button class=\"css-8ebk77-button\" type=\"button\" aria-label=\"Add new panel from panel library\"><div class=\"css-wf08df-Icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" class=\"css-1gebccs\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"></path></svg></div><span class=\"css-1mhnkuh\">Import library panel</span></button>",
+  "url_after" : "http://127.0.0.1:3002/dashboard/new?from=now-6h&to=now&timezone=browser",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<button class=\"css-1djpn7e-button\" type=\"button\" data-testid=\"data-testid Add a panel from the panel library button\" aria-disabled=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16\" class=\"css-74awvt-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"></path></svg><span class=\"css-1riaxdn\">Add library panel</span></button>",
+  "after_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "add library panel",
+    "text" : "add library panel",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "import panel",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "add library panel" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.25086669921875,
+      "y" : 0.8441215323645971,
+      "w" : 0.13809814453125,
+      "h" : 0.04227212681638045
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-1djpn7e-button" ],
+      "attrs" : {
+        "type" : "button",
+        "data-testid" : "data-testid Add a panel from the panel library button",
+        "aria-disabled" : "false",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 18,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.871904761904762,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"div.css-titis8 > button.css-1djpn7e-button[aria-disabled='false'][type='button'][data-testid='data-testid Add a panel from the panel library button']\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "gras9521_005",
+  "page" : "/dashboards",
+  "locator" : {
+    "by" : "css",
+    "value" : "[data-testid=\"data-testid Search section\"]"
+  },
+  "before_fp" : {
+    "tag" : "div",
+    "role" : "",
+    "name" : "general",
+    "text" : "general",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "dashboards",
+    "container" : "",
+    "dupIndex" : 1,
+    "dupCount" : 6,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "general" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "new", "filter by tag starred sort", "filter by tag starred", "filter by tag", "starred", "sort", "general" ],
+    "box" : {
+      "x" : 0.221875,
+      "y" : 0.404227212681638,
+      "w" : 0.7453125,
+      "h" : 0.06340819022457067
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-p18gl4" ],
+      "attrs" : {
+        "data-testid" : "data-testid Search section"
+      },
+      "depth" : 15,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<div data-testid=\"data-testid Search section\" class=\"css-p18gl4\"><div class=\"css-1ssg86r\"><button type=\"button\" id=\"collapse-button-4\" class=\"css-1w3h79v\" aria-expanded=\"false\" aria-controls=\"collapse-content-4\" aria-labelledby=\"section-header-label-3\"><div class=\"css-wf08df-Icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" class=\"css-efgox9\"><path d=\"M17,9.17a1,1,0,0,0-1.41,0L12,12.71,8.46,9.17a1,1,0,0,0-1.41,0,1,1,0,0,0,0,1.42l4.24,4.24a1,1,0,0,0,1.42,0L17,10.59A1,1,0,0,0,17,9.17Z\"></path></svg></div></button><div class=\"css-k008qs\" id=\"collapse-label-4\" data-testid=\"data-testid Folder header General\"><div><label class=\"css-1rqe4y3\"><div class=\"css-1687z0r\"><input type=\"checkbox\" class=\"css-1quwxsq\" aria-label=\"Select folder\" value=\"\"><span class=\"css-10xnr05\"></span></div></label></div><div class=\"css-79a8\"><div class=\"css-wf08df-Icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" class=\"css-eyx4do\"><path d=\"M19,5.5H12.72l-.32-1a3,3,0,0,0-2.84-2H5a3,3,0,0,0-3,3v13a3,3,0,0,0,3,3H19a3,3,0,0,0,3-3V8.5A3,3,0,0,0,19,5.5Zm1,13a1,1,0,0,1-1,1H5a1,1,0,0,1-1-1V5.5a1,1,0,0,1,1-1H9.56a1,1,0,0,1,.95.68l.54,1.64A1,1,0,0,0,12,7.5h7a1,1,0,0,1,1,1Z\"></path></svg></div></div><div class=\"css-1dqbsig\"><span id=\"section-header-label-3\">General</span></div></div></div></div>",
+  "url_after" : "http://127.0.0.1:3002/dashboards",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<div class=\"css-7yrigi\" data-testid=\"data-testid radio-button\"><input type=\"radio\" class=\"css-18nv6l3\" id=\"option-folders-radiogroup-4\" name=\"radiogroup-1\" tabindex=\"0\" checked=\"\"><label class=\"css-18zk0h1\" for=\"option-folders-radiogroup-4\" title=\"View by folders\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16\" class=\"css-1d3xu67-Icon\"><path d=\"M19,5.5H12.72l-.32-1a3,3,0,0,0-2.84-2H5a3,3,0,0,0-3,3v13a3,3,0,0,0,3,3H19a3,3,0,0,0,3-3V8.5A3,3,0,0,0,19,5.5Zm1,13a1,1,0,0,1-1,1H5a1,1,0,0,1-1-1V5.5a1,1,0,0,1,1-1H9.56a1,1,0,0,1,.95.68l.54,1.64A1,1,0,0,0,12,7.5h7a1,1,0,0,1,1,1Z\"></path></svg> </label></div>",
+  "after_fp" : {
+    "tag" : "div",
+    "role" : "",
+    "name" : "",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "dashboards",
+    "container" : "",
+    "dupIndex" : 63,
+    "dupCount" : 132,
+    "icon" : "radiogroup-1",
+    "nearLabel" : "",
+    "altNames" : [ ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "view by folders", "view as list", "sort" ],
+    "box" : {
+      "x" : 0.70546875,
+      "y" : 0.30779392338177014,
+      "w" : 0.0421875,
+      "h" : 0.04227212681638045
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-7yrigi" ],
+      "attrs" : {
+        "data-testid" : "data-testid radio-button",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 17,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.8127472527472527,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"div.css-1k9yetg > div.css-7yrigi:nth-child(1)\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "gras9521_006",
+  "page" : "/explore",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Data source picker select container\"]"
+  },
+  "before_fp" : {
+    "tag" : "div",
+    "role" : "",
+    "name" : "data source picker select container",
+    "text" : "-- grafana --",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "nav:search links",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "data source picker select container", "-- grafana --" ],
+    "slot" : {
+      "index" : 2,
+      "count" : 15
+    },
+    "peerNames" : [ "-- grafana --" ],
+    "box" : {
+      "x" : 0.0125,
+      "y" : 0.1215323645970938,
+      "w" : 0.12181396484375,
+      "h" : 0.04227212681638045
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ ],
+      "attrs" : {
+        "aria-label" : "Data source picker select container"
+      },
+      "depth" : 18,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<div aria-label=\"Data source picker select container\"><div class=\"css-15fuo2f-input-wrapper ds-picker select-container css-1age63q\"><span id=\"react-select-2-live-region\" class=\"css-7pg0cj-a11yText\"></span><span aria-live=\"polite\" aria-atomic=\"false\" aria-relevant=\"additions text\" class=\"css-7pg0cj-a11yText\"></span><div class=\"css-1scgfe8\"><div class=\"css-1kl463j-grafana-select-value-container\"><div class=\"css-18bh10p-singleValue css-0\"><div class=\"css-4yn373\"><img class=\"css-14e3ffs\" src=\"public/img/icn-datasource.svg\" alt=\"-- Grafana --\"></div>-- Grafana --</div><div class=\" css-1exnbn8\" data-value=\"\"><input class=\"\" autocapitalize=\"none\" autocomplete=\"off\" autocorrect=\"off\" id=\"data-source-picker\" spellcheck=\"false\" tabindex=\"0\" type=\"text\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-label=\"Select a data source\" role=\"combobox\" value=\"\" style=\"color: inherit; background: 0px center; opacity: 1; width: 100%; grid-area: 1 / 2; font: inherit; min-width: 2px; border: 0px; margin: 0px; outline: 0px; padding: 0px;\"></div></div><div class=\"css-uvldi-input-suffix\"><div class=\"css-wf08df-Icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" class=\"css-eyx4do\"><path d=\"M17,9.17a1,1,0,0,0-1.41,0L12,12.71,8.46,9.17a1,1,0,0,0-1.41,0,1,1,0,0,0,0,1.42l4.24,4.24a1,1,0,0,0,1.42,0L17,10.59A1,1,0,0,0,17,9.17Z\"></path></svg></div></div></div></div></div>",
+  "url_after" : "http://127.0.0.1:3002/explore?schemaVersion=1&panes=%7B%22lzb%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%7D%7D&orgId=1",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<div style=\"overflow: visible; width: 0px; border: 3px solid red;\"><main class=\"css-1fqgh6j-exploreMain\" style=\"width: 1080px;\"><div><section class=\"css-1ijfwvk-panel-container\" aria-labelledby=\"_r1g_\" data-testid=\"data-testid Panel header Graph\" tabindex=\"0\" style=\"width: 1080px; height: 400px;\"><div class=\"css-ol7v04-panel-loading-bar-container\"></div><div class=\"css-19gv2o1-panel-header\" data-testid=\"header-container\" style=\"height: 32px; cursor: auto;\"><div class=\"css-biljvk-panel-title\"><h2 title=\"Graph\" id=\"_r1g_\" class=\"css-4sw7w0\">Graph</h2></div><div class=\"css-ab8yd1\" data-testid=\"title-items-container\"></div><div class=\"css-fie5ls-right-aligned-container\"><div class=\"css-197v5n4\"><div role=\"radiogroup\" class=\"css-1k9yetg\"><div class=\"css-7yrigi\" data-testid=\"data-testid radio-button\"><input type=\"radio\" class=\"css-18nv6l3\" id=\"option-lines-radiogroup-4\" name=\"radiogroup-4\" checked=\"\"><label class=\"css-wc6o3d\" for=\"option-lines-radiogroup-4\">Lines </label></div><div class=\"css-7yrigi\" data-testid=\"data-testid radio-button\"><input type=\"radio\" class=\"css-18nv6l3\" id=\"option-bars-radiogroup-4\" name=\"radiogroup-4\"><label class=\"css-wc6o3d\" for=\"option-bars-radiogroup-4\">Bars </label></div><div class=\"css-7yrigi\" data-testid=\"data-testid radio-button\"><input type=\"radio\" class=\"css-18nv6l3\" id=\"option-points-radiogroup-4\" name=\"radiogroup-4\"><label class=\"css-wc6o3d\" for=\"option-points-radiogroup-4\">Points </label></div><div class=\"css-7yrigi\" data-testid=\"data-testid radio-button\"><input type=\"radio\" class=\"css-18nv6l3\" id=\"option-stacked_lines-radiogroup-4\" name=\"radiogroup-4\"><label class=\"css-wc6o3d\" for=\"option-stacked_lines-radiogroup-4\">Stacked lines </label></div><div class=\"css-7yrigi\" data-testid=\"data-testid radio-button\"><input type=\"radio\" class=\"css-18nv6l3\" id=\"option-stacked_bars-radiogroup-4\" name=\"radiogroup-4\"><label class=\"css-wc6o3d\" for=\"option-stacked_bars-radiogroup-4\">Stacked bars </label></div></div></div></div></div><div id=\":r1f:\" data-testid=\"data-testid panel content\" class=\"css-kuoxoh-panel-content\" style=\"padding: 8px;\"><div style=\"display: flex; width: 1062px; height: 350px; flex-direction: column;\"><div class=\"css-157c53p\"><div style=\"position: relative;\"><div data-testid=\"uplot-main-div\"><div class=\"uplot u-hz\" tabindex=\"0\"><div class=\"u-wrap\" style=\"width: 1062px; height: 318px;\"><div class=\"u-under\" style=\"left: 25px; top: 8px; width: 1029px; height: 289px;\"></div><canvas width=\"1062\" height=\"318\"></canvas><div class=\"u-over\" style=\"left: 25px; top: 8px; width: 1029px; height: 289px;\"><div class=\"u-cursor-x u-off\" style=\"transform: translate(-10px, 0px);\"></div><div class=\"u-cursor-y u-off\" style=\"transform: translate(0px, -10px);\"></div><div class=\"u-select\"></div><div class=\"u-cursor-pt u-off\" style=\"width: 10px; height: 10px; margin-left: -5px; margin-top: -5px; border-width: 2.5px; transform: translate(-10px, -10px);\"></div></div><div class=\"u-axis\" style=\"top: 297px; height: 21px; left: 25px; width: 1029px;\"></div><div class=\"u-axis\" style=\"left: 0px; width: 25px; top: 8px; height: 289px;\"></div></div></div></div><div class=\"css-1gfkob0\"></div></div></div><div style=\"max-height: 35%;\"><div class=\"css-rzpihd\" style=\"position: relative; overflow: hidden; width: 100%; height: auto; min-height: 0px; max-height: 100%;\"><div class=\"scrollbar-view\" style=\"position: relative; overflow: scroll; margin-right: 0px; margin-bottom: 0px; max-height: calc(100% + 0px);\"><div class=\"css-4hqpog\"><div class=\"css-k008qs\"><ul class=\"css-14m29r0\"><li class=\"css-1baulvz\"><span class=\"css-eoftnt\"><div class=\"css-olan4g-LegendItemWrapper\" data-testid=\"data-testid VizLegend series A-series\"><div data-testid=\"series-icon\" class=\"css-1aj5l6t\" style=\"background: rgb(115, 191, 105); border-radius: 9999px;\"></div><button type=\"button\" class=\"css-1f8mf9c-LegendLabel\">A-series</button></div></span></li></ul></div></div></div><div class=\"track-horizontal\" style=\"position: absolute; height: 6px; display: none;\"><div class=\"thumb-horizontal\" style=\"position: relative; display: block; height: 100%;\"></div></div><div class=\"track-vertical\" style=\"position: absolute; width: 6px; display: none;\"><div class=\"thumb-vertical\" style=\"position: relative; display: block; width: 100%;\"></div></div></div></div></div></div></section></div><div><div class=\"css-1821gv5\"><section class=\"css-1ijfwvk-panel-container\" aria-labelledby=\"_r1i_\" data-testid=\"data-testid Panel header Table\" tabindex=\"0\" style=\"width: 1080px; height: 600px;\"><div class=\"css-ol7v04-panel-loading-bar-container\"></div><div class=\"css-19gv2o1-panel-header\" data-testid=\"header-container\" style=\"height: 32px; cursor: auto;\"><div class=\"css-biljvk-panel-title\"><h2 title=\"Table\" id=\"_r1i_\" class=\"css-4sw7w0\">Table</h2></div><div class=\"css-ab8yd1\" data-testid=\"title-items-container\"></div><div class=\"css-fie5ls-right-aligned-container\"></div></div><div id=\":r1h:\" data-testid=\"data-testid panel content\" class=\"css-kuoxoh-panel-content\" style=\"padding: 8px;\"><div role=\"table\" class=\"css-1d40qib\" aria-label=\"Explore Table\" style=\"width: 1062px; height: 550px;\"><div class=\"css-rzpihd\" style=\"position: relative; overflow: hidden; width: 100%; height: auto; min-height: 0px; max-height: 100%;\"><div class=\"scrollbar-view\" style=\"position: relative; overflow: scroll; margin-right: 0px; margin-bottom: 0px; max-height: calc(100% + 0px);\"><div class=\"css-1heoitu-tableContentWrapper\"><div role=\"rowgroup\" class=\"css-1y4sadw-row\"><div class=\"css-1kfgvg7-thead\" role=\"row\" aria-label=\"table header\" style=\"position: relative; width: 1062px;\"><div class=\"css-1plr551\" colspan=\"1\" role=\"columnheader\" style=\"position: absolute; top: 0px; left: 0px; width: 531px; user-select: auto; justify-content: flex-start;\"><button title=\"Toggle SortBy\" class=\"css-119zpr0\" style=\"cursor: pointer;\"><div>time</div></button><div draggable=\"false\" role=\"separator\" class=\"css-yupt2q-resizeHandle\" style=\"cursor: col-resize;\"></div></div><div class=\"css-1plr551\" colspan=\"1\" role=\"columnheader\" style=\"position: absolute; top: 0px; left: 531px; width: 531px; user-select: auto; justify-content: flex-end;\"><button title=\"Toggle SortBy\" class=\"css-119zpr0\" style=\"cursor: pointer;\"><div>A-series</div></button><div draggable=\"false\" role=\"separator\" class=\"css-yupt2q-resizeHandle\" style=\"cursor: col-resize;\"></div></div></div></div><div data-testid=\"data-testid table body\"><div class=\"css-rzpihd\" style=\"position: relative; overflow: hidden; width: 100%; height: auto; min-height: 0px; max-height: 100%;\"><div class=\"scrollbar-view\" style=\"position: relative; overflow: scroll; margin-right: 0px; margin-bottom: 0px; max-height: calc(100% + 0px);\"><div style=\"position: relative; height: 514px; width: 100%; will-change: transform; direction: ltr;\"><div style=\"height: 89762px; width: 100%;\"><div role=\"row\" class=\"css-8fjwhi-row\" style=\"position: absolute; width: 100%; left: 0px; top: 0px; height: 36px;\"><div role=\"cell\" class=\"css-1n7zhbc-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 0px; width: 531px; word-break: break-word; min-width: 531px; justify-content: flex-start; height: 36px;\">2026-12-16 15:06:43</div><div role=\"cell\" class=\"css-1rkhn60-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 531px; width: 531px; word-break: break-word; min-width: 531px; text-align: right; direction: rtl; unicode-bidi: plaintext; height: 36px;\">48.6</div></div><div role=\"row\" class=\"css-8fjwhi-row\" style=\"position: absolute; width: 100%; left: 0px; top: 36px; height: 36px;\"><div role=\"cell\" class=\"css-1n7zhbc-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 0px; width: 531px; word-break: break-word; min-width: 531px; justify-content: flex-start; height: 36px;\">2026-12-16 15:06:45</div><div role=\"cell\" class=\"css-1rkhn60-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 531px; width: 531px; word-break: break-word; min-width: 531px; text-align: right; direction: rtl; unicode-bidi: plaintext; height: 36px;\">48.8</div></div><div role=\"row\" class=\"css-8fjwhi-row\" style=\"position: absolute; width: 100%; left: 0px; top: 72px; height: 36px;\"><div role=\"cell\" class=\"css-1n7zhbc-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 0px; width: 531px; word-break: break-word; min-width: 531px; justify-content: flex-start; height: 36px;\">2026-12-16 15:06:47</div><div role=\"cell\" class=\"css-1rkhn60-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 531px; width: 531px; word-break: break-word; min-width: 531px; text-align: right; direction: rtl; unicode-bidi: plaintext; height: 36px;\">48.6</div></div><div role=\"row\" class=\"css-8fjwhi-row\" style=\"position: absolute; width: 100%; left: 0px; top: 108px; height: 36px;\"><div role=\"cell\" class=\"css-1n7zhbc-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 0px; width: 531px; word-break: break-word; min-width: 531px; justify-content: flex-start; height: 36px;\">2026-12-16 15:06:49</div><div role=\"cell\" class=\"css-1rkhn60-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 531px; width: 531px; word-break: break-word; min-width: 531px; text-align: right; direction: rtl; unicode-bidi: plaintext; height: 36px;\">48.4</div></div><div role=\"row\" class=\"css-8fjwhi-row\" style=\"position: absolute; width: 100%; left: 0px; top: 144px; height: 36px;\"><div role=\"cell\" class=\"css-1n7zhbc-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 0px; width: 531px; word-break: break-word; min-width: 531px; justify-content: flex-start; height: 36px;\">2026-12-16 15:06:51</div><div role=\"cell\" class=\"css-1rkhn60-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 531px; width: 531px; word-break: break-word; min-width: 531px; text-align: right; direction: rtl; unicode-bidi: plaintext; height: 36px;\">48.6</div></div><div role=\"row\" class=\"css-8fjwhi-row\" style=\"position: absolute; width: 100%; left: 0px; top: 180px; height: 36px;\"><div role=\"cell\" class=\"css-1n7zhbc-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 0px; width: 531px; word-break: break-word; min-width: 531px; justify-content: flex-start; height: 36px;\">2026-12-16 15:06:53</div><div role=\"cell\" class=\"css-1rkhn60-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 531px; width: 531px; word-break: break-word; min-width: 531px; text-align: right; direction: rtl; unicode-bidi: plaintext; height: 36px;\">48.5</div></div><div role=\"row\" class=\"css-8fjwhi-row\" style=\"position: absolute; width: 100%; left: 0px; top: 216px; height: 36px;\"><div role=\"cell\" class=\"css-1n7zhbc-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 0px; width: 531px; word-break: break-word; min-width: 531px; justify-content: flex-start; height: 36px;\">2026-12-16 15:06:55</div><div role=\"cell\" class=\"css-1rkhn60-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 531px; width: 531px; word-break: break-word; min-width: 531px; text-align: right; direction: rtl; unicode-bidi: plaintext; height: 36px;\">48.9</div></div><div role=\"row\" class=\"css-8fjwhi-row\" style=\"position: absolute; width: 100%; left: 0px; top: 252px; height: 36px;\"><div role=\"cell\" class=\"css-1n7zhbc-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 0px; width: 531px; word-break: break-word; min-width: 531px; justify-content: flex-start; height: 36px;\">2026-12-16 15:06:57</div><div role=\"cell\" class=\"css-1rkhn60-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 531px; width: 531px; word-break: break-word; min-width: 531px; text-align: right; direction: rtl; unicode-bidi: plaintext; height: 36px;\">48.4</div></div><div role=\"row\" class=\"css-8fjwhi-row\" style=\"position: absolute; width: 100%; left: 0px; top: 288px; height: 36px;\"><div role=\"cell\" class=\"css-1n7zhbc-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 0px; width: 531px; word-break: break-word; min-width: 531px; justify-content: flex-start; height: 36px;\">2026-12-16 15:06:59</div><div role=\"cell\" class=\"css-1rkhn60-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 531px; width: 531px; word-break: break-word; min-width: 531px; text-align: right; direction: rtl; unicode-bidi: plaintext; height: 36px;\">48.3</div></div><div role=\"row\" class=\"css-8fjwhi-row\" style=\"position: absolute; width: 100%; left: 0px; top: 324px; height: 36px;\"><div role=\"cell\" class=\"css-1n7zhbc-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 0px; width: 531px; word-break: break-word; min-width: 531px; justify-content: flex-start; height: 36px;\">2026-12-16 15:07:01</div><div role=\"cell\" class=\"css-1rkhn60-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 531px; width: 531px; word-break: break-word; min-width: 531px; text-align: right; direction: rtl; unicode-bidi: plaintext; height: 36px;\">48.7</div></div><div role=\"row\" class=\"css-8fjwhi-row\" style=\"position: absolute; width: 100%; left: 0px; top: 360px; height: 36px;\"><div role=\"cell\" class=\"css-1n7zhbc-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 0px; width: 531px; word-break: break-word; min-width: 531px; justify-content: flex-start; height: 36px;\">2026-12-16 15:07:03</div><div role=\"cell\" class=\"css-1rkhn60-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 531px; width: 531px; word-break: break-word; min-width: 531px; text-align: right; direction: rtl; unicode-bidi: plaintext; height: 36px;\">48.4</div></div><div role=\"row\" class=\"css-8fjwhi-row\" style=\"position: absolute; width: 100%; left: 0px; top: 396px; height: 36px;\"><div role=\"cell\" class=\"css-1n7zhbc-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 0px; width: 531px; word-break: break-word; min-width: 531px; justify-content: flex-start; height: 36px;\">2026-12-16 15:07:05</div><div role=\"cell\" class=\"css-1rkhn60-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 531px; width: 531px; word-break: break-word; min-width: 531px; text-align: right; direction: rtl; unicode-bidi: plaintext; height: 36px;\">48.8</div></div><div role=\"row\" class=\"css-8fjwhi-row\" style=\"position: absolute; width: 100%; left: 0px; top: 432px; height: 36px;\"><div role=\"cell\" class=\"css-1n7zhbc-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 0px; width: 531px; word-break: break-word; min-width: 531px; justify-content: flex-start; height: 36px;\">2026-12-16 15:07:07</div><div role=\"cell\" class=\"css-1rkhn60-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 531px; width: 531px; word-break: break-word; min-width: 531px; text-align: right; direction: rtl; unicode-bidi: plaintext; height: 36px;\">48.9</div></div><div role=\"row\" class=\"css-8fjwhi-row\" style=\"position: absolute; width: 100%; left: 0px; top: 468px; height: 36px;\"><div role=\"cell\" class=\"css-1n7zhbc-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 0px; width: 531px; word-break: break-word; min-width: 531px; justify-content: flex-start; height: 36px;\">2026-12-16 15:07:09</div><div role=\"cell\" class=\"css-1rkhn60-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 531px; width: 531px; word-break: break-word; min-width: 531px; text-align: right; direction: rtl; unicode-bidi: plaintext; height: 36px;\">48.8</div></div><div role=\"row\" class=\"css-8fjwhi-row\" style=\"position: absolute; width: 100%; left: 0px; top: 504px; height: 36px;\"><div role=\"cell\" class=\"css-1n7zhbc-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 0px; width: 531px; word-break: break-word; min-width: 531px; justify-content: flex-start; height: 36px;\">2026-12-16 15:07:11</div><div role=\"cell\" class=\"css-1rkhn60-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 531px; width: 531px; word-break: break-word; min-width: 531px; text-align: right; direction: rtl; unicode-bidi: plaintext; height: 36px;\">49.1</div></div><div role=\"row\" class=\"css-8fjwhi-row\" style=\"position: absolute; width: 100%; left: 0px; top: 540px; height: 36px;\"><div role=\"cell\" class=\"css-1n7zhbc-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 0px; width: 531px; word-break: break-word; min-width: 531px; justify-content: flex-start; height: 36px;\">2026-12-16 15:07:13</div><div role=\"cell\" class=\"css-1rkhn60-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 531px; width: 531px; word-break: break-word; min-width: 531px; text-align: right; direction: rtl; unicode-bidi: plaintext; height: 36px;\">48.6</div></div><div role=\"row\" class=\"css-8fjwhi-row\" style=\"position: absolute; width: 100%; left: 0px; top: 576px; height: 36px;\"><div role=\"cell\" class=\"css-1n7zhbc-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 0px; width: 531px; word-break: break-word; min-width: 531px; justify-content: flex-start; height: 36px;\">2026-12-16 15:07:15</div><div role=\"cell\" class=\"css-1rkhn60-cellContainerOverflow\" style=\"position: absolute; top: 0px; left: 531px; width: 531px; word-break: break-word; min-width: 531px; text-align: right; direction: rtl; unicode-bidi: plaintext; height: 36px;\">48.2</div></div></div></div></div><div class=\"track-horizontal\" style=\"position: absolute; height: 6px; display: none;\"><div class=\"thumb-horizontal\" style=\"position: relative; display: block; height: 100%;\"></div></div></div></div></div></div><div class=\"track-horizontal\" style=\"position: absolute; height: 6px; display: none;\"><div class=\"thumb-horizontal\" style=\"position: relative; display: block; height: 100%;\"></div></div><div class=\"track-vertical\" style=\"position: absolute; width: 6px; display: none;\"><div class=\"thumb-vertical\" style=\"position: relative; display: block; width: 100%;\"></div></div></div></div></div></section></div></div></main></div>",
+  "after_fp" : {
+    "tag" : "div",
+    "role" : "",
+    "name" : "graph lines bars points stacked lines stacked bars a-series table time a-series 2026-12-16 15:06:43 48.6 2026-12-16 15:06:45 48.8 2026-12-16 15:06:47 48.6 2026-12-16 15:06:49 48.4 2026-12-16 15:06:51 ",
+    "text" : "graph lines bars points stacked lines stacked bars a-series table time a-series 2026-12-16 15:06:43 48.6 2026-12-16 15:06:45 48.8 2026-12-16 15:06:47 48.6 2026-12-16 15:06:49 48.4 2026-12-16 15:06:51 ",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "explore",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 2,
+    "icon" : "radiogroup-4",
+    "nearLabel" : "",
+    "altNames" : [ "graph lines bars points stacked lines stacked bars a-series table time a-series 2026-12-16 15:06:43 48.6 2026-12-16 15:06:45 48.8 2026-12-16 15:06:47 48.6 2026-12-16 15:06:49 48.4 2026-12-16 15:06:51 ", "graph lines bars points stacked lines stacked bars a-series table time a-series 2026-12-16 15:06:43 48.6 2026-12-16 15:06:45 48.8 2026-12-16 15:06:47 48.6 2026-12-16 15:06:49 48.4 2026-12-16 15:06:51" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "a (-- grafana --) query type random walk add query query inspector graph lines bars points stacked lines stacked bars a-series table time a-series 2026-12-16 15:06:43 48.6 2026-12-16 15:06:45 48.8 202", "a (-- grafana --) query type random walk add query query inspector", "a (-- grafana --) query type random walk", "query editor row", "a (-- grafana --)", "a", "(-- grafana --)", "drag and drop to reorder", "query type random walk", "query type", "random walk", "add query query inspector", "add query", "query inspector", "unknown error", "graph lines bars points stacked lines stacked bars a-series table time a-series 2026-12-16 15:06:43 48.6 2026-12-16 15:06:45 48.8 2026-12-16 15:06:47 48.6 2026-12-16 15:06:49 48.4 2026-12-16 15:06:51 ", "graph lines bars points stacked lines stacked bars a-series", "graph", "graph lines bars points stacked lines stacked bars", "lines bars points stacked lines stacked bars" ],
+    "box" : {
+      "x" : 0.14375,
+      "y" : 0.3619550858652576,
+      "w" : 0.0046875,
+      "h" : 1.3672391017173051
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ ],
+      "attrs" : {
+        "style" : "overflow: visible; width: 0px; border: 3px solid red;"
+      },
+      "depth" : 20,
+      "siblingIndex" : 1,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.8126984126984127,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"div.css-urb6qn-exploreContainer > div:nth-child(2)\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "gras9521_007",
+  "page" : "/explore",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Query inspector button\"]"
+  },
+  "before_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "query inspector button",
+    "text" : "inspector",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "query inspector button", "inspector" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "add row button" ],
+    "box" : {
+      "x" : 0.125,
+      "y" : 0.30779392338177014,
+      "w" : 0.0943359375,
+      "h" : 0.04227212681638045
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-b2ba3d-button" ],
+      "attrs" : {
+        "type" : "button",
+        "aria-label" : "Query inspector button"
+      },
+      "depth" : 17,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<button class=\"css-b2ba3d-button\" type=\"button\" aria-label=\"Query inspector button\"><div class=\"css-wf08df-Icon\"><svg id=\"Layer_1\" data-name=\"Layer 1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" class=\"css-1gebccs\"><path d=\"M12,2A10,10,0,1,0,22,12,10.01114,10.01114,0,0,0,12,2Zm0,18a8,8,0,1,1,8-8A8.00917,8.00917,0,0,1,12,20Zm0-8.5a1,1,0,0,0-1,1v3a1,1,0,0,0,2,0v-3A1,1,0,0,0,12,11.5Zm0-4a1.25,1.25,0,1,0,1.25,1.25A1.25,1.25,0,0,0,12,7.5Z\"></path></svg></div><span class=\"css-1mhnkuh\">Inspector</span></button>",
+  "url_after" : "http://127.0.0.1:3002/explore?schemaVersion=1&panes=%7B%223mf%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%7D%7D&orgId=1",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<button class=\"css-rf9bj2-toolbar-button\" aria-label=\"Query inspector\"><svg id=\"Layer_1\" data-name=\"Layer 1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M12,2A10,10,0,1,0,22,12,10.01114,10.01114,0,0,0,12,2Zm0,18a8,8,0,1,1,8-8A8.00917,8.00917,0,0,1,12,20Zm0-8.5a1,1,0,0,0-1,1v3a1,1,0,0,0,2,0v-3A1,1,0,0,0,12,11.5Zm0-4a1.25,1.25,0,1,0,1.25,1.25A1.25,1.25,0,0,0,12,7.5Z\"></path></svg><div class=\"css-psgxg2\">Query inspector</div></button>",
+  "after_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "query inspector",
+    "text" : "query inspector",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "explore",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "query inspector" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "collapse query row", "query editor row title a", "duplicate query", "hide response", "remove query", "add query" ],
+    "box" : {
+      "x" : 0.24703369140625,
+      "y" : 0.30779392338177014,
+      "w" : 0.1234619140625,
+      "h" : 0.04227212681638045
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-rf9bj2-toolbar-button" ],
+      "attrs" : {
+        "aria-label" : "Query inspector",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 23,
+      "siblingIndex" : 1,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.8075064935064935,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"div.css-1wqw7yt > button.css-rf9bj2-toolbar-button:nth-child(2)\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "gras9521_008",
+  "page" : "/login",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Username input field\"]"
+  },
+  "before_fp" : {
+    "tag" : "input",
+    "role" : "textbox",
+    "name" : "username input field",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "user",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "welcome to grafana",
+    "container" : "form",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "username input field", "email or username" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 2
+    },
+    "peerNames" : [ "password input field" ],
+    "box" : {
+      "x" : 0.350390625,
+      "y" : 0.5250577939233818,
+      "w" : 0.29921875,
+      "h" : 0.04227212681638045
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-1mlczho-input-input" ],
+      "attrs" : {
+        "name" : "user",
+        "autocapitalize" : "none",
+        "placeholder" : "email or username",
+        "aria-label" : "Username input field"
+      },
+      "depth" : 16,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<input class=\"css-1mlczho-input-input\" name=\"user\" autocapitalize=\"none\" placeholder=\"email or username\" aria-label=\"Username input field\">",
+  "url_after" : "http://127.0.0.1:3002/login",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<input class=\"css-8tk2dk-input-input\" name=\"user\" id=\":r0:\" autocapitalize=\"none\" placeholder=\"email or username\" data-testid=\"data-testid Username input field\">",
+  "after_fp" : {
+    "tag" : "input",
+    "role" : "textbox",
+    "name" : "email or username",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "user",
+    "hrefPath" : "",
+    "label" : "email or username",
+    "heading" : "welcome to grafana",
+    "container" : "form",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "email or username" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 2
+    },
+    "peerNames" : [ "password" ],
+    "box" : {
+      "x" : 0.350390625,
+      "y" : 0.48156786657859973,
+      "w" : 0.29921875,
+      "h" : 0.04227212681638045
+    },
+    "dom" : {
+      "id" : ":r0:",
+      "classes" : [ "css-8tk2dk-input-input" ],
+      "attrs" : {
+        "name" : "user",
+        "autocapitalize" : "none",
+        "placeholder" : "email or username",
+        "data-testid" : "data-testid Username input field",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 21,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.7880745341614908,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"input[id=\\\":r0:\\\"]\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "gras9521_009",
+  "page" : "/login",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Password input field\"]"
+  },
+  "before_fp" : {
+    "tag" : "input",
+    "role" : "textbox",
+    "name" : "password input field",
+    "text" : "",
+    "type" : "password",
+    "nameAttr" : "password",
+    "hrefPath" : "",
+    "label" : "password",
+    "heading" : "welcome to grafana",
+    "container" : "form",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "password input field", "password" ],
+    "slot" : {
+      "index" : 1,
+      "count" : 2
+    },
+    "peerNames" : [ "username input field" ],
+    "box" : {
+      "x" : 0.350390625,
+      "y" : 0.6135650594451784,
+      "w" : 0.29921875,
+      "h" : 0.04227212681638045
+    },
+    "dom" : {
+      "id" : "current-password",
+      "classes" : [ "css-1mlczho-input-input" ],
+      "attrs" : {
+        "autocomplete" : "current-password",
+        "name" : "password",
+        "type" : "password",
+        "placeholder" : "password",
+        "aria-label" : "Password input field",
+        "style" : "padding-right: 32px;"
+      },
+      "depth" : 16,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<input class=\"css-1mlczho-input-input\" id=\"current-password\" autocomplete=\"current-password\" name=\"password\" type=\"password\" placeholder=\"password\" aria-label=\"Password input field\" style=\"padding-right: 32px;\">",
+  "url_after" : "http://127.0.0.1:3002/login",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<input class=\"css-8tk2dk-input-input\" name=\"password\" id=\":r1:\" autocomplete=\"current-password\" placeholder=\"password\" type=\"password\" data-testid=\"data-testid Password input field\" style=\"padding-right: 32px; border: 3px solid red;\">",
+  "after_fp" : {
+    "tag" : "input",
+    "role" : "textbox",
+    "name" : "password",
+    "text" : "",
+    "type" : "password",
+    "nameAttr" : "password",
+    "hrefPath" : "",
+    "label" : "password",
+    "heading" : "welcome to grafana",
+    "container" : "form",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "password" ],
+    "slot" : {
+      "index" : 1,
+      "count" : 2
+    },
+    "peerNames" : [ "email or username" ],
+    "box" : {
+      "x" : 0.350390625,
+      "y" : 0.5700751321003963,
+      "w" : 0.29921875,
+      "h" : 0.04227212681638045
+    },
+    "dom" : {
+      "id" : ":r1:",
+      "classes" : [ "css-8tk2dk-input-input" ],
+      "attrs" : {
+        "name" : "password",
+        "autocomplete" : "current-password",
+        "placeholder" : "password",
+        "type" : "password",
+        "data-testid" : "data-testid Password input field",
+        "style" : "padding-right: 32px; border: 3px solid red;"
+      },
+      "depth" : 21,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.7978704525288377,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"input[id=\\\":r1:\\\"]\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "gras9521_010",
+  "page" : "/login",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Login button\"]"
+  },
+  "before_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "login button",
+    "text" : "log in",
+    "type" : "submit",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "welcome to grafana",
+    "container" : "form",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "login button", "log in" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.350390625,
+      "y" : 0.676973249669749,
+      "w" : 0.29921875,
+      "h" : 0.04227212681638045
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-8csoim-button" ],
+      "attrs" : {
+        "type" : "submit",
+        "aria-label" : "Login button"
+      },
+      "depth" : 12,
+      "siblingIndex" : 0,
+      "parentTag" : "form"
+    }
+  },
+  "before_html" : "<button class=\"css-8csoim-button\" type=\"submit\" aria-label=\"Login button\"><span class=\"css-1mhnkuh\">Log in</span></button>",
+  "url_after" : "http://127.0.0.1:3002/login",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<button class=\"css-1b7vft8-button\" type=\"submit\" data-testid=\"data-testid Login button\" aria-disabled=\"false\"><span class=\"css-1riaxdn\">Log in</span></button>",
+  "after_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "log in",
+    "text" : "log in",
+    "type" : "submit",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "welcome to grafana",
+    "container" : "form",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "log in" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.350390625,
+      "y" : 0.633483322324967,
+      "w" : 0.29921875,
+      "h" : 0.04227212681638045
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "css-1b7vft8-button" ],
+      "attrs" : {
+        "type" : "submit",
+        "data-testid" : "data-testid Login button",
+        "aria-disabled" : "false",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 16,
+      "siblingIndex" : 0,
+      "parentTag" : "form"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.8912698412698413,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"button.css-1b7vft8-button\"}"
+  } ],
+  "status" : "ok"
+} ]

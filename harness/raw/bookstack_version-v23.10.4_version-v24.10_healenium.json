@@ -1,0 +1,203 @@
+[ {
+  "id" : "booversi_001",
+  "page" : "/create-shelf",
+  "locator" : {
+    "by" : "id",
+    "value" : "description"
+  },
+  "before_fp" : {
+    "tag" : "textarea",
+    "role" : "textbox",
+    "name" : "description",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "description",
+    "hrefPath" : "",
+    "label" : "description",
+    "heading" : "create new shelf",
+    "container" : "form",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "description",
+    "altNames" : [ "description" ],
+    "slot" : {
+      "index" : 2,
+      "count" : 11
+    },
+    "peerNames" : [ "name", "search", "select image", "tag name", "tag value (optional)" ],
+    "box" : {
+      "x" : 0.209375,
+      "y" : 0.4406167437252312,
+      "w" : 0.58125,
+      "h" : 0.14663143989431968
+    },
+    "dom" : {
+      "id" : "description",
+      "classes" : [ ],
+      "attrs" : {
+        "name" : "description",
+        "rows" : "5"
+      },
+      "depth" : 10,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<textarea id=\"description\" name=\"description\" rows=\"5\"></textarea>",
+  "url_after" : "http://localhost:3002/create-shelf",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<textarea component=\"wysiwyg-input\" option:wysiwyg-input:language=\"en-GB\" option:wysiwyg-input:text-direction=\"ltr\" id=\"description_html\" name=\"description_html\" rows=\"5\" style=\"display: none; border: 3px solid red;\" aria-hidden=\"true\"></textarea>",
+  "after_fp" : {
+    "tag" : "textarea",
+    "role" : "textbox",
+    "name" : "description",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "description_html",
+    "hrefPath" : "",
+    "label" : "description",
+    "heading" : "create new shelf",
+    "container" : "form",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "description",
+    "altNames" : [ "description" ],
+    "slot" : {
+      "index" : 2,
+      "count" : 13
+    },
+    "peerNames" : [ "name", "search", "select image", "tag name", "tag value (optional)" ],
+    "box" : {
+      "x" : 0,
+      "y" : 0,
+      "w" : 0,
+      "h" : 0
+    },
+    "dom" : {
+      "id" : "description_html",
+      "classes" : [ ],
+      "attrs" : {
+        "component" : "wysiwyg-input",
+        "option:wysiwyg-input:language" : "en-GB",
+        "option:wysiwyg-input:text-direction" : "ltr",
+        "name" : "description_html",
+        "rows" : "5",
+        "style" : "display: none; border: 3px solid red;",
+        "aria-hidden" : "true"
+      },
+      "depth" : 10,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.8903061224489796,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"textarea#description_html\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "booversi_002",
+  "page" : "/create-shelf",
+  "locator" : {
+    "by" : "css",
+    "value" : "textarea[name=\"description\"]"
+  },
+  "before_fp" : {
+    "tag" : "textarea",
+    "role" : "textbox",
+    "name" : "description",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "description",
+    "hrefPath" : "",
+    "label" : "description",
+    "heading" : "create new shelf",
+    "container" : "form",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "description",
+    "altNames" : [ "description" ],
+    "slot" : {
+      "index" : 2,
+      "count" : 11
+    },
+    "peerNames" : [ "name", "search", "select image", "tag name", "tag value (optional)" ],
+    "box" : {
+      "x" : 0.209375,
+      "y" : 0.4406167437252312,
+      "w" : 0.58125,
+      "h" : 0.14663143989431968
+    },
+    "dom" : {
+      "id" : "description",
+      "classes" : [ ],
+      "attrs" : {
+        "name" : "description",
+        "rows" : "5"
+      },
+      "depth" : 10,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<textarea id=\"description\" name=\"description\" rows=\"5\"></textarea>",
+  "url_after" : "http://localhost:3002/create-shelf",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<textarea component=\"wysiwyg-input\" option:wysiwyg-input:language=\"en-GB\" option:wysiwyg-input:text-direction=\"ltr\" id=\"description_html\" name=\"description_html\" rows=\"5\" style=\"display: none; border: 3px solid red;\" aria-hidden=\"true\"></textarea>",
+  "after_fp" : {
+    "tag" : "textarea",
+    "role" : "textbox",
+    "name" : "description",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "description_html",
+    "hrefPath" : "",
+    "label" : "description",
+    "heading" : "create new shelf",
+    "container" : "form",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "description",
+    "altNames" : [ "description" ],
+    "slot" : {
+      "index" : 2,
+      "count" : 13
+    },
+    "peerNames" : [ "name", "search", "select image", "tag name", "tag value (optional)" ],
+    "box" : {
+      "x" : 0,
+      "y" : 0,
+      "w" : 0,
+      "h" : 0
+    },
+    "dom" : {
+      "id" : "description_html",
+      "classes" : [ ],
+      "attrs" : {
+        "component" : "wysiwyg-input",
+        "option:wysiwyg-input:language" : "en-GB",
+        "option:wysiwyg-input:text-direction" : "ltr",
+        "name" : "description_html",
+        "rows" : "5",
+        "style" : "display: none; border: 3px solid red;",
+        "aria-hidden" : "true"
+      },
+      "depth" : 10,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.8903061224489796,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"textarea#description_html\"}"
+  } ],
+  "status" : "ok"
+} ]

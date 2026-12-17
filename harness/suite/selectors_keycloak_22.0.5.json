@@ -1,0 +1,1647 @@
+[
+{
+"by": "css",
+"value": "[data-testid=\".pf-c-spinner__tail-ball\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"Identity Provider Redirector\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"action-dropdown\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"add-bundle-button\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"add-roles\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"addEventTypeConfirm\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"addProviderDropdown\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"addSubFlow\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"addTypes\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"addValue\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"assign\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"assignRole\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"attributesTab\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"authenticated\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"authenticationSettingsSave\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"bearer-only-explainer-label\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"bearer-only-explainer-tooltip\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"brute-force-tab-save\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"cancel\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"cancel-button\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"cancelCreatePolicy\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"cancelCreateProfile\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"capability-config-form\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"card-delete\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"clear-button\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"clientId\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"clientRoles-checkbox\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"clientSignature\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"clients-checkbox\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"close-button\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"config.attributes.0.key\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"config.attributes.0.value\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"config.scopes0\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"config.scopes1\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"config.scopes2\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"confirm\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"count\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"create\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"createProfile\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"description\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"displayName\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"editExecutor\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"email-tab-revert\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"email-tab-save\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"empty-state\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"encryptAssertions\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"export-button\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"fineGrainRevert\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"forceNameIdFormat\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"from-display-name\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"generate\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"group-search\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"groups-checkbox\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"headers-form-tab-save\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"identityProviders-checkbox\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"idp-details-revert\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"idp-details-save\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"import-button\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"importClient\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"inherit\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"internationalization-disabled\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"jump-link-advanced-settings\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"jump-link-capability-config\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"jump-link-general-settings\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"jump-link-openid-connect-settings\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"keycloak-card-title\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"keysTab\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"ldap-mapper-name\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"legacy\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"localization-tab-save\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"logout-all\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"maxDeltaTimeSeconds\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"maxFailureWaitSeconds\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"members-table\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"minimumQuickLoginWaitSeconds\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"modal-add\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"name\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"next\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"no-client-policies-empty-action\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"no-groups-empty-action\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"no-roles-for-this-client-scope-empty-action\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"openPartialExportModal\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"option-aes-generated\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"option-ecdsa-generated\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"option-hmac-generated\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"option-rsa-enc-generated\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"option-rsa-generated\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"policies\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"provider-search-input\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"realm-file\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"realmRoles-checkbox\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"realmSelector\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"requiredActions\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"revocation\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"rs-clientPolicies-tab\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"rs-event-listeners-tab\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"rs-events-tab\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"rs-keys-list-tab\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"rs-localization-tab\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"rs-policies-clientPolicies-tab\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"rs-policies-clientProfiles-tab\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"rs-providers-tab\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"rs-realm-events-tab\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"rs-security-defenses-tab\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"rs-sessions-tab\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"rs-themes-tab\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"rs-tokens-tab\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"save\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"save-attributes\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"searchForGroups\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"sender-email-address\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"settings-save\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"supportedApplications\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"tab-ciba-policy\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"user-consents-tab\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"users-checkbox\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"waitIncrementSeconds\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"warning-message\"]",
+"src": "cypress testid"
+},
+{
+"by": "css",
+"value": "[data-testid=\"webAuthnPolicyCreateTimeout\"]",
+"src": "cypress testid"
+},
+{
+"by": "id",
+"value": "acceptsPromptNone",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "accessTokenSignatureAlgorithm",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "accountLinkingOnly",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "add-mapper-button",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "add-node-confirm",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "adminEventsEnabled-switch",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "allowCreate",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "archiveFormat",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "available-period",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "backchannelLogout",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "backchannelLogoutRevokeOfflineSessions",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "backchannelLogoutSessionRequired",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "backchannelLogoutUrl",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "browserFlow",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "bruteForceProtected",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "canonicalization",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "change-type-dropdown",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "chooseBindingType",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "cibaBackchannelTokenDeliveryMode",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "cibaExpiresIn",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "cibaInterval",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "clear",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "clear-admin-events",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "clear-user-events",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "clientAssertionSigningAlg",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "clientAuthentication",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "clientId",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "clients",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "comparison",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "diagramView",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "directGrant",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "disableUserInfo",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "enableHelp",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "eventsEnabled-switch",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "excludeSessionStateFromAuthenticationResponse-switch",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "expiration-helper",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "filteredByClaim",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "fineGrainRevert",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "fineGrainSave",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "firstBrokerLoginFlowAlias",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "flowType",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "forceAuthentication",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "frontchannelLogoutUrl",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "header",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "help",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "hideInheritedRoles",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "hideOnLoginPage",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "httpPostBindingAuthnRequest",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "httpPostBindingLogout",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "httpPostBindingResponse",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "identityProviderMapper",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "include-clients-check",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "include-groups-and-roles-check",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-access-token-lifespan-implicit-select-menu",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-access-token-lifespan-select-menu",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-account-theme",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-admin-ui-theme",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-admin-url",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-authentication-switch",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-authorization-switch",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-bind-type",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-cache-policy",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-claim-filter-name",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-claim-filter-value",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-client",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-client-id",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-client-login-timeout-select-menu",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-client-secret",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-client-secret-helper",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-client-session-idle-select-menu",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-client-session-max-select-menu",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-consent-screen-text",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-consent-switch",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-dateFrom",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-dateTo",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-default-admin-initiated-select-menu",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-default-locale",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-default-sig-alg",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-description",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-display-name",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-display-name-helper",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-display-on-client-switch",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-display-order",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-edit-mode",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-email-theme",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-email-verification-select-menu",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-eviction-day",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-eviction-hour",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-eviction-minute",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-execute-actions-select-menu",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-flow-direct",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-flow-implicit",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-flow-service-account",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-flow-standard",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-forgot-pw-select-menu",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-frontchannelLogout-switch",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-frontend-url",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-gui-order",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-home-url",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-host",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-host-helper",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-idp-email-verification-select-menu",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-ipAddress",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-l-supported-locales",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-l-supported-locales-select-multi-typeahead-typeahead",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-login",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-login-action-timeout-select-menu",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-login-theme",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-login-timeout-select-menu",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-name",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-name-helper",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-nameIdPolicyFormat",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-not-before",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-oauth-device-authorization-grant",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-offline-session-idle-select-menu",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-offline-session-max-select-menu",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-oidc-ciba-grant",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-port",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-principalType",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-protocol",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-providerId",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-realm",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-realm-name",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-reply-to",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-require-ssl",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-resourcePath",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-root-url",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-samlSignatureKeyName",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-search-scope",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-signatureAlgorithm",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-sso-session-idle-remember-me-select-menu",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-sso-session-idle-select-menu",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-sso-session-max-remember-me-select-menu",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-sso-session-max-select-menu",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-use-truststore-spi",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-user",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-user-initiated-action-lifespan-select-menu",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-userId",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-username",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "kc-vendor",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "keyForCodeExchange",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "landingReferrerLink",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "link",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "loading",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "loginTheme",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "manage-account",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "mapperAction",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "modal-cancel",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "modal-confirm",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "name",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "nav-item-authentication",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "nav-item-client-scopes",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "nav-item-clients",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "nav-item-events",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "nav-item-groups",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "nav-item-identity-providers",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "nav-item-realm-settings",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "nav-item-roles",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "nav-item-sessions",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "nav-item-user-federation",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "nav-item-users",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "nodeHost",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "oAuthMutual-switch",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "partial-import-file-filename",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "passCurrentLocale",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "passLoginHint",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "passMaxAge",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "passSubject",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "password",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "pf-tab-2-otpPolicy",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "pf-tab-20-bruteForce",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "pf-tab-20-groups",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "pf-tab-3-webauthnPolicy",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "pf-tab-4-webauthnPasswordlessPolicy",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "pkceEnabled",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "pkceMethod",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "postBrokerLoginFlowAlias",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "prompt",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "push",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "pushedAuthorizationRequestRequired",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "realm-selector",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "resources",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "samlNameIdFormat",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "save-admin",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "save-user",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "scopes",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "setToNow",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "sign-out",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "signServiceProviderMetadata",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "signatureAlgorithm",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "signatureKeyName",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "storeTokens",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "storedTokensReadable",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "syncMode",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "target",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "testClusterAvailability",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "trustEmail",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "useJwksUrl",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "useLowerCaseBearerType",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "useRefreshTokenForClientCredentialsGrant",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "useRefreshTokens",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "user-dropdown",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "user-dropdown-kebab",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "username",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "validateSignature",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "validator",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "wantAssertionsEncrypted",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "wantAssertionsSigned",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "wantAuthnRequestsSigned",
+"src": "cypress id"
+},
+{
+"by": "id",
+"value": "xFrameOptions",
+"src": "cypress id"
+}
+]

@@ -1,0 +1,245 @@
+{
+ "healguard_version": "0.2.0",
+ "rows": [
+  {
+   "id": "gra10410_001",
+   "locator": "[aria-label=\"Save dashboard\"]",
+   "score": 0.9263736263736264,
+   "original": "button \"save dashboard\"",
+   "picked": "button \"zoom out time range\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "accessible name changed: \"save dashboard\" -> \"zoom out time range\""
+   ]
+  },
+  {
+   "id": "gra10410_002",
+   "locator": "[aria-label=\"Dashboard settings\"]",
+   "score": 0.9353961827646038,
+   "original": "button \"dashboard settings\"",
+   "picked": "button \"zoom out time range\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "accessible name changed: \"dashboard settings\" -> \"zoom out time range\""
+   ]
+  },
+  {
+   "id": "gra10410_003",
+   "locator": "[aria-label=\"Refresh dashboard\"]",
+   "score": 0.9227150897882604,
+   "original": "button \"refresh dashboard\"",
+   "picked": "button \"auto refresh turned off. choose refresh time interval\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "accessible name changed: \"refresh dashboard\" -> \"auto refresh turned off. choose refresh time interval\""
+   ]
+  },
+  {
+   "id": "gra10410_004",
+   "locator": "[data-testid=\"data-testid Call to action button Create Dashboard\"]",
+   "score": 0.9714285714285714,
+   "original": "link \"create dashboard\"",
+   "picked": "link \"create dashboard\"",
+   "provisional_label": "correct",
+   "healguard": "same",
+   "reasons": [
+    "same role and accessible name \"create dashboard\""
+   ]
+  },
+  {
+   "id": "gra10410_005",
+   "locator": "[aria-label=\"Open shortened link menu\"]",
+   "score": 0.9248168498168498,
+   "original": "button \"open shortened link menu\"",
+   "picked": "button \"open copy link options\"",
+   "provisional_label": "correct",
+   "healguard": "different",
+   "reasons": [
+    "accessible name changed: \"open shortened link menu\" -> \"open copy link options\""
+   ]
+  },
+  {
+   "id": "gra10410_006",
+   "locator": "[aria-label=\"Add to dashboard\"]",
+   "score": 0.8077811893988365,
+   "original": "button \"add to dashboard\"",
+   "picked": "button \"add query\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "accessible name changed: \"add to dashboard\" -> \"add query\""
+   ]
+  },
+  {
+   "id": "gra10410_007",
+   "locator": "[data-testid=\"data-testid Disable query\"]",
+   "score": 0.9067428571428572,
+   "original": "button \"disable query\"",
+   "picked": "button \"hide response\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "accessible name changed: \"disable query\" -> \"hide response\""
+   ]
+  },
+  {
+   "id": "gra10410_008",
+   "locator": "[aria-label=\"Disable query\"]",
+   "score": 0.9067428571428572,
+   "original": "button \"disable query\"",
+   "picked": "button \"hide response\"",
+   "provisional_label": "wrong",
+   "healguard": "different",
+   "reasons": [
+    "accessible name changed: \"disable query\" -> \"hide response\""
+   ]
+  },
+  {
+   "id": "gra10410_009",
+   "locator": "[data-testid=\"data-testid Call to action button New alert rule\"]",
+   "score": 0.9714285714285714,
+   "original": "link \"new alert rule\"",
+   "picked": "link \"new alert rule\"",
+   "provisional_label": "correct",
+   "healguard": "same",
+   "reasons": [
+    "same role and accessible name \"new alert rule\""
+   ]
+  },
+  {
+   "id": "gra10410_010",
+   "locator": "[data-testid=\"data-testid Call to action button New recording rule\"]",
+   "score": 0.9714285714285714,
+   "original": "link \"new recording rule\"",
+   "picked": "link \"new recording rule\"",
+   "provisional_label": "correct",
+   "healguard": "same",
+   "reasons": [
+    "same role and accessible name \"new recording rule\""
+   ]
+  },
+  {
+   "id": "gra10410_011",
+   "locator": "[aria-label=\"Choose Alertmanager\"]",
+   "score": 0.9978947368421052,
+   "original": "combobox \"choose alertmanager\"",
+   "picked": "combobox \"alertmanager\"",
+   "provisional_label": "correct",
+   "healguard": "uncertain",
+   "reasons": [
+    "accessible name changed but overlaps: \"choose alertmanager\" -> \"alertmanager\" (possible copy edit)"
+   ]
+  },
+  {
+   "id": "gra10410_012",
+   "locator": "[aria-label=\"Tab Contact Points\"]",
+   "score": 0.9435504201680672,
+   "original": "tab \"tab contact points\"",
+   "picked": "tab \"contact points1\"",
+   "provisional_label": "correct",
+   "healguard": "same",
+   "reasons": [
+    "same role and accessible name \"tab contact points\""
+   ]
+  },
+  {
+   "id": "gra10410_013",
+   "locator": "[aria-label=\"Tab Notification Templates\"]",
+   "score": 0.9489075630252101,
+   "original": "tab \"tab notification templates\"",
+   "picked": "tab \"notification templates\"",
+   "provisional_label": "correct",
+   "healguard": "same",
+   "reasons": [
+    "same role and accessible name \"tab notification templates\""
+   ]
+  },
+  {
+   "id": "gra10410_014",
+   "locator": "[data-testid=\"more-actions\"]",
+   "score": 0.9185714285714286,
+   "original": "button \"more-actions\"",
+   "picked": "button \"more actions for contact point \"grafana-default-email\"\"",
+   "provisional_label": "correct",
+   "healguard": "different",
+   "reasons": [
+    "accessible name changed: \"more-actions\" -> \"more actions for contact point \"grafana-default-email\"\""
+   ]
+  },
+  {
+   "id": "gra10410_015",
+   "locator": "[aria-label=\"more-actions\"]",
+   "score": 0.9185714285714286,
+   "original": "button \"more-actions\"",
+   "picked": "button \"more actions for contact point \"grafana-default-email\"\"",
+   "provisional_label": "correct",
+   "healguard": "different",
+   "reasons": [
+    "accessible name changed: \"more-actions\" -> \"more actions for contact point \"grafana-default-email\"\""
+   ]
+  },
+  {
+   "id": "gra10410_016",
+   "locator": "[data-testid=\"data-testid Call to action button Create Playlist\"]",
+   "score": 0.9785714285714285,
+   "original": "link \"create playlist\"",
+   "picked": "link \"create playlist\"",
+   "provisional_label": "correct",
+   "healguard": "uncertain",
+   "reasons": [
+    "same role and name, but page context (heading/container/label) changed"
+   ]
+  },
+  {
+   "id": "gra10410_017",
+   "locator": "[data-testid=\"data-testid Call to action button Add data source\"]",
+   "score": 0.9785714285714285,
+   "original": "link \"add data source\"",
+   "picked": "link \"add data source\"",
+   "provisional_label": "correct",
+   "healguard": "same",
+   "reasons": [
+    "same role and accessible name \"add data source\""
+   ]
+  },
+  {
+   "id": "gra10410_018",
+   "locator": "[data-testid=\"data-testid Call to action button  New team\"]",
+   "score": 0.9785714285714285,
+   "original": "link \"new team\"",
+   "picked": "link \"new team\"",
+   "provisional_label": "correct",
+   "healguard": "uncertain",
+   "reasons": [
+    "name \"new team\" is shared by 1 elements and the match is #1, not #2"
+   ]
+  },
+  {
+   "id": "gra10410_019",
+   "locator": "[data-testid=\"data-testid Call to action button Create silence\"]",
+   "score": 0.9714285714285714,
+   "original": "link \"create silence\"",
+   "picked": "link \"create silence\"",
+   "provisional_label": "correct",
+   "healguard": "same",
+   "reasons": [
+    "same role and accessible name \"create silence\""
+   ]
+  },
+  {
+   "id": "gra10410_020",
+   "locator": "[data-testid=\"data-testid Call to action button Add service account\"]",
+   "score": 0.9785714285714285,
+   "original": "link \"add service account\"",
+   "picked": "link \"add service account\"",
+   "provisional_label": "correct",
+   "healguard": "same",
+   "reasons": [
+    "same role and accessible name \"add service account\""
+   ]
+  }
+ ]
+}

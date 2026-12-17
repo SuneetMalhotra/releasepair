@@ -1,0 +1,2453 @@
+[ {
+  "id" : "wor62_001",
+  "page" : "/wp-admin/update-core.php",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"View Akismet Anti-Spam: Spam Protection version 5.7.2 details\"]"
+  },
+  "before_fp" : {
+    "tag" : "a",
+    "role" : "link",
+    "name" : "view akismet anti-spam: spam protection version 5.7.2 details",
+    "text" : "view version 5.7.2 details.",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/wp-admin/plugin-install.php",
+    "label" : "",
+    "heading" : "plugins (1)",
+    "container" : "tr:select akismet anti-spam: spam protection",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "view akismet anti-spam: spam protection version 5.7.2 details", "view version 5.7.2 details." ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.458544921875,
+      "y" : 1.1026048546895642,
+      "w" : 0.12396240234375,
+      "h" : 0.021136063408190225
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "thickbox", "open-plugin-details-modal" ],
+      "attrs" : {
+        "href" : "http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=plugin-information&plugin=",
+        "aria-label" : "View Akismet Anti-Spam: Spam Protection version 5.7.2 details"
+      },
+      "depth" : 13,
+      "siblingIndex" : 0,
+      "parentTag" : "p"
+    }
+  },
+  "before_html" : "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=plugin-information&amp;plugin=akismet&amp;section=changelog&amp;TB_iframe=true&amp;width=640&amp;height=662\" class=\"thickbox open-plugin-details-modal\" aria-label=\"View Akismet Anti-Spam: Spam Protection version 5.7.2 details\">View version 5.7.2 details.</a>",
+  "url_after" : "http://localhost:3002/wp-admin/update-core.php",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<a href=\"http://localhost:3002/wp-admin/plugin-install.php?tab=plugin-information&amp;plugin=akismet&amp;section=changelog&amp;TB_iframe=true&amp;width=640&amp;height=662\" class=\"thickbox open-plugin-details-modal\" aria-label=\"View Akismet Anti-spam: Spam Protection version 5.7.2 details\">View version 5.7.2 details.</a>",
+  "after_fp" : {
+    "tag" : "a",
+    "role" : "link",
+    "name" : "view akismet anti-spam: spam protection version 5.7.2 details",
+    "text" : "view version 5.7.2 details.",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/wp-admin/plugin-install.php",
+    "label" : "",
+    "heading" : "plugins (1)",
+    "container" : "tr:select akismet anti-spam: spam protection",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "view akismet anti-spam: spam protection version 5.7.2 details", "view version 5.7.2 details." ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.4699951171875,
+      "y" : 1.0986418428005285,
+      "w" : 0.12864990234375,
+      "h" : 0.02906208718626156
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "thickbox", "open-plugin-details-modal" ],
+      "attrs" : {
+        "href" : "http://localhost:3002/wp-admin/plugin-install.php?tab=plugin-information&plugin=",
+        "aria-label" : "View Akismet Anti-spam: Spam Protection version 5.7.2 details",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 13,
+      "siblingIndex" : 0,
+      "parentTag" : "p"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.9969604863221884,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"a.open-plugin-details-modal.thickbox\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "wor62_002",
+  "page" : "/wp-admin/post-new.php",
+  "locator" : {
+    "by" : "id",
+    "value" : "id-12vf37-1"
+  },
+  "status" : "not_found_on_A"
+}, {
+  "id" : "wor62_003",
+  "page" : "/wp-admin/post-new.php",
+  "locator" : {
+    "by" : "id",
+    "value" : "id-12vf37-2"
+  },
+  "status" : "not_found_on_A"
+}, {
+  "id" : "wor62_004",
+  "page" : "/wp-admin/post-new.php",
+  "locator" : {
+    "by" : "id",
+    "value" : "id-12vf37-3"
+  },
+  "status" : "not_found_on_A"
+}, {
+  "id" : "wor62_005",
+  "page" : "/wp-admin/post-new.php",
+  "locator" : {
+    "by" : "id",
+    "value" : "id-12vf37-4"
+  },
+  "status" : "not_found_on_A"
+}, {
+  "id" : "wor62_006",
+  "page" : "/wp-admin/post-new.php",
+  "locator" : {
+    "by" : "id",
+    "value" : "id-12vf37-5"
+  },
+  "status" : "not_found_on_A"
+}, {
+  "id" : "wor62_007",
+  "page" : "/wp-admin/post-new.php",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Add default block\"]"
+  },
+  "before_fp" : {
+    "tag" : "p",
+    "role" : "button",
+    "name" : "add default block",
+    "text" : "type / to choose a block",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "div:editor content",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "add default block", "type / to choose a block" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 2
+    },
+    "peerNames" : [ "add block" ],
+    "box" : {
+      "x" : 0.13046875,
+      "y" : 0.2799289960369881,
+      "w" : 0.5078125,
+      "h" : 0.03641017173051519
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "block-editor-default-block-appender__content" ],
+      "attrs" : {
+        "tabindex" : "0",
+        "role" : "button",
+        "aria-label" : "Add default block"
+      },
+      "depth" : 20,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<p tabindex=\"0\" role=\"button\" aria-label=\"Add default block\" class=\"block-editor-default-block-appender__content\">Type / to choose a block</p>",
+  "url_after" : "http://localhost:3002/wp-admin/post-new.php",
+  "locator_still_matches_without_healing" : false,
+  "healed" : false,
+  "hlm_healing_result" : null,
+  "status" : "ok"
+}, {
+  "id" : "wor62_008",
+  "page" : "/wp-admin/post-new.php",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Add block\"]"
+  },
+  "before_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "add block",
+    "text" : "",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "div:editor content",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "add block" ],
+    "slot" : {
+      "index" : 1,
+      "count" : 2
+    },
+    "peerNames" : [ "add default block" ],
+    "box" : {
+      "x" : 0.61953125,
+      "y" : 0.2799289960369881,
+      "w" : 0.01875,
+      "h" : 0.031704095112285335
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "components-button", "block-editor-inserter__toggle", "has-icon" ],
+      "attrs" : {
+        "type" : "button",
+        "aria-haspopup" : "true",
+        "aria-expanded" : "false",
+        "aria-label" : "Add block"
+      },
+      "depth" : 21,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<button type=\"button\" aria-haspopup=\"true\" aria-expanded=\"false\" class=\"components-button block-editor-inserter__toggle has-icon\" aria-label=\"Add block\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M18 11.2h-5.2V6h-1.6v5.2H6v1.6h5.2V18h1.6v-5.2H18z\"></path></svg></button>",
+  "url_after" : "http://localhost:3002/wp-admin/post-new.php",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<button type=\"button\" aria-haspopup=\"true\" aria-expanded=\"false\" class=\"components-button components-dropdown-menu__toggle is-compact is-tertiary\" aria-label=\"Template options\">Single Posts</button>",
+  "after_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "template options",
+    "text" : "single posts",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "no title",
+    "container" : "div:editor settings",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "template options", "single posts" ],
+    "slot" : {
+      "index" : 9,
+      "count" : 13
+    },
+    "peerNames" : [ "close settings", "actions", "set featured image", "add an excerpt…", "change post status: draft", "change date: immediately", "change link: 10", "change author: tester", "change discussion options", "categories", "tags" ],
+    "box" : {
+      "x" : 0.85811767578125,
+      "y" : 0.5698893659180978,
+      "w" : 0.0823486328125,
+      "h" : 0.04491413474240423
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "components-button", "components-dropdown-menu__toggle", "is-compact", "is-tertiary" ],
+      "attrs" : {
+        "type" : "button",
+        "aria-haspopup" : "true",
+        "aria-expanded" : "false",
+        "aria-label" : "Template options",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 23,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.8130757416603006,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"button.components-dropdown-menu__toggle.is-compact.is-tertiary.components-button\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "wor62_009",
+  "page" : "/wp-admin/post-new.php",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Post (selected)\"]"
+  },
+  "before_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "post (selected)",
+    "text" : "post",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "li:",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "post (selected)", "post" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.76953125,
+      "y" : 0.07926023778071334,
+      "w" : 0.04652099609375,
+      "h" : 0.06340819022457067
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "components-button", "edit-post-sidebar__panel-tab", "is-active" ],
+      "attrs" : {
+        "type" : "button",
+        "aria-label" : "Post (selected)",
+        "data-label" : "Post"
+      },
+      "depth" : 17,
+      "siblingIndex" : 0,
+      "parentTag" : "li"
+    }
+  },
+  "before_html" : "<button type=\"button\" aria-label=\"Post (selected)\" data-label=\"Post\" class=\"components-button edit-post-sidebar__panel-tab is-active\">Post</button>",
+  "url_after" : "http://localhost:3002/wp-admin/post-new.php",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<button type=\"button\" aria-label=\"Change post status: Draft\" class=\"components-button is-compact is-tertiary\">Draft</button>",
+  "after_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "change post status: draft",
+    "text" : "draft",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "no title",
+    "container" : "div:editor settings",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "change post status: draft", "draft" ],
+    "slot" : {
+      "index" : 5,
+      "count" : 13
+    },
+    "peerNames" : [ "close settings", "actions", "set featured image", "add an excerpt…", "change date: immediately", "change link: 11", "change author: tester", "template options", "change discussion options", "categories", "tags" ],
+    "box" : {
+      "x" : 0.85811767578125,
+      "y" : 0.37966479524438573,
+      "w" : 0.04703369140625,
+      "h" : 0.04491413474240423
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "components-button", "is-compact", "is-tertiary" ],
+      "attrs" : {
+        "type" : "button",
+        "aria-label" : "Change post status: Draft",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 23,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.7905998763141621,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"div.editor-post-status.components-dropdown > button.is-compact.is-tertiary.components-button\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "wor62_010",
+  "page" : "/wp-admin/post-new.php",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Block\"]"
+  },
+  "before_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "block",
+    "text" : "block",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "li:",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "block" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.81605224609375,
+      "y" : 0.07926023778071334,
+      "w" : 0.051904296875,
+      "h" : 0.06340819022457067
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "components-button", "edit-post-sidebar__panel-tab" ],
+      "attrs" : {
+        "type" : "button",
+        "aria-label" : "Block",
+        "data-label" : "Block"
+      },
+      "depth" : 17,
+      "siblingIndex" : 0,
+      "parentTag" : "li"
+    }
+  },
+  "before_html" : "<button type=\"button\" aria-label=\"Block\" data-label=\"Block\" class=\"components-button edit-post-sidebar__panel-tab \">Block</button>",
+  "url_after" : "http://localhost:3002/wp-admin/post-new.php",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<button type=\"button\" class=\"components-button editor-post-featured-image__toggle\">Set featured image</button>",
+  "after_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "set featured image",
+    "text" : "set featured image",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "no title",
+    "container" : "div:editor settings",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "set featured image" ],
+    "slot" : {
+      "index" : 3,
+      "count" : 13
+    },
+    "peerNames" : [ "close settings", "actions", "add an excerpt…", "change post status: draft", "change date: immediately", "change link: 12", "change author: tester", "template options", "change discussion options", "categories", "tags" ],
+    "box" : {
+      "x" : 0.79375,
+      "y" : 0.21532364597093792,
+      "w" : 0.19375,
+      "h" : 0.05548216644649934
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "components-button", "editor-post-featured-image__toggle" ],
+      "attrs" : {
+        "type" : "button",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 20,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.7955182072829132,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"button.editor-post-featured-image__toggle.components-button\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "wor62_011",
+  "page" : "/wp-admin/post-new.php",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Select visibility: Public\"]"
+  },
+  "before_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "select visibility: public",
+    "text" : "public",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "summary",
+    "container" : "div:editor settings",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "select visibility: public", "public" ],
+    "slot" : {
+      "index" : 5,
+      "count" : 14
+    },
+    "peerNames" : [ "close settings", "post (selected)", "block", "summary", "change date: immediately", "select template: single", "change url: 127.0.0.1:3001/?p=17", "categories", "tags", "featured image", "excerpt", "discussion" ],
+    "box" : {
+      "x" : 0.8692138671875,
+      "y" : 0.21268163804491413,
+      "w" : 0.038818359375,
+      "h" : 0.047556142668428
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "components-button", "edit-post-post-visibility__toggle", "is-tertiary" ],
+      "attrs" : {
+        "type" : "button",
+        "aria-expanded" : "false",
+        "aria-label" : "Select visibility: Public"
+      },
+      "depth" : 18,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<button type=\"button\" aria-expanded=\"false\" aria-label=\"Select visibility: Public\" class=\"components-button edit-post-post-visibility__toggle is-tertiary\">Public</button>",
+  "url_after" : "http://localhost:3002/wp-admin/post-new.php",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<button type=\"button\" aria-label=\"Change discussion options\" aria-expanded=\"false\" class=\"components-button editor-post-discussion__panel-toggle is-compact is-tertiary\">Open</button>",
+  "after_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "change discussion options",
+    "text" : "open",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "no title",
+    "container" : "div:editor settings",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "change discussion options", "open" ],
+    "slot" : {
+      "index" : 10,
+      "count" : 13
+    },
+    "peerNames" : [ "close settings", "actions", "set featured image", "add an excerpt…", "change post status: draft", "change date: immediately", "change link: 13", "change author: tester", "template options", "categories", "tags" ],
+    "box" : {
+      "x" : 0.85811767578125,
+      "y" : 0.6174455085865258,
+      "w" : 0.04935302734375,
+      "h" : 0.04491413474240423
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "components-button", "editor-post-discussion__panel-toggle", "is-compact", "is-tertiary" ],
+      "attrs" : {
+        "type" : "button",
+        "aria-label" : "Change discussion options",
+        "aria-expanded" : "false",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 23,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.8303463203463204,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"button.editor-post-discussion__panel-toggle.is-compact.is-tertiary.components-button\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "wor62_012",
+  "page" : "/wp-admin/post-new.php",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Select template: Single\"]"
+  },
+  "before_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "select template: single",
+    "text" : "single",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "summary",
+    "container" : "div:editor settings",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "select template: single", "single" ],
+    "slot" : {
+      "index" : 7,
+      "count" : 14
+    },
+    "peerNames" : [ "close settings", "post (selected)", "block", "summary", "select visibility: public", "change date: immediately", "change url: 127.0.0.1:3001/?p=18", "categories", "tags", "featured image", "excerpt", "discussion" ],
+    "box" : {
+      "x" : 0.8692138671875,
+      "y" : 0.3289299867899604,
+      "w" : 0.03896484375,
+      "h" : 0.047556142668428
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "components-button", "edit-post-post-template__toggle", "is-tertiary" ],
+      "attrs" : {
+        "type" : "button",
+        "aria-expanded" : "false",
+        "aria-label" : "Select template: Single"
+      },
+      "depth" : 18,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<button type=\"button\" aria-expanded=\"false\" aria-label=\"Select template: Single\" class=\"components-button edit-post-post-template__toggle is-tertiary\">Single</button>",
+  "url_after" : "http://localhost:3002/wp-admin/post-new.php",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<button type=\"button\" aria-expanded=\"false\" aria-label=\"Change link: 14\" class=\"components-button editor-post-url__panel-toggle is-compact is-tertiary\">/14</button>",
+  "after_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "change link: 14",
+    "text" : "/14",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "no title",
+    "container" : "div:editor settings",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "change link: 14", "/14" ],
+    "slot" : {
+      "index" : 7,
+      "count" : 13
+    },
+    "peerNames" : [ "close settings", "actions", "set featured image", "add an excerpt…", "change post status: draft", "change date: immediately", "change author: tester", "template options", "change discussion options", "categories", "tags" ],
+    "box" : {
+      "x" : 0.85811767578125,
+      "y" : 0.47477708058124174,
+      "w" : 0.03779296875,
+      "h" : 0.04491413474240423
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "components-button", "editor-post-url__panel-toggle", "is-compact", "is-tertiary" ],
+      "attrs" : {
+        "type" : "button",
+        "aria-expanded" : "false",
+        "aria-label" : "Change link: 14",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 23,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.8353917050691244,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"button.editor-post-url__panel-toggle.is-compact.is-tertiary.components-button\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "wor62_013",
+  "page" : "/wp-admin/post-new.php",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Change URL: 127.0.0.1:3001/?p=5\"]"
+  },
+  "status" : "not_found_on_A"
+}, {
+  "id" : "wor62_014",
+  "page" : "/wp-admin/post-new.php",
+  "locator" : {
+    "by" : "id",
+    "value" : "inspector-checkbox-control-0"
+  },
+  "before_fp" : {
+    "tag" : "input",
+    "role" : "checkbox",
+    "name" : "stick to the top of the blog",
+    "text" : "",
+    "type" : "checkbox",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "stick to the top of the blog",
+    "heading" : "summary",
+    "container" : "div:editor settings",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "stick to the top of the blog" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 2
+    },
+    "peerNames" : [ "pending review" ],
+    "box" : {
+      "x" : 0.78203125,
+      "y" : 0.4666033685601057,
+      "w" : 0.015625,
+      "h" : 0.026420079260237782
+    },
+    "dom" : {
+      "id" : "inspector-checkbox-control-0",
+      "classes" : [ "components-checkbox-control__input" ],
+      "attrs" : {
+        "type" : "checkbox",
+        "value" : "1"
+      },
+      "depth" : 20,
+      "siblingIndex" : 0,
+      "parentTag" : "span"
+    }
+  },
+  "before_html" : "<input id=\"inspector-checkbox-control-0\" class=\"components-checkbox-control__input\" type=\"checkbox\" value=\"1\">",
+  "url_after" : "http://localhost:3002/wp-admin/post-new.php",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<input class=\"components-form-toggle__input\" id=\"inspector-toggle-control-0\" type=\"checkbox\">",
+  "after_fp" : {
+    "tag" : "input",
+    "role" : "checkbox",
+    "name" : "sticky",
+    "text" : "",
+    "type" : "checkbox",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "sticky",
+    "heading" : "no title",
+    "container" : "div:editor settings",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "sticky" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.86749267578125,
+      "y" : 0.6729276750330251,
+      "w" : 0.028125,
+      "h" : 0.024046400264200792
+    },
+    "dom" : {
+      "id" : "inspector-toggle-control-0",
+      "classes" : [ "components-form-toggle__input" ],
+      "attrs" : {
+        "type" : "checkbox",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 26,
+      "siblingIndex" : 0,
+      "parentTag" : "span"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.8692677070828333,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"input#inspector-toggle-control-0\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "wor62_015",
+  "page" : "/wp-admin/post-new.php",
+  "locator" : {
+    "by" : "id",
+    "value" : "inspector-checkbox-control-1"
+  },
+  "before_fp" : {
+    "tag" : "input",
+    "role" : "checkbox",
+    "name" : "pending review",
+    "text" : "",
+    "type" : "checkbox",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "pending review",
+    "heading" : "summary",
+    "container" : "div:editor settings",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "pending review" ],
+    "slot" : {
+      "index" : 1,
+      "count" : 2
+    },
+    "peerNames" : [ "stick to the top of the blog" ],
+    "box" : {
+      "x" : 0.78203125,
+      "y" : 0.5141595112285336,
+      "w" : 0.015625,
+      "h" : 0.026420079260237782
+    },
+    "dom" : {
+      "id" : "inspector-checkbox-control-1",
+      "classes" : [ "components-checkbox-control__input" ],
+      "attrs" : {
+        "type" : "checkbox",
+        "value" : "1"
+      },
+      "depth" : 20,
+      "siblingIndex" : 0,
+      "parentTag" : "span"
+    }
+  },
+  "before_html" : "<input id=\"inspector-checkbox-control-1\" class=\"components-checkbox-control__input\" type=\"checkbox\" value=\"1\">",
+  "url_after" : "http://localhost:3002/wp-admin/post-new.php",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<input class=\"components-form-toggle__input\" id=\"inspector-toggle-control-0\" type=\"checkbox\">",
+  "after_fp" : {
+    "tag" : "input",
+    "role" : "checkbox",
+    "name" : "sticky",
+    "text" : "",
+    "type" : "checkbox",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "sticky",
+    "heading" : "no title",
+    "container" : "div:editor settings",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "sticky" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.86749267578125,
+      "y" : 0.6729276750330251,
+      "w" : 0.028125,
+      "h" : 0.024046400264200792
+    },
+    "dom" : {
+      "id" : "inspector-toggle-control-0",
+      "classes" : [ "components-form-toggle__input" ],
+      "attrs" : {
+        "type" : "checkbox",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 26,
+      "siblingIndex" : 0,
+      "parentTag" : "span"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.8641656662665066,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"input#inspector-toggle-control-0\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "wor62_016",
+  "page" : "/wp-admin/post-new.php",
+  "locator" : {
+    "by" : "id",
+    "value" : "inspector-select-control-0"
+  },
+  "before_fp" : {
+    "tag" : "select",
+    "role" : "combobox",
+    "name" : "author",
+    "text" : "tester",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "author",
+    "heading" : "summary",
+    "container" : "div:editor settings",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "author", "tester" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.78203125,
+      "y" : 0.6028938243064729,
+      "w" : 0.19375,
+      "h" : 0.03963011889035667
+    },
+    "dom" : {
+      "id" : "inspector-select-control-0",
+      "classes" : [ "components-select-control__input", "css-1t91ps2", "e1mv6sxx2" ],
+      "attrs" : { },
+      "depth" : 21,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<select class=\"components-select-control__input css-1t91ps2 e1mv6sxx2\" id=\"inspector-select-control-0\"><option value=\"1\">tester</option></select>",
+  "url_after" : "http://localhost:3002/wp-admin/post-new.php",
+  "locator_still_matches_without_healing" : false,
+  "healed" : false,
+  "hlm_healing_result" : null,
+  "status" : "ok"
+}, {
+  "id" : "wor62_017",
+  "page" : "/wp-admin/media-new.php",
+  "locator" : {
+    "by" : "id",
+    "value" : "html5_1k9ujqj8t1ptrvdd19lp1q9p14fq3"
+  },
+  "status" : "not_found_on_A"
+}, {
+  "id" : "wor62_018",
+  "page" : "/wp-admin/post-new.php?post_type=page",
+  "locator" : {
+    "by" : "id",
+    "value" : "id-esi4am-1"
+  },
+  "status" : "not_found_on_A"
+}, {
+  "id" : "wor62_019",
+  "page" : "/wp-admin/post-new.php?post_type=page",
+  "locator" : {
+    "by" : "id",
+    "value" : "id-esi4am-2"
+  },
+  "status" : "not_found_on_A"
+}, {
+  "id" : "wor62_020",
+  "page" : "/wp-admin/post-new.php?post_type=page",
+  "locator" : {
+    "by" : "id",
+    "value" : "id-esi4am-3"
+  },
+  "status" : "not_found_on_A"
+}, {
+  "id" : "wor62_021",
+  "page" : "/wp-admin/post-new.php?post_type=page",
+  "locator" : {
+    "by" : "id",
+    "value" : "id-esi4am-4"
+  },
+  "status" : "not_found_on_A"
+}, {
+  "id" : "wor62_022",
+  "page" : "/wp-admin/post-new.php?post_type=page",
+  "locator" : {
+    "by" : "id",
+    "value" : "id-esi4am-5"
+  },
+  "status" : "not_found_on_A"
+}, {
+  "id" : "wor62_023",
+  "page" : "/wp-admin/post-new.php?post_type=page",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Page (selected)\"]"
+  },
+  "before_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "page (selected)",
+    "text" : "page",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "",
+    "container" : "li:",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "page (selected)", "page" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.78125,
+      "y" : 0.07926023778071334,
+      "w" : 0.04949951171875,
+      "h" : 0.06340819022457067
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "components-button", "edit-post-sidebar__panel-tab", "is-active" ],
+      "attrs" : {
+        "type" : "button",
+        "aria-label" : "Page (selected)",
+        "data-label" : "Page"
+      },
+      "depth" : 17,
+      "siblingIndex" : 0,
+      "parentTag" : "li"
+    }
+  },
+  "before_html" : "<button type=\"button\" aria-label=\"Page (selected)\" data-label=\"Page\" class=\"components-button edit-post-sidebar__panel-tab is-active\">Page</button>",
+  "url_after" : "http://localhost:3002/wp-admin/post-new.php?post_type=page",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<button type=\"button\" aria-haspopup=\"true\" aria-expanded=\"false\" class=\"components-button components-dropdown-menu__toggle is-compact is-tertiary\" aria-label=\"Template options\">Pages</button>",
+  "after_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "template options",
+    "text" : "pages",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "no title",
+    "container" : "div:editor settings",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "template options", "pages" ],
+    "slot" : {
+      "index" : 8,
+      "count" : 12
+    },
+    "peerNames" : [ "close settings", "actions", "set featured image", "change post status: draft", "change date: immediately", "change link: 18", "change author: tester", "change discussion options", "change parent: none", "change order: 0" ],
+    "box" : {
+      "x" : 0.85811767578125,
+      "y" : 0.5247069022457067,
+      "w" : 0.0531494140625,
+      "h" : 0.04491413474240423
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "components-button", "components-dropdown-menu__toggle", "is-compact", "is-tertiary" ],
+      "attrs" : {
+        "type" : "button",
+        "aria-haspopup" : "true",
+        "aria-expanded" : "false",
+        "aria-label" : "Template options",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 23,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.8331323438466296,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"button.components-dropdown-menu__toggle.is-compact.is-tertiary.components-button\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "wor62_024",
+  "page" : "/wp-admin/post-new.php?post_type=page",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Select template: Page\"]"
+  },
+  "before_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "select template: page",
+    "text" : "page",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "summary",
+    "container" : "div:editor settings",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "select template: page", "page" ],
+    "slot" : {
+      "index" : 7,
+      "count" : 12
+    },
+    "peerNames" : [ "close settings", "page (selected)", "block", "summary", "select visibility: public", "change date: immediately", "change url: 127.0.0.1:3001/?page_id=29", "featured image", "discussion", "page attributes" ],
+    "box" : {
+      "x" : 0.8809326171875,
+      "y" : 0.3289299867899604,
+      "w" : 0.0337158203125,
+      "h" : 0.047556142668428
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "components-button", "edit-post-post-template__toggle", "is-tertiary" ],
+      "attrs" : {
+        "type" : "button",
+        "aria-expanded" : "false",
+        "aria-label" : "Select template: Page"
+      },
+      "depth" : 18,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<button type=\"button\" aria-expanded=\"false\" aria-label=\"Select template: Page\" class=\"components-button edit-post-post-template__toggle is-tertiary\">Page</button>",
+  "url_after" : "http://localhost:3002/wp-admin/post-new.php?post_type=page",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<button type=\"button\" aria-haspopup=\"true\" aria-expanded=\"false\" class=\"components-button components-dropdown-menu__toggle is-compact is-tertiary\" aria-label=\"Template options\">Pages</button>",
+  "after_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "template options",
+    "text" : "pages",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "no title",
+    "container" : "div:editor settings",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "template options", "pages" ],
+    "slot" : {
+      "index" : 8,
+      "count" : 12
+    },
+    "peerNames" : [ "close settings", "actions", "set featured image", "change post status: draft", "change date: immediately", "change link: 19", "change author: tester", "change discussion options", "change parent: none", "change order: 0" ],
+    "box" : {
+      "x" : 0.85811767578125,
+      "y" : 0.5247069022457067,
+      "w" : 0.0531494140625,
+      "h" : 0.04491413474240423
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "components-button", "components-dropdown-menu__toggle", "is-compact", "is-tertiary" ],
+      "attrs" : {
+        "type" : "button",
+        "aria-haspopup" : "true",
+        "aria-expanded" : "false",
+        "aria-label" : "Template options",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 23,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.8922235023041474,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"button.components-dropdown-menu__toggle.is-compact.is-tertiary.components-button\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "wor62_025",
+  "page" : "/wp-admin/post-new.php?post_type=page",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Change URL: 127.0.0.1:3001/?page_id=7\"]"
+  },
+  "status" : "not_found_on_A"
+}, {
+  "id" : "wor62_026",
+  "page" : "/wp-admin/themes.php",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Customize Twenty Twenty-Three\"]"
+  },
+  "before_fp" : {
+    "tag" : "a",
+    "role" : "link",
+    "name" : "customize twenty twenty-three",
+    "text" : "customize",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/wp-admin/site-editor.php",
+    "label" : "",
+    "heading" : "active: twenty twenty-three",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "customize twenty twenty-three", "customize" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.315771484375,
+      "y" : 0.5204549207397622,
+      "w" : 0.06802978515625,
+      "h" : 0.03963011889035667
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "button", "button-primary", "customize", "load-customize", "hide-if-no-customize" ],
+      "attrs" : {
+        "aria-label" : "Customize Twenty Twenty-Three",
+        "href" : "http://127.0.0.1:3001/wp-admin/site-editor.php"
+      },
+      "depth" : 12,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<a aria-label=\"Customize Twenty Twenty-Three\" class=\"button button-primary customize load-customize hide-if-no-customize\" href=\"http://127.0.0.1:3001/wp-admin/site-editor.php\">Customize</a>",
+  "url_after" : "http://localhost:3002/wp-admin/themes.php",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<a aria-label=\"Customize Twenty Twenty-Four\" class=\"button button-primary customize load-customize hide-if-no-customize\" href=\"http://localhost:3002/wp-admin/site-editor.php?return=%2Fwp-admin%2Fthemes.php\">Customize</a>",
+  "after_fp" : {
+    "tag" : "a",
+    "role" : "link",
+    "name" : "customize twenty twenty-four",
+    "text" : "customize",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/wp-admin/site-editor.php",
+    "label" : "",
+    "heading" : "active: twenty twenty-four",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "customize twenty twenty-four", "customize" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.312646484375,
+      "y" : 0.5666900594451784,
+      "w" : 0.07115478515625,
+      "h" : 0.04491413474240423
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "button", "button-primary", "customize", "load-customize", "hide-if-no-customize" ],
+      "attrs" : {
+        "aria-label" : "Customize Twenty Twenty-Four",
+        "href" : "http://localhost:3002/wp-admin/site-editor.php?return=%2Fwp-admin%2Fthemes.php",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 12,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.9695339143615006,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"a.button.load-customize.button-primary.customize.hide-if-no-customize\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "wor62_027",
+  "page" : "/wp-admin/themes.php",
+  "locator" : {
+    "by" : "id",
+    "value" : "twentytwentyone-action"
+  },
+  "before_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "view theme details for twenty twenty-one",
+    "text" : "theme details",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "active: twenty twenty-three",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "view theme details for twenty twenty-one", "theme details" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "update now", "view theme details for twenty twenty-three", "view theme details for twenty twenty-two" ],
+    "box" : {
+      "x" : 0.48079833984375,
+      "y" : 0.34571086525759576,
+      "w" : 0.15152587890625,
+      "h" : 0.06472919418758256
+    },
+    "dom" : {
+      "id" : "twentytwentyone-action",
+      "classes" : [ "more-details" ],
+      "attrs" : {
+        "type" : "button",
+        "aria-label" : "View Theme Details for Twenty Twenty-One"
+      },
+      "depth" : 10,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<button type=\"button\" aria-label=\"View Theme Details for Twenty Twenty-One\" class=\"more-details\" id=\"twentytwentyone-action\">Theme Details</button>",
+  "url_after" : "http://localhost:3002/wp-admin/themes.php",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<button type=\"button\" aria-label=\"View Theme Details for Twenty Twenty-Four\" class=\"more-details\" id=\"twentytwentyfour-action\">Theme Details</button>",
+  "after_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "view theme details for twenty twenty-four",
+    "text" : "theme details",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "themes 3",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "view theme details for twenty twenty-four", "theme details" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "update now", "view theme details for twenty twenty-three", "view theme details for twenty twenty-two" ],
+    "box" : {
+      "x" : 0.19346923828125,
+      "y" : 0.3945880118890357,
+      "w" : 0.15152587890625,
+      "h" : 0.0726552179656539
+    },
+    "dom" : {
+      "id" : "twentytwentyfour-action",
+      "classes" : [ "more-details" ],
+      "attrs" : {
+        "type" : "button",
+        "aria-label" : "View Theme Details for Twenty Twenty-Four",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 10,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.9782305711255871,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"button#twentytwentyfour-action\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "wor62_028",
+  "page" : "/wp-admin/themes.php",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"View Theme Details for Twenty Twenty-One\"]"
+  },
+  "before_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "view theme details for twenty twenty-one",
+    "text" : "theme details",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "active: twenty twenty-three",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "view theme details for twenty twenty-one", "theme details" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "update now", "view theme details for twenty twenty-three", "view theme details for twenty twenty-two" ],
+    "box" : {
+      "x" : 0.48079833984375,
+      "y" : 0.34571086525759576,
+      "w" : 0.15152587890625,
+      "h" : 0.06472919418758256
+    },
+    "dom" : {
+      "id" : "twentytwentyone-action",
+      "classes" : [ "more-details" ],
+      "attrs" : {
+        "type" : "button",
+        "aria-label" : "View Theme Details for Twenty Twenty-One"
+      },
+      "depth" : 10,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<button type=\"button\" aria-label=\"View Theme Details for Twenty Twenty-One\" class=\"more-details\" id=\"twentytwentyone-action\">Theme Details</button>",
+  "url_after" : "http://localhost:3002/wp-admin/themes.php",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<button type=\"button\" aria-label=\"View Theme Details for Twenty Twenty-Four\" class=\"more-details\" id=\"twentytwentyfour-action\">Theme Details</button>",
+  "after_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "view theme details for twenty twenty-four",
+    "text" : "theme details",
+    "type" : "button",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "themes 3",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "view theme details for twenty twenty-four", "theme details" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "update now", "view theme details for twenty twenty-three", "view theme details for twenty twenty-two" ],
+    "box" : {
+      "x" : 0.19346923828125,
+      "y" : 0.3945880118890357,
+      "w" : 0.15152587890625,
+      "h" : 0.0726552179656539
+    },
+    "dom" : {
+      "id" : "twentytwentyfour-action",
+      "classes" : [ "more-details" ],
+      "attrs" : {
+        "type" : "button",
+        "aria-label" : "View Theme Details for Twenty Twenty-Four",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 10,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.9782305711255871,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"button#twentytwentyfour-action\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "wor62_029",
+  "page" : "/wp-admin/themes.php",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Activate Twenty Twenty-One\"]"
+  },
+  "before_fp" : {
+    "tag" : "a",
+    "role" : "link",
+    "name" : "activate twenty twenty-one",
+    "text" : "activate",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/wp-admin/themes.php",
+    "label" : "",
+    "heading" : "twenty twenty-one",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "activate twenty twenty-one", "activate" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "live preview twenty twenty-one" ],
+    "box" : {
+      "x" : 0.529541015625,
+      "y" : 0.5204549207397622,
+      "w" : 0.05628662109375,
+      "h" : 0.03963011889035667
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "button", "activate" ],
+      "attrs" : {
+        "href" : "http://127.0.0.1:3001/wp-admin/themes.php?action=activate&stylesheet=twentytwent",
+        "aria-label" : "Activate Twenty Twenty-One"
+      },
+      "depth" : 12,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<a class=\"button activate\" href=\"http://127.0.0.1:3001/wp-admin/themes.php?action=activate&amp;stylesheet=twentytwentyone&amp;_wpnonce=78b32f1b73\" aria-label=\"Activate Twenty Twenty-One\">Activate</a>",
+  "url_after" : "http://localhost:3002/wp-admin/themes.php",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<a class=\"button activate\" href=\"http://localhost:3002/wp-admin/themes.php?action=activate&amp;stylesheet=twentytwentytwo&amp;_wpnonce=c318b37932\" aria-label=\"Activate Twenty Twenty-Two\">Activate</a>",
+  "after_fp" : {
+    "tag" : "a",
+    "role" : "link",
+    "name" : "activate twenty twenty-two",
+    "text" : "activate",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/wp-admin/themes.php",
+    "label" : "",
+    "heading" : "twenty twenty-two",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "activate twenty twenty-two", "activate" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "live preview twenty twenty-two" ],
+    "box" : {
+      "x" : 0.8137451171875,
+      "y" : 0.5666900594451784,
+      "w" : 0.05941162109375,
+      "h" : 0.04491413474240423
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "button", "activate" ],
+      "attrs" : {
+        "href" : "http://localhost:3002/wp-admin/themes.php?action=activate&stylesheet=twentytwent",
+        "aria-label" : "Activate Twenty Twenty-Two",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 12,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.985989010989011,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"div.theme-actions > a.button.activate[href='http://localhost:3002/wp-admin/themes.php?action=activate&stylesheet=twentytwentytwo&_wpnonce=c318b37932'][aria-label='Activate Twenty Twenty-Two']\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "wor62_030",
+  "page" : "/wp-admin/themes.php",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Live Preview Twenty Twenty-One\"]"
+  },
+  "before_fp" : {
+    "tag" : "a",
+    "role" : "link",
+    "name" : "live preview twenty twenty-one",
+    "text" : "live preview",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/wp-admin/customize.php",
+    "label" : "",
+    "heading" : "twenty twenty-one",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "live preview twenty twenty-one", "live preview" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "activate twenty twenty-one" ],
+    "box" : {
+      "x" : 0.59102783203125,
+      "y" : 0.5204549207397622,
+      "w" : 0.0777587890625,
+      "h" : 0.03963011889035667
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "button", "button-primary", "load-customize", "hide-if-no-customize" ],
+      "attrs" : {
+        "aria-label" : "Live Preview Twenty Twenty-One",
+        "href" : "http://127.0.0.1:3001/wp-admin/customize.php?theme=twentytwentyone&return=%2Fwp-"
+      },
+      "depth" : 12,
+      "siblingIndex" : 1,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<a aria-label=\"Live Preview Twenty Twenty-One\" class=\"button button-primary load-customize hide-if-no-customize\" href=\"http://127.0.0.1:3001/wp-admin/customize.php?theme=twentytwentyone&amp;return=%2Fwp-admin%2Fthemes.php\">Live Preview</a>",
+  "url_after" : "http://localhost:3002/wp-admin/themes.php",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<a aria-label=\"Live Preview Twenty Twenty-Two\" class=\"button button-primary load-customize hide-if-no-customize\" href=\"http://localhost:3002/wp-admin/site-editor.php?wp_theme_preview=twentytwentytwo&amp;return=%2Fwp-admin%2Fthemes.php\">Live Preview</a>",
+  "after_fp" : {
+    "tag" : "a",
+    "role" : "link",
+    "name" : "live preview twenty twenty-two",
+    "text" : "live preview",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/wp-admin/site-editor.php",
+    "label" : "",
+    "heading" : "twenty twenty-two",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "live preview twenty twenty-two", "live preview" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "activate twenty twenty-two" ],
+    "box" : {
+      "x" : 0.87523193359375,
+      "y" : 0.5666900594451784,
+      "w" : 0.0808837890625,
+      "h" : 0.04491413474240423
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "button", "button-primary", "load-customize", "hide-if-no-customize" ],
+      "attrs" : {
+        "aria-label" : "Live Preview Twenty Twenty-Two",
+        "href" : "http://localhost:3002/wp-admin/site-editor.php?wp_theme_preview=twentytwentytwo&",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 12,
+      "siblingIndex" : 1,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.9825868725868726,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"div.theme-actions > a.button.load-customize.button-primary.hide-if-no-customize[href='http://localhost:3002/wp-admin/site-editor.php?wp_theme_preview=twentytwentytwo&return=%2Fwp-admin%2Fthemes.php'][aria-label='Live Preview Twenty Twenty-Two']\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "wor62_031",
+  "page" : "/wp-admin/site-editor.php",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Go back to the dashboard\"]"
+  },
+  "before_fp" : {
+    "tag" : "a",
+    "role" : "link",
+    "name" : "go back to the dashboard",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/wp-admin/index.php",
+    "label" : "",
+    "heading" : "",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "go back to the dashboard" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0,
+      "y" : 0,
+      "w" : 0.046875,
+      "h" : 0.07926023778071334
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "components-button", "edit-site-layout__view-mode-toggle" ],
+      "attrs" : {
+        "href" : "index.php",
+        "aria-label" : "Go back to the dashboard"
+      },
+      "depth" : 12,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<a href=\"index.php\" aria-label=\"Go back to the dashboard\" class=\"components-button edit-site-layout__view-mode-toggle\"><div class=\"edit-site-layout__view-mode-toggle-icon edit-site-site-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 -2 24 24\" width=\"32px\" height=\"32px\" class=\"edit-site-site-icon__icon\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M20 10c0-5.51-4.49-10-10-10C4.48 0 0 4.49 0 10c0 5.52 4.48 10 10 10 5.51 0 10-4.48 10-10zM7.78 15.37L4.37 6.22c.55-.02 1.17-.08 1.17-.08.5-.06.44-1.13-.06-1.11 0 0-1.45.11-2.37.11-.18 0-.37 0-.58-.01C4.12 2.69 6.87 1.11 10 1.11c2.33 0 4.45.87 6.05 2.34-.68-.11-1.65.39-1.65 1.58 0 .74.45 1.36.9 2.1.35.61.55 1.36.55 2.46 0 1.49-1.4 5-1.4 5l-3.03-8.37c.54-.02.82-.17.82-.17.5-.05.44-1.25-.06-1.22 0 0-1.44.12-2.38.12-.87 0-2.33-.12-2.33-.12-.5-.03-.56 1.2-.06 1.22l.92.08 1.26 3.41zM17.41 10c.24-.64.74-1.87.43-4.25.7 1.29 1.05 2.71 1.05 4.25 0 3.29-1.73 6.24-4.4 7.78.97-2.59 1.94-5.2 2.92-7.78zM6.1 18.09C3.12 16.65 1.11 13.53 1.11 10c0-1.3.23-2.48.72-3.59C3.25 10.3 4.67 14.2 6.1 18.09zm4.03-6.63l2.58 6.98c-.86.29-1.76.45-2.71.45-.79 0-1.57-.11-2.29-.33.81-2.38 1.62-4.74 2.42-7.1z\"></path></svg></div></a>",
+  "url_after" : "http://localhost:3002/wp-admin/site-editor.php",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<a href=\"index.php\" class=\"components-button edit-site-layout__view-mode-toggle\" aria-label=\"Go to the Dashboard\" style=\"transform: scale(0.5); border-radius: 4px; border: 3px solid red;\"><div class=\"edit-site-layout__view-mode-toggle-icon edit-site-site-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 -2 24 24\" width=\"48\" height=\"48\" class=\"edit-site-site-icon__icon\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M20 10c0-5.51-4.49-10-10-10C4.48 0 0 4.49 0 10c0 5.52 4.48 10 10 10 5.51 0 10-4.48 10-10zM7.78 15.37L4.37 6.22c.55-.02 1.17-.08 1.17-.08.5-.06.44-1.13-.06-1.11 0 0-1.45.11-2.37.11-.18 0-.37 0-.58-.01C4.12 2.69 6.87 1.11 10 1.11c2.33 0 4.45.87 6.05 2.34-.68-.11-1.65.39-1.65 1.58 0 .74.45 1.36.9 2.1.35.61.55 1.36.55 2.46 0 1.49-1.4 5-1.4 5l-3.03-8.37c.54-.02.82-.17.82-.17.5-.05.44-1.25-.06-1.22 0 0-1.44.12-2.38.12-.87 0-2.33-.12-2.33-.12-.5-.03-.56 1.2-.06 1.22l.92.08 1.26 3.41zM17.41 10c.24-.64.74-1.87.43-4.25.7 1.29 1.05 2.71 1.05 4.25 0 3.29-1.73 6.24-4.4 7.78.97-2.59 1.94-5.2 2.92-7.78zM6.1 18.09C3.12 16.65 1.11 13.53 1.11 10c0-1.3.23-2.48.72-3.59C3.25 10.3 4.67 14.2 6.1 18.09zm4.03-6.63l2.58 6.98c-.86.29-1.76.45-2.71.45-.79 0-1.57-.11-2.29-.33.81-2.38 1.62-4.74 2.42-7.1z\"></path></svg></div></a>",
+  "after_fp" : {
+    "tag" : "a",
+    "role" : "link",
+    "name" : "go to the dashboard",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/wp-admin/index.php",
+    "label" : "",
+    "heading" : "",
+    "container" : "div:navigation",
+    "dupIndex" : 0,
+    "dupCount" : 2,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "go to the dashboard" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 3
+    },
+    "peerNames" : [ "view site (opens in a new tab)", "go to the dashboard" ],
+    "box" : {
+      "x" : 0.01171875,
+      "y" : 0.019815059445178335,
+      "w" : 0.0234375,
+      "h" : 0.03963011889035667
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "components-button", "edit-site-layout__view-mode-toggle" ],
+      "attrs" : {
+        "href" : "index.php",
+        "aria-label" : "Go to the Dashboard",
+        "style" : "transform: scale(0.5); border-radius: 4px; border: 3px solid red;"
+      },
+      "depth" : 14,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.9654761904761905,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"a.edit-site-layout__view-mode-toggle.components-button\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "wor62_032",
+  "page" : "/wp-admin/site-editor.php",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Navigate to the Dashboard\"]"
+  },
+  "before_fp" : {
+    "tag" : "a",
+    "role" : "link",
+    "name" : "navigate to the dashboard",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/wp-admin/index.php",
+    "label" : "",
+    "heading" : "",
+    "container" : "div:navigation sidebar",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "navigate to the dashboard" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.009375,
+      "y" : 0.142668428005284,
+      "w" : 0.028125,
+      "h" : 0.047556142668428
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "components-button", "edit-site-sidebar-button", "has-icon" ],
+      "attrs" : {
+        "href" : "index.php",
+        "aria-label" : "Navigate to the Dashboard"
+      },
+      "depth" : 16,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<a href=\"index.php\" aria-label=\"Navigate to the Dashboard\" class=\"components-button edit-site-sidebar-button has-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.6 7l-1.2-1L8 12l5.4 6 1.2-1-4.6-5z\"></path></svg></a>",
+  "url_after" : "http://localhost:3002/wp-admin/site-editor.php",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<a href=\"index.php\" class=\"components-button edit-site-sidebar-button has-icon\" aria-label=\"Go to the Dashboard\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.6 7l-1.2-1L8 12l5.4 6 1.2-1-4.6-5z\"></path></svg></a>",
+  "after_fp" : {
+    "tag" : "a",
+    "role" : "link",
+    "name" : "go to the dashboard",
+    "text" : "",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/wp-admin/index.php",
+    "label" : "",
+    "heading" : "",
+    "container" : "div:navigation",
+    "dupIndex" : 1,
+    "dupCount" : 2,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "go to the dashboard" ],
+    "slot" : {
+      "index" : 2,
+      "count" : 3
+    },
+    "peerNames" : [ "go to the dashboard", "view site (opens in a new tab)" ],
+    "box" : {
+      "x" : 0.009375,
+      "y" : 0.142668428005284,
+      "w" : 0.0328125,
+      "h" : 0.047556142668428
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "components-button", "edit-site-sidebar-button", "has-icon" ],
+      "attrs" : {
+        "href" : "index.php",
+        "aria-label" : "Go to the Dashboard",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 15,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.988,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"a.has-icon.components-button.edit-site-sidebar-button\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "wor62_033",
+  "page" : "/wp-admin/site-editor.php",
+  "locator" : {
+    "by" : "id",
+    "value" : "/wp_template"
+  },
+  "before_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "templates",
+    "text" : "templates",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "design",
+    "container" : "nav",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "templates" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 2
+    },
+    "peerNames" : [ "template parts" ],
+    "box" : {
+      "x" : 0.040625,
+      "y" : 0.3157199471598415,
+      "w" : 0.2140625,
+      "h" : 0.05861955085865258
+    },
+    "dom" : {
+      "id" : "/wp_template",
+      "classes" : [ "components-item", "edit-site-sidebar-navigation-item", "components-navigator-button", "e19lxcc00", "css-hzx307" ],
+      "attrs" : {
+        "data-wp-c16t" : "true",
+        "data-wp-component" : "NavigatorButton"
+      },
+      "depth" : 18,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<button class=\"components-item edit-site-sidebar-navigation-item components-navigator-button e19lxcc00 css-hzx307 e19lxcc00\" data-wp-c16t=\"true\" data-wp-component=\"NavigatorButton\" id=\"/wp_template\"><div data-wp-c16t=\"true\" data-wp-component=\"HStack\" class=\"components-flex components-h-stack css-1f9s4va e19lxcc00\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\" style=\"fill: currentcolor;\"><path d=\"M18 5.5H6a.5.5 0 00-.5.5v3h13V6a.5.5 0 00-.5-.5zm.5 5H10v8h8a.5.5 0 00.5-.5v-7.5zm-10 0h-3V18a.5.5 0 00.5.5h2.5v-8zM6 4h12a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2z\"></path></svg><div data-wp-c16t=\"true\" data-wp-component=\"FlexBlock\" class=\"components-flex-item components-flex-block css-13y8vek e19lxcc00\">Templates</div><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\" style=\"fill: currentcolor;\"><path d=\"M10.6 6L9.4 7l4.6 5-4.6 5 1.2 1 5.4-6z\"></path></svg></div></button>",
+  "url_after" : "http://localhost:3002/wp-admin/site-editor.php",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<button class=\"components-item edit-site-sidebar-navigation-item css-1q7r44i e19lxcc00\" data-wp-c16t=\"true\" data-wp-component=\"Item\" id=\"template-navigation-item\"><div data-wp-c16t=\"true\" data-wp-component=\"HStack\" class=\"components-flex components-h-stack css-1f9s4va e19lxcc00\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\" style=\"fill: currentcolor;\"><path d=\"M18 5.5H6a.5.5 0 00-.5.5v3h13V6a.5.5 0 00-.5-.5zm.5 5H10v8h8a.5.5 0 00.5-.5v-7.5zm-10 0h-3V18a.5.5 0 00.5.5h2.5v-8zM6 4h12a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2z\"></path></svg><div data-wp-c16t=\"true\" data-wp-component=\"FlexBlock\" class=\"components-flex-item components-flex-block css-13y8vek e19lxcc00\">Templates</div><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" class=\"edit-site-sidebar-navigation-item__drilldown-indicator\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M10.8622 8.04053L14.2805 12.0286L10.8622 16.0167L9.72327 15.0405L12.3049 12.0286L9.72327 9.01672L10.8622 8.04053Z\"></path></svg></div></button>",
+  "after_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "templates",
+    "text" : "templates",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "design",
+    "container" : "div:navigation",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "templates" ],
+    "slot" : {
+      "index" : 4,
+      "count" : 7
+    },
+    "peerNames" : [ "open command palette", "navigation", "styles", "pages", "patterns", "saved" ],
+    "box" : {
+      "x" : 0.009375,
+      "y" : 0.46367239101717306,
+      "w" : 0.2546875,
+      "h" : 0.0607661822985469
+    },
+    "dom" : {
+      "id" : "template-navigation-item",
+      "classes" : [ "components-item", "edit-site-sidebar-navigation-item", "css-1q7r44i", "e19lxcc00" ],
+      "attrs" : {
+        "data-wp-c16t" : "true",
+        "data-wp-component" : "Item",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 17,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.7653439153439153,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"button#template-navigation-item\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "wor62_034",
+  "page" : "/wp-admin/site-editor.php",
+  "locator" : {
+    "by" : "id",
+    "value" : "/wp_template_part"
+  },
+  "before_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "template parts",
+    "text" : "template parts",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "design",
+    "container" : "nav",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "template parts" ],
+    "slot" : {
+      "index" : 1,
+      "count" : 2
+    },
+    "peerNames" : [ "templates" ],
+    "box" : {
+      "x" : 0.040625,
+      "y" : 0.37433949801849403,
+      "w" : 0.2140625,
+      "h" : 0.05861955085865258
+    },
+    "dom" : {
+      "id" : "/wp_template_part",
+      "classes" : [ "components-item", "edit-site-sidebar-navigation-item", "components-navigator-button", "e19lxcc00", "css-hzx307" ],
+      "attrs" : {
+        "data-wp-c16t" : "true",
+        "data-wp-component" : "NavigatorButton"
+      },
+      "depth" : 18,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<button class=\"components-item edit-site-sidebar-navigation-item components-navigator-button e19lxcc00 css-hzx307 e19lxcc00\" data-wp-c16t=\"true\" data-wp-component=\"NavigatorButton\" id=\"/wp_template_part\"><div data-wp-c16t=\"true\" data-wp-component=\"HStack\" class=\"components-flex components-h-stack css-1f9s4va e19lxcc00\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\" style=\"fill: currentcolor;\"><path d=\"M21.3 10.8l-5.6-5.6c-.7-.7-1.8-.7-2.5 0l-5.6 5.6c-.7.7-.7 1.8 0 2.5l5.6 5.6c.3.3.8.5 1.2.5s.9-.2 1.2-.5l5.6-5.6c.8-.7.8-1.9.1-2.5zm-17.6 1L10 5.5l-1-1-6.3 6.3c-.7.7-.7 1.8 0 2.5L9 19.5l1.1-1.1-6.3-6.3c-.2 0-.2-.2-.1-.3z\"></path></svg><div data-wp-c16t=\"true\" data-wp-component=\"FlexBlock\" class=\"components-flex-item components-flex-block css-13y8vek e19lxcc00\">Template Parts</div><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\" style=\"fill: currentcolor;\"><path d=\"M10.6 6L9.4 7l4.6 5-4.6 5 1.2 1 5.4-6z\"></path></svg></div></button>",
+  "url_after" : "http://localhost:3002/wp-admin/site-editor.php",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<button class=\"components-item edit-site-sidebar-navigation-item css-1q7r44i e19lxcc00\" data-wp-c16t=\"true\" data-wp-component=\"Item\" id=\"template-navigation-item\"><div data-wp-c16t=\"true\" data-wp-component=\"HStack\" class=\"components-flex components-h-stack css-1f9s4va e19lxcc00\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\" style=\"fill: currentcolor;\"><path d=\"M18 5.5H6a.5.5 0 00-.5.5v3h13V6a.5.5 0 00-.5-.5zm.5 5H10v8h8a.5.5 0 00.5-.5v-7.5zm-10 0h-3V18a.5.5 0 00.5.5h2.5v-8zM6 4h12a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2z\"></path></svg><div data-wp-c16t=\"true\" data-wp-component=\"FlexBlock\" class=\"components-flex-item components-flex-block css-13y8vek e19lxcc00\">Templates</div><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" class=\"edit-site-sidebar-navigation-item__drilldown-indicator\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M10.8622 8.04053L14.2805 12.0286L10.8622 16.0167L9.72327 15.0405L12.3049 12.0286L9.72327 9.01672L10.8622 8.04053Z\"></path></svg></div></button>",
+  "after_fp" : {
+    "tag" : "button",
+    "role" : "button",
+    "name" : "templates",
+    "text" : "templates",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "design",
+    "container" : "div:navigation",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "templates" ],
+    "slot" : {
+      "index" : 4,
+      "count" : 7
+    },
+    "peerNames" : [ "open command palette", "navigation", "styles", "pages", "patterns", "saved" ],
+    "box" : {
+      "x" : 0.009375,
+      "y" : 0.46367239101717306,
+      "w" : 0.2546875,
+      "h" : 0.0607661822985469
+    },
+    "dom" : {
+      "id" : "template-navigation-item",
+      "classes" : [ "components-item", "edit-site-sidebar-navigation-item", "css-1q7r44i", "e19lxcc00" ],
+      "attrs" : {
+        "data-wp-c16t" : "true",
+        "data-wp-component" : "Item",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 17,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.7347316704459562,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"button#template-navigation-item\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "wor62_035",
+  "page" : "/wp-admin/plugins.php",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Activate Akismet Anti-Spam: Spam Protection\"]"
+  },
+  "before_fp" : {
+    "tag" : "a",
+    "role" : "link",
+    "name" : "activate akismet anti-spam: spam protection",
+    "text" : "activate",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/wp-admin/plugins.php",
+    "label" : "",
+    "heading" : "plugins list",
+    "container" : "tr:select akismet anti-spam: spam protection | used by millions, akismet is quite possibly the best way in the world to ",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "activate akismet anti-spam: spam protection", "activate" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 4
+    },
+    "peerNames" : [ "delete akismet anti-spam: spam protection", "automattic - anti spam team", "more information about akismet anti-spam: spam protection" ],
+    "box" : {
+      "x" : 0.17874755859375,
+      "y" : 0.39706489431968295,
+      "w" : 0.03909912109375,
+      "h" : 0.021136063408190225
+    },
+    "dom" : {
+      "id" : "activate-akismet",
+      "classes" : [ "edit" ],
+      "attrs" : {
+        "href" : "plugins.php?action=activate&plugin=akismet%2Fakismet.php&plugin_status=all&paged",
+        "aria-label" : "Activate Akismet Anti-Spam: Spam Protection"
+      },
+      "depth" : 14,
+      "siblingIndex" : 0,
+      "parentTag" : "span"
+    }
+  },
+  "before_html" : "<a href=\"plugins.php?action=activate&amp;plugin=akismet%2Fakismet.php&amp;plugin_status=all&amp;paged=1&amp;s&amp;_wpnonce=93abb3f6c1\" id=\"activate-akismet\" class=\"edit\" aria-label=\"Activate Akismet Anti-Spam: Spam Protection\">Activate</a>",
+  "url_after" : "http://localhost:3002/wp-admin/plugins.php",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<a href=\"plugins.php?action=activate&amp;plugin=akismet%2Fakismet.php&amp;plugin_status=all&amp;paged=1&amp;s&amp;_wpnonce=8bcc125841\" id=\"activate-akismet\" class=\"edit\" aria-label=\"Activate Akismet Anti-spam: Spam Protection\">Activate</a>",
+  "after_fp" : {
+    "tag" : "a",
+    "role" : "link",
+    "name" : "activate akismet anti-spam: spam protection",
+    "text" : "activate",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/wp-admin/plugins.php",
+    "label" : "",
+    "heading" : "plugins list",
+    "container" : "tr:select akismet anti-spam: spam protection | used by millions, akismet is quite possibly the best way in the world to ",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "activate akismet anti-spam: spam protection", "activate" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 4
+    },
+    "peerNames" : [ "delete akismet anti-spam: spam protection", "automattic - anti-spam team", "more information about akismet anti-spam: spam protection" ],
+    "box" : {
+      "x" : 0.17874755859375,
+      "y" : 0.4168799537648613,
+      "w" : 0.04378662109375,
+      "h" : 0.02906208718626156
+    },
+    "dom" : {
+      "id" : "activate-akismet",
+      "classes" : [ "edit" ],
+      "attrs" : {
+        "href" : "plugins.php?action=activate&plugin=akismet%2Fakismet.php&plugin_status=all&paged",
+        "aria-label" : "Activate Akismet Anti-spam: Spam Protection",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 14,
+      "siblingIndex" : 0,
+      "parentTag" : "span"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.9962912087912088,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"a#activate-akismet\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "wor62_036",
+  "page" : "/wp-admin/plugins.php",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Delete Akismet Anti-Spam: Spam Protection\"]"
+  },
+  "before_fp" : {
+    "tag" : "a",
+    "role" : "link",
+    "name" : "delete akismet anti-spam: spam protection",
+    "text" : "delete",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/wp-admin/plugins.php",
+    "label" : "",
+    "heading" : "plugins list",
+    "container" : "tr:select akismet anti-spam: spam protection | used by millions, akismet is quite possibly the best way in the world to ",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "delete akismet anti-spam: spam protection", "delete" ],
+    "slot" : {
+      "index" : 1,
+      "count" : 4
+    },
+    "peerNames" : [ "activate akismet anti-spam: spam protection", "automattic - anti spam team", "more information about akismet anti-spam: spam protection" ],
+    "box" : {
+      "x" : 0.22694091796875,
+      "y" : 0.39706489431968295,
+      "w" : 0.0307861328125,
+      "h" : 0.021136063408190225
+    },
+    "dom" : {
+      "id" : "delete-akismet",
+      "classes" : [ "delete" ],
+      "attrs" : {
+        "href" : "plugins.php?action=delete-selected&checked%5B0%5D=akismet%2Fakismet.php&plugin_s",
+        "aria-label" : "Delete Akismet Anti-Spam: Spam Protection"
+      },
+      "depth" : 14,
+      "siblingIndex" : 0,
+      "parentTag" : "span"
+    }
+  },
+  "before_html" : "<a href=\"plugins.php?action=delete-selected&amp;checked%5B0%5D=akismet%2Fakismet.php&amp;plugin_status=all&amp;paged=1&amp;s&amp;_wpnonce=20b990d911\" id=\"delete-akismet\" class=\"delete\" aria-label=\"Delete Akismet Anti-Spam: Spam Protection\">Delete</a>",
+  "url_after" : "http://localhost:3002/wp-admin/plugins.php",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<a href=\"plugins.php?action=delete-selected&amp;checked%5B0%5D=akismet%2Fakismet.php&amp;plugin_status=all&amp;paged=1&amp;s&amp;_wpnonce=662ac9b1f1\" id=\"delete-akismet\" class=\"delete\" aria-label=\"Delete Akismet Anti-spam: Spam Protection\">Delete</a>",
+  "after_fp" : {
+    "tag" : "a",
+    "role" : "link",
+    "name" : "delete akismet anti-spam: spam protection",
+    "text" : "delete",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/wp-admin/plugins.php",
+    "label" : "",
+    "heading" : "plugins list",
+    "container" : "tr:select akismet anti-spam: spam protection | used by millions, akismet is quite possibly the best way in the world to ",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "delete akismet anti-spam: spam protection", "delete" ],
+    "slot" : {
+      "index" : 1,
+      "count" : 4
+    },
+    "peerNames" : [ "activate akismet anti-spam: spam protection", "automattic - anti-spam team", "more information about akismet anti-spam: spam protection" ],
+    "box" : {
+      "x" : 0.22694091796875,
+      "y" : 0.4168799537648613,
+      "w" : 0.0354736328125,
+      "h" : 0.02906208718626156
+    },
+    "dom" : {
+      "id" : "delete-akismet",
+      "classes" : [ "delete" ],
+      "attrs" : {
+        "href" : "plugins.php?action=delete-selected&checked%5B0%5D=akismet%2Fakismet.php&plugin_s",
+        "aria-label" : "Delete Akismet Anti-spam: Spam Protection",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 14,
+      "siblingIndex" : 0,
+      "parentTag" : "span"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.9967587034813925,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"a#delete-akismet\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "wor62_037",
+  "page" : "/wp-admin/plugins.php",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"More information about Akismet Anti-Spam: Spam Protection\"]"
+  },
+  "before_fp" : {
+    "tag" : "a",
+    "role" : "link",
+    "name" : "more information about akismet anti-spam: spam protection",
+    "text" : "view details",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/wp-admin/plugin-install.php",
+    "label" : "",
+    "heading" : "plugins list",
+    "container" : "tr:select akismet anti-spam: spam protection | akismet anti-spam: spam protection activate | delete | enable auto-update",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "more information about akismet anti-spam: spam protection", "view details" ],
+    "slot" : {
+      "index" : 3,
+      "count" : 4
+    },
+    "peerNames" : [ "activate akismet anti-spam: spam protection", "delete akismet anti-spam: spam protection", "automattic - anti spam team" ],
+    "box" : {
+      "x" : 0.61099853515625,
+      "y" : 0.4812169749009247,
+      "w" : 0.05787353515625,
+      "h" : 0.021136063408190225
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "thickbox", "open-plugin-details-modal" ],
+      "attrs" : {
+        "href" : "http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=plugin-information&plugin=",
+        "aria-label" : "More information about Akismet Anti-Spam: Spam Protection",
+        "data-title" : "Akismet Anti-Spam: Spam Protection"
+      },
+      "depth" : 13,
+      "siblingIndex" : 1,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<a href=\"http://127.0.0.1:3001/wp-admin/plugin-install.php?tab=plugin-information&amp;plugin=akismet&amp;TB_iframe=true&amp;width=600&amp;height=550\" class=\"thickbox open-plugin-details-modal\" aria-label=\"More information about Akismet Anti-Spam: Spam Protection\" data-title=\"Akismet Anti-Spam: Spam Protection\">View details</a>",
+  "url_after" : "http://localhost:3002/wp-admin/plugins.php",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<a href=\"http://localhost:3002/wp-admin/plugin-install.php?tab=plugin-information&amp;plugin=akismet&amp;TB_iframe=true&amp;width=600&amp;height=550\" class=\"thickbox open-plugin-details-modal\" aria-label=\"More information about Akismet Anti-spam: Spam Protection\" data-title=\"Akismet Anti-spam: Spam Protection\">View details</a>",
+  "after_fp" : {
+    "tag" : "a",
+    "role" : "link",
+    "name" : "more information about akismet anti-spam: spam protection",
+    "text" : "view details",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/wp-admin/plugin-install.php",
+    "label" : "",
+    "heading" : "plugins list",
+    "container" : "tr:select akismet anti-spam: spam protection | akismet anti-spam: spam protection activate | delete | enable auto-update",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "more information about akismet anti-spam: spam protection", "view details" ],
+    "slot" : {
+      "index" : 3,
+      "count" : 4
+    },
+    "peerNames" : [ "activate akismet anti-spam: spam protection", "delete akismet anti-spam: spam protection", "automattic - anti-spam team" ],
+    "box" : {
+      "x" : 0.621875,
+      "y" : 0.501032034346103,
+      "w" : 0.06256103515625,
+      "h" : 0.02906208718626156
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "thickbox", "open-plugin-details-modal" ],
+      "attrs" : {
+        "href" : "http://localhost:3002/wp-admin/plugin-install.php?tab=plugin-information&plugin=",
+        "aria-label" : "More information about Akismet Anti-spam: Spam Protection",
+        "data-title" : "Akismet Anti-spam: Spam Protection",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 13,
+      "siblingIndex" : 1,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.9976771196283392,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"div.inactive.update.plugin-version-author-uri.second > a.open-plugin-details-modal.thickbox\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "wor62_038",
+  "page" : "/wp-admin/plugins.php",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Update Akismet Anti-Spam: Spam Protection now\"]"
+  },
+  "before_fp" : {
+    "tag" : "a",
+    "role" : "link",
+    "name" : "update akismet anti-spam: spam protection now",
+    "text" : "update now",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/wp-admin/update.php",
+    "label" : "",
+    "heading" : "plugins list",
+    "container" : "tr:there is a new version of akismet anti-spam: spam protection available. view version 5.7.2 details or .",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "update akismet anti-spam: spam protection now", "update now" ],
+    "slot" : {
+      "index" : 1,
+      "count" : 2
+    },
+    "peerNames" : [ "view akismet anti-spam: spam protection version 5.7.2 details" ],
+    "box" : {
+      "x" : 0.6956787109375,
+      "y" : 0.538020145310436,
+      "w" : 0.05562744140625,
+      "h" : 0.021136063408190225
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "update-link" ],
+      "attrs" : {
+        "href" : "http://127.0.0.1:3001/wp-admin/update.php?action=upgrade-plugin&plugin=akismet%2",
+        "aria-label" : "Update Akismet Anti-Spam: Spam Protection now"
+      },
+      "depth" : 14,
+      "siblingIndex" : 1,
+      "parentTag" : "p"
+    }
+  },
+  "before_html" : "<a href=\"http://127.0.0.1:3001/wp-admin/update.php?action=upgrade-plugin&amp;plugin=akismet%2Fakismet.php&amp;_wpnonce=40af356cd3\" class=\"update-link\" aria-label=\"Update Akismet Anti-Spam: Spam Protection now\">update now</a>",
+  "url_after" : "http://localhost:3002/wp-admin/plugins.php",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<a href=\"http://localhost:3002/wp-admin/update.php?action=upgrade-plugin&amp;plugin=akismet%2Fakismet.php&amp;_wpnonce=fdceabd209\" class=\"update-link\" aria-label=\"Update Akismet Anti-spam: Spam Protection now\">update now</a>",
+  "after_fp" : {
+    "tag" : "a",
+    "role" : "link",
+    "name" : "update akismet anti-spam: spam protection now",
+    "text" : "update now",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/wp-admin/update.php",
+    "label" : "",
+    "heading" : "plugins list",
+    "container" : "tr:there is a new version of akismet anti-spam: spam protection available. view version 5.7.2 details or .",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "update akismet anti-spam: spam protection now", "update now" ],
+    "slot" : {
+      "index" : 1,
+      "count" : 2
+    },
+    "peerNames" : [ "view akismet anti-spam: spam protection version 5.7.2 details" ],
+    "box" : {
+      "x" : 0.69453125,
+      "y" : 0.5578352047556143,
+      "w" : 0.06031494140625,
+      "h" : 0.02906208718626156
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "update-link" ],
+      "attrs" : {
+        "href" : "http://localhost:3002/wp-admin/update.php?action=upgrade-plugin&plugin=akismet%2",
+        "aria-label" : "Update Akismet Anti-spam: Spam Protection now",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 14,
+      "siblingIndex" : 1,
+      "parentTag" : "p"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.9923469387755102,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"a.update-link\"}"
+  } ],
+  "status" : "ok"
+} ]

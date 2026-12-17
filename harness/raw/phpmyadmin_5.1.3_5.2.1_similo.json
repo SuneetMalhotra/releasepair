@@ -1,0 +1,442 @@
+[
+ {
+  "id": "php513_001",
+  "page": "/",
+  "locator": {
+   "by": "id",
+   "value": "select_collation_connection"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "select",
+   "role": "combobox",
+   "name": "server connection collation:",
+   "text": "collation armscii8_bin armscii8_general_ci armscii8_general_nopad_ci armscii8_nopad_bin ascii_bin ascii_general_ci ascii_general_nopad_ci ascii_nopad_bin big5_bin big5_chinese_ci big5_chinese_nopad_ci",
+   "type": "",
+   "nameAttr": "collation_connection",
+   "hrefPath": "",
+   "label": "server connection collation:",
+   "heading": "sql upload ( 0 ) x -",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "server connection collation:",
+   "altNames": [
+    "server connection collation:",
+    "collation armscii8_bin armscii8_general_ci armscii8_general_nopad_ci armscii8_nopad_bin ascii_bin ascii_general_ci ascii_general_nopad_ci ascii_nopad_bin big5_bin big5_chinese_ci big5_chinese_nopad_ci"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.39093017578125,
+    "y": 0.15802083333333333,
+    "w": 0.18203125,
+    "h": 0.027777777777777776
+   },
+   "dom": {
+    "id": "select_collation_connection",
+    "classes": [
+     "autosubmit"
+    ],
+    "attrs": {
+     "lang": "en",
+     "dir": "ltr",
+     "name": "collation_connection"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "form"
+   }
+  },
+  "before_html": "<select lang=\"en\" dir=\"ltr\" name=\"collation_connection\" id=\"select_collation_connection\" class=\"autosubmit\">\n                          <option value=\"\">Collation</option>\n                          <option value=\"\"></option>\n                                                      <optgroup label=\"armscii8\" title=\"ARMSCII-8 Armenian\">\n                                                              <option value=\"armscii8_bin\" title=\"Armenian, binary\">armscii8_bin</option>\n                                                              <option value=\"armscii8_general_ci\" title=\"Armenian, case-insensitive\">armscii8_general_ci</option>\n                                                              <option value=\"armscii8_general_nopad_ci\" title=\"Armenian, no-pad, case-insensitive\">armscii8_general_nopad_ci</option>\n                                                              <option value=\"armscii8_nopad_bin\" title=\"Armenian, no-pad, binary\">armscii8_nopad_bin</option>\n                                                          </optgroup>\n                                                      <optgroup label=\"ascii\" title=\"US ASCII\">\n                                                              <option value=\"ascii_bin\" title=\"West European, binary\">ascii_bin</option>\n                                                              <option value=\"ascii_general_ci\" title=\"West European, case-insensitive\">ascii_general_ci</option>\n                                                              <",
+  "healed": true,
+  "after_fp": {
+   "tag": "select",
+   "role": "combobox",
+   "name": "server connection collation:",
+   "text": "collation armscii8_bin armscii8_general_ci armscii8_general_nopad_ci armscii8_nopad_bin ascii_bin ascii_general_ci ascii_general_nopad_ci ascii_nopad_bin big5_bin big5_chinese_ci big5_chinese_nopad_ci",
+   "type": "",
+   "nameAttr": "collation_connection",
+   "hrefPath": "",
+   "label": "server connection collation:",
+   "heading": "create view",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "server connection collation:",
+    "collation armscii8_bin armscii8_general_ci armscii8_general_nopad_ci armscii8_nopad_bin ascii_bin ascii_general_ci ascii_general_nopad_ci ascii_nopad_bin big5_bin big5_chinese_ci big5_chinese_nopad_ci"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.39979248046875,
+    "y": 0.15135416666666668,
+    "w": 0.19921875,
+    "h": 0.03743055555555556
+   },
+   "dom": {
+    "id": "collationConnectionSelect",
+    "classes": [
+     "form-select",
+     "autosubmit"
+    ],
+    "attrs": {
+     "lang": "en",
+     "dir": "ltr",
+     "name": "collation_connection"
+    },
+    "depth": 12,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<select lang=\"en\" dir=\"ltr\" name=\"collation_connection\" id=\"collationConnectionSelect\" class=\"form-select autosubmit\">\n                          <option value=\"\">Collation</option>\n                          <option value=\"\"></option>\n                                                      <optgroup label=\"armscii8\" title=\"ARMSCII-8 Armenian\">\n                                                              <option value=\"armscii8_bin\" title=\"Armenian, binary\">armscii8_bin</option>\n                                                              <option value=\"armscii8_general_ci\" title=\"Armenian, case-insensitive\">armscii8_general_ci</option>\n                                                              <option value=\"armscii8_general_nopad_ci\" title=\"Armenian, no-pad, case-insensitive\">armscii8_general_nopad_ci</option>\n                                                              <option value=\"armscii8_nopad_bin\" title=\"Armenian, no-pad, binary\">armscii8_nopad_bin</option>\n                                                          </optgroup>\n                                                      <optgroup label=\"ascii\" title=\"US ASCII\">\n                                                              <option value=\"ascii_bin\" title=\"West European, binary\">ascii_bin</option>\n                                                              <option value=\"ascii_general_ci\" title=\"West European, case-insensitive\">ascii_general_ci</option>\n                                                     ",
+  "similo_score": 8.663509599171041,
+  "similo_second": 5.497387606743522,
+  "candidates": 242
+ },
+ {
+  "id": "php513_002",
+  "page": "/",
+  "locator": {
+   "by": "id",
+   "value": "sel-lang"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "select",
+   "role": "combobox",
+   "name": "language",
+   "text": "shqip - albanian العربية - arabic հայերէն - armenian azərbaycanca - azerbaijani বাংলা - bangla беларуская - belarusian български - bulgarian català - catalan 中文 - chinese simplified 中文 - chinese tradi",
+   "type": "",
+   "nameAttr": "lang",
+   "hrefPath": "",
+   "label": "language",
+   "heading": "sql upload ( 0 ) x -",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "language",
+    "shqip - albanian العربية - arabic հայերէն - armenian azərbaycanca - azerbaijani বাংলা - bangla беларуская - belarusian български - bulgarian català - catalan 中文 - chinese simplified 中文 - chinese tradi"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.3078369140625,
+    "y": 0.3337847222222222,
+    "w": 0.20078125,
+    "h": 0.027777777777777776
+   },
+   "dom": {
+    "id": "sel-lang",
+    "classes": [
+     "autosubmit"
+    ],
+    "attrs": {
+     "name": "lang",
+     "lang": "en",
+     "dir": "ltr"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "form"
+   }
+  },
+  "before_html": "<select name=\"lang\" class=\"autosubmit\" lang=\"en\" dir=\"ltr\" id=\"sel-lang\">\n\n                    <option value=\"sq\">\n        Shqip - Albanian\n        </option>\n                    <option value=\"ar\">\n        العربية - Arabic\n        </option>\n                    <option value=\"hy\">\n        Հայերէն - Armenian\n        </option>\n                    <option value=\"az\">\n        Azərbaycanca - Azerbaijani\n        </option>\n                    <option value=\"bn\">\n        বাংলা - Bangla\n        </option>\n                    <option value=\"be\">\n        Беларуская - Belarusian\n        </option>\n                    <option value=\"bg\">\n        Български - Bulgarian\n        </option>\n                    <option value=\"ca\">\n        Català - Catalan\n        </option>\n                    <option value=\"zh_cn\">\n        中文 - Chinese simplified\n        </option>\n                    <option value=\"zh_tw\">\n        中文 - Chinese traditional\n        </option>\n                    <option value=\"cs\">\n        Čeština - Czech\n        </option>\n                    <option value=\"da\">\n        Dansk - Danish\n        </option>\n                    <option value=\"nl\">\n        Nederlands - Dutch\n        </option>\n                    <option value=\"en\" selected=\"selected\">\n        English\n        </option>\n                    <option value=\"en_gb\">\n        English (United Kingdom)\n        </option>\n                    <option value=\"et\">\n        Eesti - Estonian\n        </option>\n                    <option value",
+  "healed": true,
+  "after_fp": {
+   "tag": "select",
+   "role": "combobox",
+   "name": "language",
+   "text": "shqip - albanian العربية - arabic հայերէն - armenian azərbaycanca - azerbaijani বাংলা - bangla беларуская - belarusian български - bulgarian català - catalan 中文 - chinese simplified 中文 - chinese tradi",
+   "type": "",
+   "nameAttr": "lang",
+   "hrefPath": "",
+   "label": "language",
+   "heading": "create view",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "language",
+    "shqip - albanian العربية - arabic հայերէն - armenian azərbaycanca - azerbaijani বাংলা - bangla беларуская - belarusian български - bulgarian català - catalan 中文 - chinese simplified 中文 - chinese tradi"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.31954345703125,
+    "y": 0.3234375,
+    "w": 0.21796875,
+    "h": 0.03743055555555556
+   },
+   "dom": {
+    "id": "languageSelect",
+    "classes": [
+     "form-select",
+     "autosubmit",
+     "w-auto"
+    ],
+    "attrs": {
+     "name": "lang",
+     "lang": "en",
+     "dir": "ltr"
+    },
+    "depth": 12,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<select name=\"lang\" class=\"form-select autosubmit w-auto\" lang=\"en\" dir=\"ltr\" id=\"languageSelect\">\n                                                      <option value=\"sq\">Shqip - Albanian</option>\n                                                      <option value=\"ar\">العربية - Arabic</option>\n                                                      <option value=\"hy\">Հայերէն - Armenian</option>\n                                                      <option value=\"az\">Azərbaycanca - Azerbaijani</option>\n                                                      <option value=\"bn\">বাংলা - Bangla</option>\n                                                      <option value=\"be\">Беларуская - Belarusian</option>\n                                                      <option value=\"bg\">Български - Bulgarian</option>\n                                                      <option value=\"ca\">Català - Catalan</option>\n                                                      <option value=\"zh_cn\">中文 - Chinese simplified</option>\n                                                      <option value=\"zh_tw\">中文 - Chinese traditional</option>\n                                                      <option value=\"cs\">Čeština - Czech</option>\n                                                      <option value=\"da\">Dansk - Danish</option>\n                                                      <option value=\"nl\">Nederlands - Dutch</option>\n                                                      <option value=\"en\"",
+  "similo_score": 7.9414530807287,
+  "similo_second": 4.82716638484877,
+  "candidates": 242
+ },
+ {
+  "id": "php513_003",
+  "page": "/index.php?route=/server/databases",
+  "locator": {
+   "by": "id",
+   "value": "dbStatsForm_checkall"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "check all",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "check all",
+   "heading": "databases",
+   "container": "form",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "check all"
+   ],
+   "slot": {
+    "index": 4,
+    "count": 5
+   },
+   "peerNames": [
+    "information_schema",
+    "mysql",
+    "performance_schema",
+    "sys"
+   ],
+   "box": {
+    "x": 0.26248779296875,
+    "y": 0.43359375,
+    "w": 0.01015625,
+    "h": 0.014444444444444444
+   },
+   "dom": {
+    "id": "dbStatsForm_checkall",
+    "classes": [
+     "checkall_box"
+    ],
+    "attrs": {
+     "type": "checkbox",
+     "title": "Check all"
+    },
+    "depth": 7,
+    "siblingIndex": 5,
+    "parentTag": "form"
+   }
+  },
+  "before_html": "<input type=\"checkbox\" id=\"dbStatsForm_checkall\" class=\"checkall_box\" title=\"Check all\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "switch to dark theme",
+   "text": "",
+   "type": "checkbox",
+   "nameAttr": "dark_theme",
+   "hrefPath": "",
+   "label": "switch to dark theme",
+   "heading": "create view",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "switch to dark theme"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "always expand query messages",
+    "show query history at start",
+    "show current browsing query",
+    "execute queries on enter and insert new line with shift+enter. to make this permanent, view settings."
+   ],
+   "box": {
+    "x": 1.01015625,
+    "y": 1.16,
+    "w": 0.01015625,
+    "h": 0.014444444444444444
+   },
+   "dom": {
+    "id": "",
+    "classes": [],
+    "attrs": {
+     "type": "checkbox",
+     "name": "dark_theme"
+    },
+    "depth": 7,
+    "siblingIndex": 0,
+    "parentTag": "label"
+   }
+  },
+  "after_html": "<input type=\"checkbox\" name=\"dark_theme\">",
+  "similo_score": 5.134862860100052,
+  "similo_second": 5.122873900293255,
+  "candidates": 243
+ },
+ {
+  "id": "php513_004",
+  "page": "/index.php?route=/database/structure&db=mysql",
+  "locator": {
+   "by": "id",
+   "value": "printView"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "a",
+   "role": "link",
+   "name": "print",
+   "text": "print",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "/index.php",
+   "label": "",
+   "heading": "sql upload ( 0 ) x -",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "print"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "database structure",
+    "documentation",
+    "restore default value",
+    "table",
+    "rows",
+    "faq 3.11",
+    "type",
+    "collation",
+    "size",
+    "overhead",
+    "columns_priv",
+    "add to favorites",
+    "browse",
+    "structure",
+    "search",
+    "insert",
+    "empty",
+    "drop",
+    "16.0 kib",
+    "column_stats"
+   ],
+   "box": {
+    "x": 0.19261474609375,
+    "y": 1.2709722222222222,
+    "w": 0.042333984375,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "printView",
+    "classes": [],
+    "attrs": {
+     "href": "#"
+    },
+    "depth": 4,
+    "siblingIndex": 0,
+    "parentTag": "p"
+   }
+  },
+  "before_html": "<a href=\"#\" id=\"printView\">\n      <span class=\"nowrap\"><img src=\"themes/dot.gif\" title=\"Print\" alt=\"Print\" class=\"icon ic_b_print\">&nbsp;Print</span>\n    </a>",
+  "healed": true,
+  "after_fp": {
+   "tag": "span",
+   "role": "",
+   "name": "print",
+   "text": "print",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "print"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "data dictionary"
+   ],
+   "box": {
+    "x": 0.19339599609375,
+    "y": 1.2936979166666667,
+    "w": 0.0394775390625,
+    "h": 0.016666666666666666
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "text-nowrap"
+    ],
+    "attrs": {},
+    "depth": 5,
+    "siblingIndex": 0,
+    "parentTag": "button"
+   }
+  },
+  "after_html": "<span class=\"text-nowrap\"><img src=\"themes/dot.gif\" title=\"Print\" alt=\"Print\" class=\"icon ic_b_print\">&nbsp;Print</span>",
+  "similo_score": 4.819268603588825,
+  "similo_second": 4.571405035831709,
+  "candidates": 1777
+ }
+]

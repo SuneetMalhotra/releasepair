@@ -1,0 +1,92 @@
+[
+ {
+  "id": "gta1206_001",
+  "page": "/user/settings",
+  "locator": {
+   "by": "id",
+   "value": "gravatar"
+  },
+  "before_text": "tester@example.test",
+  "tag": "input"
+ },
+ {
+  "id": "gta1206_002",
+  "page": "/user/settings",
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"gravatar\"]"
+  },
+  "before_text": "tester@example.test",
+  "tag": "input"
+ },
+ {
+  "id": "gta1206_003",
+  "page": "/user/settings",
+  "locator": {
+   "by": "id",
+   "value": "_aria_auto_id_47"
+  },
+  "before_text": "local",
+  "tag": "input"
+ },
+ {
+  "id": "gta1206_004",
+  "page": "/user/settings/appearance",
+  "locator": {
+   "by": "id",
+   "value": "ui"
+  },
+  "before_text": "auto",
+  "tag": "div"
+ },
+ {
+  "id": "gta1206_005",
+  "page": "/tester/demo",
+  "locator": {
+   "by": "id",
+   "value": "more-btn"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gta1206_006",
+  "page": "/tester/demo/issues",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Search\"]"
+  },
+  "before_text": "",
+  "tag": "button"
+ },
+ {
+  "id": "gta1206_007",
+  "page": "/tester/demo/issues/1",
+  "locator": {
+   "by": "id",
+   "value": "edit-title"
+  },
+  "before_text": "Edit",
+  "tag": "button"
+ },
+ {
+  "id": "gta1206_008",
+  "page": "/admin/config",
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"picture.disable_gravatar\"]"
+  },
+  "before_text": "on",
+  "tag": "input"
+ },
+ {
+  "id": "gta1206_009",
+  "page": "/admin/config",
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"picture.enable_federated_avatar\"]"
+  },
+  "before_text": "on",
+  "tag": "input"
+ }
+]

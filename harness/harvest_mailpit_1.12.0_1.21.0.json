@@ -1,0 +1,13 @@
+[
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Search\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" class=\"form-control border-0\" aria-label=\"Search\" placeholder=\"Search mailbox\">",
+  "page": "/",
+  "count_after": 1
+ }
+]

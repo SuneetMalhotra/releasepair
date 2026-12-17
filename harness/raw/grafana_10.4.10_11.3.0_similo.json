@@ -1,0 +1,2158 @@
+[
+ {
+  "id": "gra10410_001",
+  "page": "/dashboard/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Save dashboard\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "save dashboard",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "save dashboard"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "dashboard settings",
+    "add",
+    "time range selected: last 6 hours",
+    "zoom out time range",
+    "refresh dashboard",
+    "auto refresh turned off. choose refresh time interval"
+   ],
+   "box": {
+    "x": 0.6186279296875,
+    "y": 0.04833333333333333,
+    "w": 0.028125,
+    "h": 0.035555555555555556
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-1ebhg81-toolbar-button"
+    ],
+    "attrs": {
+     "aria-label": "Save dashboard",
+     "tabindex": "0"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"css-1ebhg81-toolbar-button\" aria-label=\"Save dashboard\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" data-name=\"Layer 1\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M20.71,9.29l-6-6a1,1,0,0,0-.32-.21A1.09,1.09,0,0,0,14,3H6A3,3,0,0,0,3,6V18a3,3,0,0,0,3,3H18a3,3,0,0,0,3-3V10A1,1,0,0,0,20.71,9.29ZM9,5h4V7H9Zm6,14H9V16a1,1,0,0,1,1-1h4a1,1,0,0,1,1,1Zm4-1a1,1,0,0,1-1,1H17V16a3,3,0,0,0-3-3H10a3,3,0,0,0-3,3v3H6a1,1,0,0,1-1-1V6A1,1,0,0,1,6,5H7V8A1,1,0,0,0,8,9h6a1,1,0,0,0,1-1V6.41l4,4Z\"></path></svg></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "help",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "help"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "search or jump to...",
+    "new",
+    "news"
+   ],
+   "box": {
+    "x": 0.88914794921875,
+    "y": 0.0038888888888888888,
+    "w": 0.028125,
+    "h": 0.035555555555555556
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-1mrmgpk-toolbar-button"
+    ],
+    "attrs": {
+     "aria-label": "Help"
+    },
+    "depth": 8,
+    "siblingIndex": 1,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Help\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M11.29,15.29a1.58,1.58,0,0,0-.12.15.76.76,0,0,0-.09.18.64.64,0,0,0-.06.18,1.36,1.36,0,0,0,0,.2.84.84,0,0,0,.08.38.9.9,0,0,0,.54.54.94.94,0,0,0,.76,0,.9.9,0,0,0,.54-.54A1,1,0,0,0,13,16a1,1,0,0,0-.29-.71A1,1,0,0,0,11.29,15.29ZM12,2A10,10,0,1,0,22,12,10,10,0,0,0,12,2Zm0,18a8,8,0,1,1,8-8A8,8,0,0,1,12,20ZM12,7A3,3,0,0,0,9.4,8.5a1,1,0,1,0,1.73,1A1,1,0,0,1,12,9a1,1,0,0,1,0,2,1,1,0,0,0-1,1v1a1,1,0,0,0,2,0v-.18A3,3,0,0,0,12,7Z\"></path></svg></button>",
+  "similo_score": 5.405312655852946,
+  "similo_second": 5.405312655852946,
+  "candidates": 120
+ },
+ {
+  "id": "gra10410_002",
+  "page": "/dashboard/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Dashboard settings\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "dashboard settings",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "dashboard settings"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "save dashboard",
+    "add",
+    "time range selected: last 6 hours",
+    "zoom out time range",
+    "refresh dashboard",
+    "auto refresh turned off. choose refresh time interval"
+   ],
+   "box": {
+    "x": 0.6530029296875,
+    "y": 0.04833333333333333,
+    "w": 0.028125,
+    "h": 0.035555555555555556
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-1ebhg81-toolbar-button"
+    ],
+    "attrs": {
+     "aria-label": "Dashboard settings",
+     "tabindex": "0"
+    },
+    "depth": 10,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"css-1ebhg81-toolbar-button\" aria-label=\"Dashboard settings\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M21.32,9.55l-1.89-.63.89-1.78A1,1,0,0,0,20.13,6L18,3.87a1,1,0,0,0-1.15-.19l-1.78.89-.63-1.89A1,1,0,0,0,13.5,2h-3a1,1,0,0,0-.95.68L8.92,4.57,7.14,3.68A1,1,0,0,0,6,3.87L3.87,6a1,1,0,0,0-.19,1.15l.89,1.78-1.89.63A1,1,0,0,0,2,10.5v3a1,1,0,0,0,.68.95l1.89.63-.89,1.78A1,1,0,0,0,3.87,18L6,20.13a1,1,0,0,0,1.15.19l1.78-.89.63,1.89a1,1,0,0,0,.95.68h3a1,1,0,0,0,.95-.68l.63-1.89,1.78.89A1,1,0,0,0,18,20.13L20.13,18a1,1,0,0,0,.19-1.15l-.89-1.78,1.89-.63A1,1,0,0,0,22,13.5v-3A1,1,0,0,0,21.32,9.55ZM20,12.78l-1.2.4A2,2,0,0,0,17.64,16l.57,1.14-1.1,1.1L16,17.64a2,2,0,0,0-2.79,1.16l-.4,1.2H11.22l-.4-1.2A2,2,0,0,0,8,17.64l-1.14.57-1.1-1.1L6.36,16A2,2,0,0,0,5.2,13.18L4,12.78V11.22l1.2-.4A2,2,0,0,0,6.36,8L5.79,6.89l1.1-1.1L8,6.36A2,2,0,0,0,10.82,5.2l.4-1.2h1.56l.4,1.2A2,2,0,0,0,16,6.36l1.14-.57,1.1,1.1L17.64,8a2,2,0,0,0,1.16,2.79l1.2.4ZM12,8a4,4,0,1,0,4,4A4,4,0,0,0,12,8Zm0,6a2,2,0,1,1,2-2A2,2,0,0,1,12,14Z\"></path></svg></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "help",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "help"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "search or jump to...",
+    "new",
+    "news"
+   ],
+   "box": {
+    "x": 0.88914794921875,
+    "y": 0.0038888888888888888,
+    "w": 0.028125,
+    "h": 0.035555555555555556
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-1mrmgpk-toolbar-button"
+    ],
+    "attrs": {
+     "aria-label": "Help"
+    },
+    "depth": 8,
+    "siblingIndex": 1,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Help\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M11.29,15.29a1.58,1.58,0,0,0-.12.15.76.76,0,0,0-.09.18.64.64,0,0,0-.06.18,1.36,1.36,0,0,0,0,.2.84.84,0,0,0,.08.38.9.9,0,0,0,.54.54.94.94,0,0,0,.76,0,.9.9,0,0,0,.54-.54A1,1,0,0,0,13,16a1,1,0,0,0-.29-.71A1,1,0,0,0,11.29,15.29ZM12,2A10,10,0,1,0,22,12,10,10,0,0,0,12,2Zm0,18a8,8,0,1,1,8-8A8,8,0,0,1,12,20ZM12,7A3,3,0,0,0,9.4,8.5a1,1,0,1,0,1.73,1A1,1,0,0,1,12,9a1,1,0,0,1,0,2,1,1,0,0,0-1,1v1a1,1,0,0,0,2,0v-.18A3,3,0,0,0,12,7Z\"></path></svg></button>",
+  "similo_score": 5.417739330752607,
+  "similo_second": 5.417739330752607,
+  "candidates": 120
+ },
+ {
+  "id": "gra10410_003",
+  "page": "/dashboard/new",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Refresh dashboard\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "refresh dashboard",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "refresh dashboard"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "time range selected: last 6 hours",
+    "zoom out time range",
+    "auto refresh turned off. choose refresh time interval"
+   ],
+   "box": {
+    "x": 0.9,
+    "y": 0.04833333333333333,
+    "w": 0.02734375,
+    "h": 0.035555555555555556
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-1ebhg81-toolbar-button"
+    ],
+    "attrs": {
+     "aria-label": "Refresh dashboard",
+     "data-testid": "data-testid RefreshPicker run button",
+     "tabindex": "0"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"css-1ebhg81-toolbar-button\" aria-label=\"Refresh dashboard\" data-testid=\"data-testid RefreshPicker run button\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M19.91,15.51H15.38a1,1,0,0,0,0,2h2.4A8,8,0,0,1,4,12a1,1,0,0,0-2,0,10,10,0,0,0,16.88,7.23V21a1,1,0,0,0,2,0V16.5A1,1,0,0,0,19.91,15.51ZM12,2A10,10,0,0,0,5.12,4.77V3a1,1,0,0,0-2,0V7.5a1,1,0,0,0,1,1h4.5a1,1,0,0,0,0-2H6.22A8,8,0,0,1,20,12a1,1,0,0,0,2,0A10,10,0,0,0,12,2Z\"></path></svg></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "help",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "help"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "search or jump to...",
+    "new",
+    "news"
+   ],
+   "box": {
+    "x": 0.88914794921875,
+    "y": 0.0038888888888888888,
+    "w": 0.028125,
+    "h": 0.035555555555555556
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-1mrmgpk-toolbar-button"
+    ],
+    "attrs": {
+     "aria-label": "Help"
+    },
+    "depth": 8,
+    "siblingIndex": 1,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"css-1mrmgpk-toolbar-button\" aria-label=\"Help\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M11.29,15.29a1.58,1.58,0,0,0-.12.15.76.76,0,0,0-.09.18.64.64,0,0,0-.06.18,1.36,1.36,0,0,0,0,.2.84.84,0,0,0,.08.38.9.9,0,0,0,.54.54.94.94,0,0,0,.76,0,.9.9,0,0,0,.54-.54A1,1,0,0,0,13,16a1,1,0,0,0-.29-.71A1,1,0,0,0,11.29,15.29ZM12,2A10,10,0,1,0,22,12,10,10,0,0,0,12,2Zm0,18a8,8,0,1,1,8-8A8,8,0,0,1,12,20ZM12,7A3,3,0,0,0,9.4,8.5a1,1,0,1,0,1.73,1A1,1,0,0,1,12,9a1,1,0,0,1,0,2,1,1,0,0,0-1,1v1a1,1,0,0,0,2,0v-.18A3,3,0,0,0,12,7Z\"></path></svg></button>",
+  "similo_score": 5.605690068782613,
+  "similo_second": 5.578570549137876,
+  "candidates": 120
+ },
+ {
+  "id": "gra10410_004",
+  "page": "/dashboards",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Call to action button Create Dashboard\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "a",
+   "role": "link",
+   "name": "create dashboard",
+   "text": "create dashboard",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "/dashboard/new",
+   "label": "",
+   "heading": "dashboards",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "create dashboard"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.40765380859375,
+    "y": 0.39555555555555555,
+    "w": 0.18468017578125,
+    "h": 0.05333333333333334
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-12jyywo-button"
+    ],
+    "attrs": {
+     "href": "dashboard/new",
+     "data-testid": "data-testid Call to action button Create Dashboard",
+     "tabindex": "0"
+    },
+    "depth": 18,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<a class=\"css-12jyywo-button\" href=\"dashboard/new\" data-testid=\"data-testid Call to action button Create Dashboard\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" class=\"css-9rf7kl-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"></path></svg><span class=\"css-1riaxdn\">Create Dashboard</span></a>",
+  "healed": true,
+  "after_fp": {
+   "tag": "a",
+   "role": "link",
+   "name": "create dashboard",
+   "text": "create dashboard",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "/dashboard/new",
+   "label": "",
+   "heading": "dashboards",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "create dashboard"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.4083740234375,
+    "y": 0.6086805555555556,
+    "w": 0.1832275390625,
+    "h": 0.05333333333333334
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-12jyywo-button"
+    ],
+    "attrs": {
+     "href": "dashboard/new",
+     "tabindex": "0"
+    },
+    "depth": 18,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<a class=\"css-12jyywo-button\" href=\"dashboard/new\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-9rf7kl-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"></path></svg><span class=\"css-1riaxdn\">Create dashboard</span></a>",
+  "similo_score": 6.902952322050166,
+  "similo_second": 3.7329919997756793,
+  "candidates": 119
+ },
+ {
+  "id": "gra10410_005",
+  "page": "/explore",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Open shortened link menu\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "open shortened link menu",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "open shortened link menu"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "copy shortened url"
+   ],
+   "box": {
+    "x": 0.164453125,
+    "y": 0.04833333333333333,
+    "w": 0.0203125,
+    "h": 0.035555555555555556
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-1chuu9v-toolbar-button"
+    ],
+    "attrs": {
+     "aria-label": "Open shortened link menu",
+     "aria-expanded": "false"
+    },
+    "depth": 11,
+    "siblingIndex": 1,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"css-1chuu9v-toolbar-button\" aria-label=\"Open shortened link menu\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" class=\"css-1d3xu67-Icon\"><path d=\"M17,9.17a1,1,0,0,0-1.41,0L12,12.71,8.46,9.17a1,1,0,0,0-1.41,0,1,1,0,0,0,0,1.42l4.24,4.24a1,1,0,0,0,1.42,0L17,10.59A1,1,0,0,0,17,9.17Z\"></path></svg></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "copy shortened url",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "copy shortened url"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "open copy link options"
+   ],
+   "box": {
+    "x": 0.22705078125,
+    "y": 0.04833333333333333,
+    "w": 0.021875,
+    "h": 0.035555555555555556
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-1t85tmk-toolbar-button"
+    ],
+    "attrs": {
+     "aria-label": "Copy shortened URL",
+     "tabindex": "0"
+    },
+    "depth": 11,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"css-1t85tmk-toolbar-button\" aria-label=\"Copy shortened URL\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M18,14a4,4,0,0,0-3.08,1.48l-5.1-2.35a3.64,3.64,0,0,0,0-2.26l5.1-2.35A4,4,0,1,0,14,6a4.17,4.17,0,0,0,.07.71L8.79,9.14a4,4,0,1,0,0,5.72l5.28,2.43A4.17,4.17,0,0,0,14,18a4,4,0,1,0,4-4ZM18,4a2,2,0,1,1-2,2A2,2,0,0,1,18,4ZM6,14a2,2,0,1,1,2-2A2,2,0,0,1,6,14Zm12,6a2,2,0,1,1,2-2A2,2,0,0,1,18,20Z\"></path></svg></button>",
+  "similo_score": 5.346245252366101,
+  "similo_second": 5.329351583931457,
+  "candidates": 297
+ },
+ {
+  "id": "gra10410_006",
+  "page": "/explore",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Add to dashboard\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "add to dashboard",
+   "text": "add to dashboard",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "nav:explore toolbar",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "add to dashboard"
+   ],
+   "slot": {
+    "index": 2,
+    "count": 7
+   },
+   "peerNames": [
+    "content outline",
+    "split the pane",
+    "time range selected: last 1 hour",
+    "zoom out time range",
+    "run query",
+    "auto refresh turned off. choose refresh time interval"
+   ],
+   "box": {
+    "x": 0.59495849609375,
+    "y": 0.10222222222222223,
+    "w": 0.12940673828125,
+    "h": 0.035555555555555556
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-1gs8clo-toolbar-button"
+    ],
+    "attrs": {
+     "aria-label": "Add to dashboard"
+    },
+    "depth": 18,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"css-1gs8clo-toolbar-button\" aria-label=\"Add to dashboard\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M10,13H3a1,1,0,0,0-1,1v7a1,1,0,0,0,1,1h7a1,1,0,0,0,1-1V14A1,1,0,0,0,10,13ZM9,20H4V15H9ZM21,2H14a1,1,0,0,0-1,1v7a1,1,0,0,0,1,1h7a1,1,0,0,0,1-1V3A1,1,0,0,0,21,2ZM20,9H15V4h5Zm1,4H14a1,1,0,0,0-1,1v7a1,1,0,0,0,1,1h7a1,1,0,0,0,1-1V14A1,1,0,0,0,21,13Zm-1,7H15V15h5ZM10,2H3A1,1,0,0,0,2,3v7a1,1,0,0,0,1,1h7a1,1,0,0,0,1-1V3A1,1,0,0,0,10,2ZM9,9H4V4H9Z\"></path></svg><div class=\"css-1gjz8wf\">Add to dashboard</div></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "add query",
+   "text": "add query",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "explore",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "add query"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "collapse query row",
+    "query editor row title a",
+    "duplicate query",
+    "hide response",
+    "remove query",
+    "query inspector"
+   ],
+   "box": {
+    "x": 0.15078125,
+    "y": 0.2588888888888889,
+    "w": 0.09000244140625,
+    "h": 0.035555555555555556
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-rf9bj2-toolbar-button"
+    ],
+    "attrs": {
+     "aria-label": "Add query"
+    },
+    "depth": 23,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"css-rf9bj2-toolbar-button\" aria-label=\"Add query\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-1d3xu67-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"></path></svg><div class=\"css-psgxg2\">Add query</div></button>",
+  "similo_score": 4.8017603472360335,
+  "similo_second": 4.74839899692002,
+  "candidates": 297
+ },
+ {
+  "id": "gra10410_007",
+  "page": "/explore",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Disable query\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "disable query",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "disable query"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "duplicate query",
+    "remove query"
+   ],
+   "box": {
+    "x": 0.91328125,
+    "y": 0.17,
+    "w": 0.0125,
+    "h": 0.017777777777777778
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-54tpfx"
+    ],
+    "attrs": {
+     "type": "button",
+     "data-testid": "data-testid Disable query",
+     "aria-pressed": "false",
+     "aria-label": "Disable query",
+     "tabindex": "0"
+    },
+    "depth": 28,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button type=\"button\" data-testid=\"data-testid Disable query\" aria-pressed=\"false\" aria-label=\"Disable query\" class=\"css-54tpfx\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" class=\"css-fmaj2t-Icon\"><path d=\"M21.92,11.6C19.9,6.91,16.1,4,12,4S4.1,6.91,2.08,11.6a1,1,0,0,0,0,.8C4.1,17.09,7.9,20,12,20s7.9-2.91,9.92-7.6A1,1,0,0,0,21.92,11.6ZM12,18c-3.17,0-6.17-2.29-7.9-6C5.83,8.29,8.83,6,12,6s6.17,2.29,7.9,6C18.17,15.71,15.17,18,12,18ZM12,8a4,4,0,1,0,4,4A4,4,0,0,0,12,8Zm0,6a2,2,0,1,1,2-2A2,2,0,0,1,12,14Z\"></path></svg></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "hide response",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "explore",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "hide response"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "duplicate query",
+    "remove query"
+   ],
+   "box": {
+    "x": 0.91328125,
+    "y": 0.17,
+    "w": 0.0125,
+    "h": 0.017777777777777778
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-nk7x89"
+    ],
+    "attrs": {
+     "type": "button",
+     "data-testid": "data-testid Hide response",
+     "aria-pressed": "false",
+     "aria-label": "Hide response",
+     "tabindex": "0"
+    },
+    "depth": 30,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button type=\"button\" data-testid=\"data-testid Hide response\" aria-pressed=\"false\" aria-label=\"Hide response\" class=\"css-nk7x89\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16\" class=\"css-fmaj2t-Icon\"><path d=\"M21.92,11.6C19.9,6.91,16.1,4,12,4S4.1,6.91,2.08,11.6a1,1,0,0,0,0,.8C4.1,17.09,7.9,20,12,20s7.9-2.91,9.92-7.6A1,1,0,0,0,21.92,11.6ZM12,18c-3.17,0-6.17-2.29-7.9-6C5.83,8.29,8.83,6,12,6s6.17,2.29,7.9,6C18.17,15.71,15.17,18,12,18ZM12,8a4,4,0,1,0,4,4A4,4,0,0,0,12,8Zm0,6a2,2,0,1,1,2-2A2,2,0,0,1,12,14Z\"></path></svg></button>",
+  "similo_score": 5.608290149561922,
+  "similo_second": 5.465601977518912,
+  "candidates": 297
+ },
+ {
+  "id": "gra10410_008",
+  "page": "/explore",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Disable query\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "disable query",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "disable query"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "duplicate query",
+    "remove query"
+   ],
+   "box": {
+    "x": 0.91328125,
+    "y": 0.17,
+    "w": 0.0125,
+    "h": 0.017777777777777778
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-54tpfx"
+    ],
+    "attrs": {
+     "type": "button",
+     "data-testid": "data-testid Disable query",
+     "aria-pressed": "false",
+     "aria-label": "Disable query",
+     "tabindex": "0"
+    },
+    "depth": 28,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button type=\"button\" data-testid=\"data-testid Disable query\" aria-pressed=\"false\" aria-label=\"Disable query\" class=\"css-54tpfx\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" class=\"css-fmaj2t-Icon\"><path d=\"M21.92,11.6C19.9,6.91,16.1,4,12,4S4.1,6.91,2.08,11.6a1,1,0,0,0,0,.8C4.1,17.09,7.9,20,12,20s7.9-2.91,9.92-7.6A1,1,0,0,0,21.92,11.6ZM12,18c-3.17,0-6.17-2.29-7.9-6C5.83,8.29,8.83,6,12,6s6.17,2.29,7.9,6C18.17,15.71,15.17,18,12,18ZM12,8a4,4,0,1,0,4,4A4,4,0,0,0,12,8Zm0,6a2,2,0,1,1,2-2A2,2,0,0,1,12,14Z\"></path></svg></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "hide response",
+   "text": "",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "explore",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "hide response"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "duplicate query",
+    "remove query"
+   ],
+   "box": {
+    "x": 0.91328125,
+    "y": 0.17,
+    "w": 0.0125,
+    "h": 0.017777777777777778
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-nk7x89"
+    ],
+    "attrs": {
+     "type": "button",
+     "data-testid": "data-testid Hide response",
+     "aria-pressed": "false",
+     "aria-label": "Hide response",
+     "tabindex": "0"
+    },
+    "depth": 30,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button type=\"button\" data-testid=\"data-testid Hide response\" aria-pressed=\"false\" aria-label=\"Hide response\" class=\"css-nk7x89\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16\" class=\"css-fmaj2t-Icon\"><path d=\"M21.92,11.6C19.9,6.91,16.1,4,12,4S4.1,6.91,2.08,11.6a1,1,0,0,0,0,.8C4.1,17.09,7.9,20,12,20s7.9-2.91,9.92-7.6A1,1,0,0,0,21.92,11.6ZM12,18c-3.17,0-6.17-2.29-7.9-6C5.83,8.29,8.83,6,12,6s6.17,2.29,7.9,6C18.17,15.71,15.17,18,12,18ZM12,8a4,4,0,1,0,4,4A4,4,0,0,0,12,8Zm0,6a2,2,0,1,1,2-2A2,2,0,0,1,12,14Z\"></path></svg></button>",
+  "similo_score": 5.608290149561922,
+  "similo_second": 5.465601977518912,
+  "candidates": 297
+ },
+ {
+  "id": "gra10410_009",
+  "page": "/alerting/list",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Call to action button New alert rule\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "a",
+   "role": "link",
+   "name": "new alert rule",
+   "text": "new alert rule",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "/alerting/new/alerting",
+   "label": "",
+   "heading": "alert rules",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "new alert rule"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "learn more"
+   ],
+   "box": {
+    "x": 0.18118896484375,
+    "y": 0.5122222222222222,
+    "w": 0.15635986328125,
+    "h": 0.05333333333333334
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-12jyywo-button"
+    ],
+    "attrs": {
+     "href": "alerting/new/alerting",
+     "data-testid": "data-testid Call to action button New alert rule",
+     "tabindex": "0"
+    },
+    "depth": 18,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<a class=\"css-12jyywo-button\" href=\"alerting/new/alerting\" data-testid=\"data-testid Call to action button New alert rule\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" data-name=\"Layer 1\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" class=\"css-9rf7kl-Icon\"><path d=\"M18,13.18V10a6,6,0,0,0-5-5.91V3a1,1,0,0,0-2,0V4.09A6,6,0,0,0,6,10v3.18A3,3,0,0,0,4,16v2a1,1,0,0,0,1,1H8.14a4,4,0,0,0,7.72,0H19a1,1,0,0,0,1-1V16A3,3,0,0,0,18,13.18ZM8,10a4,4,0,0,1,8,0v3H8Zm4,10a2,2,0,0,1-1.72-1h3.44A2,2,0,0,1,12,20Zm6-3H6V16a1,1,0,0,1,1-1H17a1,1,0,0,1,1,1Z\"></path></svg><span class=\"css-1riaxdn\">New alert rule</span></a>",
+  "healed": true,
+  "after_fp": {
+   "tag": "a",
+   "role": "link",
+   "name": "new alert rule",
+   "text": "new alert rule",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "/alerting/new/alerting",
+   "label": "",
+   "heading": "alert rules",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "new alert rule"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "learn more",
+    "new recording rule"
+   ],
+   "box": {
+    "x": 0.32308349609375,
+    "y": 0.59,
+    "w": 0.15635986328125,
+    "h": 0.05333333333333334
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-12jyywo-button"
+    ],
+    "attrs": {
+     "href": "alerting/new/alerting",
+     "tabindex": "0"
+    },
+    "depth": 16,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<a class=\"css-12jyywo-button\" href=\"alerting/new/alerting\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-9rf7kl-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"></path></svg><span class=\"css-1riaxdn\">New alert rule</span></a>",
+  "similo_score": 6.75341311250682,
+  "similo_second": 6.054738514143677,
+  "candidates": 202
+ },
+ {
+  "id": "gra10410_010",
+  "page": "/alerting/list",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Call to action button New recording rule\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "a",
+   "role": "link",
+   "name": "new recording rule",
+   "text": "new recording rule",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "/alerting/new/recording",
+   "label": "",
+   "heading": "alert rules",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "new recording rule"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.63876953125,
+    "y": 0.5366666666666666,
+    "w": 0.19119873046875,
+    "h": 0.05333333333333334
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-12jyywo-button"
+    ],
+    "attrs": {
+     "href": "alerting/new/recording",
+     "data-testid": "data-testid Call to action button New recording rule",
+     "tabindex": "0"
+    },
+    "depth": 18,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<a class=\"css-12jyywo-button\" href=\"alerting/new/recording\" data-testid=\"data-testid Call to action button New recording rule\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" class=\"css-9rf7kl-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"></path></svg><span class=\"css-1riaxdn\">New recording rule</span></a>",
+  "healed": true,
+  "after_fp": {
+   "tag": "a",
+   "role": "link",
+   "name": "new recording rule",
+   "text": "new recording rule",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "/alerting/new/recording",
+   "label": "",
+   "heading": "alert rules",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "new recording rule"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "learn more",
+    "new alert rule"
+   ],
+   "box": {
+    "x": 0.485693359375,
+    "y": 0.59,
+    "w": 0.19119873046875,
+    "h": 0.05333333333333334
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-12jyywo-button"
+    ],
+    "attrs": {
+     "href": "alerting/new/recording",
+     "tabindex": "0"
+    },
+    "depth": 16,
+    "siblingIndex": 1,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<a class=\"css-12jyywo-button\" href=\"alerting/new/recording\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-9rf7kl-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"></path></svg><span class=\"css-1riaxdn\">New recording rule</span></a>",
+  "similo_score": 7.085436220957071,
+  "similo_second": 6.5068063147843365,
+  "candidates": 202
+ },
+ {
+  "id": "gra10410_011",
+  "page": "/alerting/notifications",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Choose Alertmanager\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "input",
+   "role": "combobox",
+   "name": "choose alertmanager",
+   "text": "",
+   "type": "text",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "contact points",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "choose alertmanager"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.80078125,
+    "y": 0.13,
+    "w": 0.0031982421875,
+    "h": 0.024444444444444446
+   },
+   "dom": {
+    "id": "react-select-3-input",
+    "classes": [],
+    "attrs": {
+     "disabled": "",
+     "autocapitalize": "none",
+     "autocomplete": "off",
+     "autocorrect": "off",
+     "spellcheck": "false",
+     "tabindex": "0",
+     "type": "text",
+     "aria-autocomplete": "list",
+     "aria-expanded": "false",
+     "aria-haspopup": "true",
+     "aria-label": "Choose Alertmanager",
+     "role": "combobox",
+     "aria-activedescendant": "",
+     "value": "",
+     "style": "color: inherit; background: 0px center; opacity: 1; width: 100%; grid-area: 1 / "
+    },
+    "depth": 21,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<input class=\"\" disabled=\"\" autocapitalize=\"none\" autocomplete=\"off\" autocorrect=\"off\" id=\"react-select-3-input\" spellcheck=\"false\" tabindex=\"0\" type=\"text\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-label=\"Choose Alertmanager\" role=\"combobox\" aria-activedescendant=\"\" value=\"\" style=\"color: inherit; background: 0px center; opacity: 1; width: 100%; grid-area: 1 / 2; font: inherit; min-width: 2px; border: 0px; margin: 0px; outline: 0px; padding: 0px;\">",
+  "healed": true,
+  "after_fp": {
+   "tag": "span",
+   "role": "",
+   "name": "",
+   "text": "",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "contact points",
+   "container": "",
+   "dupIndex": 48,
+   "dupCount": 86,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "grafana"
+   ],
+   "box": {
+    "x": 0.79453125,
+    "y": 0.12555555555555556,
+    "w": 0.00078125,
+    "h": 0.0011111111111111111
+   },
+   "dom": {
+    "id": "react-select-3-live-region",
+    "classes": [
+     "css-7pg0cj-a11yText"
+    ],
+    "attrs": {},
+    "depth": 17,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<span id=\"react-select-3-live-region\" class=\"css-7pg0cj-a11yText\"></span>",
+  "similo_score": 3.088097062706755,
+  "similo_second": 3.0512508339427376,
+  "candidates": 132
+ },
+ {
+  "id": "gra10410_012",
+  "page": "/alerting/notifications",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Tab Contact Points\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "tab",
+   "name": "tab contact points",
+   "text": "contact points",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "contact points",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "tab contact points",
+    "contact points1"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "tab notification templates"
+   ],
+   "box": {
+    "x": 0.028125,
+    "y": 0.21555555555555556,
+    "w": 0.11868896484375,
+    "h": 0.03777777777777778
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-36fabr-activeTabStyle"
+    ],
+    "attrs": {
+     "aria-label": "Tab Contact Points",
+     "role": "tab",
+     "aria-selected": "true",
+     "type": "button"
+    },
+    "depth": 18,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"css-36fabr-activeTabStyle\" aria-label=\"Tab Contact Points\" role=\"tab\" aria-selected=\"true\" type=\"button\">Contact Points<span class=\"css-sk1m5b-counter\">1</span></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "tab",
+   "name": "contact points1",
+   "text": "contact points",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "contact points",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "contact points1"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "notification templates"
+   ],
+   "box": {
+    "x": 0.028125,
+    "y": 0.21555555555555556,
+    "w": 0.11868896484375,
+    "h": 0.03777777777777778
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-36fabr-activeTabStyle"
+    ],
+    "attrs": {
+     "data-testid": "data-testid Tab Contact Points",
+     "role": "tab",
+     "aria-selected": "true",
+     "type": "button"
+    },
+    "depth": 16,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"css-36fabr-activeTabStyle\" data-testid=\"data-testid Tab Contact Points\" role=\"tab\" aria-selected=\"true\" type=\"button\">Contact Points<span class=\"css-sk1m5b-counter\">1</span></button>",
+  "similo_score": 7.701535366134337,
+  "similo_second": 5.47936593470462,
+  "candidates": 132
+ },
+ {
+  "id": "gra10410_013",
+  "page": "/alerting/notifications",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Tab Notification Templates\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "tab",
+   "name": "tab notification templates",
+   "text": "notification templates",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "contact points",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "tab notification templates",
+    "notification templates"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "tab contact points"
+   ],
+   "box": {
+    "x": 0.15306396484375,
+    "y": 0.21555555555555556,
+    "w": 0.13714599609375,
+    "h": 0.03777777777777778
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-1h7duqw"
+    ],
+    "attrs": {
+     "aria-label": "Tab Notification Templates",
+     "role": "tab",
+     "aria-selected": "false",
+     "type": "button"
+    },
+    "depth": 18,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"css-1h7duqw\" aria-label=\"Tab Notification Templates\" role=\"tab\" aria-selected=\"false\" type=\"button\">Notification Templates</button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "tab",
+   "name": "notification templates",
+   "text": "notification templates",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "contact points",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "notification templates"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "contact points1"
+   ],
+   "box": {
+    "x": 0.15306396484375,
+    "y": 0.21555555555555556,
+    "w": 0.13714599609375,
+    "h": 0.03777777777777778
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-1h7duqw"
+    ],
+    "attrs": {
+     "data-testid": "data-testid Tab Notification Templates",
+     "role": "tab",
+     "aria-selected": "false",
+     "type": "button"
+    },
+    "depth": 16,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"css-1h7duqw\" data-testid=\"data-testid Tab Notification Templates\" role=\"tab\" aria-selected=\"false\" type=\"button\">Notification Templates</button>",
+  "similo_score": 7.701535366134337,
+  "similo_second": 5.4878650177910915,
+  "candidates": 132
+ },
+ {
+  "id": "gra10410_014",
+  "page": "/alerting/notifications",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"more-actions\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "more-actions",
+   "text": "more",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "contact points",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "more-actions",
+    "more"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.916259765625,
+    "y": 0.3433333333333333,
+    "w": 0.048583984375,
+    "h": 0.02666666666666667
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-1tgagwo-button"
+    ],
+    "attrs": {
+     "type": "button",
+     "aria-label": "more-actions",
+     "data-testid": "more-actions"
+    },
+    "depth": 21,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"css-1tgagwo-button\" type=\"button\" aria-label=\"more-actions\" data-testid=\"more-actions\"><span class=\"css-1riaxdn\"><div class=\"css-6ardmd\">More <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" class=\"css-1d3xu67-Icon\"><path d=\"M17,9.17a1,1,0,0,0-1.41,0L12,12.71,8.46,9.17a1,1,0,0,0-1.41,0,1,1,0,0,0,0,1.42l4.24,4.24a1,1,0,0,0,1.42,0L17,10.59A1,1,0,0,0,17,9.17Z\"></path></svg></div></span></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "more actions for contact point \"grafana-default-email\"",
+   "text": "more",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "grafana-default-email",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "more actions for contact point \"grafana-default-email\"",
+    "more"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.916259765625,
+    "y": 0.3433333333333333,
+    "w": 0.048583984375,
+    "h": 0.02666666666666667
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-1tgagwo-button"
+    ],
+    "attrs": {
+     "type": "button",
+     "aria-label": "More actions for contact point \"grafana-default-email\"",
+     "aria-disabled": "false"
+    },
+    "depth": 19,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"css-1tgagwo-button\" type=\"button\" aria-label=\"More actions for contact point &quot;grafana-default-email&quot;\" aria-disabled=\"false\"><span class=\"css-1riaxdn\"><div class=\"css-1wsbt6v\">More <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16\" class=\"css-1d3xu67-Icon\"><path d=\"M17,9.17a1,1,0,0,0-1.41,0L12,12.71,8.46,9.17a1,1,0,0,0-1.41,0,1,1,0,0,0,0,1.42l4.24,4.24a1,1,0,0,0,1.42,0L17,10.59A1,1,0,0,0,17,9.17Z\"></path></svg></div></span></button>",
+  "similo_score": 7.713922764227642,
+  "similo_second": 5.29223587985036,
+  "candidates": 132
+ },
+ {
+  "id": "gra10410_015",
+  "page": "/alerting/notifications",
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"more-actions\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "more-actions",
+   "text": "more",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "contact points",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "more-actions",
+    "more"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.916259765625,
+    "y": 0.3433333333333333,
+    "w": 0.048583984375,
+    "h": 0.02666666666666667
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-1tgagwo-button"
+    ],
+    "attrs": {
+     "type": "button",
+     "aria-label": "more-actions",
+     "data-testid": "more-actions"
+    },
+    "depth": 21,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<button class=\"css-1tgagwo-button\" type=\"button\" aria-label=\"more-actions\" data-testid=\"more-actions\"><span class=\"css-1riaxdn\"><div class=\"css-6ardmd\">More <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" class=\"css-1d3xu67-Icon\"><path d=\"M17,9.17a1,1,0,0,0-1.41,0L12,12.71,8.46,9.17a1,1,0,0,0-1.41,0,1,1,0,0,0,0,1.42l4.24,4.24a1,1,0,0,0,1.42,0L17,10.59A1,1,0,0,0,17,9.17Z\"></path></svg></div></span></button>",
+  "healed": true,
+  "after_fp": {
+   "tag": "button",
+   "role": "button",
+   "name": "more actions for contact point \"grafana-default-email\"",
+   "text": "more",
+   "type": "button",
+   "nameAttr": "",
+   "hrefPath": "",
+   "label": "",
+   "heading": "grafana-default-email",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "more actions for contact point \"grafana-default-email\"",
+    "more"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.916259765625,
+    "y": 0.3433333333333333,
+    "w": 0.048583984375,
+    "h": 0.02666666666666667
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-1tgagwo-button"
+    ],
+    "attrs": {
+     "type": "button",
+     "aria-label": "More actions for contact point \"grafana-default-email\"",
+     "aria-disabled": "false"
+    },
+    "depth": 19,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<button class=\"css-1tgagwo-button\" type=\"button\" aria-label=\"More actions for contact point &quot;grafana-default-email&quot;\" aria-disabled=\"false\"><span class=\"css-1riaxdn\"><div class=\"css-1wsbt6v\">More <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"16\" height=\"16\" class=\"css-1d3xu67-Icon\"><path d=\"M17,9.17a1,1,0,0,0-1.41,0L12,12.71,8.46,9.17a1,1,0,0,0-1.41,0,1,1,0,0,0,0,1.42l4.24,4.24a1,1,0,0,0,1.42,0L17,10.59A1,1,0,0,0,17,9.17Z\"></path></svg></div></span></button>",
+  "similo_score": 7.713922764227642,
+  "similo_second": 5.29223587985036,
+  "candidates": 132
+ },
+ {
+  "id": "gra10410_016",
+  "page": "/playlists",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Call to action button Create Playlist\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "a",
+   "role": "link",
+   "name": "create playlist",
+   "text": "create playlist",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "/playlists/new",
+   "label": "",
+   "heading": "playlists",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "create playlist"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "learn more"
+   ],
+   "box": {
+    "x": 0.42042236328125,
+    "y": 0.28888888888888886,
+    "w": 0.15914306640625,
+    "h": 0.05333333333333334
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-12jyywo-button"
+    ],
+    "attrs": {
+     "href": "playlists/new",
+     "data-testid": "data-testid Call to action button Create Playlist",
+     "tabindex": "0",
+     "aria-disabled": "false"
+    },
+    "depth": 14,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<a class=\"css-12jyywo-button\" href=\"playlists/new\" data-testid=\"data-testid Call to action button Create Playlist\" tabindex=\"0\" aria-disabled=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" class=\"css-9rf7kl-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"></path></svg><span class=\"css-1riaxdn\">Create Playlist</span></a>",
+  "healed": true,
+  "after_fp": {
+   "tag": "a",
+   "role": "link",
+   "name": "create playlist",
+   "text": "create playlist",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "/playlists/new",
+   "label": "",
+   "heading": "page not found",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "create playlist"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "learn more"
+   ],
+   "box": {
+    "x": 0.4205810546875,
+    "y": 0.553125,
+    "w": 0.1588134765625,
+    "h": 0.05333333333333334
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-12jyywo-button"
+    ],
+    "attrs": {
+     "href": "playlists/new",
+     "tabindex": "0",
+     "aria-disabled": "false"
+    },
+    "depth": 14,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<a class=\"css-12jyywo-button\" href=\"playlists/new\" tabindex=\"0\" aria-disabled=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-9rf7kl-Icon\"><path d=\"M19,11H13V5a1,1,0,0,0-2,0v6H5a1,1,0,0,0,0,2h6v6a1,1,0,0,0,2,0V13h6a1,1,0,0,0,0-2Z\"></path></svg><span class=\"css-1riaxdn\">Create playlist</span></a>",
+  "similo_score": 6.720700368709331,
+  "similo_second": 5.4172869915203545,
+  "candidates": 64
+ },
+ {
+  "id": "gra10410_017",
+  "page": "/datasources",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Call to action button Add data source\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "a",
+   "role": "link",
+   "name": "add data source",
+   "text": "add data source",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "/connections/datasources/new",
+   "label": "",
+   "heading": "data sources",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "add data source"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "learn more"
+   ],
+   "box": {
+    "x": 0.4134765625,
+    "y": 0.28888888888888886,
+    "w": 0.17303466796875,
+    "h": 0.05333333333333334
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-12jyywo-button"
+    ],
+    "attrs": {
+     "href": "/connections/datasources/new",
+     "data-testid": "data-testid Call to action button Add data source",
+     "tabindex": "0",
+     "aria-disabled": "false"
+    },
+    "depth": 14,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<a class=\"css-12jyywo-button\" href=\"/connections/datasources/new\" data-testid=\"data-testid Call to action button Add data source\" tabindex=\"0\" aria-disabled=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" class=\"css-9rf7kl-Icon\"><path d=\"M8,16.5a1,1,0,1,0,1,1A1,1,0,0,0,8,16.5ZM12,2C8,2,4,3.37,4,6V18c0,2.63,4,4,8,4s8-1.37,8-4V6C20,3.37,16,2,12,2Zm6,16c0,.71-2.28,2-6,2s-6-1.29-6-2V14.73A13.16,13.16,0,0,0,12,16a13.16,13.16,0,0,0,6-1.27Zm0-6c0,.71-2.28,2-6,2s-6-1.29-6-2V8.73A13.16,13.16,0,0,0,12,10a13.16,13.16,0,0,0,6-1.27ZM12,8C8.28,8,6,6.71,6,6s2.28-2,6-2,6,1.29,6,2S15.72,8,12,8ZM8,10.5a1,1,0,1,0,1,1A1,1,0,0,0,8,10.5Z\"></path></svg><span class=\"css-1riaxdn\">Add data source</span></a>",
+  "healed": true,
+  "after_fp": {
+   "tag": "a",
+   "role": "link",
+   "name": "add data source",
+   "text": "add data source",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "/connections/datasources/new",
+   "label": "",
+   "heading": "data sources",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "add data source"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "learn more"
+   ],
+   "box": {
+    "x": 0.4134765625,
+    "y": 0.553125,
+    "w": 0.17303466796875,
+    "h": 0.05333333333333334
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-12jyywo-button"
+    ],
+    "attrs": {
+     "href": "/connections/datasources/new",
+     "tabindex": "0",
+     "aria-disabled": "false"
+    },
+    "depth": 14,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<a class=\"css-12jyywo-button\" href=\"/connections/datasources/new\" tabindex=\"0\" aria-disabled=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-9rf7kl-Icon\"><path d=\"M8,16.5a1,1,0,1,0,1,1A1,1,0,0,0,8,16.5ZM12,2C8,2,4,3.37,4,6V18c0,2.63,4,4,8,4s8-1.37,8-4V6C20,3.37,16,2,12,2Zm6,16c0,.71-2.28,2-6,2s-6-1.29-6-2V14.73A13.16,13.16,0,0,0,12,16a13.16,13.16,0,0,0,6-1.27Zm0-6c0,.71-2.28,2-6,2s-6-1.29-6-2V8.73A13.16,13.16,0,0,0,12,10a13.16,13.16,0,0,0,6-1.27ZM12,8C8.28,8,6,6.71,6,6s2.28-2,6-2,6,1.29,6,2S15.72,8,12,8ZM8,10.5a1,1,0,1,0,1,1A1,1,0,0,0,8,10.5Z\"></path></svg><span class=\"css-1riaxdn\">Add data source</span></a>",
+  "similo_score": 7.197771397320207,
+  "similo_second": 4.3819932996865365,
+  "candidates": 69
+ },
+ {
+  "id": "gra10410_018",
+  "page": "/org/teams",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Call to action button  New team\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "a",
+   "role": "link",
+   "name": "new team",
+   "text": "new team",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "/org/teams/new",
+   "label": "",
+   "heading": "teams",
+   "container": "",
+   "dupIndex": 1,
+   "dupCount": 2,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "new team"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.43525390625,
+    "y": 0.28888888888888886,
+    "w": 0.12947998046875,
+    "h": 0.05333333333333334
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-12jyywo-button"
+    ],
+    "attrs": {
+     "href": "org/teams/new",
+     "data-testid": "data-testid Call to action button  New team",
+     "tabindex": "0",
+     "aria-disabled": "false"
+    },
+    "depth": 14,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<a class=\"css-12jyywo-button\" href=\"org/teams/new\" data-testid=\"data-testid Call to action button  New team\" tabindex=\"0\" aria-disabled=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" class=\"css-9rf7kl-Icon\"><path d=\"M12.3,12.22A4.92,4.92,0,0,0,14,8.5a5,5,0,0,0-10,0,4.92,4.92,0,0,0,1.7,3.72A8,8,0,0,0,1,19.5a1,1,0,0,0,2,0,6,6,0,0,1,12,0,1,1,0,0,0,2,0A8,8,0,0,0,12.3,12.22ZM9,11.5a3,3,0,1,1,3-3A3,3,0,0,1,9,11.5Zm9.74.32A5,5,0,0,0,15,3.5a1,1,0,0,0,0,2,3,3,0,0,1,3,3,3,3,0,0,1-1.5,2.59,1,1,0,0,0-.5.84,1,1,0,0,0,.45.86l.39.26.13.07a7,7,0,0,1,4,6.38,1,1,0,0,0,2,0A9,9,0,0,0,18.74,11.82Z\"></path></svg><span class=\"css-1riaxdn\"> New team</span></a>",
+  "healed": true,
+  "after_fp": {
+   "tag": "a",
+   "role": "link",
+   "name": "new team",
+   "text": "new team",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "/org/teams/new",
+   "label": "",
+   "heading": "teams",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "new team"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [
+    "learn more"
+   ],
+   "box": {
+    "x": 0.43525390625,
+    "y": 0.5775694444444445,
+    "w": 0.12947998046875,
+    "h": 0.05333333333333334
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-12jyywo-button"
+    ],
+    "attrs": {
+     "href": "org/teams/new",
+     "tabindex": "0",
+     "aria-disabled": "false"
+    },
+    "depth": 14,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<a class=\"css-12jyywo-button\" href=\"org/teams/new\" tabindex=\"0\" aria-disabled=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-9rf7kl-Icon\"><path d=\"M12.3,12.22A4.92,4.92,0,0,0,14,8.5a5,5,0,0,0-10,0,4.92,4.92,0,0,0,1.7,3.72A8,8,0,0,0,1,19.5a1,1,0,0,0,2,0,6,6,0,0,1,12,0,1,1,0,0,0,2,0A8,8,0,0,0,12.3,12.22ZM9,11.5a3,3,0,1,1,3-3A3,3,0,0,1,9,11.5Zm9.74.32A5,5,0,0,0,15,3.5a1,1,0,0,0,0,2,3,3,0,0,1,3,3,3,3,0,0,1-1.5,2.59,1,1,0,0,0-.5.84,1,1,0,0,0,.45.86l.39.26.13.07a7,7,0,0,1,4,6.38,1,1,0,0,0,2,0A9,9,0,0,0,18.74,11.82Z\"></path></svg><span class=\"css-1riaxdn\">New team</span></a>",
+  "similo_score": 6.822771397320207,
+  "similo_second": 4.407952118262589,
+  "candidates": 73
+ },
+ {
+  "id": "gra10410_019",
+  "page": "/alerting/silences",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Call to action button Create silence\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "a",
+   "role": "link",
+   "name": "create silence",
+   "text": "create silence",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "/alerting/silence/new",
+   "label": "",
+   "heading": "silences",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "create silence"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.42056884765625,
+    "y": 0.28888888888888886,
+    "w": 0.1588623046875,
+    "h": 0.05333333333333334
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-12jyywo-button"
+    ],
+    "attrs": {
+     "href": "alerting/silence/new?alertmanager=grafana",
+     "data-testid": "data-testid Call to action button Create silence",
+     "tabindex": "0"
+    },
+    "depth": 16,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<a class=\"css-12jyywo-button\" href=\"alerting/silence/new?alertmanager=grafana\" data-testid=\"data-testid Call to action button Create silence\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" data-name=\"Layer 1\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" class=\"css-9rf7kl-Icon\"><path d=\"M11.07,6.12A3.48,3.48,0,0,1,12,6a4,4,0,0,1,4,4v1.34a1,1,0,0,0,2,0V10a6,6,0,0,0-5-5.91V3a1,1,0,0,0-2,0V4.1l-.45.08a1,1,0,0,0,.52,1.94ZM21.71,20.29l-18-18A1,1,0,0,0,2.29,3.71L6.41,7.82A6,6,0,0,0,6,10v3.18A3,3,0,0,0,4,16v2a1,1,0,0,0,1,1H8.14a4,4,0,0,0,7.72,0h1.73l2.7,2.71a1,1,0,0,0,1.42,0A1,1,0,0,0,21.71,20.29ZM8,10a3.31,3.31,0,0,1,0-.55L11.59,13H8Zm4,10a2,2,0,0,1-1.72-1h3.44A2,2,0,0,1,12,20ZM6,17V16a1,1,0,0,1,1-1h6.59l2,2Z\"></path></svg><span class=\"css-1riaxdn\">Create silence</span></a>",
+  "healed": true,
+  "after_fp": {
+   "tag": "a",
+   "role": "link",
+   "name": "create silence",
+   "text": "create silence",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "/alerting/silence/new",
+   "label": "",
+   "heading": "silences",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "create silence"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.420556640625,
+    "y": 0.5197916666666667,
+    "w": 0.1588623046875,
+    "h": 0.05333333333333334
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-12jyywo-button"
+    ],
+    "attrs": {
+     "href": "alerting/silence/new?alertmanager=grafana",
+     "tabindex": "0"
+    },
+    "depth": 15,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<a class=\"css-12jyywo-button\" href=\"alerting/silence/new?alertmanager=grafana\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" data-name=\"Layer 1\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-9rf7kl-Icon\"><path d=\"M11.07,6.12A3.48,3.48,0,0,1,12,6a4,4,0,0,1,4,4v1.34a1,1,0,0,0,2,0V10a6,6,0,0,0-5-5.91V3a1,1,0,0,0-2,0V4.1l-.45.08a1,1,0,0,0,.52,1.94ZM21.71,20.29l-18-18A1,1,0,0,0,2.29,3.71L6.41,7.82A6,6,0,0,0,6,10v3.18A3,3,0,0,0,4,16v2a1,1,0,0,0,1,1H8.14a4,4,0,0,0,7.72,0h1.73l2.7,2.71a1,1,0,0,0,1.42,0A1,1,0,0,0,21.71,20.29ZM8,10a3.31,3.31,0,0,1,0-.55L11.59,13H8Zm4,10a2,2,0,0,1-1.72-1h3.44A2,2,0,0,1,12,20ZM6,17V16a1,1,0,0,1,1-1h6.59l2,2Z\"></path></svg><span class=\"css-1riaxdn\">Create silence</span></a>",
+  "similo_score": 7.903664658634538,
+  "similo_second": 4.6781678181631845,
+  "candidates": 81
+ },
+ {
+  "id": "gra10410_020",
+  "page": "/org/serviceaccounts",
+  "locator": {
+   "by": "css",
+   "value": "[data-testid=\"data-testid Call to action button Add service account\"]"
+  },
+  "status": "ok",
+  "before_fp": {
+   "tag": "a",
+   "role": "link",
+   "name": "add service account",
+   "text": "add service account",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "/org/serviceaccounts/create",
+   "label": "",
+   "heading": "service accounts",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "add service account"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.39908447265625,
+    "y": 0.3466666666666667,
+    "w": 0.20181884765625,
+    "h": 0.05333333333333334
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-12jyywo-button"
+    ],
+    "attrs": {
+     "href": "org/serviceaccounts/create",
+     "data-testid": "data-testid Call to action button Add service account",
+     "tabindex": "0",
+     "aria-disabled": "false"
+    },
+    "depth": 14,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "before_html": "<a class=\"css-12jyywo-button\" href=\"org/serviceaccounts/create\" data-testid=\"data-testid Call to action button Add service account\" tabindex=\"0\" aria-disabled=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" class=\"css-9rf7kl-Icon\"><path d=\"M21.71,6.53,20.29,5.12l1.42-1.41a1,1,0,1,0-1.42-1.42L9.75,12.83a5,5,0,1,0,1.42,1.42l4.88-4.89,1.41,1.42a1,1,0,0,0,.71.29,1,1,0,0,0,.71-.29,1,1,0,0,0,0-1.42L17.46,8l1.42-1.42L20.29,8a1,1,0,0,0,.71.29A1,1,0,0,0,21.71,8,1,1,0,0,0,21.71,6.53ZM7,20a3,3,0,1,1,3-3A3,3,0,0,1,7,20Z\"></path></svg><span class=\"css-1riaxdn\">Add service account</span></a>",
+  "healed": true,
+  "after_fp": {
+   "tag": "a",
+   "role": "link",
+   "name": "add service account",
+   "text": "add service account",
+   "type": "",
+   "nameAttr": "",
+   "hrefPath": "/org/serviceaccounts/create",
+   "label": "",
+   "heading": "service accounts",
+   "container": "",
+   "dupIndex": 0,
+   "dupCount": 1,
+   "icon": "",
+   "nearLabel": "",
+   "altNames": [
+    "add service account"
+   ],
+   "slot": {
+    "index": 0,
+    "count": 1
+   },
+   "peerNames": [],
+   "box": {
+    "x": 0.39908447265625,
+    "y": 0.6153472222222223,
+    "w": 0.20181884765625,
+    "h": 0.05333333333333334
+   },
+   "dom": {
+    "id": "",
+    "classes": [
+     "css-12jyywo-button"
+    ],
+    "attrs": {
+     "href": "org/serviceaccounts/create",
+     "tabindex": "0",
+     "aria-disabled": "false"
+    },
+    "depth": 14,
+    "siblingIndex": 0,
+    "parentTag": "div"
+   }
+  },
+  "after_html": "<a class=\"css-12jyywo-button\" href=\"org/serviceaccounts/create\" tabindex=\"0\" aria-disabled=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"18\" height=\"18\" class=\"css-9rf7kl-Icon\"><path d=\"M21.71,6.53,20.29,5.12l1.42-1.41a1,1,0,1,0-1.42-1.42L9.75,12.83a5,5,0,1,0,1.42,1.42l4.88-4.89,1.41,1.42a1,1,0,0,0,.71.29,1,1,0,0,0,.71-.29,1,1,0,0,0,0-1.42L17.46,8l1.42-1.42L20.29,8a1,1,0,0,0,.71.29A1,1,0,0,0,21.71,8,1,1,0,0,0,21.71,6.53ZM7,20a3,3,0,1,1,3-3A3,3,0,0,1,7,20Z\"></path></svg><span class=\"css-1riaxdn\">Add service account</span></a>",
+  "similo_score": 6.947771397320207,
+  "similo_second": 3.8986440434464,
+  "candidates": 92
+ }
+]

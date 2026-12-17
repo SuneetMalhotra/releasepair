@@ -1,0 +1,992 @@
+[
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"search\" class=\"form-input\" name=\"q\" placeholder=\"Search for words or #tags\" autocomplete=\"off\">",
+  "page": "/bookmarks",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"bulk_action\"]"
+  },
+  "tag": "select",
+  "text": "Archive\nDelete\nAdd tags\nRemove tags\nMark as read\nMark as unr",
+  "html": "<select name=\"bulk_action\" class=\"form-select select-sm\"> <option value=\"bulk_archive\">Archive</option> <option value=\"bulk_delete\">Delete</option> <option value=\"bulk_tag\">Add tags</option> <option value=\"bulk_untag\">Remove tags</option> <option value=\"bulk_read\">Mark as read</option> <option value",
+  "page": "/bookmarks",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_url"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"url\" placeholder=\" \" autofocus=\"\" class=\"form-input\" required=\"\" id=\"id_url\">",
+  "page": "/bookmarks/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"url\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"url\" placeholder=\" \" autofocus=\"\" class=\"form-input\" required=\"\" id=\"id_url\">",
+  "page": "/bookmarks/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_tag_string"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"id_tag_string\" name=\"tag_string\" placeholder=\" \" class=\"form-input svelte-1q12knl\" type=\"text\" autocomplete=\"off\" autocapitalize=\"off\">",
+  "page": "/bookmarks/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"tag_string\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input id=\"id_tag_string\" name=\"tag_string\" placeholder=\" \" class=\"form-input svelte-1q12knl\" type=\"text\" autocomplete=\"off\" autocapitalize=\"off\">",
+  "page": "/bookmarks/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_title"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"title\" maxlength=\"512\" autocomplete=\"off\" class=\"form-input\" id=\"id_title\">",
+  "page": "/bookmarks/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"title\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" name=\"title\" maxlength=\"512\" autocomplete=\"off\" class=\"form-input\" id=\"id_title\">",
+  "page": "/bookmarks/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_description"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea name=\"description\" cols=\"40\" rows=\"2\" class=\"form-input\" id=\"id_description\"></textarea>",
+  "page": "/bookmarks/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"description\"]"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea name=\"description\" cols=\"40\" rows=\"2\" class=\"form-input\" id=\"id_description\"></textarea>",
+  "page": "/bookmarks/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_notes"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea name=\"notes\" cols=\"40\" rows=\"8\" class=\"form-input\" id=\"id_notes\"></textarea>",
+  "page": "/bookmarks/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "textarea[name=\"notes\"]"
+  },
+  "tag": "textarea",
+  "text": "",
+  "html": "<textarea name=\"notes\" cols=\"40\" rows=\"8\" class=\"form-input\" id=\"id_notes\"></textarea>",
+  "page": "/bookmarks/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_unread"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"unread\" id=\"id_unread\">",
+  "page": "/bookmarks/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"unread\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"unread\" id=\"id_unread\">",
+  "page": "/bookmarks/new",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"search\" class=\"form-input\" name=\"q\" placeholder=\"Search for words or #tags\" autocomplete=\"off\">",
+  "page": "/bookmarks/archived",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"bulk_action\"]"
+  },
+  "tag": "select",
+  "text": "Unarchive\nDelete\nAdd tags\nRemove tags\nMark as read\nMark as u",
+  "html": "<select name=\"bulk_action\" class=\"form-select select-sm\"> <option value=\"bulk_unarchive\">Unarchive</option> <option value=\"bulk_delete\">Delete</option> <option value=\"bulk_tag\">Add tags</option> <option value=\"bulk_untag\">Remove tags</option> <option value=\"bulk_read\">Mark as read</option> <option v",
+  "page": "/bookmarks/archived",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"search\" class=\"form-input\" name=\"q\" placeholder=\"Search for words or #tags\" autocomplete=\"off\">",
+  "page": "/bookmarks?unread=yes",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"bulk_action\"]"
+  },
+  "tag": "select",
+  "text": "Archive\nDelete\nAdd tags\nRemove tags\nMark as read\nMark as unr",
+  "html": "<select name=\"bulk_action\" class=\"form-select select-sm\"> <option value=\"bulk_archive\">Archive</option> <option value=\"bulk_delete\">Delete</option> <option value=\"bulk_tag\">Add tags</option> <option value=\"bulk_untag\">Remove tags</option> <option value=\"bulk_read\">Mark as read</option> <option value",
+  "page": "/bookmarks?unread=yes",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"bulk_action\"]"
+  },
+  "tag": "select",
+  "text": "Archive\nDelete\nAdd tags\nRemove tags\nMark as read\nMark as unr",
+  "html": "<select name=\"bulk_action\" class=\"form-select select-sm\"> <option value=\"bulk_archive\">Archive</option> <option value=\"bulk_delete\">Delete</option> <option value=\"bulk_tag\">Add tags</option> <option value=\"bulk_untag\">Remove tags</option> <option value=\"bulk_read\">Mark as read</option> <option value",
+  "page": "/bookmarks?q=!untagged",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_theme"
+  },
+  "tag": "select",
+  "text": "Auto\nLight\nDark",
+  "html": "<select name=\"theme\" class=\"form-select width-25 width-sm-100\" id=\"id_theme\">\n  <option value=\"auto\" selected=\"\">Auto</option>\n\n  <option value=\"light\">Light</option>\n\n  <option value=\"dark\">Dark</option>\n\n</select>",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"theme\"]"
+  },
+  "tag": "select",
+  "text": "Auto\nLight\nDark",
+  "html": "<select name=\"theme\" class=\"form-select width-25 width-sm-100\" id=\"id_theme\">\n  <option value=\"auto\" selected=\"\">Auto</option>\n\n  <option value=\"light\">Light</option>\n\n  <option value=\"dark\">Dark</option>\n\n</select>",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_bookmark_date_display"
+  },
+  "tag": "select",
+  "text": "Relative\nAbsolute\nHidden",
+  "html": "<select name=\"bookmark_date_display\" class=\"form-select width-25 width-sm-100\" id=\"id_bookmark_date_display\">\n  <option value=\"relative\" selected=\"\">Relative</option>\n\n  <option value=\"absolute\">Absolute</option>\n\n  <option value=\"hidden\">Hidden</option>\n\n</select>",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"bookmark_date_display\"]"
+  },
+  "tag": "select",
+  "text": "Relative\nAbsolute\nHidden",
+  "html": "<select name=\"bookmark_date_display\" class=\"form-select width-25 width-sm-100\" id=\"id_bookmark_date_display\">\n  <option value=\"relative\" selected=\"\">Relative</option>\n\n  <option value=\"absolute\">Absolute</option>\n\n  <option value=\"hidden\">Hidden</option>\n\n</select>",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_display_url"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"display_url\" id=\"id_display_url\">",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"display_url\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"display_url\" id=\"id_display_url\">",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_permanent_notes"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"permanent_notes\" id=\"id_permanent_notes\">",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"permanent_notes\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"permanent_notes\" id=\"id_permanent_notes\">",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_bookmark_link_target"
+  },
+  "tag": "select",
+  "text": "New page\nSame page",
+  "html": "<select name=\"bookmark_link_target\" class=\"form-select width-25 width-sm-100\" id=\"id_bookmark_link_target\">\n  <option value=\"_blank\" selected=\"\">New page</option>\n\n  <option value=\"_self\">Same page</option>\n\n</select>",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"bookmark_link_target\"]"
+  },
+  "tag": "select",
+  "text": "New page\nSame page",
+  "html": "<select name=\"bookmark_link_target\" class=\"form-select width-25 width-sm-100\" id=\"id_bookmark_link_target\">\n  <option value=\"_blank\" selected=\"\">New page</option>\n\n  <option value=\"_self\">Same page</option>\n\n</select>",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_tag_search"
+  },
+  "tag": "select",
+  "text": "Strict\nLax",
+  "html": "<select name=\"tag_search\" class=\"form-select width-25 width-sm-100\" id=\"id_tag_search\">\n  <option value=\"strict\" selected=\"\">Strict</option>\n\n  <option value=\"lax\">Lax</option>\n\n</select>",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"tag_search\"]"
+  },
+  "tag": "select",
+  "text": "Strict\nLax",
+  "html": "<select name=\"tag_search\" class=\"form-select width-25 width-sm-100\" id=\"id_tag_search\">\n  <option value=\"strict\" selected=\"\">Strict</option>\n\n  <option value=\"lax\">Lax</option>\n\n</select>",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_enable_favicons"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"enable_favicons\" id=\"id_enable_favicons\">",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enable_favicons\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"enable_favicons\" id=\"id_enable_favicons\">",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_web_archive_integration"
+  },
+  "tag": "select",
+  "text": "Disabled\nEnabled",
+  "html": "<select name=\"web_archive_integration\" class=\"form-select width-25 width-sm-100\" id=\"id_web_archive_integration\">\n  <option value=\"disabled\" selected=\"\">Disabled</option>\n\n  <option value=\"enabled\">Enabled</option>\n\n</select>",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"web_archive_integration\"]"
+  },
+  "tag": "select",
+  "text": "Disabled\nEnabled",
+  "html": "<select name=\"web_archive_integration\" class=\"form-select width-25 width-sm-100\" id=\"id_web_archive_integration\">\n  <option value=\"disabled\" selected=\"\">Disabled</option>\n\n  <option value=\"enabled\">Enabled</option>\n\n</select>",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_enable_sharing"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"enable_sharing\" id=\"id_enable_sharing\">",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enable_sharing\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"enable_sharing\" id=\"id_enable_sharing\">",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_enable_public_sharing"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"enable_public_sharing\" id=\"id_enable_public_sharing\" disabled=\"\">",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enable_public_sharing\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"enable_public_sharing\" id=\"id_enable_public_sharing\" disabled=\"\">",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"update_profile\"]"
+  },
+  "tag": "input",
+  "text": "Save",
+  "html": "<input type=\"submit\" name=\"update_profile\" value=\"Save\" class=\"btn btn-primary mt-2\">",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "import_map_private_flag"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" id=\"import_map_private_flag\" name=\"map_private_flag\">",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"map_private_flag\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" id=\"import_map_private_flag\" name=\"map_private_flag\">",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"import_file\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"form-input\" type=\"file\" name=\"import_file\">",
+  "page": "/settings",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_theme"
+  },
+  "tag": "select",
+  "text": "Auto\nLight\nDark",
+  "html": "<select name=\"theme\" class=\"form-select width-25 width-sm-100\" id=\"id_theme\">\n  <option value=\"auto\" selected=\"\">Auto</option>\n\n  <option value=\"light\">Light</option>\n\n  <option value=\"dark\">Dark</option>\n\n</select>",
+  "page": "/settings/general",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"theme\"]"
+  },
+  "tag": "select",
+  "text": "Auto\nLight\nDark",
+  "html": "<select name=\"theme\" class=\"form-select width-25 width-sm-100\" id=\"id_theme\">\n  <option value=\"auto\" selected=\"\">Auto</option>\n\n  <option value=\"light\">Light</option>\n\n  <option value=\"dark\">Dark</option>\n\n</select>",
+  "page": "/settings/general",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_bookmark_date_display"
+  },
+  "tag": "select",
+  "text": "Relative\nAbsolute\nHidden",
+  "html": "<select name=\"bookmark_date_display\" class=\"form-select width-25 width-sm-100\" id=\"id_bookmark_date_display\">\n  <option value=\"relative\" selected=\"\">Relative</option>\n\n  <option value=\"absolute\">Absolute</option>\n\n  <option value=\"hidden\">Hidden</option>\n\n</select>",
+  "page": "/settings/general",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"bookmark_date_display\"]"
+  },
+  "tag": "select",
+  "text": "Relative\nAbsolute\nHidden",
+  "html": "<select name=\"bookmark_date_display\" class=\"form-select width-25 width-sm-100\" id=\"id_bookmark_date_display\">\n  <option value=\"relative\" selected=\"\">Relative</option>\n\n  <option value=\"absolute\">Absolute</option>\n\n  <option value=\"hidden\">Hidden</option>\n\n</select>",
+  "page": "/settings/general",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_display_url"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"display_url\" id=\"id_display_url\">",
+  "page": "/settings/general",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"display_url\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"display_url\" id=\"id_display_url\">",
+  "page": "/settings/general",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_permanent_notes"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"permanent_notes\" id=\"id_permanent_notes\">",
+  "page": "/settings/general",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"permanent_notes\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"permanent_notes\" id=\"id_permanent_notes\">",
+  "page": "/settings/general",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_bookmark_link_target"
+  },
+  "tag": "select",
+  "text": "New page\nSame page",
+  "html": "<select name=\"bookmark_link_target\" class=\"form-select width-25 width-sm-100\" id=\"id_bookmark_link_target\">\n  <option value=\"_blank\" selected=\"\">New page</option>\n\n  <option value=\"_self\">Same page</option>\n\n</select>",
+  "page": "/settings/general",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"bookmark_link_target\"]"
+  },
+  "tag": "select",
+  "text": "New page\nSame page",
+  "html": "<select name=\"bookmark_link_target\" class=\"form-select width-25 width-sm-100\" id=\"id_bookmark_link_target\">\n  <option value=\"_blank\" selected=\"\">New page</option>\n\n  <option value=\"_self\">Same page</option>\n\n</select>",
+  "page": "/settings/general",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_tag_search"
+  },
+  "tag": "select",
+  "text": "Strict\nLax",
+  "html": "<select name=\"tag_search\" class=\"form-select width-25 width-sm-100\" id=\"id_tag_search\">\n  <option value=\"strict\" selected=\"\">Strict</option>\n\n  <option value=\"lax\">Lax</option>\n\n</select>",
+  "page": "/settings/general",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"tag_search\"]"
+  },
+  "tag": "select",
+  "text": "Strict\nLax",
+  "html": "<select name=\"tag_search\" class=\"form-select width-25 width-sm-100\" id=\"id_tag_search\">\n  <option value=\"strict\" selected=\"\">Strict</option>\n\n  <option value=\"lax\">Lax</option>\n\n</select>",
+  "page": "/settings/general",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_enable_favicons"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"enable_favicons\" id=\"id_enable_favicons\">",
+  "page": "/settings/general",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enable_favicons\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"enable_favicons\" id=\"id_enable_favicons\">",
+  "page": "/settings/general",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_web_archive_integration"
+  },
+  "tag": "select",
+  "text": "Disabled\nEnabled",
+  "html": "<select name=\"web_archive_integration\" class=\"form-select width-25 width-sm-100\" id=\"id_web_archive_integration\">\n  <option value=\"disabled\" selected=\"\">Disabled</option>\n\n  <option value=\"enabled\">Enabled</option>\n\n</select>",
+  "page": "/settings/general",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"web_archive_integration\"]"
+  },
+  "tag": "select",
+  "text": "Disabled\nEnabled",
+  "html": "<select name=\"web_archive_integration\" class=\"form-select width-25 width-sm-100\" id=\"id_web_archive_integration\">\n  <option value=\"disabled\" selected=\"\">Disabled</option>\n\n  <option value=\"enabled\">Enabled</option>\n\n</select>",
+  "page": "/settings/general",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_enable_sharing"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"enable_sharing\" id=\"id_enable_sharing\">",
+  "page": "/settings/general",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enable_sharing\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"enable_sharing\" id=\"id_enable_sharing\">",
+  "page": "/settings/general",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_enable_public_sharing"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"enable_public_sharing\" id=\"id_enable_public_sharing\" disabled=\"\">",
+  "page": "/settings/general",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"enable_public_sharing\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" name=\"enable_public_sharing\" id=\"id_enable_public_sharing\" disabled=\"\">",
+  "page": "/settings/general",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"update_profile\"]"
+  },
+  "tag": "input",
+  "text": "Save",
+  "html": "<input type=\"submit\" name=\"update_profile\" value=\"Save\" class=\"btn btn-primary mt-2\">",
+  "page": "/settings/general",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "import_map_private_flag"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" id=\"import_map_private_flag\" name=\"map_private_flag\">",
+  "page": "/settings/general",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"map_private_flag\"]"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" id=\"import_map_private_flag\" name=\"map_private_flag\">",
+  "page": "/settings/general",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"import_file\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input class=\"form-input\" type=\"file\" name=\"import_file\">",
+  "page": "/settings/general",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_old_password"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"password\" name=\"old_password\" autocomplete=\"current-password\" autofocus=\"\" placeholder=\" \" class=\"form-input\" required=\"\" id=\"id_old_password\">",
+  "page": "/change-password/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"old_password\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"password\" name=\"old_password\" autocomplete=\"current-password\" autofocus=\"\" placeholder=\" \" class=\"form-input\" required=\"\" id=\"id_old_password\">",
+  "page": "/change-password/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_new_password1"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"password\" name=\"new_password1\" autocomplete=\"new-password\" placeholder=\" \" class=\"form-input\" required=\"\" id=\"id_new_password1\">",
+  "page": "/change-password/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"new_password1\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"password\" name=\"new_password1\" autocomplete=\"new-password\" placeholder=\" \" class=\"form-input\" required=\"\" id=\"id_new_password1\">",
+  "page": "/change-password/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_new_password2"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"password\" name=\"new_password2\" autocomplete=\"new-password\" placeholder=\" \" class=\"form-input\" required=\"\" id=\"id_new_password2\">",
+  "page": "/change-password/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"new_password2\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"password\" name=\"new_password2\" autocomplete=\"new-password\" placeholder=\" \" class=\"form-input\" required=\"\" id=\"id_new_password2\">",
+  "page": "/change-password/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"search\" class=\"form-input\" name=\"q\" placeholder=\"Search for words or #tags\" autocomplete=\"off\">",
+  "page": "/bookmarks/shared",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "id_user"
+  },
+  "tag": "select",
+  "text": "",
+  "html": "<select name=\"user\" class=\"form-select\" id=\"id_user\">\n</select>",
+  "page": "/bookmarks/shared",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"user\"]"
+  },
+  "tag": "select",
+  "text": "",
+  "html": "<select name=\"user\" class=\"form-select\" id=\"id_user\">\n</select>",
+  "page": "/bookmarks/shared",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "toggle-nav-sidebar"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"sticky toggle-nav-sidebar\" id=\"toggle-nav-sidebar\" aria-label=\"Toggle navigation\"></button>",
+  "page": "/admin/authtoken/tokenproxy/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle navigation\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"sticky toggle-nav-sidebar\" id=\"toggle-nav-sidebar\" aria-label=\"Toggle navigation\"></button>",
+  "page": "/admin/authtoken/tokenproxy/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-filter"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"search\" id=\"nav-filter\" placeholder=\"Start typing to filter…\" aria-label=\"Filter navigation items\">",
+  "page": "/admin/authtoken/tokenproxy/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Filter navigation items\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"search\" id=\"nav-filter\" placeholder=\"Start typing to filter…\" aria-label=\"Filter navigation items\">",
+  "page": "/admin/authtoken/tokenproxy/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "toggle-nav-sidebar"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"sticky toggle-nav-sidebar\" id=\"toggle-nav-sidebar\" aria-label=\"Toggle navigation\"></button>",
+  "page": "/admin/bookmarks/feedtoken/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Toggle navigation\"]"
+  },
+  "tag": "button",
+  "text": "",
+  "html": "<button class=\"sticky toggle-nav-sidebar\" id=\"toggle-nav-sidebar\" aria-label=\"Toggle navigation\"></button>",
+  "page": "/admin/bookmarks/feedtoken/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "nav-filter"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"search\" id=\"nav-filter\" placeholder=\"Start typing to filter…\" aria-label=\"Filter navigation items\">",
+  "page": "/admin/bookmarks/feedtoken/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "[aria-label=\"Filter navigation items\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"search\" id=\"nav-filter\" placeholder=\"Start typing to filter…\" aria-label=\"Filter navigation items\">",
+  "page": "/admin/bookmarks/feedtoken/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "searchbar"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" size=\"40\" name=\"q\" value=\"\" id=\"searchbar\" autofocus=\"\">",
+  "page": "/admin/bookmarks/feedtoken/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"q\"]"
+  },
+  "tag": "input",
+  "text": "",
+  "html": "<input type=\"text\" size=\"40\" name=\"q\" value=\"\" id=\"searchbar\" autofocus=\"\">",
+  "page": "/admin/bookmarks/feedtoken/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "select[name=\"action\"]"
+  },
+  "tag": "select",
+  "text": "---------\nDelete selected feed tokens",
+  "html": "<select name=\"action\" required=\"\">\n  <option value=\"\" selected=\"\">---------</option>\n\n  <option value=\"delete_selected\">Delete selected feed tokens</option>\n\n</select>",
+  "page": "/admin/bookmarks/feedtoken/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "button[name=\"index\"]"
+  },
+  "tag": "button",
+  "text": "Go",
+  "html": "<button type=\"submit\" class=\"button\" title=\"Run the selected action\" name=\"index\" value=\"0\">Go</button>",
+  "page": "/admin/bookmarks/feedtoken/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "id",
+   "value": "action-toggle"
+  },
+  "tag": "input",
+  "text": "on",
+  "html": "<input type=\"checkbox\" id=\"action-toggle\">",
+  "page": "/admin/bookmarks/feedtoken/",
+  "count_after": 1
+ },
+ {
+  "locator": {
+   "by": "css",
+   "value": "input[name=\"_selected_action\"]"
+  },
+  "tag": "input",
+  "text": "bf54445cf4287761d86abf6e406ff15d896d94f7",
+  "html": "<input type=\"checkbox\" name=\"_selected_action\" value=\"bf54445cf4287761d86abf6e406ff15d896d94f7\" class=\"action-select\">",
+  "page": "/admin/bookmarks/feedtoken/",
+  "count_after": 1
+ }
+]

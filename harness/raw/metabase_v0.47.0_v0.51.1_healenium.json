@@ -1,0 +1,969 @@
+[ {
+  "id" : "metv0470_001",
+  "page" : "/auto/dashboard/table/7",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Created At\"]"
+  },
+  "before_fp" : {
+    "tag" : "div",
+    "role" : "button",
+    "name" : "created at",
+    "text" : "created at",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "here's an overview of the people in accounts",
+    "container" : "fieldset",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "created at" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.0515625,
+      "y" : 0.20673712021136065,
+      "w" : 0.1171875,
+      "h" : 0.03963011889035667
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "_3hpav", "_38618", "_3Dqep" ],
+      "attrs" : {
+        "role" : "button",
+        "aria-label" : "Created At"
+      },
+      "depth" : 14,
+      "siblingIndex" : 0,
+      "parentTag" : "a"
+    }
+  },
+  "before_html" : "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Created At\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"calendar icon\" class=\"Icon Icon-calendar flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M5.25 9.5V8h1.5v1.5h-1.5z\"></path><path fill-rule=\"evenodd\" d=\"M11.75 2.25H12c.966 0 1.75.784 1.75 1.75v8A1.75 1.75 0 0 1 12 13.75H4A1.75 1.75 0 0 1 2.25 12V4c0-.966.784-1.75 1.75-1.75h.25V1h1.5v1.25h4.5V1h1.5v1.25zM4 3.75a.25.25 0 0 0-.25.25v1.25h8.5V4a.25.25 0 0 0-.25-.25H4zM3.75 12V6.75h8.5V12a.25.25 0 0 1-.25.25H4a.25.25 0 0 1-.25-.25z\" clip-rule=\"evenodd\"></path></svg><div class=\"mr1 text-nowrap\">Created At</div><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"chevrondown icon\" class=\"Icon Icon-chevrondown flex-align-right flex-no-shrink\" width=\"12\" height=\"12\"><path d=\"M1.47 4.47a.75.75 0 0 1 1.06 0L8 9.94l5.47-5.47a.75.75 0 1 1 1.06 1.06l-6 6a.75.75 0 0 1-1.06 0l-6-6a.75.75 0 0 1 0-1.06z\"></path></svg></div>",
+  "url_after" : "http://localhost:3002/auto/dashboard/table/7?COUNTRY=&EXPECTED_INVOICE=&PLAN=&SOURCE=",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<div class=\"lnsju\" role=\"button\" aria-label=\"Expected Invoice\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" class=\"Icon Icon-string Iup3O vHRpE emotion-1avyp1d\" role=\"img\" aria-label=\"string icon\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2.25h10a.75.75 0 0 1 .75.75v2a.75.75 0 0 1-1.5 0V3.75h-3.5v8.5H10a.75.75 0 0 1 0 1.5H6a.75.75 0 0 1 0-1.5h1.25v-8.5h-3.5V5a.75.75 0 0 1-1.5 0V3z\"></path></svg><div class=\"Iup3O\">Expected Invoice</div><div class=\"qdMf6 emotion-1ad27gf\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" class=\"Icon Icon-chevrondown emotion-1avyp1d\" role=\"img\" aria-label=\"chevrondown icon\" width=\"16\" height=\"16\"><path d=\"M1.47 4.47a.75.75 0 0 1 1.06 0L8 9.94l5.47-5.47a.75.75 0 1 1 1.06 1.06l-6 6a.75.75 0 0 1-1.06 0l-6-6a.75.75 0 0 1 0-1.06z\"></path></svg></div></div>",
+  "after_fp" : {
+    "tag" : "div",
+    "role" : "button",
+    "name" : "expected invoice",
+    "text" : "expected invoice",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "here's a quick look at invoices",
+    "container" : "fieldset",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "expected invoice" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.3545166015625,
+      "y" : 0.20673712021136065,
+      "w" : 0.125390625,
+      "h" : 0.03963011889035667
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "lnsju" ],
+      "attrs" : {
+        "role" : "button",
+        "aria-label" : "Expected Invoice",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 17,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.7705357142857143,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"div.e1k9htdt0.emotion-1pkk0it > div.lnsju[role='button'][aria-label='Expected Invoice']\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "metv0470_002",
+  "page" : "/auto/dashboard/table/7",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Active Subscription\"]"
+  },
+  "before_fp" : {
+    "tag" : "div",
+    "role" : "button",
+    "name" : "active subscription",
+    "text" : "active subscription",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "here's an overview of the people in accounts",
+    "container" : "fieldset",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "active subscription" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.3545166015625,
+      "y" : 0.20673712021136065,
+      "w" : 0.129736328125,
+      "h" : 0.03963011889035667
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "_3hpav", "_38618", "_3Dqep" ],
+      "attrs" : {
+        "role" : "button",
+        "aria-label" : "Active Subscription"
+      },
+      "depth" : 14,
+      "siblingIndex" : 0,
+      "parentTag" : "a"
+    }
+  },
+  "before_html" : "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Active Subscription\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2.25h10a.75.75 0 0 1 .75.75v2a.75.75 0 0 1-1.5 0V3.75h-3.5v8.5H10a.75.75 0 0 1 0 1.5H6a.75.75 0 0 1 0-1.5h1.25v-8.5h-3.5V5a.75.75 0 0 1-1.5 0V3z\"></path></svg><div class=\"mr1 text-nowrap\">Active Subscription</div><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"chevrondown icon\" class=\"Icon Icon-chevrondown flex-align-right flex-no-shrink\" width=\"12\" height=\"12\"><path d=\"M1.47 4.47a.75.75 0 0 1 1.06 0L8 9.94l5.47-5.47a.75.75 0 1 1 1.06 1.06l-6 6a.75.75 0 0 1-1.06 0l-6-6a.75.75 0 0 1 0-1.06z\"></path></svg></div>",
+  "url_after" : "http://localhost:3002/auto/dashboard/table/7?COUNTRY=&EXPECTED_INVOICE=&PLAN=&SOURCE=",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<div class=\"lnsju\" role=\"button\" aria-label=\"Source\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" class=\"Icon Icon-string Iup3O vHRpE emotion-1avyp1d\" role=\"img\" aria-label=\"string icon\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2.25h10a.75.75 0 0 1 .75.75v2a.75.75 0 0 1-1.5 0V3.75h-3.5v8.5H10a.75.75 0 0 1 0 1.5H6a.75.75 0 0 1 0-1.5h1.25v-8.5h-3.5V5a.75.75 0 0 1-1.5 0V3z\"></path></svg><div class=\"Iup3O\">Source</div><div class=\"qdMf6 emotion-1ad27gf\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" class=\"Icon Icon-chevrondown emotion-1avyp1d\" role=\"img\" aria-label=\"chevrondown icon\" width=\"16\" height=\"16\"><path d=\"M1.47 4.47a.75.75 0 0 1 1.06 0L8 9.94l5.47-5.47a.75.75 0 1 1 1.06 1.06l-6 6a.75.75 0 0 1-1.06 0l-6-6a.75.75 0 0 1 0-1.06z\"></path></svg></div></div>",
+  "after_fp" : {
+    "tag" : "div",
+    "role" : "button",
+    "name" : "source",
+    "text" : "source",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "here's a quick look at invoices",
+    "container" : "fieldset",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "source" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.0515625,
+      "y" : 0.20673712021136065,
+      "w" : 0.1171875,
+      "h" : 0.03963011889035667
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "lnsju" ],
+      "attrs" : {
+        "role" : "button",
+        "aria-label" : "Source",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 17,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.7571428571428571,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"div.e1k9htdt0.emotion-1pkk0it > div.lnsju[role='button'][aria-label='Source']\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "metv0470_003",
+  "page" : "/auto/dashboard/table/7",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Zoom in\"]"
+  },
+  "before_fp" : {
+    "tag" : "a",
+    "role" : "button",
+    "name" : "zoom in",
+    "text" : "+",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/",
+    "label" : "",
+    "heading" : "where these accounts are",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "zoom in" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "zoom out" ],
+    "box" : {
+      "x" : 0.2125,
+      "y" : 1.1836195508586527,
+      "w" : 0.0234375,
+      "h" : 0.04095112285336856
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "leaflet-control-zoom-in" ],
+      "attrs" : {
+        "href" : "#",
+        "title" : "Zoom in",
+        "role" : "button",
+        "aria-label" : "Zoom in"
+      },
+      "depth" : 21,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<a class=\"leaflet-control-zoom-in\" href=\"#\" title=\"Zoom in\" role=\"button\" aria-label=\"Zoom in\">+</a>",
+  "url_after" : "http://localhost:3002/auto/dashboard/table/7?COUNTRY=&EXPECTED_INVOICE=&PLAN=&SOURCE=",
+  "locator_still_matches_without_healing" : true,
+  "healed" : true,
+  "after_html" : "<a class=\"leaflet-control-zoom-in\" href=\"#\" title=\"Zoom in\" role=\"button\" aria-label=\"Zoom in\">+</a>",
+  "after_fp" : {
+    "tag" : "a",
+    "role" : "button",
+    "name" : "zoom in",
+    "text" : "+",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/",
+    "label" : "",
+    "heading" : "where these invoices are",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "zoom in" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "zoom out" ],
+    "box" : {
+      "x" : 0.3765625,
+      "y" : 0.760898282694848,
+      "w" : 0.0234375,
+      "h" : 0.04095112285336856
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "leaflet-control-zoom-in" ],
+      "attrs" : {
+        "href" : "#",
+        "title" : "Zoom in",
+        "role" : "button",
+        "aria-label" : "Zoom in"
+      },
+      "depth" : 21,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : null,
+  "status" : "ok"
+}, {
+  "id" : "metv0470_004",
+  "page" : "/auto/dashboard/table/7",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Zoom out\"]"
+  },
+  "before_fp" : {
+    "tag" : "a",
+    "role" : "button",
+    "name" : "zoom out",
+    "text" : "−",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/",
+    "label" : "",
+    "heading" : "where these accounts are",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "zoom out" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "zoom in" ],
+    "box" : {
+      "x" : 0.2125,
+      "y" : 1.2245706737120212,
+      "w" : 0.0234375,
+      "h" : 0.03963011889035667
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "leaflet-control-zoom-out", "leaflet-disabled" ],
+      "attrs" : {
+        "href" : "#",
+        "title" : "Zoom out",
+        "role" : "button",
+        "aria-label" : "Zoom out"
+      },
+      "depth" : 21,
+      "siblingIndex" : 1,
+      "parentTag" : "div"
+    }
+  },
+  "before_html" : "<a class=\"leaflet-control-zoom-out leaflet-disabled\" href=\"#\" title=\"Zoom out\" role=\"button\" aria-label=\"Zoom out\">−</a>",
+  "url_after" : "http://localhost:3002/auto/dashboard/table/7?COUNTRY=&EXPECTED_INVOICE=&PLAN=&SOURCE=",
+  "locator_still_matches_without_healing" : true,
+  "healed" : true,
+  "after_html" : "<a class=\"leaflet-control-zoom-out leaflet-disabled\" href=\"#\" title=\"Zoom out\" role=\"button\" aria-label=\"Zoom out\">−</a>",
+  "after_fp" : {
+    "tag" : "a",
+    "role" : "button",
+    "name" : "zoom out",
+    "text" : "−",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "/",
+    "label" : "",
+    "heading" : "where these invoices are",
+    "container" : "",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "zoom out" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ "zoom in" ],
+    "box" : {
+      "x" : 0.3765625,
+      "y" : 0.8018494055482166,
+      "w" : 0.0234375,
+      "h" : 0.03963011889035667
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "leaflet-control-zoom-out", "leaflet-disabled" ],
+      "attrs" : {
+        "href" : "#",
+        "title" : "Zoom out",
+        "role" : "button",
+        "aria-label" : "Zoom out"
+      },
+      "depth" : 21,
+      "siblingIndex" : 1,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : null,
+  "status" : "ok"
+}, {
+  "id" : "metv0470_005",
+  "page" : "/auto/dashboard/table/5",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"City\"]"
+  },
+  "before_fp" : {
+    "tag" : "div",
+    "role" : "button",
+    "name" : "city",
+    "text" : "city",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "here's an overview of the people in people",
+    "container" : "fieldset",
+    "dupIndex" : 0,
+    "dupCount" : 2,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "city" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.50599365234375,
+      "y" : 0.20673712021136065,
+      "w" : 0.1171875,
+      "h" : 0.03963011889035667
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "_3hpav", "_38618", "_3Dqep" ],
+      "attrs" : {
+        "role" : "button",
+        "aria-label" : "City"
+      },
+      "depth" : 14,
+      "siblingIndex" : 0,
+      "parentTag" : "a"
+    }
+  },
+  "before_html" : "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"City\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2.25h10a.75.75 0 0 1 .75.75v2a.75.75 0 0 1-1.5 0V3.75h-3.5v8.5H10a.75.75 0 0 1 0 1.5H6a.75.75 0 0 1 0-1.5h1.25v-8.5h-3.5V5a.75.75 0 0 1-1.5 0V3z\"></path></svg><div class=\"mr1 text-nowrap\">City</div><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"chevrondown icon\" class=\"Icon Icon-chevrondown flex-align-right flex-no-shrink\" width=\"12\" height=\"12\"><path d=\"M1.47 4.47a.75.75 0 0 1 1.06 0L8 9.94l5.47-5.47a.75.75 0 1 1 1.06 1.06l-6 6a.75.75 0 0 1-1.06 0l-6-6a.75.75 0 0 1 0-1.06z\"></path></svg></div>",
+  "url_after" : "http://localhost:3002/auto/dashboard/table/5?CATEGORY=&CREATED_AT=&SOURCE=&STATE=",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<div class=\"lnsju\" role=\"button\" aria-label=\"Category\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" class=\"Icon Icon-string Iup3O vHRpE emotion-1avyp1d\" role=\"img\" aria-label=\"string icon\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2.25h10a.75.75 0 0 1 .75.75v2a.75.75 0 0 1-1.5 0V3.75h-3.5v8.5H10a.75.75 0 0 1 0 1.5H6a.75.75 0 0 1 0-1.5h1.25v-8.5h-3.5V5a.75.75 0 0 1-1.5 0V3z\"></path></svg><div class=\"Iup3O\">Category</div><div class=\"qdMf6 emotion-1ad27gf\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" class=\"Icon Icon-chevrondown emotion-1avyp1d\" role=\"img\" aria-label=\"chevrondown icon\" width=\"16\" height=\"16\"><path d=\"M1.47 4.47a.75.75 0 0 1 1.06 0L8 9.94l5.47-5.47a.75.75 0 1 1 1.06 1.06l-6 6a.75.75 0 0 1-1.06 0l-6-6a.75.75 0 0 1 0-1.06z\"></path></svg></div></div>",
+  "after_fp" : {
+    "tag" : "div",
+    "role" : "button",
+    "name" : "category",
+    "text" : "category",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "it looks like orders has transactions, so here's a look at them",
+    "container" : "fieldset",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "category" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.50599365234375,
+      "y" : 0.20673712021136065,
+      "w" : 0.1171875,
+      "h" : 0.03963011889035667
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "lnsju" ],
+      "attrs" : {
+        "role" : "button",
+        "aria-label" : "Category",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 17,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.7732142857142857,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"div.e1k9htdt0.emotion-1pkk0it > div.lnsju[role='button'][aria-label='Category']\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "metv0470_006",
+  "page" : "/auto/dashboard/table/2",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Category\"]"
+  },
+  "before_fp" : {
+    "tag" : "div",
+    "role" : "button",
+    "name" : "category",
+    "text" : "category",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "it looks like orders has transactions, so here's a look at them",
+    "container" : "fieldset",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "category" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.50599365234375,
+      "y" : 0.20673712021136065,
+      "w" : 0.1171875,
+      "h" : 0.03963011889035667
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "_3hpav", "_38618", "_3Dqep" ],
+      "attrs" : {
+        "role" : "button",
+        "aria-label" : "Category"
+      },
+      "depth" : 14,
+      "siblingIndex" : 0,
+      "parentTag" : "a"
+    }
+  },
+  "before_html" : "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Category\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2.25h10a.75.75 0 0 1 .75.75v2a.75.75 0 0 1-1.5 0V3.75h-3.5v8.5H10a.75.75 0 0 1 0 1.5H6a.75.75 0 0 1 0-1.5h1.25v-8.5h-3.5V5a.75.75 0 0 1-1.5 0V3z\"></path></svg><div class=\"mr1 text-nowrap\">Category</div><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"chevrondown icon\" class=\"Icon Icon-chevrondown flex-align-right flex-no-shrink\" width=\"12\" height=\"12\"><path d=\"M1.47 4.47a.75.75 0 0 1 1.06 0L8 9.94l5.47-5.47a.75.75 0 1 1 1.06 1.06l-6 6a.75.75 0 0 1-1.06 0l-6-6a.75.75 0 0 1 0-1.06z\"></path></svg></div>",
+  "url_after" : "http://localhost:3002/auto/dashboard/table/2?ACTIVE_SUBSCRIPTION=&COUNTRY=&PLAN=&SOURCE=",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<div class=\"lnsju\" role=\"button\" aria-label=\"Country\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" class=\"Icon Icon-location Iup3O vHRpE emotion-1avyp1d\" role=\"img\" aria-label=\"location icon\" width=\"16\" height=\"16\"><path d=\"M7.589 14.627 8 14l.41.627a.75.75 0 0 1-.821 0zM9.5 7a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0z\"></path><path fill-rule=\"evenodd\" d=\"M7.589 14.627 8 14c.41.627.412.627.412.627h.001l.004-.004.013-.008.048-.033.17-.118a17.54 17.54 0 0 0 2.391-2.057c1.28-1.325 2.711-3.282 2.711-5.498 0-1.505-.61-2.946-1.689-4.006A5.797 5.797 0 0 0 8 1.25c-1.52 0-2.982.593-4.061 1.653A5.614 5.614 0 0 0 2.25 6.909c0 2.216 1.432 4.173 2.71 5.498a17.545 17.545 0 0 0 2.562 2.175l.048.032.013.01.004.002.002.001zm-2.6-10.654A4.297 4.297 0 0 1 8 2.75c1.132 0 2.214.441 3.01 1.223a4.114 4.114 0 0 1 1.24 2.936c0 1.603-1.068 3.19-2.29 4.457A16.036 16.036 0 0 1 8 13.08a16.036 16.036 0 0 1-1.96-1.716C4.818 10.1 3.75 8.513 3.75 6.91c0-1.098.444-2.155 1.24-2.936z\" clip-rule=\"evenodd\"></path></svg><div class=\"Iup3O\">Country</div><div class=\"qdMf6 emotion-1ad27gf\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" class=\"Icon Icon-chevrondown emotion-1avyp1d\" role=\"img\" aria-label=\"chevrondown icon\" width=\"16\" height=\"16\"><path d=\"M1.47 4.47a.75.75 0 0 1 1.06 0L8 9.94l5.47-5.47a.75.75 0 1 1 1.06 1.06l-6 6a.75.75 0 0 1-1.06 0l-6-6a.75.75 0 0 1 0-1.06z\"></path></svg></div></div>",
+  "after_fp" : {
+    "tag" : "div",
+    "role" : "button",
+    "name" : "country",
+    "text" : "country",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "here's a quick look at feedback",
+    "container" : "fieldset",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "country" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.52166748046875,
+      "y" : 0.20673712021136065,
+      "w" : 0.1171875,
+      "h" : 0.03963011889035667
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "lnsju" ],
+      "attrs" : {
+        "role" : "button",
+        "aria-label" : "Country",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 17,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.7732142857142857,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"div.e1k9htdt0.emotion-1pkk0it > div.lnsju[role='button'][aria-label='Country']\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "metv0470_007",
+  "page" : "/auto/dashboard/table/3",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Button Label\"]"
+  },
+  "before_fp" : {
+    "tag" : "div",
+    "role" : "button",
+    "name" : "button label",
+    "text" : "button label",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "a summary of events in analytic events",
+    "container" : "fieldset",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "button label" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.20303955078125,
+      "y" : 0.20673712021136065,
+      "w" : 0.1171875,
+      "h" : 0.03963011889035667
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "_3hpav", "_38618", "_3Dqep" ],
+      "attrs" : {
+        "role" : "button",
+        "aria-label" : "Button Label"
+      },
+      "depth" : 14,
+      "siblingIndex" : 0,
+      "parentTag" : "a"
+    }
+  },
+  "before_html" : "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Button Label\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2.25h10a.75.75 0 0 1 .75.75v2a.75.75 0 0 1-1.5 0V3.75h-3.5v8.5H10a.75.75 0 0 1 0 1.5H6a.75.75 0 0 1 0-1.5h1.25v-8.5h-3.5V5a.75.75 0 0 1-1.5 0V3z\"></path></svg><div class=\"mr1 text-nowrap\">Button Label</div><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"chevrondown icon\" class=\"Icon Icon-chevrondown flex-align-right flex-no-shrink\" width=\"12\" height=\"12\"><path d=\"M1.47 4.47a.75.75 0 0 1 1.06 0L8 9.94l5.47-5.47a.75.75 0 1 1 1.06 1.06l-6 6a.75.75 0 0 1-1.06 0l-6-6a.75.75 0 0 1 0-1.06z\"></path></svg></div>",
+  "url_after" : "http://localhost:3002/auto/dashboard/table/3?CITY=&CREATED_AT=&SOURCE=&STATE=",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<div class=\"lnsju\" role=\"button\" aria-label=\"State\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" class=\"Icon Icon-location Iup3O vHRpE emotion-1avyp1d\" role=\"img\" aria-label=\"location icon\" width=\"16\" height=\"16\"><path d=\"M7.589 14.627 8 14l.41.627a.75.75 0 0 1-.821 0zM9.5 7a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0z\"></path><path fill-rule=\"evenodd\" d=\"M7.589 14.627 8 14c.41.627.412.627.412.627h.001l.004-.004.013-.008.048-.033.17-.118a17.54 17.54 0 0 0 2.391-2.057c1.28-1.325 2.711-3.282 2.711-5.498 0-1.505-.61-2.946-1.689-4.006A5.797 5.797 0 0 0 8 1.25c-1.52 0-2.982.593-4.061 1.653A5.614 5.614 0 0 0 2.25 6.909c0 2.216 1.432 4.173 2.71 5.498a17.545 17.545 0 0 0 2.562 2.175l.048.032.013.01.004.002.002.001zm-2.6-10.654A4.297 4.297 0 0 1 8 2.75c1.132 0 2.214.441 3.01 1.223a4.114 4.114 0 0 1 1.24 2.936c0 1.603-1.068 3.19-2.29 4.457A16.036 16.036 0 0 1 8 13.08a16.036 16.036 0 0 1-1.96-1.716C4.818 10.1 3.75 8.513 3.75 6.91c0-1.098.444-2.155 1.24-2.936z\" clip-rule=\"evenodd\"></path></svg><div class=\"Iup3O\">State</div><div class=\"qdMf6 emotion-1ad27gf\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" class=\"Icon Icon-chevrondown emotion-1avyp1d\" role=\"img\" aria-label=\"chevrondown icon\" width=\"16\" height=\"16\"><path d=\"M1.47 4.47a.75.75 0 0 1 1.06 0L8 9.94l5.47-5.47a.75.75 0 1 1 1.06 1.06l-6 6a.75.75 0 0 1-1.06 0l-6-6a.75.75 0 0 1 0-1.06z\"></path></svg></div></div>",
+  "after_fp" : {
+    "tag" : "div",
+    "role" : "button",
+    "name" : "state",
+    "text" : "state",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "here's an overview of the people in people",
+    "container" : "fieldset",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "state" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.3545166015625,
+      "y" : 0.20673712021136065,
+      "w" : 0.1171875,
+      "h" : 0.03963011889035667
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "lnsju" ],
+      "attrs" : {
+        "role" : "button",
+        "aria-label" : "State",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 17,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.7678571428571429,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"div.e1k9htdt0.emotion-1pkk0it > div.lnsju[role='button'][aria-label='State']\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "metv0470_008",
+  "page" : "/auto/dashboard/table/3",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Country\"]"
+  },
+  "before_fp" : {
+    "tag" : "div",
+    "role" : "button",
+    "name" : "country",
+    "text" : "country",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "a summary of events in analytic events",
+    "container" : "fieldset",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "country" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.51854248046875,
+      "y" : 0.20673712021136065,
+      "w" : 0.1171875,
+      "h" : 0.03963011889035667
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "_3hpav", "_38618", "_3Dqep" ],
+      "attrs" : {
+        "role" : "button",
+        "aria-label" : "Country"
+      },
+      "depth" : 14,
+      "siblingIndex" : 0,
+      "parentTag" : "a"
+    }
+  },
+  "before_html" : "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Country\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"location icon\" class=\"Icon Icon-location flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M7.589 14.627 8 14l.41.627a.75.75 0 0 1-.821 0zM9.5 7a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0z\"></path><path fill-rule=\"evenodd\" d=\"M7.589 14.627 8 14c.41.627.412.627.412.627h.001l.004-.004.013-.008.048-.033.17-.118a17.54 17.54 0 0 0 2.391-2.057c1.28-1.325 2.711-3.282 2.711-5.498 0-1.505-.61-2.946-1.689-4.006A5.797 5.797 0 0 0 8 1.25c-1.52 0-2.982.593-4.061 1.653A5.614 5.614 0 0 0 2.25 6.909c0 2.216 1.432 4.173 2.71 5.498a17.545 17.545 0 0 0 2.562 2.175l.048.032.013.01.004.002.002.001zm-2.6-10.654A4.297 4.297 0 0 1 8 2.75c1.132 0 2.214.441 3.01 1.223a4.114 4.114 0 0 1 1.24 2.936c0 1.603-1.068 3.19-2.29 4.457A16.036 16.036 0 0 1 8 13.08a16.036 16.036 0 0 1-1.96-1.716C4.818 10.1 3.75 8.513 3.75 6.91c0-1.098.444-2.155 1.24-2.936z\" clip-rule=\"evenodd\"></path>,</svg><div class=\"mr1 text-nowrap\">Country</div><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"chevrondown icon\" class=\"Icon Icon-chevrondown flex-align-right flex-no-shrink\" width=\"12\" height=\"12\"><path d=\"M1.47 4.47a.75.75 0 0 1 1.06 0L8 9.94l5.47-5.47a.75.75 0 1 1 1.06 1.06l-6 6a.75.75 0 0 1-1.06 0l-6-6a.75.75 0 0 1 0-1.06z\"></path></svg></div>",
+  "url_after" : "http://localhost:3002/auto/dashboard/table/3?CITY=&CREATED_AT=&SOURCE=&STATE=",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<div class=\"lnsju\" role=\"button\" aria-label=\"City\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" class=\"Icon Icon-string Iup3O vHRpE emotion-1avyp1d\" role=\"img\" aria-label=\"string icon\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2.25h10a.75.75 0 0 1 .75.75v2a.75.75 0 0 1-1.5 0V3.75h-3.5v8.5H10a.75.75 0 0 1 0 1.5H6a.75.75 0 0 1 0-1.5h1.25v-8.5h-3.5V5a.75.75 0 0 1-1.5 0V3z\"></path></svg><div class=\"Iup3O\">City</div><div class=\"qdMf6 emotion-1ad27gf\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" class=\"Icon Icon-chevrondown emotion-1avyp1d\" role=\"img\" aria-label=\"chevrondown icon\" width=\"16\" height=\"16\"><path d=\"M1.47 4.47a.75.75 0 0 1 1.06 0L8 9.94l5.47-5.47a.75.75 0 1 1 1.06 1.06l-6 6a.75.75 0 0 1-1.06 0l-6-6a.75.75 0 0 1 0-1.06z\"></path></svg></div></div>",
+  "after_fp" : {
+    "tag" : "div",
+    "role" : "button",
+    "name" : "city",
+    "text" : "city",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "here's an overview of the people in people",
+    "container" : "fieldset",
+    "dupIndex" : 0,
+    "dupCount" : 2,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "city" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.50599365234375,
+      "y" : 0.20673712021136065,
+      "w" : 0.1171875,
+      "h" : 0.03963011889035667
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "lnsju" ],
+      "attrs" : {
+        "role" : "button",
+        "aria-label" : "City",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 17,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.7755102040816327,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"div.e1k9htdt0.emotion-1pkk0it > div.lnsju[role='button'][aria-label='City']\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "metv0470_009",
+  "page" : "/auto/dashboard/table/4",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Rating Mapped\"]"
+  },
+  "before_fp" : {
+    "tag" : "div",
+    "role" : "button",
+    "name" : "rating mapped",
+    "text" : "rating mapped",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "here's a quick look at feedback",
+    "container" : "fieldset",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "rating mapped" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.3670654296875,
+      "y" : 0.20673712021136065,
+      "w" : 0.1171875,
+      "h" : 0.03963011889035667
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "_3hpav", "_38618", "_3Dqep" ],
+      "attrs" : {
+        "role" : "button",
+        "aria-label" : "Rating Mapped"
+      },
+      "depth" : 14,
+      "siblingIndex" : 0,
+      "parentTag" : "a"
+    }
+  },
+  "before_html" : "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Rating Mapped\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2.25h10a.75.75 0 0 1 .75.75v2a.75.75 0 0 1-1.5 0V3.75h-3.5v8.5H10a.75.75 0 0 1 0 1.5H6a.75.75 0 0 1 0-1.5h1.25v-8.5h-3.5V5a.75.75 0 0 1-1.5 0V3z\"></path></svg><div class=\"mr1 text-nowrap\">Rating Mapped</div><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"chevrondown icon\" class=\"Icon Icon-chevrondown flex-align-right flex-no-shrink\" width=\"12\" height=\"12\"><path d=\"M1.47 4.47a.75.75 0 0 1 1.06 0L8 9.94l5.47-5.47a.75.75 0 1 1 1.06 1.06l-6 6a.75.75 0 0 1-1.06 0l-6-6a.75.75 0 0 1 0-1.06z\"></path></svg></div>",
+  "url_after" : "http://localhost:3002/auto/dashboard/table/4?CATEGORY=&CREATED_AT=",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<div class=\"lnsju\" role=\"button\" aria-label=\"Created At\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" class=\"Icon Icon-calendar Iup3O vHRpE emotion-1avyp1d\" role=\"img\" aria-label=\"calendar icon\" width=\"16\" height=\"16\"><path d=\"M5.25 9.5V8h1.5v1.5h-1.5z\"></path><path fill-rule=\"evenodd\" d=\"M11.75 2.25H12c.966 0 1.75.784 1.75 1.75v8A1.75 1.75 0 0 1 12 13.75H4A1.75 1.75 0 0 1 2.25 12V4c0-.966.784-1.75 1.75-1.75h.25V1h1.5v1.25h4.5V1h1.5v1.25zM4 3.75a.25.25 0 0 0-.25.25v1.25h8.5V4a.25.25 0 0 0-.25-.25H4zM3.75 12V6.75h8.5V12a.25.25 0 0 1-.25.25H4a.25.25 0 0 1-.25-.25z\" clip-rule=\"evenodd\"></path></svg><div class=\"Iup3O\">Created At</div><div class=\"qdMf6 emotion-1ad27gf\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" class=\"Icon Icon-chevrondown emotion-1avyp1d\" role=\"img\" aria-label=\"chevrondown icon\" width=\"16\" height=\"16\"><path d=\"M1.47 4.47a.75.75 0 0 1 1.06 0L8 9.94l5.47-5.47a.75.75 0 1 1 1.06 1.06l-6 6a.75.75 0 0 1-1.06 0l-6-6a.75.75 0 0 1 0-1.06z\"></path></svg></div></div>",
+  "after_fp" : {
+    "tag" : "div",
+    "role" : "button",
+    "name" : "created at",
+    "text" : "created at",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "here's a quick look at reviews",
+    "container" : "fieldset",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "created at" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.0515625,
+      "y" : 0.20673712021136065,
+      "w" : 0.1171875,
+      "h" : 0.03963011889035667
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "lnsju" ],
+      "attrs" : {
+        "role" : "button",
+        "aria-label" : "Created At",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 17,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.767032967032967,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"div.e1k9htdt0.emotion-1pkk0it > div.lnsju[role='button'][aria-label='Created At']\"}"
+  } ],
+  "status" : "ok"
+}, {
+  "id" : "metv0470_010",
+  "page" : "/auto/dashboard/field/54",
+  "locator" : {
+    "by" : "css",
+    "value" : "[aria-label=\"Legacy Plan\"]"
+  },
+  "before_fp" : {
+    "tag" : "div",
+    "role" : "button",
+    "name" : "legacy plan",
+    "text" : "legacy plan",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "here's an overview of active subscription fields",
+    "container" : "fieldset",
+    "dupIndex" : 0,
+    "dupCount" : 2,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "legacy plan" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.50599365234375,
+      "y" : 0.20673712021136065,
+      "w" : 0.1171875,
+      "h" : 0.03963011889035667
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "_3hpav", "_38618", "_3Dqep" ],
+      "attrs" : {
+        "role" : "button",
+        "aria-label" : "Legacy Plan"
+      },
+      "depth" : 14,
+      "siblingIndex" : 0,
+      "parentTag" : "a"
+    }
+  },
+  "before_html" : "<div class=\"_3hpav _38618 _3Dqep\" role=\"button\" aria-label=\"Legacy Plan\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"string icon\" class=\"Icon Icon-string flex-align-left mr1 flex-no-shrink\" width=\"16\" height=\"16\"><path d=\"M2.25 3A.75.75 0 0 1 3 2.25h10a.75.75 0 0 1 .75.75v2a.75.75 0 0 1-1.5 0V3.75h-3.5v8.5H10a.75.75 0 0 1 0 1.5H6a.75.75 0 0 1 0-1.5h1.25v-8.5h-3.5V5a.75.75 0 0 1-1.5 0V3z\"></path></svg><div class=\"mr1 text-nowrap\">Legacy Plan</div><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" role=\"img\" aria-label=\"chevrondown icon\" class=\"Icon Icon-chevrondown flex-align-right flex-no-shrink\" width=\"12\" height=\"12\"><path d=\"M1.47 4.47a.75.75 0 0 1 1.06 0L8 9.94l5.47-5.47a.75.75 0 1 1 1.06 1.06l-6 6a.75.75 0 0 1-1.06 0l-6-6a.75.75 0 0 1 0-1.06z\"></path></svg></div>",
+  "url_after" : "http://localhost:3002/auto/dashboard/field/54?CREATED_AT=&SOURCE=&STATE=",
+  "locator_still_matches_without_healing" : false,
+  "healed" : true,
+  "after_html" : "<div class=\"lnsju\" role=\"button\" aria-label=\"Created At\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" class=\"Icon Icon-calendar Iup3O vHRpE emotion-1avyp1d\" role=\"img\" aria-label=\"calendar icon\" width=\"16\" height=\"16\"><path d=\"M5.25 9.5V8h1.5v1.5h-1.5z\"></path><path fill-rule=\"evenodd\" d=\"M11.75 2.25H12c.966 0 1.75.784 1.75 1.75v8A1.75 1.75 0 0 1 12 13.75H4A1.75 1.75 0 0 1 2.25 12V4c0-.966.784-1.75 1.75-1.75h.25V1h1.5v1.25h4.5V1h1.5v1.25zM4 3.75a.25.25 0 0 0-.25.25v1.25h8.5V4a.25.25 0 0 0-.25-.25H4zM3.75 12V6.75h8.5V12a.25.25 0 0 1-.25.25H4a.25.25 0 0 1-.25-.25z\" clip-rule=\"evenodd\"></path></svg><div class=\"Iup3O\">Created At</div><div class=\"qdMf6 emotion-1ad27gf\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentcolor\" viewBox=\"0 0 16 16\" class=\"Icon Icon-chevrondown emotion-1avyp1d\" role=\"img\" aria-label=\"chevrondown icon\" width=\"16\" height=\"16\"><path d=\"M1.47 4.47a.75.75 0 0 1 1.06 0L8 9.94l5.47-5.47a.75.75 0 1 1 1.06 1.06l-6 6a.75.75 0 0 1-1.06 0l-6-6a.75.75 0 0 1 0-1.06z\"></path></svg></div></div>",
+  "after_fp" : {
+    "tag" : "div",
+    "role" : "button",
+    "name" : "created at",
+    "text" : "created at",
+    "type" : "",
+    "nameAttr" : "",
+    "hrefPath" : "",
+    "label" : "",
+    "heading" : "here's an overview of zip fields",
+    "container" : "fieldset",
+    "dupIndex" : 0,
+    "dupCount" : 1,
+    "icon" : "",
+    "nearLabel" : "",
+    "altNames" : [ "created at" ],
+    "slot" : {
+      "index" : 0,
+      "count" : 1
+    },
+    "peerNames" : [ ],
+    "box" : {
+      "x" : 0.0515625,
+      "y" : 0.20673712021136065,
+      "w" : 0.1171875,
+      "h" : 0.03963011889035667
+    },
+    "dom" : {
+      "id" : "",
+      "classes" : [ "lnsju" ],
+      "attrs" : {
+        "role" : "button",
+        "aria-label" : "Created At",
+        "style" : "border: 3px solid red;"
+      },
+      "depth" : 17,
+      "siblingIndex" : 0,
+      "parentTag" : "div"
+    }
+  },
+  "hlm_healing_result" : [ {
+    "score" : 0.764935064935065,
+    "success_healing" : true,
+    "healed_locator" : "{\"type\": \"By.cssSelector\", \"value\": \"div.e1k9htdt0.emotion-1pkk0it > div.lnsju[role='button'][aria-label='Created At']\"}"
+  } ],
+  "status" : "ok"
+} ]
