@@ -1,0 +1,6 @@
+locators broken: 412/2202 = 18.7% (95% CI 17.1-20.4)   [harvest total 2202 412]
+Healenium different-function, all: 169/401 = 42.1% (95% CI 37.4-47.0)   [TOTAL ... HLM wrong 169 correct 232]
+Similo different-function, all: 163/401 = 40.6% (95% CI 36.0-45.5)   [S2 all (163, 401, 40.6)]
+Healenium different-function, without Keycloak: 124/205 = 60.5% (95% CI 53.7-66.9)   [LOO without keycloak hlm (124, 205, 60.5)]
+Similo different-function, without Keycloak: 123/207 = 59.4% (95% CI 52.6-65.9)   [S2 LOO without it (123, 207, 59.4)]
+Healenium same-function, Keycloak: 151/196 = 77.0% (95% CI 70.7-82.4)   [keycloak hlm correct 151 of 196]
