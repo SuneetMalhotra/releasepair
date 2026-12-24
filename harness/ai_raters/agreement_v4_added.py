@@ -1,8 +1,10 @@
 # Second round (rows added 2026-12-16: new pairs and the Similo authors' picks). Agreement among blind AI raters and with the first-pass AI labels in finalize.py.
 # These are AI ratings. They are not the human labels and must not be reported as such.
-import json,re,csv,io,itertools
+import json,re,csv,io,itertools,subprocess,sys
 from collections import Counter
-R={r['id']:r for r in json.load(open('raw/final_rows.json'))}
+# compare with the first-pass labels; raw/final_rows.json also holds the author's labels, which came later
+subprocess.run([sys.executable,'finalize.py','--first-pass'],check=True)
+R={r['id']:r for r in json.load(open('raw/_first_pass_rows.json'))}
 M=json.load(open('ai_raters/row_key_map_v4_added.json'))
 FP={'correct':'same','wrong':'different','unclear':'unclear'}
 def first_pass(sid):
