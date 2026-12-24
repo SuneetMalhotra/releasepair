@@ -39,6 +39,9 @@ chromedriver (`CHROMEDRIVER=/path`), and the Healenium backend started from the 
 `docker-compose-web.yaml` with containers named `postgres-db`, `healenium` and `selector-imitator`.
 Paths are set in `harness/env.sh`.
 
+The upstream compose file publishes its ports on every network interface. Before starting it, prefix each published port with
+`127.0.0.1:` (for example `127.0.0.1:7878:7878`). The scripts here already do this for the applications they start.
+
 ```
 cd harness
 ./run_pair_local.sh phpmyadmin_5.1.3_5.2.1     # small pair, writes to repro/
