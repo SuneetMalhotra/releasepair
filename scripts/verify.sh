@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Offline verification. Runs on a temporary copy, so the working tree is never changed.
-# Checks: study data untouched, scripts parse, every number in finalize_output.txt regenerates identically.
+# Checks: study data untouched, scripts parse, the paper numbers and AI-rater agreement regenerate identically.
 # FROZEN_OK=1 skips the study-data check (only when the author has approved the data change).
 # HEALGUARD=/path/to/built/healguard tests against that build instead of the pinned npm release.
 set -uo pipefail
@@ -57,6 +57,12 @@ step "finalize_output.txt is identical" diff "$TMP/want/finalize_output.txt" fin
 for f in merged merged_suite final_rows; do step "raw/$f.json is identical" cmp "$TMP/want/$f.json" "raw/$f.json"; done
 intervals() { python3 intervals.py > intervals_output.txt && diff "$TMP/want/intervals_output.txt" intervals_output.txt; }
 step "intervals_output.txt is identical" intervals
+agreement() { # script name in ai_raters, label file it rewrites
+  cp "ai_raters/$2" "$TMP/want/$2"
+  python3 "ai_raters/$1.py" > "$TMP/$1.txt" && diff "ai_raters/$1_output.txt" "$TMP/$1.txt" && cmp "$TMP/want/$2" "ai_raters/$2"
+}
+step "AI-rater agreement, first sheet (kappa 0.80), is identical" agreement agreement ai_labels.csv
+step "AI-rater agreement, added rows (kappa 0.93), is identical" agreement agreement_v4_added ai_labels_v4_added.csv
 
 [ $fail = 0 ] && echo "VERIFIED" || echo "NOT VERIFIED"
 exit $fail
