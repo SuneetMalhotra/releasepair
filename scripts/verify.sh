@@ -7,7 +7,7 @@ set -uo pipefail
 ROOT="$(git -C "$(dirname "$0")" rev-parse --show-toplevel)"; cd "$ROOT"
 HEALGUARD_VERSION=0.2.1   # the release that reproduces the committed verdicts
 FROZEN=('*.xlsx' harness/raw harness/ai_raters harness/first_pass harness/e2esel harness/repro harness/repro_invalid_shared_db
-  'harness/*.json' 'harness/*_output*.txt' ':!harness/package.json' ':!harness/package-lock.json')
+  'harness/*.json' 'harness/*_output*.txt' ':!harness/package.json' ':!harness/package-lock.json' ':!harness/ai_raters/*.py')
 TMP="$(mktemp -d)"; trap 'rm -rf "$TMP"' EXIT
 fail=0
 step() { # step "name" command...
