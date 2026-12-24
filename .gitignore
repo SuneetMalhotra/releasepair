@@ -2,7 +2,8 @@ node_modules/
 .pw
 login_*.json
 **/target/
-raw/_fp.json
+harness/raw/_fp.json
+harness/raw/_first_pass_rows.json
 .DS_Store
 stack/logs/
 stack/screenshots/
