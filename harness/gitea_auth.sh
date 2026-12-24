@@ -3,7 +3,7 @@ docker rm -f sA sB >/dev/null 2>&1
 PW=$(head -c 12 /dev/urandom | base64 | tr -dc 'A-Za-z0-9')aA1
 python3 -c "import json,sys;json.dump({'path':'/user/login','userSel':'#user_name','passSel':'#password','user':'tester','pass':sys.argv[1]},open('login_gitea.json','w'))" "$PW"
 i=0; for x in "sA 127.0.0.1:3001 $VA" "sB localhost:3002 $VB"; do set -- $x; port=${2##*:}
- docker run -d --name $1 -p $port:3000 -e GITEA__security__INSTALL_LOCK=true -e GITEA__database__DB_TYPE=sqlite3 -e GITEA__server__ROOT_URL=http://$2/ -e GITEA__service__DISABLE_REGISTRATION=false gitea/gitea:$3 >/dev/null; done
+ docker run -d --name $1 -p 127.0.0.1:$port:3000 -e GITEA__security__INSTALL_LOCK=true -e GITEA__database__DB_TYPE=sqlite3 -e GITEA__server__ROOT_URL=http://$2/ -e GITEA__service__DISABLE_REGISTRATION=false gitea/gitea:$3 >/dev/null; done
 sleep 30
 for c in "sA 3001" "sB 3002"; do set -- $c
  docker exec -u git $1 gitea admin user create --username tester --password "$PW" --email tester@example.test --admin --must-change-password=false 2>&1 | tail -1
