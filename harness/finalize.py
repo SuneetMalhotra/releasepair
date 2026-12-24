@@ -1,4 +1,5 @@
-import json,re,glob
+import json,re,glob,sys
+FIRST_PASS='--first-pass' in sys.argv  # write the rows with first-pass labels only (no author labels) and stop
 from collections import Counter,defaultdict
 GEN=re.compile(r'_aria_auto_id_\d+|^mantine-|^react-select-|^:r|^select-files-\d+|^inspector-.*-\d+$|^id-[a-z0-9]+-\d+$|^html5_|^checkbox-radio-switch-|^pf-[a-z\-]+-\d+$|-id-\d+(-|$)|^[A-Za-z0-9+/=]{60,}$|ember\d+')
 d=json.load(open('raw/merged.json'))
@@ -43,7 +44,7 @@ for f in sorted(glob.glob('labels_first_pass_ai_*.json')):
         if v.get('s2'): S2[i]=v['s2']
 # labels given by the author (human) for the sheet rows the AI labels disputed; these override the first pass
 AUTH={}
-for f in sorted(glob.glob('labels_author_*.json')): AUTH.update(json.load(open(f))['labels'])
+for f in [] if FIRST_PASS else sorted(glob.glob('labels_author_*.json')): AUTH.update(json.load(open(f))['labels'])
 _D={r['id']:r for r in d}
 for i,v in AUTH.items():
     r=_D[i]
@@ -64,6 +65,9 @@ for r in d:
     assert sl, r['id']; assert hl, r['id']
     r['hlm_label']=hl; r['sim_label']=sl; rows.append(r)
     if 's2_status' in r: r['s2_label']='declined' if not r['s2_healed'] else (S2.get(r['id']) or (hl if r['s2_same_as']=='hlm' else sl if r['s2_same_as']=='sim' else 'unlabelled'))
+if FIRST_PASS:
+    with open('raw/_first_pass_rows.json','w') as f: json.dump(rows,f)
+    sys.exit()
 json.dump(rows,open('raw/final_rows.json','w'),indent=1)
 # healguard verdicts via node
 open('raw/_fp.json','w').write(json.dumps([{'id':r['id'],'b':r['before_fp'],'h':r['hlm_fp'],'s':r['sim_fp']} for r in rows]))
