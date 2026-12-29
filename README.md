@@ -24,13 +24,21 @@ blind sheet (`harness/labels_author_2026-12-16.json`). There is one human rater 
 
 ## Regenerate every number (no containers needed)
 
+Needs git, Python 3, Node 20+ and npm access. From an empty folder:
+
 ```
-cd harness
-python3 merge.py && python3 merge.py --suite && python3 finalize.py > finalize_output.txt
+git clone https://github.com/SuneetMalhotra/releasepair
+cd releasepair/harness
+npm install --no-save --ignore-scripts --prefix ./hg healguard@0.2.1
+export HEALGUARD="$PWD/hg/node_modules/healguard"
+python3 merge.py && python3 merge.py --suite && python3 finalize.py > my_output.txt
+diff finalize_output.txt my_output.txt && echo "All numbers match the published output"
 ```
 
-Needs Python 3 and Node 20+. The healguard verdicts need the healguard library built locally
-(`HEALGUARD=/path/to/healguard`, default `~/Desktop/healguard`).
+healguard 0.2.1 is the release that gives the published verdicts. The scripts use the build that `HEALGUARD` points to
+(default `~/Desktop/healguard`). This recomputes the numbers from the stored records and labels; it does not run the healers again.
+
+`bash scripts/verify.sh` does the same on a temporary copy, and also checks the joined records, the intervals and the AI-rater agreement.
 
 ## Re-run a pair
 
@@ -59,7 +67,7 @@ similo2/build.sh                               # once; see similo2/NOTES.md
 
 ## Archive
 
-Archived on Zenodo, DOI [10.5281/zenodo.25314221](https://doi.org/10.5281/zenodo.25314221) (reserved; the deposit is a draft until it is published).
+Archived on Zenodo, DOI [10.5281/zenodo.25314221](https://doi.org/10.5281/zenodo.25314221).
 
 ## Licences
 
